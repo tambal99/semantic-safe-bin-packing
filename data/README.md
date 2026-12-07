@@ -4,7 +4,7 @@ Third-party meshes are **not** included. This folder contains only files created
 
 | File | Content |
 |---|---|
-| `annotations/llm_properties_cache.json` | frozen LLM property annotations (fragility, max. load, material) for all 584 objects |
+| `annotations/llm_properties_cache.json` | frozen LLM property annotations (fragility, max. load, material): 584 entries covering every object of the three pools |
 | `annotations/opa_annotations.json` | OPA-Pack class properties used by the OPA loader (copy to `opa_dataset/annotations.json`) |
 | `annotations/dataset_manifest.json` | every mesh file used, with SHA-256 checksum (and Objaverse UID for OPA) |
 | `splits/<dataset>.json` | the 10 stress-test instances per dataset: object ids in arrival order, frozen tags, masses |
