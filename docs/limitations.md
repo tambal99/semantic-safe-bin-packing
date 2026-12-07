@@ -37,10 +37,13 @@ not changed, so that the code matches the manuscript.
    New requests return different responses, so LLM levels reproduce only statistically; exact
    reproduction uses the archived responses (`--llm replay`).
 
-7. **Frozen property annotations** (`data/annotations/llm_properties_cache.json`, 584 objects):
-   - 491 entries were generated with `gemini-2.5-flash` for the first submission;
-   - 93 entries (OPA objects not covered before) were generated with `gemini-2.5-flash-lite` in a
-     pilot run on 2026-12-04.
+7. **Frozen property annotations** (`data/annotations/llm_properties_cache.json`, 584 entries):
+   - 491 entries were generated with `gemini-2.5-flash` for the first submission and are unchanged;
+   - 93 entries were added with `gemini-2.5-flash-lite` in the pilot runs of 2026-12-04:
+     92 OPA-Full-Stress objects and 1 YCB object (`Skillet_Lid`);
+   - none of these 93 entries influences the archived results: the 92 OPA objects are not sampled
+     in seeds 0-9, and `Skillet_Lid` (YCB seed 0) is never placed in any configuration, so its
+     properties never reach the rule check, an LLM prompt or a metric.
 
 8. **Offline tag prompt unavailable.** The binary semantic tags of YCB and IR-BPP objects in the
    loaders were produced offline with an LLM. The prompt used for that is not available; the
