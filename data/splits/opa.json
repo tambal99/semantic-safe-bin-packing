@@ -1,0 +1,2435 @@
+{
+ "description": "Stress-test instances of the manuscript: object ids in arrival order, frozen semantic tags and masses (kg) per seed. Produced by experiment.sample_batch(pool, seed) with the frozen labels; identical for every configuration of a seed.",
+ "instances": [
+  {
+   "seed": 0,
+   "object_ids": [
+    "Colander_477068da",
+    "Umbrella_123096fa",
+    "Wrench_242d37a1",
+    "Cookie_56cd6b67",
+    "Soccer_Ball_00ad7478",
+    "Shampoo_03b4dc53",
+    "Pill_Bottle_c9223261",
+    "Apple_4e05c41f",
+    "Level_6b38d70f",
+    "Spoon_02c0dd0a",
+    "Bleach_18bf5a07",
+    "Teapot_ae49e732",
+    "Tape_Measure_e074099f",
+    "Eraser_4e08ec17",
+    "Candle_847d5c24",
+    "Cake_b51c7c04",
+    "Banana_ff9fb3fc",
+    "Saw_a1274c87",
+    "Fig_fde4ceab",
+    "Cigarettes_a20b66a6",
+    "Lemon_558bab97",
+    "Headphones_334a59d1",
+    "Tomato_017e5dfc",
+    "Phone_2094c249",
+    "Strawberry_1e81e965",
+    "Toothpaste_2b198a4b",
+    "Screwdriver_5cef5d36",
+    "Bottle_c3de7f8b",
+    "Paint_Brush_87952732",
+    "Soap_4632433d"
+   ],
+   "oversized_ids": [
+    "Colander_477068da",
+    "Umbrella_123096fa",
+    "Cookie_56cd6b67",
+    "Pill_Bottle_c9223261",
+    "Tape_Measure_e074099f",
+    "Fig_fde4ceab",
+    "Cigarettes_a20b66a6",
+    "Lemon_558bab97",
+    "Headphones_334a59d1",
+    "Phone_2094c249",
+    "Strawberry_1e81e965",
+    "Bottle_c3de7f8b"
+   ],
+   "tags": {
+    "Colander_477068da": [
+     "heavy",
+     "kitchen"
+    ],
+    "Umbrella_123096fa": [
+     "daily_necessity",
+     "sharp",
+     "soft"
+    ],
+    "Wrench_242d37a1": [
+     "hardware",
+     "heavy"
+    ],
+    "Cookie_56cd6b67": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen"
+    ],
+    "Soccer_Ball_00ad7478": [
+     "hardware",
+     "soft"
+    ],
+    "Shampoo_03b4dc53": [
+     "daily_necessity",
+     "household_chemicals"
+    ],
+    "Pill_Bottle_c9223261": [
+     "daily_necessity",
+     "medicine"
+    ],
+    "Apple_4e05c41f": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Level_6b38d70f": [
+     "delicate",
+     "fragile",
+     "hardware"
+    ],
+    "Spoon_02c0dd0a": [
+     "heavy",
+     "kitchen"
+    ],
+    "Bleach_18bf5a07": [
+     "daily_necessity",
+     "household_chemicals"
+    ],
+    "Teapot_ae49e732": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "heavy",
+     "kitchen"
+    ],
+    "Tape_Measure_e074099f": [
+     "hardware"
+    ],
+    "Eraser_4e08ec17": [
+     "hardware",
+     "soft"
+    ],
+    "Candle_847d5c24": [
+     "delicate",
+     "flammable_item",
+     "fragile",
+     "ignition_item",
+     "kitchen",
+     "soft"
+    ],
+    "Cake_b51c7c04": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "soft"
+    ],
+    "Banana_ff9fb3fc": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "soft"
+    ],
+    "Saw_a1274c87": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Fig_fde4ceab": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Cigarettes_a20b66a6": [
+     "daily_necessity",
+     "flammable_item",
+     "ignition_item"
+    ],
+    "Lemon_558bab97": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Headphones_334a59d1": [
+     "daily_necessity",
+     "soft"
+    ],
+    "Tomato_017e5dfc": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Phone_2094c249": [
+     "daily_necessity",
+     "delicate",
+     "fragile"
+    ],
+    "Strawberry_1e81e965": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Toothpaste_2b198a4b": [
+     "daily_necessity",
+     "household_chemicals"
+    ],
+    "Screwdriver_5cef5d36": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Bottle_c3de7f8b": [
+     "delicate",
+     "fragile",
+     "glass",
+     "kitchen"
+    ],
+    "Paint_Brush_87952732": [
+     "hardware",
+     "soft"
+    ],
+    "Soap_4632433d": [
+     "daily_necessity",
+     "household_chemicals",
+     "soft"
+    ]
+   },
+   "mass_kg": {
+    "Colander_477068da": 5.0,
+    "Umbrella_123096fa": 5.0,
+    "Wrench_242d37a1": 0.38904657662807374,
+    "Cookie_56cd6b67": 4.750798575643939,
+    "Soccer_Ball_00ad7478": 0.5262018298960554,
+    "Shampoo_03b4dc53": 0.23440678285249622,
+    "Pill_Bottle_c9223261": 1.3256858963612455,
+    "Apple_4e05c41f": 1.2031447584762294,
+    "Level_6b38d70f": 1.3370434429566627,
+    "Spoon_02c0dd0a": 0.04224157184767195,
+    "Bleach_18bf5a07": 2.7507827772720255,
+    "Teapot_ae49e732": 0.30522292846275606,
+    "Tape_Measure_e074099f": 0.7008949630634084,
+    "Eraser_4e08ec17": 0.43260837068112856,
+    "Candle_847d5c24": 0.3494856579756039,
+    "Cake_b51c7c04": 0.304780953479546,
+    "Banana_ff9fb3fc": 0.012069953152249483,
+    "Saw_a1274c87": 0.03112087172035696,
+    "Fig_fde4ceab": 4.700978123343517,
+    "Cigarettes_a20b66a6": 0.30283217356039066,
+    "Lemon_558bab97": 4.702968773381755,
+    "Headphones_334a59d1": 1.671292576161518,
+    "Tomato_017e5dfc": 0.23749068403160814,
+    "Phone_2094c249": 1.3190510763938061,
+    "Strawberry_1e81e965": 5.0,
+    "Toothpaste_2b198a4b": 0.3121696950583269,
+    "Screwdriver_5cef5d36": 0.21420088825761202,
+    "Bottle_c3de7f8b": 3.159044327713748,
+    "Paint_Brush_87952732": 0.005,
+    "Soap_4632433d": 0.5463200215643758
+   }
+  },
+  {
+   "seed": 1,
+   "object_ids": [
+    "Pen_0e57a865",
+    "Fork_c18cd11d",
+    "Stapler_36c8998a",
+    "Cake_b51c7c04",
+    "Eraser_93b0b1db",
+    "Pill_Bottle_b4ac7887",
+    "Watch_000f88bb",
+    "Cigarettes_9df990ed",
+    "Orange_c9925caf",
+    "Perfume_8a9782ad",
+    "Apple_5fcf38f9",
+    "Vial_3d8de612",
+    "Colander_e650fec4",
+    "Drill_032b4472",
+    "Vase_04bef8e5",
+    "Umbrella_c3788fd6",
+    "Lemon_b2e5732d",
+    "Headphones_bb0a6552",
+    "Tape_c5c52334",
+    "Pitcher_f6680a5a",
+    "Lighter_a14fe35b",
+    "Book_02230deb",
+    "Banana_0238adfc",
+    "Spoon_02c0dd0a",
+    "Teapot_15141904",
+    "Pan_3b897495",
+    "Scissors_83649af2",
+    "Screwdriver_2f28edff",
+    "Pencil_04f0887d",
+    "Sunglasses_f8e2ff2b"
+   ],
+   "oversized_ids": [
+    "Stapler_36c8998a",
+    "Eraser_93b0b1db",
+    "Watch_000f88bb",
+    "Vial_3d8de612",
+    "Vase_04bef8e5",
+    "Lemon_b2e5732d",
+    "Teapot_15141904",
+    "Screwdriver_2f28edff",
+    "Pencil_04f0887d",
+    "Sunglasses_f8e2ff2b"
+   ],
+   "tags": {
+    "Pen_0e57a865": [
+     "hardware",
+     "sharp"
+    ],
+    "Fork_c18cd11d": [
+     "heavy",
+     "kitchen",
+     "sharp"
+    ],
+    "Stapler_36c8998a": [
+     "hardware",
+     "heavy"
+    ],
+    "Cake_b51c7c04": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "soft"
+    ],
+    "Eraser_93b0b1db": [
+     "hardware",
+     "soft"
+    ],
+    "Pill_Bottle_b4ac7887": [
+     "daily_necessity",
+     "medicine"
+    ],
+    "Watch_000f88bb": [
+     "daily_necessity",
+     "delicate",
+     "fragile",
+     "heavy"
+    ],
+    "Cigarettes_9df990ed": [
+     "daily_necessity",
+     "flammable_item",
+     "ignition_item"
+    ],
+    "Orange_c9925caf": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Perfume_8a9782ad": [
+     "daily_necessity",
+     "delicate",
+     "flammable_item",
+     "fragile"
+    ],
+    "Apple_5fcf38f9": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Vial_3d8de612": [
+     "daily_necessity",
+     "delicate",
+     "flammable_item",
+     "fragile",
+     "medicine"
+    ],
+    "Colander_e650fec4": [
+     "heavy",
+     "kitchen"
+    ],
+    "Drill_032b4472": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Vase_04bef8e5": [
+     "delicate",
+     "fragile",
+     "glass",
+     "kitchen"
+    ],
+    "Umbrella_c3788fd6": [
+     "daily_necessity",
+     "sharp",
+     "soft"
+    ],
+    "Lemon_b2e5732d": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Headphones_bb0a6552": [
+     "daily_necessity",
+     "soft"
+    ],
+    "Tape_c5c52334": [
+     "hardware"
+    ],
+    "Pitcher_f6680a5a": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "kitchen"
+    ],
+    "Lighter_a14fe35b": [
+     "daily_necessity",
+     "flammable_item",
+     "ignition_item"
+    ],
+    "Book_02230deb": [
+     "flammable_item",
+     "hardware"
+    ],
+    "Banana_0238adfc": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "soft"
+    ],
+    "Spoon_02c0dd0a": [
+     "heavy",
+     "kitchen"
+    ],
+    "Teapot_15141904": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "heavy",
+     "kitchen"
+    ],
+    "Pan_3b897495": [
+     "heavy",
+     "kitchen"
+    ],
+    "Scissors_83649af2": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Screwdriver_2f28edff": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Pencil_04f0887d": [
+     "delicate",
+     "flammable_item",
+     "fragile",
+     "hardware",
+     "sharp"
+    ],
+    "Sunglasses_f8e2ff2b": [
+     "daily_necessity",
+     "delicate",
+     "fragile"
+    ]
+   },
+   "mass_kg": {
+    "Pen_0e57a865": 0.005,
+    "Fork_c18cd11d": 0.1904993991993695,
+    "Stapler_36c8998a": 5.0,
+    "Cake_b51c7c04": 0.304780953479546,
+    "Eraser_93b0b1db": 1.3820415054878625,
+    "Pill_Bottle_b4ac7887": 0.31998372566953515,
+    "Watch_000f88bb": 5.0,
+    "Cigarettes_9df990ed": 0.00991114075918171,
+    "Orange_c9925caf": 0.06309277632832389,
+    "Perfume_8a9782ad": 0.09309367721271768,
+    "Apple_5fcf38f9": 0.1652666703442733,
+    "Vial_3d8de612": 5.0,
+    "Colander_e650fec4": 3.101579129952735,
+    "Drill_032b4472": 5.0,
+    "Vase_04bef8e5": 5.0,
+    "Umbrella_c3788fd6": 0.014403910773807154,
+    "Lemon_b2e5732d": 5.0,
+    "Headphones_bb0a6552": 0.5736947796354623,
+    "Tape_c5c52334": 1.3292436521418978,
+    "Pitcher_f6680a5a": 0.4558287595517979,
+    "Lighter_a14fe35b": 0.034527883525300375,
+    "Book_02230deb": 0.08309436878941673,
+    "Banana_0238adfc": 0.014911719555958129,
+    "Spoon_02c0dd0a": 0.04224157184767195,
+    "Teapot_15141904": 5.0,
+    "Pan_3b897495": 0.3394695313565931,
+    "Scissors_83649af2": 5.0,
+    "Screwdriver_2f28edff": 0.3443370596941821,
+    "Pencil_04f0887d": 0.019387658347294816,
+    "Sunglasses_f8e2ff2b": 2.352831077596809
+   }
+  },
+  {
+   "seed": 2,
+   "object_ids": [
+    "Plate_351d724e",
+    "Vial_e7a4a2bf",
+    "Lemon_b2e5732d",
+    "Mug_56e92fcf",
+    "Tomato_0419bd83",
+    "Knife_00613a37",
+    "Stapler_36c8998a",
+    "Fig_8ec6c29f",
+    "Orange_c9925caf",
+    "Bowl_31cfa404",
+    "Saw_4d987792",
+    "Strawberry_549897d7",
+    "Phone_e730b4ef",
+    "Pan_ad932414",
+    "Pen_392270b6",
+    "Headphones_7a093bca",
+    "Fork_047d421f",
+    "Controller_78f6b344",
+    "Hammer_3812462c",
+    "Spray_Bottle_efbc8da1",
+    "Toothpaste_b9b93c83",
+    "Screwdriver_4f129c89",
+    "Bottle_0c101570",
+    "Drill_e8695a56",
+    "Paint_Brush_87952732",
+    "Apple_7b8302b8",
+    "Cake_03e84c43",
+    "Wallet_dbb07d13",
+    "Bread_c32ef4a9",
+    "Candle_fa6c8234"
+   ],
+   "oversized_ids": [
+    "Lemon_b2e5732d",
+    "Stapler_36c8998a",
+    "Bowl_31cfa404",
+    "Saw_4d987792",
+    "Headphones_7a093bca",
+    "Hammer_3812462c",
+    "Spray_Bottle_efbc8da1",
+    "Screwdriver_4f129c89",
+    "Bread_c32ef4a9"
+   ],
+   "tags": {
+    "Plate_351d724e": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "heavy",
+     "kitchen"
+    ],
+    "Vial_e7a4a2bf": [
+     "daily_necessity",
+     "delicate",
+     "flammable_item",
+     "fragile",
+     "glass",
+     "medicine"
+    ],
+    "Lemon_b2e5732d": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Mug_56e92fcf": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "heavy",
+     "kitchen"
+    ],
+    "Tomato_0419bd83": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Knife_00613a37": [
+     "heavy",
+     "kitchen",
+     "sharp"
+    ],
+    "Stapler_36c8998a": [
+     "hardware",
+     "heavy"
+    ],
+    "Fig_8ec6c29f": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Orange_c9925caf": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Bowl_31cfa404": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "heavy",
+     "kitchen"
+    ],
+    "Saw_4d987792": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Strawberry_549897d7": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Phone_e730b4ef": [
+     "daily_necessity",
+     "delicate",
+     "fragile"
+    ],
+    "Pan_ad932414": [
+     "heavy",
+     "kitchen"
+    ],
+    "Pen_392270b6": [
+     "hardware",
+     "sharp"
+    ],
+    "Headphones_7a093bca": [
+     "daily_necessity",
+     "soft"
+    ],
+    "Fork_047d421f": [
+     "heavy",
+     "kitchen",
+     "sharp"
+    ],
+    "Controller_78f6b344": [
+     "daily_necessity"
+    ],
+    "Hammer_3812462c": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Spray_Bottle_efbc8da1": [
+     "daily_necessity",
+     "household_chemicals"
+    ],
+    "Toothpaste_b9b93c83": [
+     "daily_necessity",
+     "household_chemicals"
+    ],
+    "Screwdriver_4f129c89": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Bottle_0c101570": [
+     "delicate",
+     "fragile",
+     "glass",
+     "kitchen"
+    ],
+    "Drill_e8695a56": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Paint_Brush_87952732": [
+     "hardware",
+     "soft"
+    ],
+    "Apple_7b8302b8": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Cake_03e84c43": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "soft"
+    ],
+    "Wallet_dbb07d13": [
+     "daily_necessity",
+     "soft"
+    ],
+    "Bread_c32ef4a9": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "soft"
+    ],
+    "Candle_fa6c8234": [
+     "delicate",
+     "flammable_item",
+     "fragile",
+     "ignition_item",
+     "kitchen",
+     "soft"
+    ]
+   },
+   "mass_kg": {
+    "Plate_351d724e": 0.12243419950656699,
+    "Vial_e7a4a2bf": 0.928555718783616,
+    "Lemon_b2e5732d": 5.0,
+    "Mug_56e92fcf": 0.5278542297632395,
+    "Tomato_0419bd83": 0.3381730518153256,
+    "Knife_00613a37": 3.0790034550244396,
+    "Stapler_36c8998a": 5.0,
+    "Fig_8ec6c29f": 0.05304411150180785,
+    "Orange_c9925caf": 0.06309277632832389,
+    "Bowl_31cfa404": 5.0,
+    "Saw_4d987792": 5.0,
+    "Strawberry_549897d7": 0.390747970107841,
+    "Phone_e730b4ef": 0.060033113848621214,
+    "Pan_ad932414": 0.7326267261729694,
+    "Pen_392270b6": 0.018908458998491286,
+    "Headphones_7a093bca": 5.0,
+    "Fork_047d421f": 1.6399633972871857,
+    "Controller_78f6b344": 0.03262399213632172,
+    "Hammer_3812462c": 5.0,
+    "Spray_Bottle_efbc8da1": 0.13926797800744892,
+    "Toothpaste_b9b93c83": 0.011415284685961678,
+    "Screwdriver_4f129c89": 2.2022954101864034,
+    "Bottle_0c101570": 0.14097263822810963,
+    "Drill_e8695a56": 5.0,
+    "Paint_Brush_87952732": 0.005,
+    "Apple_7b8302b8": 0.0382733159938386,
+    "Cake_03e84c43": 1.3189548067972234,
+    "Wallet_dbb07d13": 2.1387165196754614,
+    "Bread_c32ef4a9": 3.1908339932528706,
+    "Candle_fa6c8234": 0.02470431496845228
+   }
+  },
+  {
+   "seed": 3,
+   "object_ids": [
+    "Orange_035c9c52",
+    "Soap_a453b2a1",
+    "Bleach_204f9485",
+    "Paint_Brush_bb0132a6",
+    "Doughnut_b4d50597",
+    "Pencil_44b6c784",
+    "Tape_d3eaa3c2",
+    "Mug_56e92fcf",
+    "Shampoo_c67fae23",
+    "Saw_a1274c87",
+    "Bowl_4de5e01d",
+    "Tomato_e0b55969",
+    "Strawberry_06c6f236",
+    "Pen_0e57a865",
+    "Fork_c18cd11d",
+    "Sunglasses_1b895028",
+    "Lighter_faca79d0",
+    "Pan_e61a6257",
+    "Calculator_4517087c",
+    "Teapot_3abee9e4",
+    "Knife_24ade829",
+    "Spray_Bottle_821d73fb",
+    "Book_0283a4e6",
+    "Perfume_e3e705c0",
+    "Fig_f7fadf43",
+    "Apple_5948de67",
+    "Lemon_5afaf3ae",
+    "Bread_c32ef4a9",
+    "Wallet_dbb07d13",
+    "Level_6ab27cc4"
+   ],
+   "oversized_ids": [
+    "Orange_035c9c52",
+    "Bowl_4de5e01d",
+    "Spray_Bottle_821d73fb",
+    "Apple_5948de67",
+    "Lemon_5afaf3ae",
+    "Bread_c32ef4a9"
+   ],
+   "tags": {
+    "Orange_035c9c52": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Soap_a453b2a1": [
+     "daily_necessity",
+     "household_chemicals",
+     "soft"
+    ],
+    "Bleach_204f9485": [
+     "daily_necessity",
+     "household_chemicals"
+    ],
+    "Paint_Brush_bb0132a6": [
+     "hardware",
+     "soft"
+    ],
+    "Doughnut_b4d50597": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "soft"
+    ],
+    "Pencil_44b6c784": [
+     "delicate",
+     "flammable_item",
+     "fragile",
+     "hardware",
+     "sharp"
+    ],
+    "Tape_d3eaa3c2": [
+     "hardware"
+    ],
+    "Mug_56e92fcf": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "heavy",
+     "kitchen"
+    ],
+    "Shampoo_c67fae23": [
+     "daily_necessity",
+     "household_chemicals"
+    ],
+    "Saw_a1274c87": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Bowl_4de5e01d": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "heavy",
+     "kitchen"
+    ],
+    "Tomato_e0b55969": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Strawberry_06c6f236": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Pen_0e57a865": [
+     "hardware",
+     "sharp"
+    ],
+    "Fork_c18cd11d": [
+     "heavy",
+     "kitchen",
+     "sharp"
+    ],
+    "Sunglasses_1b895028": [
+     "daily_necessity",
+     "delicate",
+     "fragile"
+    ],
+    "Lighter_faca79d0": [
+     "daily_necessity",
+     "flammable_item",
+     "ignition_item"
+    ],
+    "Pan_e61a6257": [
+     "heavy",
+     "kitchen"
+    ],
+    "Calculator_4517087c": [
+     "hardware"
+    ],
+    "Teapot_3abee9e4": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "heavy",
+     "kitchen"
+    ],
+    "Knife_24ade829": [
+     "heavy",
+     "kitchen",
+     "sharp"
+    ],
+    "Spray_Bottle_821d73fb": [
+     "daily_necessity",
+     "household_chemicals"
+    ],
+    "Book_0283a4e6": [
+     "flammable_item",
+     "hardware"
+    ],
+    "Perfume_e3e705c0": [
+     "daily_necessity",
+     "delicate",
+     "flammable_item",
+     "fragile"
+    ],
+    "Fig_f7fadf43": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Apple_5948de67": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Lemon_5afaf3ae": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Bread_c32ef4a9": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "soft"
+    ],
+    "Wallet_dbb07d13": [
+     "daily_necessity",
+     "soft"
+    ],
+    "Level_6ab27cc4": [
+     "delicate",
+     "fragile",
+     "hardware"
+    ]
+   },
+   "mass_kg": {
+    "Orange_035c9c52": 4.247967932581753,
+    "Soap_a453b2a1": 0.14549802350337943,
+    "Bleach_204f9485": 0.14268221197678854,
+    "Paint_Brush_bb0132a6": 0.005,
+    "Doughnut_b4d50597": 0.360858684892225,
+    "Pencil_44b6c784": 0.005,
+    "Tape_d3eaa3c2": 0.21738719475972174,
+    "Mug_56e92fcf": 0.5278542297632395,
+    "Shampoo_c67fae23": 1.297873145551867,
+    "Saw_a1274c87": 0.03112087172035696,
+    "Bowl_4de5e01d": 5.0,
+    "Tomato_e0b55969": 1.280940941661522,
+    "Strawberry_06c6f236": 0.032000003258387255,
+    "Pen_0e57a865": 0.005,
+    "Fork_c18cd11d": 0.1904993991993695,
+    "Sunglasses_1b895028": 0.38933194147765393,
+    "Lighter_faca79d0": 0.05499874006438685,
+    "Pan_e61a6257": 1.3453031809881815,
+    "Calculator_4517087c": 1.467224782941602,
+    "Teapot_3abee9e4": 1.7692450929630594,
+    "Knife_24ade829": 0.46085997029969894,
+    "Spray_Bottle_821d73fb": 1.1067754328012145,
+    "Book_0283a4e6": 0.34652061248503835,
+    "Perfume_e3e705c0": 0.14545559043483736,
+    "Fig_f7fadf43": 0.1643003706705532,
+    "Apple_5948de67": 1.94891627011471,
+    "Lemon_5afaf3ae": 5.0,
+    "Bread_c32ef4a9": 3.1908339932528706,
+    "Wallet_dbb07d13": 2.1387165196754614,
+    "Level_6ab27cc4": 0.05948793559305248
+   }
+  },
+  {
+   "seed": 4,
+   "object_ids": [
+    "Teapot_73d7b6f9",
+    "Wine_Glass_018dab01",
+    "Bottle_06db9266",
+    "Stapler_36c8998a",
+    "Umbrella_bac84862",
+    "Bread_3dc1e779",
+    "Perfume_7953e463",
+    "Soccer_Ball_2f77a26a",
+    "Pen_151af3e8",
+    "Fig_fde4ceab",
+    "Shampoo_96a1f471",
+    "Spatula_947753ce",
+    "Sunglasses_00d1cb5a",
+    "Pencil_01e28cab",
+    "Headphones_334a59d1",
+    "Ruler_5657ebac",
+    "Paint_Brush_f74bfe01",
+    "Pill_Bottle_a617998f",
+    "Doughnut_1df7f3b3",
+    "Pliers_e3757fce",
+    "Tape_Measure_e074099f",
+    "Banana_0238adfc",
+    "Cigarettes_a20b66a6",
+    "Spoon_02c0dd0a",
+    "Hammer_035efce4",
+    "Tomato_0419bd83",
+    "Detergent_811e2e25",
+    "Level_6ab27cc4",
+    "Colander_7f3cd0e0",
+    "Bleach_5c7b859d"
+   ],
+   "oversized_ids": [
+    "Teapot_73d7b6f9",
+    "Bottle_06db9266",
+    "Stapler_36c8998a",
+    "Umbrella_bac84862",
+    "Fig_fde4ceab",
+    "Pencil_01e28cab",
+    "Headphones_334a59d1",
+    "Paint_Brush_f74bfe01",
+    "Pill_Bottle_a617998f",
+    "Doughnut_1df7f3b3",
+    "Pliers_e3757fce",
+    "Tape_Measure_e074099f",
+    "Cigarettes_a20b66a6"
+   ],
+   "tags": {
+    "Teapot_73d7b6f9": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "heavy",
+     "kitchen"
+    ],
+    "Wine_Glass_018dab01": [
+     "delicate",
+     "fragile",
+     "glass",
+     "kitchen"
+    ],
+    "Bottle_06db9266": [
+     "delicate",
+     "fragile",
+     "glass",
+     "kitchen"
+    ],
+    "Stapler_36c8998a": [
+     "hardware",
+     "heavy"
+    ],
+    "Umbrella_bac84862": [
+     "daily_necessity",
+     "sharp",
+     "soft"
+    ],
+    "Bread_3dc1e779": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "soft"
+    ],
+    "Perfume_7953e463": [
+     "daily_necessity",
+     "delicate",
+     "flammable_item",
+     "fragile"
+    ],
+    "Soccer_Ball_2f77a26a": [
+     "hardware",
+     "soft"
+    ],
+    "Pen_151af3e8": [
+     "hardware",
+     "sharp"
+    ],
+    "Fig_fde4ceab": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Shampoo_96a1f471": [
+     "daily_necessity",
+     "household_chemicals"
+    ],
+    "Spatula_947753ce": [
+     "heavy",
+     "kitchen"
+    ],
+    "Sunglasses_00d1cb5a": [
+     "daily_necessity",
+     "delicate",
+     "fragile"
+    ],
+    "Pencil_01e28cab": [
+     "delicate",
+     "flammable_item",
+     "fragile",
+     "hardware",
+     "sharp"
+    ],
+    "Headphones_334a59d1": [
+     "daily_necessity",
+     "soft"
+    ],
+    "Ruler_5657ebac": [
+     "hardware"
+    ],
+    "Paint_Brush_f74bfe01": [
+     "hardware",
+     "soft"
+    ],
+    "Pill_Bottle_a617998f": [
+     "daily_necessity",
+     "medicine"
+    ],
+    "Doughnut_1df7f3b3": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "soft"
+    ],
+    "Pliers_e3757fce": [
+     "hardware",
+     "heavy"
+    ],
+    "Tape_Measure_e074099f": [
+     "hardware"
+    ],
+    "Banana_0238adfc": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "soft"
+    ],
+    "Cigarettes_a20b66a6": [
+     "daily_necessity",
+     "flammable_item",
+     "ignition_item"
+    ],
+    "Spoon_02c0dd0a": [
+     "heavy",
+     "kitchen"
+    ],
+    "Hammer_035efce4": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Tomato_0419bd83": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Detergent_811e2e25": [
+     "daily_necessity",
+     "household_chemicals"
+    ],
+    "Level_6ab27cc4": [
+     "delicate",
+     "fragile",
+     "hardware"
+    ],
+    "Colander_7f3cd0e0": [
+     "heavy",
+     "kitchen"
+    ],
+    "Bleach_5c7b859d": [
+     "daily_necessity",
+     "household_chemicals"
+    ]
+   },
+   "mass_kg": {
+    "Teapot_73d7b6f9": 5.0,
+    "Wine_Glass_018dab01": 1.9667218688199832,
+    "Bottle_06db9266": 5.0,
+    "Stapler_36c8998a": 5.0,
+    "Umbrella_bac84862": 5.0,
+    "Bread_3dc1e779": 0.013411344467090854,
+    "Perfume_7953e463": 0.04410013605744378,
+    "Soccer_Ball_2f77a26a": 0.22251491580812335,
+    "Pen_151af3e8": 0.005001081687525886,
+    "Fig_fde4ceab": 4.700978123343517,
+    "Shampoo_96a1f471": 0.2393362019027404,
+    "Spatula_947753ce": 0.1414229817304232,
+    "Sunglasses_00d1cb5a": 0.2546147018316053,
+    "Pencil_01e28cab": 1.9099749244259705,
+    "Headphones_334a59d1": 1.671292576161518,
+    "Ruler_5657ebac": 0.005,
+    "Paint_Brush_f74bfe01": 0.32863810992487125,
+    "Pill_Bottle_a617998f": 5.0,
+    "Doughnut_1df7f3b3": 3.026382853771768,
+    "Pliers_e3757fce": 5.0,
+    "Tape_Measure_e074099f": 0.7008949630634084,
+    "Banana_0238adfc": 0.014911719555958129,
+    "Cigarettes_a20b66a6": 0.30283217356039066,
+    "Spoon_02c0dd0a": 0.04224157184767195,
+    "Hammer_035efce4": 0.561423307783108,
+    "Tomato_0419bd83": 0.3381730518153256,
+    "Detergent_811e2e25": 0.036825343748064475,
+    "Level_6ab27cc4": 0.05948793559305248,
+    "Colander_7f3cd0e0": 0.0078,
+    "Bleach_5c7b859d": 0.011143269201133916
+   }
+  },
+  {
+   "seed": 5,
+   "object_ids": [
+    "Vase_2509e000",
+    "Screwdriver_2f28edff",
+    "Pen_0e57a865",
+    "Apple_5fcf38f9",
+    "Tape_c5c52334",
+    "Spatula_7e5d8eb8",
+    "Cigarettes_7a890511",
+    "Watch_7b8302b8",
+    "Fork_306cb512",
+    "Phone_ea423c67",
+    "Mug_c363504d",
+    "Strawberry_b2304708",
+    "Shampoo_2a4e2eba",
+    "Cookie_00880e30",
+    "Wine_Glass_018dab01",
+    "Detergent_4401e614",
+    "Saw_04ad5288",
+    "Scissors_001d8f96",
+    "Plate_d2219bd6",
+    "Hammer_3812462c",
+    "Cup_609aed8d",
+    "Ruler_5657ebac",
+    "Umbrella_bac84862",
+    "Controller_043dc9a9",
+    "Doughnut_309c1d95",
+    "Vial_c3a7aa8d",
+    "Wrench_242d37a1",
+    "Spoon_59086023",
+    "Fig_b5b6f83f",
+    "Lemon_1fbade86"
+   ],
+   "oversized_ids": [
+    "Screwdriver_2f28edff",
+    "Cigarettes_7a890511",
+    "Detergent_4401e614",
+    "Scissors_001d8f96",
+    "Hammer_3812462c",
+    "Umbrella_bac84862",
+    "Doughnut_309c1d95",
+    "Lemon_1fbade86"
+   ],
+   "tags": {
+    "Vase_2509e000": [
+     "delicate",
+     "fragile",
+     "glass",
+     "kitchen"
+    ],
+    "Screwdriver_2f28edff": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Pen_0e57a865": [
+     "hardware",
+     "sharp"
+    ],
+    "Apple_5fcf38f9": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Tape_c5c52334": [
+     "hardware"
+    ],
+    "Spatula_7e5d8eb8": [
+     "heavy",
+     "kitchen"
+    ],
+    "Cigarettes_7a890511": [
+     "daily_necessity",
+     "flammable_item",
+     "ignition_item"
+    ],
+    "Watch_7b8302b8": [
+     "daily_necessity",
+     "delicate",
+     "fragile",
+     "heavy"
+    ],
+    "Fork_306cb512": [
+     "heavy",
+     "kitchen",
+     "sharp"
+    ],
+    "Phone_ea423c67": [
+     "daily_necessity",
+     "delicate",
+     "fragile"
+    ],
+    "Mug_c363504d": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "heavy",
+     "kitchen"
+    ],
+    "Strawberry_b2304708": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Shampoo_2a4e2eba": [
+     "daily_necessity",
+     "household_chemicals"
+    ],
+    "Cookie_00880e30": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen"
+    ],
+    "Wine_Glass_018dab01": [
+     "delicate",
+     "fragile",
+     "glass",
+     "kitchen"
+    ],
+    "Detergent_4401e614": [
+     "daily_necessity",
+     "household_chemicals"
+    ],
+    "Saw_04ad5288": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Scissors_001d8f96": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Plate_d2219bd6": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "heavy",
+     "kitchen"
+    ],
+    "Hammer_3812462c": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Cup_609aed8d": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "kitchen"
+    ],
+    "Ruler_5657ebac": [
+     "hardware"
+    ],
+    "Umbrella_bac84862": [
+     "daily_necessity",
+     "sharp",
+     "soft"
+    ],
+    "Controller_043dc9a9": [
+     "daily_necessity"
+    ],
+    "Doughnut_309c1d95": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "soft"
+    ],
+    "Vial_c3a7aa8d": [
+     "daily_necessity",
+     "delicate",
+     "flammable_item",
+     "fragile",
+     "medicine"
+    ],
+    "Wrench_242d37a1": [
+     "hardware",
+     "heavy"
+    ],
+    "Spoon_59086023": [
+     "heavy",
+     "kitchen"
+    ],
+    "Fig_b5b6f83f": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Lemon_1fbade86": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ]
+   },
+   "mass_kg": {
+    "Vase_2509e000": 1.4854674040457447,
+    "Screwdriver_2f28edff": 0.3443370596941821,
+    "Pen_0e57a865": 0.005,
+    "Apple_5fcf38f9": 0.1652666703442733,
+    "Tape_c5c52334": 1.3292436521418978,
+    "Spatula_7e5d8eb8": 0.2783969825596786,
+    "Cigarettes_7a890511": 2.4984335552582726,
+    "Watch_7b8302b8": 0.1148199479815158,
+    "Fork_306cb512": 5.0,
+    "Phone_ea423c67": 0.018658949736008526,
+    "Mug_c363504d": 5.0,
+    "Strawberry_b2304708": 2.0053783136060503,
+    "Shampoo_2a4e2eba": 0.025703163785022378,
+    "Cookie_00880e30": 0.41700377854269516,
+    "Wine_Glass_018dab01": 1.9667218688199832,
+    "Detergent_4401e614": 3.1811860298679053,
+    "Saw_04ad5288": 0.018806475823802637,
+    "Scissors_001d8f96": 5.0,
+    "Plate_d2219bd6": 0.06437521770909574,
+    "Hammer_3812462c": 5.0,
+    "Cup_609aed8d": 2.1160941355578315,
+    "Ruler_5657ebac": 0.005,
+    "Umbrella_bac84862": 5.0,
+    "Controller_043dc9a9": 0.08808564391838582,
+    "Doughnut_309c1d95": 1.800262432385945,
+    "Vial_c3a7aa8d": 3.348867701396954,
+    "Wrench_242d37a1": 0.38904657662807374,
+    "Spoon_59086023": 0.257237038816833,
+    "Fig_b5b6f83f": 0.06364579276197298,
+    "Lemon_1fbade86": 3.442507915133866
+   }
+  },
+  {
+   "seed": 6,
+   "object_ids": [
+    "Colander_7f3cd0e0",
+    "Strawberry_06c6f236",
+    "Toothpaste_109c4312",
+    "Pill_Bottle_c9223261",
+    "Notebook_fccc83cc",
+    "Cup_609aed8d",
+    "Bread_c32ef4a9",
+    "Fork_047d421f",
+    "Lighter_e58ee4e0",
+    "Banana_49a9b8df",
+    "Tape_Measure_11307d06",
+    "Perfume_7953e463",
+    "Vase_b70633c7",
+    "Controller_0a7d9f70",
+    "Toothbrush_f3e2ea0d",
+    "Stapler_fa49952c",
+    "Knife_94db219c",
+    "Bowl_0d82cbd4",
+    "Soap_528f0249",
+    "Apple_3ce1f250",
+    "Orange_c9925caf",
+    "Mug_56e92fcf",
+    "Spoon_e6823583",
+    "Level_6ab27cc4",
+    "Tomato_e0b55969",
+    "Hammer_4dfd32bb",
+    "Candle_847d5c24",
+    "Headphones_bb0a6552",
+    "Pan_e61a6257",
+    "Bleach_c9511b43"
+   ],
+   "oversized_ids": [
+    "Pill_Bottle_c9223261",
+    "Bread_c32ef4a9",
+    "Vase_b70633c7",
+    "Soap_528f0249",
+    "Hammer_4dfd32bb"
+   ],
+   "tags": {
+    "Colander_7f3cd0e0": [
+     "heavy",
+     "kitchen"
+    ],
+    "Strawberry_06c6f236": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Toothpaste_109c4312": [
+     "daily_necessity",
+     "household_chemicals"
+    ],
+    "Pill_Bottle_c9223261": [
+     "daily_necessity",
+     "medicine"
+    ],
+    "Notebook_fccc83cc": [
+     "flammable_item",
+     "hardware"
+    ],
+    "Cup_609aed8d": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "kitchen"
+    ],
+    "Bread_c32ef4a9": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "soft"
+    ],
+    "Fork_047d421f": [
+     "heavy",
+     "kitchen",
+     "sharp"
+    ],
+    "Lighter_e58ee4e0": [
+     "daily_necessity",
+     "flammable_item",
+     "ignition_item"
+    ],
+    "Banana_49a9b8df": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "soft"
+    ],
+    "Tape_Measure_11307d06": [
+     "hardware"
+    ],
+    "Perfume_7953e463": [
+     "daily_necessity",
+     "delicate",
+     "flammable_item",
+     "fragile"
+    ],
+    "Vase_b70633c7": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "kitchen"
+    ],
+    "Controller_0a7d9f70": [
+     "daily_necessity"
+    ],
+    "Toothbrush_f3e2ea0d": [
+     "daily_necessity",
+     "soft"
+    ],
+    "Stapler_fa49952c": [
+     "hardware",
+     "heavy"
+    ],
+    "Knife_94db219c": [
+     "heavy",
+     "kitchen",
+     "sharp"
+    ],
+    "Bowl_0d82cbd4": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "heavy",
+     "kitchen"
+    ],
+    "Soap_528f0249": [
+     "daily_necessity",
+     "household_chemicals",
+     "soft"
+    ],
+    "Apple_3ce1f250": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Orange_c9925caf": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Mug_56e92fcf": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "heavy",
+     "kitchen"
+    ],
+    "Spoon_e6823583": [
+     "heavy",
+     "kitchen"
+    ],
+    "Level_6ab27cc4": [
+     "delicate",
+     "fragile",
+     "hardware"
+    ],
+    "Tomato_e0b55969": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Hammer_4dfd32bb": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Candle_847d5c24": [
+     "delicate",
+     "flammable_item",
+     "fragile",
+     "ignition_item",
+     "kitchen",
+     "soft"
+    ],
+    "Headphones_bb0a6552": [
+     "daily_necessity",
+     "soft"
+    ],
+    "Pan_e61a6257": [
+     "heavy",
+     "kitchen"
+    ],
+    "Bleach_c9511b43": [
+     "daily_necessity",
+     "household_chemicals"
+    ]
+   },
+   "mass_kg": {
+    "Colander_7f3cd0e0": 0.0078,
+    "Strawberry_06c6f236": 0.032000003258387255,
+    "Toothpaste_109c4312": 0.027535695411250605,
+    "Pill_Bottle_c9223261": 1.3256858963612455,
+    "Notebook_fccc83cc": 0.048305681984805934,
+    "Cup_609aed8d": 2.1160941355578315,
+    "Bread_c32ef4a9": 3.1908339932528706,
+    "Fork_047d421f": 1.6399633972871857,
+    "Lighter_e58ee4e0": 0.006191164524738409,
+    "Banana_49a9b8df": 0.2819087901679161,
+    "Tape_Measure_11307d06": 0.12976955923197522,
+    "Perfume_7953e463": 0.04410013605744378,
+    "Vase_b70633c7": 1.097493413106244,
+    "Controller_0a7d9f70": 0.45903105513397296,
+    "Toothbrush_f3e2ea0d": 1.2493302949863172,
+    "Stapler_fa49952c": 0.06417661383127529,
+    "Knife_94db219c": 0.046336995218834616,
+    "Bowl_0d82cbd4": 5.0,
+    "Soap_528f0249": 4.388004213810983,
+    "Apple_3ce1f250": 0.07481181098131515,
+    "Orange_c9925caf": 0.06309277632832389,
+    "Mug_56e92fcf": 0.5278542297632395,
+    "Spoon_e6823583": 0.6079935894990399,
+    "Level_6ab27cc4": 0.05948793559305248,
+    "Tomato_e0b55969": 1.280940941661522,
+    "Hammer_4dfd32bb": 3.2089818092301208,
+    "Candle_847d5c24": 0.3494856579756039,
+    "Headphones_bb0a6552": 0.5736947796354623,
+    "Pan_e61a6257": 1.3453031809881815,
+    "Bleach_c9511b43": 0.2566881899707699
+   }
+  },
+  {
+   "seed": 7,
+   "object_ids": [
+    "Lighter_a14fe35b",
+    "Controller_78f6b344",
+    "Headphones_7a093bca",
+    "Strawberry_549897d7",
+    "Wallet_dbb07d13",
+    "Pill_Bottle_c9223261",
+    "Scissors_83649af2",
+    "Pot_d75e06c3",
+    "Screwdriver_2f28edff",
+    "Apple_4e05c41f",
+    "Tomato_017e5dfc",
+    "Wrench_242d37a1",
+    "Eraser_c4e7f8a9",
+    "Ruler_5657ebac",
+    "Book_02230deb",
+    "Umbrella_bac84862",
+    "Mug_0166cd30",
+    "Toothbrush_2ddde85e",
+    "Tape_Measure_e074099f",
+    "Pencil_44b6c784",
+    "Bottle_efbc8da1",
+    "Calculator_054be0c3",
+    "Spray_Bottle_889b89ea",
+    "Fig_fde4ceab",
+    "Soap_b53852c2",
+    "Drill_023c84c3",
+    "Hammer_3812462c",
+    "Vase_04bef8e5",
+    "Cigarettes_73663d0f",
+    "Wine_Glass_0772bd24"
+   ],
+   "oversized_ids": [
+    "Headphones_7a093bca",
+    "Pill_Bottle_c9223261",
+    "Screwdriver_2f28edff",
+    "Umbrella_bac84862",
+    "Toothbrush_2ddde85e",
+    "Tape_Measure_e074099f",
+    "Bottle_efbc8da1",
+    "Spray_Bottle_889b89ea",
+    "Fig_fde4ceab",
+    "Hammer_3812462c",
+    "Vase_04bef8e5",
+    "Wine_Glass_0772bd24"
+   ],
+   "tags": {
+    "Lighter_a14fe35b": [
+     "daily_necessity",
+     "flammable_item",
+     "ignition_item"
+    ],
+    "Controller_78f6b344": [
+     "daily_necessity"
+    ],
+    "Headphones_7a093bca": [
+     "daily_necessity",
+     "soft"
+    ],
+    "Strawberry_549897d7": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Wallet_dbb07d13": [
+     "daily_necessity",
+     "soft"
+    ],
+    "Pill_Bottle_c9223261": [
+     "daily_necessity",
+     "medicine"
+    ],
+    "Scissors_83649af2": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Pot_d75e06c3": [
+     "heavy",
+     "kitchen"
+    ],
+    "Screwdriver_2f28edff": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Apple_4e05c41f": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Tomato_017e5dfc": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Wrench_242d37a1": [
+     "hardware",
+     "heavy"
+    ],
+    "Eraser_c4e7f8a9": [
+     "hardware",
+     "soft"
+    ],
+    "Ruler_5657ebac": [
+     "hardware"
+    ],
+    "Book_02230deb": [
+     "flammable_item",
+     "hardware"
+    ],
+    "Umbrella_bac84862": [
+     "daily_necessity",
+     "sharp",
+     "soft"
+    ],
+    "Mug_0166cd30": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "heavy",
+     "kitchen"
+    ],
+    "Toothbrush_2ddde85e": [
+     "daily_necessity",
+     "soft"
+    ],
+    "Tape_Measure_e074099f": [
+     "hardware"
+    ],
+    "Pencil_44b6c784": [
+     "delicate",
+     "flammable_item",
+     "fragile",
+     "hardware",
+     "sharp"
+    ],
+    "Bottle_efbc8da1": [
+     "delicate",
+     "fragile",
+     "glass",
+     "kitchen"
+    ],
+    "Calculator_054be0c3": [
+     "hardware"
+    ],
+    "Spray_Bottle_889b89ea": [
+     "daily_necessity",
+     "household_chemicals"
+    ],
+    "Fig_fde4ceab": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Soap_b53852c2": [
+     "daily_necessity",
+     "household_chemicals",
+     "soft"
+    ],
+    "Drill_023c84c3": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Hammer_3812462c": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Vase_04bef8e5": [
+     "delicate",
+     "fragile",
+     "glass",
+     "kitchen"
+    ],
+    "Cigarettes_73663d0f": [
+     "daily_necessity",
+     "flammable_item",
+     "ignition_item"
+    ],
+    "Wine_Glass_0772bd24": [
+     "delicate",
+     "fragile",
+     "glass",
+     "kitchen"
+    ]
+   },
+   "mass_kg": {
+    "Lighter_a14fe35b": 0.034527883525300375,
+    "Controller_78f6b344": 0.03262399213632172,
+    "Headphones_7a093bca": 5.0,
+    "Strawberry_549897d7": 0.390747970107841,
+    "Wallet_dbb07d13": 2.1387165196754614,
+    "Pill_Bottle_c9223261": 1.3256858963612455,
+    "Scissors_83649af2": 5.0,
+    "Pot_d75e06c3": 5.0,
+    "Screwdriver_2f28edff": 0.3443370596941821,
+    "Apple_4e05c41f": 1.2031447584762294,
+    "Tomato_017e5dfc": 0.23749068403160814,
+    "Wrench_242d37a1": 0.38904657662807374,
+    "Eraser_c4e7f8a9": 0.012595497021542966,
+    "Ruler_5657ebac": 0.005,
+    "Book_02230deb": 0.08309436878941673,
+    "Umbrella_bac84862": 5.0,
+    "Mug_0166cd30": 5.0,
+    "Toothbrush_2ddde85e": 2.185209332117949,
+    "Tape_Measure_e074099f": 0.7008949630634084,
+    "Pencil_44b6c784": 0.005,
+    "Bottle_efbc8da1": 0.2437189615130356,
+    "Calculator_054be0c3": 0.8686311597746813,
+    "Spray_Bottle_889b89ea": 0.6916150968926417,
+    "Fig_fde4ceab": 4.700978123343517,
+    "Soap_b53852c2": 0.0480703962852706,
+    "Drill_023c84c3": 5.0,
+    "Hammer_3812462c": 5.0,
+    "Vase_04bef8e5": 5.0,
+    "Cigarettes_73663d0f": 1.599999984105497,
+    "Wine_Glass_0772bd24": 5.0
+   }
+  },
+  {
+   "seed": 8,
+   "object_ids": [
+    "Candle_fa6c8234",
+    "Pencil_04f0887d",
+    "Teapot_917ca243",
+    "Scissors_001d8f96",
+    "Level_5d48aad5",
+    "Strawberry_549897d7",
+    "Eraser_4e08ec17",
+    "Knife_24ade829",
+    "Cookie_e5c60c13",
+    "Bowl_31cfa404",
+    "Pill_Bottle_c5bfdf00",
+    "Paint_Brush_f74bfe01",
+    "Pliers_c98bd768",
+    "Sunglasses_1b895028",
+    "Pot_a27b5683",
+    "Bleach_5c7b859d",
+    "Umbrella_f21a2fe1",
+    "Wine_Glass_03673365",
+    "Fork_306cb512",
+    "Plate_0287751e",
+    "Tape_2159e8b2",
+    "Pitcher_f6680a5a",
+    "Screwdriver_5cef5d36",
+    "Orange_c9925caf",
+    "Fig_af8d7467",
+    "Pen_151af3e8",
+    "Stapler_0adcf177",
+    "Apple_5fcf38f9",
+    "Hammer_035efce4",
+    "Toothpaste_2b198a4b"
+   ],
+   "oversized_ids": [
+    "Pencil_04f0887d",
+    "Teapot_917ca243",
+    "Scissors_001d8f96",
+    "Bowl_31cfa404",
+    "Paint_Brush_f74bfe01",
+    "Wine_Glass_03673365",
+    "Stapler_0adcf177"
+   ],
+   "tags": {
+    "Candle_fa6c8234": [
+     "delicate",
+     "flammable_item",
+     "fragile",
+     "ignition_item",
+     "kitchen",
+     "soft"
+    ],
+    "Pencil_04f0887d": [
+     "delicate",
+     "flammable_item",
+     "fragile",
+     "hardware",
+     "sharp"
+    ],
+    "Teapot_917ca243": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "heavy",
+     "kitchen"
+    ],
+    "Scissors_001d8f96": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Level_5d48aad5": [
+     "delicate",
+     "fragile",
+     "hardware"
+    ],
+    "Strawberry_549897d7": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Eraser_4e08ec17": [
+     "hardware",
+     "soft"
+    ],
+    "Knife_24ade829": [
+     "heavy",
+     "kitchen",
+     "sharp"
+    ],
+    "Cookie_e5c60c13": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen"
+    ],
+    "Bowl_31cfa404": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "heavy",
+     "kitchen"
+    ],
+    "Pill_Bottle_c5bfdf00": [
+     "daily_necessity",
+     "medicine"
+    ],
+    "Paint_Brush_f74bfe01": [
+     "hardware",
+     "soft"
+    ],
+    "Pliers_c98bd768": [
+     "hardware",
+     "heavy"
+    ],
+    "Sunglasses_1b895028": [
+     "daily_necessity",
+     "delicate",
+     "fragile"
+    ],
+    "Pot_a27b5683": [
+     "heavy",
+     "kitchen"
+    ],
+    "Bleach_5c7b859d": [
+     "daily_necessity",
+     "household_chemicals"
+    ],
+    "Umbrella_f21a2fe1": [
+     "daily_necessity",
+     "sharp",
+     "soft"
+    ],
+    "Wine_Glass_03673365": [
+     "delicate",
+     "fragile",
+     "glass",
+     "kitchen"
+    ],
+    "Fork_306cb512": [
+     "heavy",
+     "kitchen",
+     "sharp"
+    ],
+    "Plate_0287751e": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "heavy",
+     "kitchen"
+    ],
+    "Tape_2159e8b2": [
+     "hardware"
+    ],
+    "Pitcher_f6680a5a": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "kitchen"
+    ],
+    "Screwdriver_5cef5d36": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Orange_c9925caf": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Fig_af8d7467": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Pen_151af3e8": [
+     "hardware",
+     "sharp"
+    ],
+    "Stapler_0adcf177": [
+     "hardware",
+     "heavy"
+    ],
+    "Apple_5fcf38f9": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Hammer_035efce4": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Toothpaste_2b198a4b": [
+     "daily_necessity",
+     "household_chemicals"
+    ]
+   },
+   "mass_kg": {
+    "Candle_fa6c8234": 0.02470431496845228,
+    "Pencil_04f0887d": 0.019387658347294816,
+    "Teapot_917ca243": 5.0,
+    "Scissors_001d8f96": 5.0,
+    "Level_5d48aad5": 0.3770142768081913,
+    "Strawberry_549897d7": 0.390747970107841,
+    "Eraser_4e08ec17": 0.43260837068112856,
+    "Knife_24ade829": 0.46085997029969894,
+    "Cookie_e5c60c13": 0.016073185753661446,
+    "Bowl_31cfa404": 5.0,
+    "Pill_Bottle_c5bfdf00": 0.294440782146555,
+    "Paint_Brush_f74bfe01": 0.32863810992487125,
+    "Pliers_c98bd768": 1.1475083711174325,
+    "Sunglasses_1b895028": 0.38933194147765393,
+    "Pot_a27b5683": 5.0,
+    "Bleach_5c7b859d": 0.011143269201133916,
+    "Umbrella_f21a2fe1": 0.033958332437612385,
+    "Wine_Glass_03673365": 5.0,
+    "Fork_306cb512": 5.0,
+    "Plate_0287751e": 0.34867676767262523,
+    "Tape_2159e8b2": 0.02095624689977179,
+    "Pitcher_f6680a5a": 0.4558287595517979,
+    "Screwdriver_5cef5d36": 0.21420088825761202,
+    "Orange_c9925caf": 0.06309277632832389,
+    "Fig_af8d7467": 0.3569835760802567,
+    "Pen_151af3e8": 0.005001081687525886,
+    "Stapler_0adcf177": 5.0,
+    "Apple_5fcf38f9": 0.1652666703442733,
+    "Hammer_035efce4": 0.561423307783108,
+    "Toothpaste_2b198a4b": 0.3121696950583269
+   }
+  },
+  {
+   "seed": 9,
+   "object_ids": [
+    "Fig_fde4ceab",
+    "Saw_00602ef5",
+    "Pot_057934f9",
+    "Orange_d4b6090d",
+    "Wrench_242d37a1",
+    "Pill_Bottle_c9223261",
+    "Cutting_Board_8e7de830",
+    "Detergent_072fe13c",
+    "Wine_Glass_0772bd24",
+    "Spray_Bottle_821d73fb",
+    "Vial_29a88828",
+    "Drill_a2ed0147",
+    "Apple_3ce1f250",
+    "Pencil_44b6c784",
+    "Bottle_efbc8da1",
+    "Hammer_035efce4",
+    "Watch_0c8cd630",
+    "Strawberry_b2304708",
+    "Mug_56e92fcf",
+    "Pliers_c98bd768",
+    "Lemon_1fbade86",
+    "Screwdriver_5cef5d36",
+    "Book_02230deb",
+    "Knife_7a974cb6",
+    "Medicine_0dad0475",
+    "Sunglasses_00d1cb5a",
+    "Umbrella_f21a2fe1",
+    "Pitcher_f6680a5a",
+    "Toothbrush_2ddde85e",
+    "Pen_151af3e8"
+   ],
+   "oversized_ids": [
+    "Fig_fde4ceab",
+    "Pill_Bottle_c9223261",
+    "Wine_Glass_0772bd24",
+    "Spray_Bottle_821d73fb",
+    "Drill_a2ed0147",
+    "Bottle_efbc8da1",
+    "Lemon_1fbade86",
+    "Knife_7a974cb6",
+    "Toothbrush_2ddde85e"
+   ],
+   "tags": {
+    "Fig_fde4ceab": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Saw_00602ef5": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Pot_057934f9": [
+     "heavy",
+     "kitchen"
+    ],
+    "Orange_d4b6090d": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Wrench_242d37a1": [
+     "hardware",
+     "heavy"
+    ],
+    "Pill_Bottle_c9223261": [
+     "daily_necessity",
+     "medicine"
+    ],
+    "Cutting_Board_8e7de830": [
+     "flammable_item",
+     "kitchen"
+    ],
+    "Detergent_072fe13c": [
+     "daily_necessity",
+     "household_chemicals"
+    ],
+    "Wine_Glass_0772bd24": [
+     "delicate",
+     "fragile",
+     "glass",
+     "kitchen"
+    ],
+    "Spray_Bottle_821d73fb": [
+     "daily_necessity",
+     "household_chemicals"
+    ],
+    "Vial_29a88828": [
+     "daily_necessity",
+     "delicate",
+     "flammable_item",
+     "fragile",
+     "glass",
+     "medicine"
+    ],
+    "Drill_a2ed0147": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Apple_3ce1f250": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Pencil_44b6c784": [
+     "delicate",
+     "flammable_item",
+     "fragile",
+     "hardware",
+     "sharp"
+    ],
+    "Bottle_efbc8da1": [
+     "delicate",
+     "fragile",
+     "glass",
+     "kitchen"
+    ],
+    "Hammer_035efce4": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Watch_0c8cd630": [
+     "daily_necessity",
+     "delicate",
+     "fragile",
+     "heavy"
+    ],
+    "Strawberry_b2304708": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Mug_56e92fcf": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "heavy",
+     "kitchen"
+    ],
+    "Pliers_c98bd768": [
+     "hardware",
+     "heavy"
+    ],
+    "Lemon_1fbade86": [
+     "delicate",
+     "edible",
+     "fragile",
+     "kitchen",
+     "rollable",
+     "soft"
+    ],
+    "Screwdriver_5cef5d36": [
+     "hardware",
+     "heavy",
+     "sharp"
+    ],
+    "Book_02230deb": [
+     "flammable_item",
+     "hardware"
+    ],
+    "Knife_7a974cb6": [
+     "heavy",
+     "kitchen",
+     "sharp"
+    ],
+    "Medicine_0dad0475": [
+     "daily_necessity",
+     "medicine"
+    ],
+    "Sunglasses_00d1cb5a": [
+     "daily_necessity",
+     "delicate",
+     "fragile"
+    ],
+    "Umbrella_f21a2fe1": [
+     "daily_necessity",
+     "sharp",
+     "soft"
+    ],
+    "Pitcher_f6680a5a": [
+     "ceramic",
+     "delicate",
+     "fragile",
+     "kitchen"
+    ],
+    "Toothbrush_2ddde85e": [
+     "daily_necessity",
+     "soft"
+    ],
+    "Pen_151af3e8": [
+     "hardware",
+     "sharp"
+    ]
+   },
+   "mass_kg": {
+    "Fig_fde4ceab": 4.700978123343517,
+    "Saw_00602ef5": 0.005,
+    "Pot_057934f9": 3.8704493864820626,
+    "Orange_d4b6090d": 1.314752444888965,
+    "Wrench_242d37a1": 0.38904657662807374,
+    "Pill_Bottle_c9223261": 1.3256858963612455,
+    "Cutting_Board_8e7de830": 0.0518050784390091,
+    "Detergent_072fe13c": 0.4078871722369639,
+    "Wine_Glass_0772bd24": 5.0,
+    "Spray_Bottle_821d73fb": 1.1067754328012145,
+    "Vial_29a88828": 0.4530089742472876,
+    "Drill_a2ed0147": 5.0,
+    "Apple_3ce1f250": 0.07481181098131515,
+    "Pencil_44b6c784": 0.005,
+    "Bottle_efbc8da1": 0.2437189615130356,
+    "Hammer_035efce4": 0.561423307783108,
+    "Watch_0c8cd630": 5.0,
+    "Strawberry_b2304708": 2.0053783136060503,
+    "Mug_56e92fcf": 0.5278542297632395,
+    "Pliers_c98bd768": 1.1475083711174325,
+    "Lemon_1fbade86": 3.442507915133866,
+    "Screwdriver_5cef5d36": 0.21420088825761202,
+    "Book_02230deb": 0.08309436878941673,
+    "Knife_7a974cb6": 3.88815317366361,
+    "Medicine_0dad0475": 0.49523284037352855,
+    "Sunglasses_00d1cb5a": 0.2546147018316053,
+    "Umbrella_f21a2fe1": 0.033958332437612385,
+    "Pitcher_f6680a5a": 0.4558287595517979,
+    "Toothbrush_2ddde85e": 2.185209332117949,
+    "Pen_151af3e8": 0.005001081687525886
+   }
+  }
+ ],
+ "dataset": "OPA-Full-Stress"
+}

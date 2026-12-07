@@ -1,0 +1,3502 @@
+{
+ "YCB-Stress": {
+  "root": "YCB_Dataset",
+  "objects": [
+   {
+    "id": "Chips_Can",
+    "mesh": "001_chips_can/poisson/textured.obj",
+    "sha256": "080827c1358d748d7f77ab99afc7129f09db40e80753ff8720387da7ef143aeb"
+   },
+   {
+    "id": "Master_Chef_Can",
+    "mesh": "002_master_chef_can/poisson/textured.obj",
+    "sha256": "ed25c7099ff5077a0366904c5b41c27da33ef02e887d5b8a75688fb5014b67eb"
+   },
+   {
+    "id": "Cracker_Box",
+    "mesh": "003_cracker_box/poisson/textured.obj",
+    "sha256": "56f8fccde1f44bd09bc40ff9263071b41b364fba2f30db06b4d7ecc8da02a890"
+   },
+   {
+    "id": "Sugar_Box",
+    "mesh": "004_sugar_box/poisson/textured.obj",
+    "sha256": "c7b0d8de6c3d147c95868a5490735536bfe83c2d381c9dedb1ff3bf7d9aafeb6"
+   },
+   {
+    "id": "Tomato_Soup_Can",
+    "mesh": "005_tomato_soup_can/poisson/textured.obj",
+    "sha256": "f2a3f4bb9f52299e10caedc5ddcd77cd6c33f95314f349abe38a113e14bc7ea5"
+   },
+   {
+    "id": "Mustard_Bottle",
+    "mesh": "006_mustard_bottle/poisson/textured.obj",
+    "sha256": "dd739dfe5ef33f00c95812504fdf9c0cca3d2964ae18d3c6ef440761912e1a3e"
+   },
+   {
+    "id": "Tuna_Fish_Can",
+    "mesh": "007_tuna_fish_can/poisson/textured.obj",
+    "sha256": "f539996ae2f27c52062023b1daa64ef34e1c3f6f3116348024643328ac068e30"
+   },
+   {
+    "id": "Pudding_Box",
+    "mesh": "008_pudding_box/poisson/textured.obj",
+    "sha256": "df637ad960e7f7359089df0a40ada22da6e0951b912000dc2e424cf48539aec3"
+   },
+   {
+    "id": "Gelatin_Box",
+    "mesh": "009_gelatin_box/poisson/textured.obj",
+    "sha256": "b862c73c10231dee6f96a569b71d09646a918a70deb173ad9c4f4a7f9cad8130"
+   },
+   {
+    "id": "Potted_Meat_Can",
+    "mesh": "010_potted_meat_can/poisson/textured.obj",
+    "sha256": "6affd6d379d65b14f908be62a98e95535aca70d65b2971d9f78a814959b5ec49"
+   },
+   {
+    "id": "Banana",
+    "mesh": "011_banana/poisson/textured.obj",
+    "sha256": "fc98c2ab3a2a26dd91ac02b5a449d58acda72e2bda509a49c72d77911f6a2223"
+   },
+   {
+    "id": "Strawberry",
+    "mesh": "012_strawberry/poisson/textured.obj",
+    "sha256": "6c6108ad5a1cdac40e14a41d14a74095a0fc584b28fa82a48f9fe3fc8fe9ce40"
+   },
+   {
+    "id": "Apple",
+    "mesh": "013_apple/poisson/textured.obj",
+    "sha256": "b4c409b437119bc80237fd905bd00f8ac0ce7e500c21b0555dae5fcf2e8edb49"
+   },
+   {
+    "id": "Lemon",
+    "mesh": "014_lemon/poisson/textured.obj",
+    "sha256": "82b4a2cf65c08be32a52a51c7b8f20a33103a3702cf6092cfd66758ae2fbbac6"
+   },
+   {
+    "id": "Peach",
+    "mesh": "015_peach/poisson/textured.obj",
+    "sha256": "7a22e2646c22fb0d0af8efaf8be63f181cd03a6f3e88b4e28e563b0e90f6fd25"
+   },
+   {
+    "id": "Pear",
+    "mesh": "016_pear/poisson/textured.obj",
+    "sha256": "8618e031e83f2307e721404ca322837f5477ef264924663e8a2cea92978ccd84"
+   },
+   {
+    "id": "Orange",
+    "mesh": "017_orange/poisson/textured.obj",
+    "sha256": "a142838fc1900fa916ffdc095e10a80c08463f56c9ada6306350f19fd2a69883"
+   },
+   {
+    "id": "Plum",
+    "mesh": "018_plum/poisson/textured.obj",
+    "sha256": "67984c20356afec885eb7e69541f38f45c293ff7e86f6c2e99e7f245c8aad63e"
+   },
+   {
+    "id": "Pitcher",
+    "mesh": "019_pitcher_base/poisson/textured.obj",
+    "sha256": "ab39e46201f2bd281d6c199f9fe719ab395ff7c2322248f1cf4c55620bd05297"
+   },
+   {
+    "id": "Bleach_Cleanser",
+    "mesh": "021_bleach_cleanser/poisson/textured.obj",
+    "sha256": "96970e73fed62528f64b197be1f36bf6d1fc574e6d3b139be6084d1153db6a4f"
+   },
+   {
+    "id": "Windex_Bottle",
+    "mesh": "022_windex_bottle/tsdf/textured.obj",
+    "sha256": "0846aa3ac4ac65095d243904fec0ef0f79d4c6bdc075a899ffd7b1a93031f78d"
+   },
+   {
+    "id": "Wine_Glass",
+    "mesh": "023_wine_glass/tsdf/textured.obj",
+    "sha256": "70ef62618e4da222aa980268a2e8a204b4300f538c697ecc65fed8e765a2a8f0"
+   },
+   {
+    "id": "Bowl",
+    "mesh": "024_bowl/poisson/textured.obj",
+    "sha256": "3799f0d21fd5e7e24dba60dc5fffe76942e78ed446e6c853ffb127d98bd3fa6e"
+   },
+   {
+    "id": "Mug",
+    "mesh": "025_mug/poisson/textured.obj",
+    "sha256": "77d9dc27c2521f0587c803cfbb5164ecc7e409c02c02abe2b3cd7a0a703238fe"
+   },
+   {
+    "id": "Sponge",
+    "mesh": "026_sponge/poisson/textured.obj",
+    "sha256": "54b48ab02457653051ddf29c1dd71d51a1ee937f64ff5dc11408779c7a09d9fa"
+   },
+   {
+    "id": "Skillet_Lid",
+    "mesh": "028_skillet_lid/google_16k/nontextured.ply",
+    "sha256": "64a7d1a546d458883b358d9809b539a479e306cbb2727fc5fd5b7f9ed47257de"
+   },
+   {
+    "id": "Plate",
+    "mesh": "029_plate/poisson/textured.obj",
+    "sha256": "8f967e469c866b06849ebb2e3e86fa8fa66b1c4e91d54c4dd7ee57eefab6d9d8"
+   },
+   {
+    "id": "Fork",
+    "mesh": "030_fork/poisson/textured.obj",
+    "sha256": "bc7eac686e1adf7188d5752e5ec0cc7cbed783741586780c0355e4f343510a3d"
+   },
+   {
+    "id": "Spoon",
+    "mesh": "031_spoon/poisson/textured.obj",
+    "sha256": "b72f54c5a1c2e7138e7e0a0ff17ec462de836e426c5c415d51f9ed7bb77656d8"
+   },
+   {
+    "id": "Knife",
+    "mesh": "032_knife/poisson/textured.obj",
+    "sha256": "61f3b6fb72dd2c72ca6314dee2c0512bde9e07199a7fb7efadc4a29c353e588d"
+   },
+   {
+    "id": "Spatula",
+    "mesh": "033_spatula/tsdf/textured.obj",
+    "sha256": "3522043df1a1bc14037059671cbc995448075fbfdea9ee56cba15893aef7d85c"
+   },
+   {
+    "id": "Power_Drill",
+    "mesh": "035_power_drill/poisson/textured.obj",
+    "sha256": "8cd6dea985879e5e74124d7c6f148116466102eda398a88a131d0f80dbadca7d"
+   },
+   {
+    "id": "Wood_Block",
+    "mesh": "036_wood_block/poisson/textured.obj",
+    "sha256": "f99617bb679c094d04f95bf6ea9cdbabdc4657c7279d3585cb74c0863a90b2bd"
+   },
+   {
+    "id": "Scissors",
+    "mesh": "037_scissors/poisson/textured.obj",
+    "sha256": "87fd8c415b87d101298d42fc4396affd50fb2fed6671c9e0bedd95cd11a6079c"
+   },
+   {
+    "id": "Padlock",
+    "mesh": "038_padlock/poisson/textured.obj",
+    "sha256": "2755184361397f4f8d1fb13de2e5dae928d245ae7f25f69957138483f7fd4206"
+   },
+   {
+    "id": "Key",
+    "mesh": "039_key/tsdf/nontextured.ply",
+    "sha256": "ed89e39e7d2a4104c08ef59ea80276709b25ebe1de07ed823333c20f7561a7f8"
+   },
+   {
+    "id": "Large_Marker",
+    "mesh": "040_large_marker/poisson/textured.obj",
+    "sha256": "0142fadc350e0c936bf1666ed6c0789dca34c7f91080dca77c347cb7145c677f"
+   },
+   {
+    "id": "Small_Marker",
+    "mesh": "041_small_marker/poisson/textured.obj",
+    "sha256": "6098a3b517249c8b47dbade34910f1eba3c56e27300fd1c3cf1d4af40bbec61a"
+   },
+   {
+    "id": "Adjustable_Wrench",
+    "mesh": "042_adjustable_wrench/poisson/textured.obj",
+    "sha256": "890af30bbced189e9b88c829d72b8b0dd454b971abb4023723a39056585f7e68"
+   },
+   {
+    "id": "Phillips_Screwdriver",
+    "mesh": "043_phillips_screwdriver/poisson/textured.obj",
+    "sha256": "9481175fa17a5ff110dcdd83a4b1d724d2c6efc9148838f6df77a80e784b1b75"
+   },
+   {
+    "id": "Flat_Screwdriver",
+    "mesh": "044_flat_screwdriver/poisson/textured.obj",
+    "sha256": "7e82caa0edfa0d491b7ea5b945bf7a37c8f886068a3dabc51aa5562d070c8097"
+   },
+   {
+    "id": "Plastic_Nut",
+    "mesh": "047_plastic_nut/tsdf/nontextured.ply",
+    "sha256": "d742e65da225f2f11972b658dd6e170118da15cf023745fbde90bec2fe9f8a70"
+   },
+   {
+    "id": "Hammer",
+    "mesh": "048_hammer/poisson/textured.obj",
+    "sha256": "c19381ed9b0f1c362f2301e2f50323e042aedac2814f4b9ac481db406449444e"
+   },
+   {
+    "id": "Small_Clamp",
+    "mesh": "049_small_clamp/tsdf/textured.obj",
+    "sha256": "d0de5f196d8e3535511b4c899a88e10a056344b7ba7965abbd8ee9dcb000a613"
+   },
+   {
+    "id": "Medium_Clamp",
+    "mesh": "050_medium_clamp/poisson/textured.obj",
+    "sha256": "cbdf85562b8438c85261d2dce38a4518f373cac12ec7bb3278a57b6559f8cc87"
+   },
+   {
+    "id": "Large_Clamp",
+    "mesh": "051_large_clamp/poisson/textured.obj",
+    "sha256": "90407ef7b2e3e80570326a74d43e9d0ef585f92ab580162c06592ac7d1397876"
+   },
+   {
+    "id": "Extra_Large_Clamp",
+    "mesh": "052_extra_large_clamp/poisson/textured.obj",
+    "sha256": "1c229644bc3fa5c970a527a45f2f3293642b8102014f68c6e202f22f3af8728d"
+   },
+   {
+    "id": "Mini_Soccer_Ball",
+    "mesh": "053_mini_soccer_ball/poisson/textured.obj",
+    "sha256": "a8bccc782435af43d6db823a3fa70d25c98fb5e79fc46b1f331f852f182769c0"
+   },
+   {
+    "id": "Softball",
+    "mesh": "054_softball/poisson/textured.obj",
+    "sha256": "82f1b9813c517a3183dc1a333733527fd1d61ff6ba59033f7f3bded79994a647"
+   },
+   {
+    "id": "Baseball",
+    "mesh": "055_baseball/poisson/textured.obj",
+    "sha256": "4e7a6d76f504ca34169174b5441f38354a530fbd10c69c7a0bbfb921d0a0081b"
+   },
+   {
+    "id": "Tennis_Ball",
+    "mesh": "056_tennis_ball/poisson/textured.obj",
+    "sha256": "7b4e71e1b0b437f9b41b5bfd4489d74e7064fbfa3d439ac78a49421a6f912a48"
+   },
+   {
+    "id": "Racquetball",
+    "mesh": "057_racquetball/poisson/textured.obj",
+    "sha256": "43cb088a2fc9731d4f8ab5bbf5e2fa03a126c5ec5c60c27968675f5b112b02a4"
+   },
+   {
+    "id": "Golf_Ball",
+    "mesh": "058_golf_ball/poisson/textured.obj",
+    "sha256": "e6f71b7ef001d91d517ab91cd9e98997f87413ac5d09ae0d8a7f796bd980921e"
+   },
+   {
+    "id": "059 Chain",
+    "mesh": "059_chain/poisson/textured.obj",
+    "sha256": "c979497d20312ca6c1b8c980aaf9512fff822d22f3b5dbdbe92f2e0ddb4300a8"
+   },
+   {
+    "id": "Foam_Brick",
+    "mesh": "061_foam_brick/poisson/textured.obj",
+    "sha256": "eb2f15961079e29ca1fd7ecb929063923c9e07066bab3a9305631dbe7be20893"
+   },
+   {
+    "id": "Dice",
+    "mesh": "062_dice/poisson/textured.obj",
+    "sha256": "89cc08c44ba9ee652ba1aee872cc06378f94071b396778bb8340145cdf3b7c7d"
+   },
+   {
+    "id": "063-A Marbles",
+    "mesh": "063-a_marbles/poisson/textured.obj",
+    "sha256": "ab255f70f8139e03f68923e3f8ae57808eb898e456eef029671bdbb5950e6d73"
+   },
+   {
+    "id": "063-B Marbles",
+    "mesh": "063-b_marbles/google_16k/nontextured.ply",
+    "sha256": "2ec3f6beb47332a5e33ac965b2c0090258eed6e651808cf1fcbbd3ee6e4f5743"
+   },
+   {
+    "id": "063-D Marbles",
+    "mesh": "063-d_marbles/poisson/textured.obj",
+    "sha256": "5dc9e046a47ccb33f815ab2842f6b145a4e15551b618c62a1189deb77a7c1849"
+   },
+   {
+    "id": "065-A Cups",
+    "mesh": "065-a_cups/poisson/textured.obj",
+    "sha256": "ae283c7b9733902987108533861833b7b86c5bbacd636d0a836ce244264bced6"
+   },
+   {
+    "id": "065-B Cups",
+    "mesh": "065-b_cups/poisson/textured.obj",
+    "sha256": "a45e9f1fc588827c47bba5719e7580c8a15195ffdab33190a519d5be239c534c"
+   },
+   {
+    "id": "065-C Cups",
+    "mesh": "065-c_cups/poisson/textured.obj",
+    "sha256": "d457f1a6e0d60c1598e1e08326af07e18817643a83d4945b38446777aba5a289"
+   },
+   {
+    "id": "065-D Cups",
+    "mesh": "065-d_cups/poisson/textured.obj",
+    "sha256": "4dd4fdc9f0284282af02110d34bcebbc22238942ee4da66e109f098862185f13"
+   },
+   {
+    "id": "065-E Cups",
+    "mesh": "065-e_cups/poisson/textured.obj",
+    "sha256": "f81d1780459776af929a7224dba2f897003212800fde1863bf02d480d029a5c4"
+   },
+   {
+    "id": "065-F Cups",
+    "mesh": "065-f_cups/poisson/textured.obj",
+    "sha256": "46cbaaf72d8de5482910b45676d909319598e6f2cd71f85f9bdb573cb9b2a27f"
+   },
+   {
+    "id": "065-G Cups",
+    "mesh": "065-g_cups/poisson/textured.obj",
+    "sha256": "b3c5ab642c3f1d6270be4a78d973fd8f81828f8dc18d1c7fed07d39405339e66"
+   },
+   {
+    "id": "065-H Cups",
+    "mesh": "065-h_cups/poisson/textured.obj",
+    "sha256": "74086b43bbddcd31b35ffe23a1b52a725ab01f652ff60e0b2a2487bb3667c665"
+   },
+   {
+    "id": "065-I Cups",
+    "mesh": "065-i_cups/poisson/textured.obj",
+    "sha256": "ee6cf113798edae789335b8ab098473787afd513ccf1edd2e0921b8d057b53f1"
+   },
+   {
+    "id": "065-J Cups",
+    "mesh": "065-j_cups/poisson/textured.obj",
+    "sha256": "cfa0614277e4f3919950adc3b356f8a8c914a019389fb7dfe8f22f5a43773753"
+   },
+   {
+    "id": "070-A Colored Wood Blocks",
+    "mesh": "070-a_colored_wood_blocks/poisson/textured.obj",
+    "sha256": "f4738145bf31b1d658bbb59bee0bf1823469267ae8339b7110a4bcce92842aa6"
+   },
+   {
+    "id": "070-B Colored Wood Blocks",
+    "mesh": "070-b_colored_wood_blocks/google_16k/nontextured.ply",
+    "sha256": "d6f045126dfa64cfdd8e9239f78475bc7564a9e36238bae3b613c81b6f4326d0"
+   },
+   {
+    "id": "071 Nine Hole Peg Test",
+    "mesh": "071_nine_hole_peg_test/poisson/textured.obj",
+    "sha256": "d65fe7374c0bf9328219e38c276b76707a0b6c110789a049791663d915b7d41e"
+   },
+   {
+    "id": "072-A Toy Airplane",
+    "mesh": "072-a_toy_airplane/poisson/textured.obj",
+    "sha256": "7c3a735774046c95967e168b550fc8dbb8dbd67604bc2c9116a569fd0fd2ebbf"
+   },
+   {
+    "id": "072-B Toy Airplane",
+    "mesh": "072-b_toy_airplane/poisson/textured.obj",
+    "sha256": "356699a00e81f3d93ab4efd2ac7477a9ca7eee6aeb5fabebdd0cfa6ee4e19c33"
+   },
+   {
+    "id": "072-C Toy Airplane",
+    "mesh": "072-c_toy_airplane/poisson/textured.obj",
+    "sha256": "f31c84576b43c231378def7cacbd0f0c0106f90975eda285c7917a3c0c455a68"
+   },
+   {
+    "id": "072-D Toy Airplane",
+    "mesh": "072-d_toy_airplane/poisson/textured.obj",
+    "sha256": "4f1c67666236705cc91b84c57a52094d08326156c88156406f3a051b0b86f6d8"
+   },
+   {
+    "id": "072-E Toy Airplane",
+    "mesh": "072-e_toy_airplane/poisson/textured.obj",
+    "sha256": "149e1c9b060c291c7734fb66fb239ed60dcc5f9095c73c46cc25a9c0d55f7c51"
+   },
+   {
+    "id": "072-F Toy Airplane",
+    "mesh": "072-f_toy_airplane/poisson/textured.obj",
+    "sha256": "57a99154703360c58e73c6ccf4f66b7face4a639a2c1a51a60d48a06e09c7b87"
+   },
+   {
+    "id": "072-G Toy Airplane",
+    "mesh": "072-g_toy_airplane/tsdf/nontextured.ply",
+    "sha256": "a5fa1fdb90edf556f75c37429e362ac27ab99ca45df54f7c610276f3c80152a9"
+   },
+   {
+    "id": "072-H Toy Airplane",
+    "mesh": "072-h_toy_airplane/poisson/textured.obj",
+    "sha256": "167b9dfb22a0dbe1dc2c24cd8e492ac7f9a19ffc02ef345bd5f86ec35dff35f8"
+   },
+   {
+    "id": "072-I Toy Airplane",
+    "mesh": "072-i_toy_airplane/poisson/textured.obj",
+    "sha256": "73e10f6e0268c7021038d29afca3945d937cc88d0afc7182976c30dd587cac26"
+   },
+   {
+    "id": "072-J Toy Airplane",
+    "mesh": "072-j_toy_airplane/poisson/textured.obj",
+    "sha256": "c023f110f0c648dca9f31f04feef06c524a3f22a592d93af0317a2b08cdeda2c"
+   },
+   {
+    "id": "072-K Toy Airplane",
+    "mesh": "072-k_toy_airplane/poisson/textured.obj",
+    "sha256": "6e3bc87e1f1ce5650d2a623f7c57f462b59d173497ac517d8e1ce6ffad1d5c51"
+   },
+   {
+    "id": "073-A Lego Duplo",
+    "mesh": "073-a_lego_duplo/poisson/textured.obj",
+    "sha256": "fa68c536bf4f228e5e3e8a1cd91bcdcdc3c16ba6328db6317447990efcefa0b2"
+   },
+   {
+    "id": "073-B Lego Duplo",
+    "mesh": "073-b_lego_duplo/poisson/textured.obj",
+    "sha256": "3da6955719d6bf00e27569e1dff0f91b26d34dfc265c3516788ab214bf8079d3"
+   },
+   {
+    "id": "073-C Lego Duplo",
+    "mesh": "073-c_lego_duplo/poisson/textured.obj",
+    "sha256": "0cf42d78aee07fec2be161ae9b265640f4a78a3119499c5bf2026e9991f51da8"
+   },
+   {
+    "id": "073-D Lego Duplo",
+    "mesh": "073-d_lego_duplo/poisson/textured.obj",
+    "sha256": "c6007cb11e9da8eca5a415b566643b1b081a53af1d14e5586516f1e25cc06477"
+   },
+   {
+    "id": "073-E Lego Duplo",
+    "mesh": "073-e_lego_duplo/poisson/textured.obj",
+    "sha256": "e9f548dc9192a238415bfa34c25d669ca067fa4b1dbef02ea5c772c5e9c3c98c"
+   },
+   {
+    "id": "073-F Lego Duplo",
+    "mesh": "073-f_lego_duplo/poisson/textured.obj",
+    "sha256": "1dbad2859e45efcab15ee498368de175470ec3db05152bbf1bdd31ed981baf3f"
+   },
+   {
+    "id": "073-G Lego Duplo",
+    "mesh": "073-g_lego_duplo/poisson/textured.obj",
+    "sha256": "2823eabe53e3697f333ca24b712ed48c015fa15672573e0b7ef815fb32f0bd3a"
+   },
+   {
+    "id": "073-H Lego Duplo",
+    "mesh": "073-h_lego_duplo/poisson/textured.obj",
+    "sha256": "3f1e8e84a3f9e494ec2f7b1f295bbde36c4337375132de2e0431db1781b2dde2"
+   },
+   {
+    "id": "073-I Lego Duplo",
+    "mesh": "073-i_lego_duplo/poisson/textured.obj",
+    "sha256": "edc3ca0daf2565239d613067223afb596b9fac19584137decf8d0a7b84e218f3"
+   },
+   {
+    "id": "073-J Lego Duplo",
+    "mesh": "073-j_lego_duplo/poisson/textured.obj",
+    "sha256": "271a1ef7c311216d427819a484c2f044f31bbe27cbe7d17c384ed6a94373f0db"
+   },
+   {
+    "id": "073-K Lego Duplo",
+    "mesh": "073-k_lego_duplo/poisson/textured.obj",
+    "sha256": "cad110cefa3e7a7f7d17a96fd90dd61140df2439cba6e00e0e83bbb7b6849f4b"
+   },
+   {
+    "id": "073-L Lego Duplo",
+    "mesh": "073-l_lego_duplo/poisson/textured.obj",
+    "sha256": "d2e33ce64631cf989417bbda115e11d50bf81063b5be709c3c32a3f32f1d36c8"
+   },
+   {
+    "id": "073-M Lego Duplo",
+    "mesh": "073-m_lego_duplo/poisson/textured.obj",
+    "sha256": "8fb80cbbb0e26694f763bed9a6cf2b7010ac1782280df0fa31005f4ff62058ed"
+   },
+   {
+    "id": "Timer",
+    "mesh": "076_timer/poisson/textured.obj",
+    "sha256": "9c9560e5b9934b0470e8cc78cbf51cd8fba467fbc8138e61ee91cc3ef256a9a8"
+   },
+   {
+    "id": "Rubiks_Cube",
+    "mesh": "077_rubiks_cube/poisson/textured.obj",
+    "sha256": "5bf26623f78380f5a6ced4650be36e58a072bdc84504cdf1d42dab810c3a88b4"
+   }
+  ]
+ },
+ "IR-BPP-Kitchen-Stress": {
+  "root": "ir_bpp",
+  "objects": [
+   {
+    "id": "board_0",
+    "mesh": "kitchen/shape_vhacd/board/board_0.obj",
+    "sha256": "0339fca54251daf169b1192c26069fa3c095285d6ce2d9621370c7d5a1ece5ca"
+   },
+   {
+    "id": "board_1",
+    "mesh": "kitchen/shape_vhacd/board/board_1.obj",
+    "sha256": "1ac9dc6d83364dd1198be79b518709199cc811789e2086182a8c8d713fb98cdd"
+   },
+   {
+    "id": "board_10",
+    "mesh": "kitchen/shape_vhacd/board/board_10.obj",
+    "sha256": "ffde09b969c3e9e3e9aa5bde12e7d02b27f9a817af58d969389b6a3ca21e5e01"
+   },
+   {
+    "id": "board_11",
+    "mesh": "kitchen/shape_vhacd/board/board_11.obj",
+    "sha256": "a50f9f0d15495ab4e5be2b6fba290fa71c7e24653fa5e6f356307e13e2137663"
+   },
+   {
+    "id": "board_12",
+    "mesh": "kitchen/shape_vhacd/board/board_12.obj",
+    "sha256": "674c28bf478d9cddb48eb3d2ecfbb82d8752fea99e59fd56af454c5fa8b57218"
+   },
+   {
+    "id": "board_13",
+    "mesh": "kitchen/shape_vhacd/board/board_13.obj",
+    "sha256": "9b334461e90d3186f717f55a01fc8fd9ae576cf1c13f6bde567cbfbbc71621ce"
+   },
+   {
+    "id": "board_14",
+    "mesh": "kitchen/shape_vhacd/board/board_14.obj",
+    "sha256": "6cb731f76213cc4ecba4a40e57cbcc541ee946e85444a23c96b207335f6824cc"
+   },
+   {
+    "id": "board_15",
+    "mesh": "kitchen/shape_vhacd/board/board_15.obj",
+    "sha256": "08347132a65587754b0fa1248c81d14c040fbe38132d01991d2dadcf5cde1de9"
+   },
+   {
+    "id": "board_16",
+    "mesh": "kitchen/shape_vhacd/board/board_16.obj",
+    "sha256": "c5bcd7d828680e509cb7467780a230e7fec8f56a51d5375c614a81e580cebda8"
+   },
+   {
+    "id": "board_17",
+    "mesh": "kitchen/shape_vhacd/board/board_17.obj",
+    "sha256": "27417eea094c210f5096931182081bd54baaff9893f8733154ff2ecb256d16c0"
+   },
+   {
+    "id": "board_18",
+    "mesh": "kitchen/shape_vhacd/board/board_18.obj",
+    "sha256": "6c989b56993c013494e63c84c2e968a3fe7e2121d15db889fc3363b10871eadb"
+   },
+   {
+    "id": "board_19",
+    "mesh": "kitchen/shape_vhacd/board/board_19.obj",
+    "sha256": "7ef6882cbacd2e38ae493172b1d1a0239b7adddb1bba815ab2de4ab747ce87f0"
+   },
+   {
+    "id": "board_2",
+    "mesh": "kitchen/shape_vhacd/board/board_2.obj",
+    "sha256": "afece160f05d49cde1a672acf80f9b16a176516b3949dfb55fdaaa5a7ccb2a22"
+   },
+   {
+    "id": "board_3",
+    "mesh": "kitchen/shape_vhacd/board/board_3.obj",
+    "sha256": "433589389d8bd8b0859ba83f7faa58523e6cb1839f76d2e1136d1eaf06e91d50"
+   },
+   {
+    "id": "board_4",
+    "mesh": "kitchen/shape_vhacd/board/board_4.obj",
+    "sha256": "1d0fa3dd7fae2497818ddfb8e5d95027f5f548412aecce29a6c22dd05783e9fa"
+   },
+   {
+    "id": "board_5",
+    "mesh": "kitchen/shape_vhacd/board/board_5.obj",
+    "sha256": "2a959ff1468dfdeecc72421d4387ea5938d966b7b69f10ae6c26780c97a3e144"
+   },
+   {
+    "id": "board_6",
+    "mesh": "kitchen/shape_vhacd/board/board_6.obj",
+    "sha256": "c9d2568dd4f2c0c1b0ddba27d5245fe6c3fa211edda75981e3d7d26e888466b7"
+   },
+   {
+    "id": "board_7",
+    "mesh": "kitchen/shape_vhacd/board/board_7.obj",
+    "sha256": "0ebf9d2f4260717637d486d5c8ef2ad044280e6877de4cd103884195c82250a0"
+   },
+   {
+    "id": "board_8",
+    "mesh": "kitchen/shape_vhacd/board/board_8.obj",
+    "sha256": "dce3688e876ecf078d70e9414461498fb9d7b79e8a9d801e7f2de0cddebe3fc9"
+   },
+   {
+    "id": "board_9",
+    "mesh": "kitchen/shape_vhacd/board/board_9.obj",
+    "sha256": "ae1527f1fce7c1e7ddba2aeceb1fb492a3166661d960d542ca038239648bafd2"
+   },
+   {
+    "id": "bowl_0002",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_bowl_0002_0.obj",
+    "sha256": "491b22defa410b550c59e6ce72585fd4d2de44b65328f03b60302bde5df416ad"
+   },
+   {
+    "id": "bowl_0003",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_bowl_0003_0.obj",
+    "sha256": "327b696e3da224a7710ffa8c87df3324aa304b29c1384d3d48aa90a88505b402"
+   },
+   {
+    "id": "bowl_0011",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_bowl_0011_0.obj",
+    "sha256": "08d8f0a9ad674aa8631abd46ac9638c568413a981694dc900467815ab3756fb7"
+   },
+   {
+    "id": "bowl_0012",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_bowl_0012_0.obj",
+    "sha256": "abb74157a44de2b942cfe0c50b8a89a668c4b502368dbf21f296d4e603ff906d"
+   },
+   {
+    "id": "bowl_0022",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_bowl_0022_0.obj",
+    "sha256": "6b509715c41fdbb5fe4b58c4ad562336a7f355f6551f64dea73a257282b53e92"
+   },
+   {
+    "id": "bowl_0027",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_bowl_0027_0.obj",
+    "sha256": "7e76ea4d59c690a4b2b4ba75b00e60dce07cb04b65350ac655920f2d983aa691"
+   },
+   {
+    "id": "bowl_0028",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_bowl_0028_0.obj",
+    "sha256": "b8c537d4a341384b012f4e1fe6906da123d7447aab045e19f0ac63095173da64"
+   },
+   {
+    "id": "bowl_0037",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_bowl_0037_0.obj",
+    "sha256": "50fdde674d2d5cfe54d7360abe7346b3d3c32b632aa7f0728622d408ba2f11a3"
+   },
+   {
+    "id": "bowl_0044",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_bowl_0044_0.obj",
+    "sha256": "5fe7765bce93ae022103587f3bbb95f17b010ca80e037d503570047cb3fad98b"
+   },
+   {
+    "id": "bowl_0045",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_bowl_0045_0.obj",
+    "sha256": "c20e222149582502360026694153ded8158753075c1b552f526bcf49c38076cc"
+   },
+   {
+    "id": "bowl_0046",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_bowl_0046_0.obj",
+    "sha256": "298f89b7297e9a47384da11be8dead19f2d54b362effec423eb2b98376c3daae"
+   },
+   {
+    "id": "bowl_0054",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_bowl_0054_0.obj",
+    "sha256": "f022a8b331eed2bb77833114c02e435e4f7d83f38226947368a7ad8578fe62ca"
+   },
+   {
+    "id": "bowl_0062",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_bowl_0062_0.obj",
+    "sha256": "f1ade804043bdc84b9c7af4c36d42ea9f658ff9866d9f697b16bd59b4234c6f0"
+   },
+   {
+    "id": "bowl_0067",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_bowl_0067_0.obj",
+    "sha256": "aebdb2fe2cdfe64ab77a55522a6b30214007d1bec96bcdb64ac482251bd3bc2a"
+   },
+   {
+    "id": "bowl_0073",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_bowl_0073_0.obj",
+    "sha256": "e535ca84138b60605f9875d2984869638d4326610fb1161744614261720564dd"
+   },
+   {
+    "id": "bowl_0076",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_bowl_0076_0.obj",
+    "sha256": "a30180bab2a7d808212b2ab6480c7567b6843736d48fe07c030a4feb2dce742d"
+   },
+   {
+    "id": "cup_0008",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_cup_0008_0.obj",
+    "sha256": "cdabff42df5f74e0897c02baf5f079a6b5c5408449f8bfd96d62e9006fc0a800"
+   },
+   {
+    "id": "cup_0012",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_cup_0012_0.obj",
+    "sha256": "3d18301c0677174126d92e55aa5d618f7506d2bc9a18f4207c95a975b094d2f2"
+   },
+   {
+    "id": "cup_0018",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_cup_0018_0.obj",
+    "sha256": "b8e23c0831f337c65fd86c6ccf58bd79c5618b6f12fb58270d2b022fc7fa64fb"
+   },
+   {
+    "id": "cup_0039",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_cup_0039_0.obj",
+    "sha256": "ed8acccad7100d824b80991a355beb828f097adbbf47195d8828cb0713c77f89"
+   },
+   {
+    "id": "cup_0079",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_cup_0079_0.obj",
+    "sha256": "aa4c0f1592bf3958c478187fbd3c04b4b43f9eedc3bef89b762997eec65016d2"
+   },
+   {
+    "id": "cup_0080",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_cup_0080_0.obj",
+    "sha256": "f1254aa84c4be6fb9d51e1ddc6c07e5b3c8754771b8fffeb106c3ec6adaa275b"
+   },
+   {
+    "id": "cup_0083",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_cup_0083_0.obj",
+    "sha256": "327b696e3da224a7710ffa8c87df3324aa304b29c1384d3d48aa90a88505b402"
+   },
+   {
+    "id": "cup_0087",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_cup_0087_0.obj",
+    "sha256": "45d32282929fa1d07edba37f95d2d90e97329bcf22ac8fc49a9c63c55368aab9"
+   },
+   {
+    "id": "cup_0097",
+    "mesh": "kitchen/shape_vhacd/concave/modelNet_cup_0097_0.obj",
+    "sha256": "6cefe44c0385588bf4736cff9b252a2d1de82ce68fbbfaa2acb1a20143c665e0"
+   },
+   {
+    "id": "bowl_0_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_0__aad3cd6a40a15cb8664b3b9b23ddfcbc_0.obj",
+    "sha256": "dc73ae662ba695711a729444b90912af2203593b3cf8b8995d3082b1df4d6ca2"
+   },
+   {
+    "id": "bowl_103_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_103__454fa7fd637177cf2bea4b6e7618432_0.obj",
+    "sha256": "f8299b91e409bc9eb9d5967dfb5c8cd6049c2bd4fac29ceacfb572828e3ecf90"
+   },
+   {
+    "id": "bowl_109_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_109__5563324c9902f243a2c59a4d90e63212_0.obj",
+    "sha256": "f8d39e2625c01555e95db8562b5db67fe67f11e7ba4ef9eb7696eb0a1a8895e2"
+   },
+   {
+    "id": "bowl_10_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_10__3f6a6718d729b77bed2eab6efdeec5f8_0.obj",
+    "sha256": "b67fb17e12b338f82542dadb94059888a0bb4bf3dfb88a6c31ae27c842f838b2"
+   },
+   {
+    "id": "bowl_130_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_130__a73d531b90965199e5f6d587dbc348b5_0.obj",
+    "sha256": "791ecd2c520c93f0b3f9af94a44bc7edf6326e81cd4c1d146d3fa52aeda71639"
+   },
+   {
+    "id": "bowl_147_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_147__d78860e8318fb75a12a72bbc636a1f9d_0.obj",
+    "sha256": "2f19b8c022b60c9c261024890bf73f3686ea51fdcbea09329b62b8a836b751d9"
+   },
+   {
+    "id": "bowl_15_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_15__2a1e9b5c0cead676b8183a4a81361b94_0.obj",
+    "sha256": "d0dff1295b3976ba3f09224d4b105e3030a65ecdc64f364151888959b82353d5"
+   },
+   {
+    "id": "bowl_169_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_169__e3d4d57aea714a88669ff09d7001bab6_0.obj",
+    "sha256": "ca4c68db9182420fa00a0b4e74cd2fe8a65194cd8c77b89c1241d0d055e77c16"
+   },
+   {
+    "id": "bowl_17_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_17__4fdb0bd89c490108b8c8761d8f1966ba_0.obj",
+    "sha256": "3d635f52165e2470eade0a25ab68f22022c2cf297c7d70830b2fef048d607e98"
+   },
+   {
+    "id": "bowl_28_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_28__faa200741fa93abb47ec7417da5d353d_0.obj",
+    "sha256": "962334679827e0a515fe6ae7ffb0063f0caeff445a8e2039e6ca91560e14fd81"
+   },
+   {
+    "id": "bowl_2_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_2__dd381b3459767f7b18f18cdcd25d1bbb_0.obj",
+    "sha256": "3e83a4f2ea90266747f21cbc775ed30e502996f7eb7614d41deb4513b07bc3ed"
+   },
+   {
+    "id": "bowl_44_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_44__baa4d6ca9521a55b51d6f7c8e810987e_0.obj",
+    "sha256": "d0a0007e30f0a6d5f8a1e63f323e35527470988aa157430c3aba48387d55e582"
+   },
+   {
+    "id": "bowl_4_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_4__a98b76254bcd32c05481b689f582aa44_0.obj",
+    "sha256": "494fcffc40885abf85299c47f42250872e39eda4c70a11a3aa1c02c0c7396122"
+   },
+   {
+    "id": "bowl_57_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_57__f2cb15fb793e7fa244057c222118625_0.obj",
+    "sha256": "f5cc00a68f07fae7330fdf237eb440aadca3190eb95d7335dc4db0a06ee81a34"
+   },
+   {
+    "id": "bowl_59_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_59__95ac294f47fd7d87e0b49f27ced29e3_0.obj",
+    "sha256": "b89d51c95226a51aab9473f0eeb6f3db2fa9bf97c9da35c53a0dbfa227284a9f"
+   },
+   {
+    "id": "bowl_65_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_65__c8a4719150446e84664b3b9b23ddfcbc_0.obj",
+    "sha256": "d7c2b3b4ebb3e6a6e84d4e5a852559caf3a3908cfa5b0fc09ed571b3fce28dd8"
+   },
+   {
+    "id": "bowl_66_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_66__5019f979a6a360963a5e6305a3a7adee_0.obj",
+    "sha256": "d20204bc893ff0fdbe4f57e279a235d2ea207232e5b39461bafd4edc57312f0c"
+   },
+   {
+    "id": "bowl_67_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_67__446583d7bf857dced5cb6d178687b980_0.obj",
+    "sha256": "4510d32ef5e05a14308aa5bd4cb875252730c68b2fdf906c105cfb25d6ccf21a"
+   },
+   {
+    "id": "bowl_68_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_68__538db91266f2829bc0f7e0e05bae6131_0.obj",
+    "sha256": "7217f0f6458f5e76f5ada0bb469da8abd73b62c83aedef581d02c61e4d16e868"
+   },
+   {
+    "id": "bowl_73_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_73__a593e8863200fdb0664b3b9b23ddfcbc_0.obj",
+    "sha256": "03a1196818373863cb4bbce8bb31eb5c3c2d6d39c6401effb5227d0ecd68b33a"
+   },
+   {
+    "id": "bowl_83_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_83__ce48ffb418b99996912a38ce5826ebb8_0.obj",
+    "sha256": "bbfe9a192e489ec01f2424985921d984557e684f47e4194eed8c13bd950db68b"
+   },
+   {
+    "id": "bowl_85_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_85__6501113f772fc798db649551c356c6e8_0.obj",
+    "sha256": "b9bb0b22cd60f93c991fa501991d3b7048ef3d5de5762717e198a99999edd9e0"
+   },
+   {
+    "id": "bowl_86_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_86__4cf18594e8851a3d3a5e6305a3a7adee_0.obj",
+    "sha256": "f02c8f0f6adbdab94df648f3e6592293ccb7cfe17bafa42a941390e52e93a76f"
+   },
+   {
+    "id": "bowl_94_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_bowl_94__12ddb18397a816c8948bef6886fb4ac_0.obj",
+    "sha256": "6e18723405fdf5950100bb0a24448fdd23b7b57fe3b7114e07c205496fff8669"
+   },
+   {
+    "id": "mug_102_",
+    "mesh": "kitchen/shape_vhacd/concave/shapeNet_mug_102__5fe74baba21bba7ca4eec1b19b3a18f8_0.obj",
+    "sha256": "dac7f3e9cca2459ecdeba61bebb888dadc0f4cbe3a6262b2558068a352ebeaae"
+   },
+   {
+    "id": "005_tomato_soup_can",
+    "mesh": "kitchen/shape_vhacd/objects/005_tomato_soup_can_0.obj",
+    "sha256": "6d1b400a09384cdcf08253beaaef0048b92d0ecde405503717be5a6faac3d01c"
+   },
+   {
+    "id": "013_apple",
+    "mesh": "kitchen/shape_vhacd/objects/013_apple_0.obj",
+    "sha256": "5e379137e29a780c042afff2b054bfe294daf584794b2bab66cd08bdb8da704f"
+   },
+   {
+    "id": "016_pear",
+    "mesh": "kitchen/shape_vhacd/objects/016_pear_0.obj",
+    "sha256": "9905cfae6bceda33d1677b0c04f2f62fa2d64c1ae57647555b62dbbef2253930"
+   },
+   {
+    "id": "017_orange",
+    "mesh": "kitchen/shape_vhacd/objects/017_orange_0.obj",
+    "sha256": "d9bcb853937e2e6b99ce780cdaa9b698d591cddac110a8d3deac8239bae8e6c0"
+   },
+   {
+    "id": "054_softball",
+    "mesh": "kitchen/shape_vhacd/objects/054_softball_0.obj",
+    "sha256": "2c0ef4cec0047d0991c67301afdf69021ae029016d2b2099dfcfc6ab4a39c90e"
+   },
+   {
+    "id": "055_baseball",
+    "mesh": "kitchen/shape_vhacd/objects/055_baseball_0.obj",
+    "sha256": "00fce814eabeac52fe0734df7a806193ddbe79e7bada288b7b5f62e24fd2a6c9"
+   },
+   {
+    "id": "056_tennis_ball",
+    "mesh": "kitchen/shape_vhacd/objects/056_tennis_ball_0.obj",
+    "sha256": "af57027294c1e46e658c81cddf88bc7a35380644d36cf60d6ea77a059be34486"
+   },
+   {
+    "id": "063-a_marbles",
+    "mesh": "kitchen/shape_vhacd/objects/063-a_marbles_0.obj",
+    "sha256": "f313f4e4dcefe44e17b67d6e8bb8a7d787d7a6057ad8d8d36241272eac323567"
+   },
+   {
+    "id": "campbells_chicken_noodle_soup",
+    "mesh": "kitchen/shape_vhacd/objects/bigbird_campbells_chicken_noodle_soup_scaled.obj.smoothed_0.obj",
+    "sha256": "ea13f059adb6963c044e0c863aab582094f6985eb7f1c81aa8852a59ab5781a8"
+   },
+   {
+    "id": "haagen_dazs_cookie_dough",
+    "mesh": "kitchen/shape_vhacd/objects/bigbird_haagen_dazs_cookie_dough_scaled.obj.smoothed_0.obj",
+    "sha256": "5f9011699a3e6e4b99de24f3a5adfc34ca87630e59988a282cdd3b45dc1320f1"
+   },
+   {
+    "id": "hersheys_cocoa",
+    "mesh": "kitchen/shape_vhacd/objects/bigbird_hersheys_cocoa_scaled.obj.smoothed_0.obj",
+    "sha256": "515a7e2fed2efcfb481898108e5bfbe646cd705fbf7b94b982282ca9b3a8ce03"
+   },
+   {
+    "id": "hunts_paste",
+    "mesh": "kitchen/shape_vhacd/objects/bigbird_hunts_paste_scaled.obj.smoothed_0.obj",
+    "sha256": "6429ff2dbcf8599e4492999401df5cd10777744a1466f391580bc6f18278b6e0"
+   },
+   {
+    "id": "hunts_sauce",
+    "mesh": "kitchen/shape_vhacd/objects/bigbird_hunts_sauce_scaled.obj.smoothed_0.obj",
+    "sha256": "ce13b4f9ad48723710aab774043cd9d079576f730bdb90478f1542344a049334"
+   },
+   {
+    "id": "nice_honey_roasted_almonds",
+    "mesh": "kitchen/shape_vhacd/objects/bigbird_nice_honey_roasted_almonds_scaled.obj.smoothed_0.obj",
+    "sha256": "33cf4890fb7663aa788d9ec97bbffa40b6760ac8ae7db7acd5357724de94900b"
+   },
+   {
+    "id": "progresso_new_england_clam_chowder",
+    "mesh": "kitchen/shape_vhacd/objects/bigbird_progresso_new_england_clam_chowder_scaled.obj.smoothed_0.obj",
+    "sha256": "70b9ed3bb673c8f597d1fada68f0bbbe0446f510f18ae789300b5bd3a4246333"
+   },
+   {
+    "id": "v8_fusion_peach_mango",
+    "mesh": "kitchen/shape_vhacd/objects/bigbird_v8_fusion_peach_mango_scaled.obj.smoothed_0.obj",
+    "sha256": "0624d46248554b1fb4a369bf8e10ec75a4eaa865ba1901fd680e317788fcb662"
+   },
+   {
+    "id": "v8_fusion_strawberry_banana",
+    "mesh": "kitchen/shape_vhacd/objects/bigbird_v8_fusion_strawberry_banana_scaled.obj.smoothed_0.obj",
+    "sha256": "e9f390e70743f55d0cfcf9a3d10eda5908646228107f7a2dfcdd8c2dd498c75a"
+   },
+   {
+    "id": "avocado_poisson_001",
+    "mesh": "kitchen/shape_vhacd/objects/gd_avocado_poisson_001_scaled.obj.smoothed_0.obj",
+    "sha256": "ba0ec3c992011805c81bebb976bcedaccc4ae7d5678653de4f6566b7fc0fef15"
+   },
+   {
+    "id": "can_poisson_007",
+    "mesh": "kitchen/shape_vhacd/objects/gd_can_poisson_007_scaled.obj.smoothed_0.obj",
+    "sha256": "b496da6f08b368f4f9a7dbe786a4bd3f8ae7f10edb96d9ce83d62be96c4fac0b"
+   },
+   {
+    "id": "can_poisson_016",
+    "mesh": "kitchen/shape_vhacd/objects/gd_can_poisson_016_scaled.obj.smoothed_0.obj",
+    "sha256": "d65c38ddbc6836d9d0dba0717df6c4cbdada3a99be2fc2c46105d2a2daf6e666"
+   },
+   {
+    "id": "can_poisson_018",
+    "mesh": "kitchen/shape_vhacd/objects/gd_can_poisson_018_scaled.obj.smoothed_0.obj",
+    "sha256": "8101e147ca4e00db32ed20b1186722d16f272ed0359b69af98b182aa5de6cb4f"
+   },
+   {
+    "id": "can_poisson_019",
+    "mesh": "kitchen/shape_vhacd/objects/gd_can_poisson_019_scaled.obj.smoothed_0.obj",
+    "sha256": "7cd09b3a52e2c49ea85d7476b9d4525d3517364a5afc1240364fac926fdc4df1"
+   },
+   {
+    "id": "can_poisson_022",
+    "mesh": "kitchen/shape_vhacd/objects/gd_can_poisson_022_scaled.obj.smoothed_0.obj",
+    "sha256": "77059af87bc01fd43b7fa9da0a4150a75aefb56a1dc8bde7a2e3589ce8697ad5"
+   },
+   {
+    "id": "egg_poisson_008",
+    "mesh": "kitchen/shape_vhacd/objects/gd_egg_poisson_008_scaled.obj.smoothed_0.obj",
+    "sha256": "b4992cfdb628b1f11e04b6cd6917982120ca8e4321ea34233e3469d4dce7b979"
+   },
+   {
+    "id": "lemon_poisson_001",
+    "mesh": "kitchen/shape_vhacd/objects/gd_lemon_poisson_001_scaled.obj.smoothed_0.obj",
+    "sha256": "4e23908d1e75a92ef2c7fe1e6dcaffaec2d49224c02d928122e63c7933a72ca7"
+   },
+   {
+    "id": "lemon_poisson_003",
+    "mesh": "kitchen/shape_vhacd/objects/gd_lemon_poisson_003_scaled.obj.smoothed_0.obj",
+    "sha256": "9a3567bcc2d44efc320955ad70a2d1c150d49a781650c05475d508b471205e61"
+   },
+   {
+    "id": "light_bulb_poisson_001",
+    "mesh": "kitchen/shape_vhacd/objects/gd_light_bulb_poisson_001_scaled.obj.smoothed_0.obj",
+    "sha256": "fe3411e86ba0078c3d0677cc5a755756d286a1e62f55f716d702d1cdd8348baf"
+   },
+   {
+    "id": "light_bulb_poisson_007",
+    "mesh": "kitchen/shape_vhacd/objects/gd_light_bulb_poisson_007_scaled.obj.smoothed_0.obj",
+    "sha256": "1680b1fb4d2d0b6e098a11010207b0cedc6537ac52207de4807c57143071e1d0"
+   },
+   {
+    "id": "light_bulb_poisson_009",
+    "mesh": "kitchen/shape_vhacd/objects/gd_light_bulb_poisson_009_scaled.obj.smoothed_0.obj",
+    "sha256": "f1c2c590e9c8a791e3c4597cb6128cd2fa46f99220d4b0892b9f2b1aa32d9280"
+   },
+   {
+    "id": "light_bulb_poisson_010",
+    "mesh": "kitchen/shape_vhacd/objects/gd_light_bulb_poisson_010_scaled.obj.smoothed_0.obj",
+    "sha256": "34c4306c481cdce6150785d9cbbe29be4b3e003ca237f3878c4b5b9425f531b7"
+   },
+   {
+    "id": "lime_poisson_000",
+    "mesh": "kitchen/shape_vhacd/objects/gd_lime_poisson_000_scaled.obj.smoothed_0.obj",
+    "sha256": "90e9fd2d5648c08e8e9df353463f8a8370eed230439ea5fc93f0786176110274"
+   },
+   {
+    "id": "mushroom_poisson_000",
+    "mesh": "kitchen/shape_vhacd/objects/gd_mushroom_poisson_000_scaled.obj.smoothed_0.obj",
+    "sha256": "ac4891c0b741a0cb2b6fd660c89a17ec9c7c0e482a715e14afbe4922a330f3b8"
+   },
+   {
+    "id": "mushroom_poisson_003",
+    "mesh": "kitchen/shape_vhacd/objects/gd_mushroom_poisson_003_scaled.obj.smoothed_0.obj",
+    "sha256": "d367e562d80c053ea54f0975a0c1da6a07a488f953bba05395eafe8d07d28e0b"
+   },
+   {
+    "id": "mushroom_poisson_004",
+    "mesh": "kitchen/shape_vhacd/objects/gd_mushroom_poisson_004_scaled.obj.smoothed_0.obj",
+    "sha256": "e4d8ee75b9917a4a23a98c25a8fa498f632bdbf158979ff340b71dd4e832877f"
+   },
+   {
+    "id": "mushroom_poisson_005",
+    "mesh": "kitchen/shape_vhacd/objects/gd_mushroom_poisson_005_scaled.obj.smoothed_0.obj",
+    "sha256": "01e6a93598157197d9f11f45963e5e66386603627166fadb4c4019705c90d23e"
+   },
+   {
+    "id": "mushroom_poisson_006",
+    "mesh": "kitchen/shape_vhacd/objects/gd_mushroom_poisson_006_scaled.obj.smoothed_0.obj",
+    "sha256": "84712bb8d7a87d5c3d7fbc2d0689684e0b78f78d7afe6c9aae6ee3b6656d7713"
+   },
+   {
+    "id": "mushroom_poisson_010",
+    "mesh": "kitchen/shape_vhacd/objects/gd_mushroom_poisson_010_scaled.obj.smoothed_0.obj",
+    "sha256": "90efd61a1db715b59b16c174cbab931285bfa9c19d72e4be1535ca4d3bff44e4"
+   },
+   {
+    "id": "mushroom_poisson_013",
+    "mesh": "kitchen/shape_vhacd/objects/gd_mushroom_poisson_013_scaled.obj.smoothed_0.obj",
+    "sha256": "eec33a172ba5addb54eecae1f3c65128b606a8af93c4daa6ff9d3ec54c156391"
+   },
+   {
+    "id": "mushroom_poisson_014",
+    "mesh": "kitchen/shape_vhacd/objects/gd_mushroom_poisson_014_scaled.obj.smoothed_0.obj",
+    "sha256": "22fdd2d8f381d4ec5c7610a8001d783dd47b3a586712ca2d5b58fac3548a7f53"
+   },
+   {
+    "id": "orange_poisson_001",
+    "mesh": "kitchen/shape_vhacd/objects/gd_orange_poisson_001_scaled.obj.smoothed_0.obj",
+    "sha256": "d62cd70542f53ac948bf3c284f9845fadd29f3629df6528652101679c52ee032"
+   },
+   {
+    "id": "rubber_duck_poisson_000",
+    "mesh": "kitchen/shape_vhacd/objects/gd_rubber_duck_poisson_000_scaled.obj.smoothed_0.obj",
+    "sha256": "b117bd032d0da328757dad48336ec291d744ef2779eb47c6aea8b7a39a5e3b8a"
+   },
+   {
+    "id": "rubber_duck_poisson_001",
+    "mesh": "kitchen/shape_vhacd/objects/gd_rubber_duck_poisson_001_scaled.obj.smoothed_0.obj",
+    "sha256": "547efe3218a1fd83751285592e4ff8e8749e8aaa049a99ca10d8ed96f3207428"
+   },
+   {
+    "id": "rubber_duck_poisson_002",
+    "mesh": "kitchen/shape_vhacd/objects/gd_rubber_duck_poisson_002_scaled.obj.smoothed_0.obj",
+    "sha256": "18af20e96baf01ceab811b4d25be96a7c3ce6f405dfd885ebacb67398b304145"
+   },
+   {
+    "id": "rubik_cube_poisson_004",
+    "mesh": "kitchen/shape_vhacd/objects/gd_rubik_cube_poisson_004_scaled.obj.smoothed_0.obj",
+    "sha256": "48e5e4ffc513a78aabda2b69ce0f512c1c38c8c2b7fa933ea5bfca37701b590b"
+   },
+   {
+    "id": "tennis_ball_poisson_000",
+    "mesh": "kitchen/shape_vhacd/objects/gd_tennis_ball_poisson_000_scaled.obj.smoothed_0.obj",
+    "sha256": "1206ec353adc60ec79b26e997e36d2ebc5f07b9ccea2f84a132cc6989001a194"
+   },
+   {
+    "id": "toilet_paper_poisson_002",
+    "mesh": "kitchen/shape_vhacd/objects/gd_toilet_paper_poisson_002_scaled.obj.smoothed_0.obj",
+    "sha256": "c685d82e0245f8cda589f5bf5e7c38eedb87e5465c026fd6f1134e6c9bdfd593"
+   },
+   {
+    "id": "toilet_paper_poisson_003",
+    "mesh": "kitchen/shape_vhacd/objects/gd_toilet_paper_poisson_003_scaled.obj.smoothed_0.obj",
+    "sha256": "7259a6d15cb587a5fcf13e475d0074b02a206f46ad3eda53704ccb23c02cdc03"
+   },
+   {
+    "id": "toilet_paper_poisson_008",
+    "mesh": "kitchen/shape_vhacd/objects/gd_toilet_paper_poisson_008_scaled.obj.smoothed_0.obj",
+    "sha256": "8fe19289da5e8a598e72c39c692cfc41e5f0abbece7699b8e03e525653be3b19"
+   },
+   {
+    "id": "BakingVanilla",
+    "mesh": "kitchen/shape_vhacd/objects/kit_BakingVanilla_scaled.obj.smoothed_0.obj",
+    "sha256": "6b19fbaa52e57b0cfb628972c5f48d2f6f31b7ee60ec92f81949716f3cc9326b"
+   },
+   {
+    "id": "ChocoIcing",
+    "mesh": "kitchen/shape_vhacd/objects/kit_ChocoIcing_scaled.obj.smoothed_0.obj",
+    "sha256": "f57ddd7af2666307d907407cb50bf76ab58b0fe87ca96b84f757a06aeafad7e3"
+   }
+  ]
+ },
+ "OPA-Full-Stress": {
+  "root": "opa_dataset",
+  "source": "Objaverse 1.0 (objaverse.load_objects)",
+  "objects": [
+   {
+    "class": "knife",
+    "subset": "kitchen",
+    "objaverse_uid": "00613a37109548a992c8b81238f941ae",
+    "file": "kitchen/knife/00613a37109548a992c8b81238f941ae.glb",
+    "sha256": "87967f06c58c94b307e405035d09b566cd2a22abde216e36b77d5b705f327283"
+   },
+   {
+    "class": "knife",
+    "subset": "kitchen",
+    "objaverse_uid": "24ade8295ad54611a4344bbb4a8b5d32",
+    "file": "kitchen/knife/24ade8295ad54611a4344bbb4a8b5d32.glb",
+    "sha256": "a60496666cd7616e0f885b167e50e593cabd66a01ceaedf5e9b4f58ecbf819fb"
+   },
+   {
+    "class": "knife",
+    "subset": "kitchen",
+    "objaverse_uid": "30e088cb487b47feb436a7439421a270",
+    "file": "kitchen/knife/30e088cb487b47feb436a7439421a270.glb",
+    "sha256": "ca89890cd7836536c9a7ad5a0631acf6604cae8340dbc2fcb505637388e58df3"
+   },
+   {
+    "class": "knife",
+    "subset": "kitchen",
+    "objaverse_uid": "7a974cb6f38c483e99087cb95e611d26",
+    "file": "kitchen/knife/7a974cb6f38c483e99087cb95e611d26.glb",
+    "sha256": "c0103aca658bcc2b39a84659b0c939fc5856fe6475b79369c269d68094b623e1"
+   },
+   {
+    "class": "knife",
+    "subset": "kitchen",
+    "objaverse_uid": "94db219c315742909fee67deeeacae15",
+    "file": "kitchen/knife/94db219c315742909fee67deeeacae15.glb",
+    "sha256": "3aa8c8f530726f52d4a06f5a268adc511aea00a5bb74542b874a8c0610399c79"
+   },
+   {
+    "class": "fork",
+    "subset": "kitchen",
+    "objaverse_uid": "047d421fa2044bdba0193c2222a2b8dd",
+    "file": "kitchen/fork/047d421fa2044bdba0193c2222a2b8dd.glb",
+    "sha256": "e45c9e0cc324ed077b05a454f8962b9c9530c9ad4cc422497540b701576239fb"
+   },
+   {
+    "class": "fork",
+    "subset": "kitchen",
+    "objaverse_uid": "1332dcafbe5448a697b27a49797bb1bf",
+    "file": "kitchen/fork/1332dcafbe5448a697b27a49797bb1bf.glb",
+    "sha256": "37922c2e6fc3c449cf36d71e3498d955201680ef095865043c8bcb0d9040adfb"
+   },
+   {
+    "class": "fork",
+    "subset": "kitchen",
+    "objaverse_uid": "306cb51250224815b1800d8090c69e3d",
+    "file": "kitchen/fork/306cb51250224815b1800d8090c69e3d.glb",
+    "sha256": "d344a0eeff367ba4493cc1802416369534f988433b1bb9e4cb10539e63d83743"
+   },
+   {
+    "class": "fork",
+    "subset": "kitchen",
+    "objaverse_uid": "39dd6225eae9439f8c8fe418a411e809",
+    "file": "kitchen/fork/39dd6225eae9439f8c8fe418a411e809.glb",
+    "sha256": "d2b40e34c9737322d0e212855413e701e14d86d565018e0a2e71fbb7f62a0fdc"
+   },
+   {
+    "class": "fork",
+    "subset": "kitchen",
+    "objaverse_uid": "c18cd11d917f40908b1e81a27b7199be",
+    "file": "kitchen/fork/c18cd11d917f40908b1e81a27b7199be.glb",
+    "sha256": "5f65359e03234076989b7e0069703f0ec1956d9e3e3876f202699608fee8b284"
+   },
+   {
+    "class": "spoon",
+    "subset": "kitchen",
+    "objaverse_uid": "02c0dd0a4a9f4e7f9017d549bfe2e124",
+    "file": "kitchen/spoon/02c0dd0a4a9f4e7f9017d549bfe2e124.glb",
+    "sha256": "e2c9dca445274311e7497c392c95b85aebe2d2df35546940ed084c683e5ab00d"
+   },
+   {
+    "class": "spoon",
+    "subset": "kitchen",
+    "objaverse_uid": "4c7cd232cb7d4d75837cd2e67e1e1a00",
+    "file": "kitchen/spoon/4c7cd232cb7d4d75837cd2e67e1e1a00.glb",
+    "sha256": "b4444d88c82728fbe3ba0badbc869bb0bc90dcbf369f1fdc3a6b968211ca1971"
+   },
+   {
+    "class": "spoon",
+    "subset": "kitchen",
+    "objaverse_uid": "590860231989457a8a98e767b6d1218f",
+    "file": "kitchen/spoon/590860231989457a8a98e767b6d1218f.glb",
+    "sha256": "7dac2dfea5053d78c1bc370abe65bfad4cc25f4b43e0a9659cc03663985a6304"
+   },
+   {
+    "class": "spoon",
+    "subset": "kitchen",
+    "objaverse_uid": "e6823583dbca4d219ac303e96cd797fa",
+    "file": "kitchen/spoon/e6823583dbca4d219ac303e96cd797fa.glb",
+    "sha256": "f85b30471f480442d472f77bbdadf05177be100a07abeb3af73a1c6e8a4ba5dd"
+   },
+   {
+    "class": "mug",
+    "subset": "kitchen",
+    "objaverse_uid": "0166cd3012284d0cb89d0c6548f9680c",
+    "file": "kitchen/mug/0166cd3012284d0cb89d0c6548f9680c.glb",
+    "sha256": "9bab5517008a85434beacdbbc7a506a7e49773c643f5872274e7bb61d8207161"
+   },
+   {
+    "class": "mug",
+    "subset": "kitchen",
+    "objaverse_uid": "22eba4ae92fd429bbba4046c9bcd34ae",
+    "file": "kitchen/mug/22eba4ae92fd429bbba4046c9bcd34ae.glb",
+    "sha256": "7886c1ba9a12383f771714b98fb77d18d26b2bac812f52f793a99c772f7e1237"
+   },
+   {
+    "class": "mug",
+    "subset": "kitchen",
+    "objaverse_uid": "56e92fcf38dc45ba9638d249cec8c0f9",
+    "file": "kitchen/mug/56e92fcf38dc45ba9638d249cec8c0f9.glb",
+    "sha256": "426aff9912061c3bb62782f655be4164a3d962b42d9ace6d722e71494b26776c"
+   },
+   {
+    "class": "mug",
+    "subset": "kitchen",
+    "objaverse_uid": "8673add97f1144c6b24e4f3d50036612",
+    "file": "kitchen/mug/8673add97f1144c6b24e4f3d50036612.glb",
+    "sha256": "617d443e6590e496d66247066b1f55053126d418e0cd13da65bae4e0047817b0"
+   },
+   {
+    "class": "mug",
+    "subset": "kitchen",
+    "objaverse_uid": "c363504df73f4120a81b02c530b477e1",
+    "file": "kitchen/mug/c363504df73f4120a81b02c530b477e1.glb",
+    "sha256": "194c848ceb7852e9947e0c18fa418ac1e1a2d617d34bee27586385efd7b8c7c7"
+   },
+   {
+    "class": "bowl",
+    "subset": "kitchen",
+    "objaverse_uid": "0d82cbd4aa44404b8a033f33a178a4c4",
+    "file": "kitchen/bowl/0d82cbd4aa44404b8a033f33a178a4c4.glb",
+    "sha256": "51111c9cf837bf520a246f7c4a7bb3b73c43a674b1606b26dde272de76e4dc95"
+   },
+   {
+    "class": "bowl",
+    "subset": "kitchen",
+    "objaverse_uid": "31cfa4047fbd4742994115a456cf3205",
+    "file": "kitchen/bowl/31cfa4047fbd4742994115a456cf3205.glb",
+    "sha256": "bd77b9bcebf9936bfa68c0f46211d41fd6a8df21d392960d92506f521df08b70"
+   },
+   {
+    "class": "bowl",
+    "subset": "kitchen",
+    "objaverse_uid": "3782337418fd48b28acad94451302b67",
+    "file": "kitchen/bowl/3782337418fd48b28acad94451302b67.glb",
+    "sha256": "d553ea1f1366f78e05c465858dd6bf62f07526a983f98fab290fa147fc92068d"
+   },
+   {
+    "class": "bowl",
+    "subset": "kitchen",
+    "objaverse_uid": "4800e31e40584ccb9652954e1a60ef7d",
+    "file": "kitchen/bowl/4800e31e40584ccb9652954e1a60ef7d.glb",
+    "sha256": "75f30ec395124825b8b4a471737b8099178457b8a74665878293ed777e419c3a"
+   },
+   {
+    "class": "bowl",
+    "subset": "kitchen",
+    "objaverse_uid": "4de5e01d5c46492bbc619a77e40409f6",
+    "file": "kitchen/bowl/4de5e01d5c46492bbc619a77e40409f6.glb",
+    "sha256": "28b1b4fcb04a06a800c373798b314329b9070c00984f4fe4b91f9f7d7b39c980"
+   },
+   {
+    "class": "plate",
+    "subset": "kitchen",
+    "objaverse_uid": "0287751e95534929870bea1bed4a502d",
+    "file": "kitchen/plate/0287751e95534929870bea1bed4a502d.glb",
+    "sha256": "2572964b925434e4320717af07e49af95a7718a20a6bd5d6b1a2d18ee8c03405"
+   },
+   {
+    "class": "plate",
+    "subset": "kitchen",
+    "objaverse_uid": "052d76ff8adc4887b818bd06899458b8",
+    "file": "kitchen/plate/052d76ff8adc4887b818bd06899458b8.glb",
+    "sha256": "0068fc998449f42f8217322081e8ea6f17822e580e5ed7cb6becb8a9a7b9a30f"
+   },
+   {
+    "class": "plate",
+    "subset": "kitchen",
+    "objaverse_uid": "351d724e9f054cd39e30a9a6716d174e",
+    "file": "kitchen/plate/351d724e9f054cd39e30a9a6716d174e.glb",
+    "sha256": "a826da9b54d8ec578d632551c1977ecc938971e0f7248fd480d1cca2a1337290"
+   },
+   {
+    "class": "plate",
+    "subset": "kitchen",
+    "objaverse_uid": "d2219bd6937b4e06ab94e31a917f2424",
+    "file": "kitchen/plate/d2219bd6937b4e06ab94e31a917f2424.glb",
+    "sha256": "fa4578ab2563bb55c1b7c50fc77f70feb3b2e020a6d8972156ed38be36bc5853"
+   },
+   {
+    "class": "plate",
+    "subset": "kitchen",
+    "objaverse_uid": "d5f9587e275d4bdea5730ea30425675c",
+    "file": "kitchen/plate/d5f9587e275d4bdea5730ea30425675c.glb",
+    "sha256": "a7f5c3cff1246114e3ac82beafdb9145760a995ccd85e53e575fc1fe975d6783"
+   },
+   {
+    "class": "cup",
+    "subset": "kitchen",
+    "objaverse_uid": "40e14910f4614d9a92ad532e0895d29b",
+    "file": "kitchen/cup/40e14910f4614d9a92ad532e0895d29b.glb",
+    "sha256": "c2eb21b824eb338cbfa353aabf064d65967c1e8bbd736588707d9c08979282c9"
+   },
+   {
+    "class": "cup",
+    "subset": "kitchen",
+    "objaverse_uid": "609aed8d9cb84df5a139f276725b9b53",
+    "file": "kitchen/cup/609aed8d9cb84df5a139f276725b9b53.glb",
+    "sha256": "b2140185173cf02b0e8f21bda7ed74920425a1c55802e526a08d316433764252"
+   },
+   {
+    "class": "cup",
+    "subset": "kitchen",
+    "objaverse_uid": "89938b8ecedf4ab89d78fd9f4b40b2a4",
+    "file": "kitchen/cup/89938b8ecedf4ab89d78fd9f4b40b2a4.glb",
+    "sha256": "a76f157a154ff9264062b5e4638d1e5a3f01472e0ef40c72e2ead9cc57d1ba9a"
+   },
+   {
+    "class": "cup",
+    "subset": "kitchen",
+    "objaverse_uid": "8a74ad02a98b4e838f8504838badecf6",
+    "file": "kitchen/cup/8a74ad02a98b4e838f8504838badecf6.glb",
+    "sha256": "b48bdc693cb0093dd083b6272f85c7987c62665e061b56fb74195ed0a2107784"
+   },
+   {
+    "class": "cup",
+    "subset": "kitchen",
+    "objaverse_uid": "b829b92c917c498aa4deb48d0809a632",
+    "file": "kitchen/cup/b829b92c917c498aa4deb48d0809a632.glb",
+    "sha256": "a4ae2b19b05465c799fb05459459b92b13bb5f8dccaa70e18867cf0540c97b8b"
+   },
+   {
+    "class": "wine glass",
+    "subset": "kitchen",
+    "objaverse_uid": "018dab01b31949318128504332f649d9",
+    "file": "kitchen/wine_glass/018dab01b31949318128504332f649d9.glb",
+    "sha256": "848bd2b8a730a5eeae25ade7a8a53048d4e928056134be829081e443e2000a75"
+   },
+   {
+    "class": "wine glass",
+    "subset": "kitchen",
+    "objaverse_uid": "0367336574904207b7386f39f631750f",
+    "file": "kitchen/wine_glass/0367336574904207b7386f39f631750f.glb",
+    "sha256": "d8c4cc3b9d4f6a88149dfb1bca94e8e3a810b2e377b5853cf6f6431382c2b579"
+   },
+   {
+    "class": "wine glass",
+    "subset": "kitchen",
+    "objaverse_uid": "0772bd240afb4595a6c61e8ebff4541d",
+    "file": "kitchen/wine_glass/0772bd240afb4595a6c61e8ebff4541d.glb",
+    "sha256": "1aa4358a90bb655e97fa7dca2f11c53639b9bd200ac252d02ce7aecdbf76f997"
+   },
+   {
+    "class": "wine glass",
+    "subset": "kitchen",
+    "objaverse_uid": "6a035d2105c64cbe80970066ae36e058",
+    "file": "kitchen/wine_glass/6a035d2105c64cbe80970066ae36e058.glb",
+    "sha256": "37e40f6410cf1e48ab756d5ac2ac70e23289d5a4b7c839a5d4c269a07fa87a2c"
+   },
+   {
+    "class": "wine glass",
+    "subset": "kitchen",
+    "objaverse_uid": "851aaf35f79b457fb62cc693b6e08518",
+    "file": "kitchen/wine_glass/851aaf35f79b457fb62cc693b6e08518.glb",
+    "sha256": "83c4c6044cfb7deb6c2a221c890b5d008e0175705829b4c4cbdfed92557c5ff8"
+   },
+   {
+    "class": "bottle",
+    "subset": "kitchen",
+    "objaverse_uid": "06db9266713247fab35fc073c0b1b4cb",
+    "file": "kitchen/bottle/06db9266713247fab35fc073c0b1b4cb.glb",
+    "sha256": "50360818fb00446297a017946f8289aeded5f415d57e0a89357a1ab25a79095a"
+   },
+   {
+    "class": "bottle",
+    "subset": "kitchen",
+    "objaverse_uid": "0c101570f9b14d0fbe4c87203b42bb2c",
+    "file": "kitchen/bottle/0c101570f9b14d0fbe4c87203b42bb2c.glb",
+    "sha256": "712c703c6966e390fc16c0e907218d0e4855083877ac67247c16b9b351d77814"
+   },
+   {
+    "class": "bottle",
+    "subset": "kitchen",
+    "objaverse_uid": "26733e519ffb4933ae8ba58272a1b31d",
+    "file": "kitchen/bottle/26733e519ffb4933ae8ba58272a1b31d.glb",
+    "sha256": "eefb1d7df1f3e60be443252d39a408f4380654a1fc6de4b823f317bcf741cf16"
+   },
+   {
+    "class": "bottle",
+    "subset": "kitchen",
+    "objaverse_uid": "c3de7f8b092e4092aef14d4ffc9fac7f",
+    "file": "kitchen/bottle/c3de7f8b092e4092aef14d4ffc9fac7f.glb",
+    "sha256": "db2e29711e42e179514a87f0d00481f8f6a10bedd6462fd8ae9b90ed9dc5fce7"
+   },
+   {
+    "class": "bottle",
+    "subset": "kitchen",
+    "objaverse_uid": "efbc8da1b1c2411d9162df959904e0bb",
+    "file": "kitchen/bottle/efbc8da1b1c2411d9162df959904e0bb.glb",
+    "sha256": "74e9ce58c1494e4378d51a5d3b7a1fd5b8d799efb6276118af426ccc4b38aadf"
+   },
+   {
+    "class": "candle",
+    "subset": "kitchen",
+    "objaverse_uid": "04e4354b5c5048a69f03597c3e5872d2",
+    "file": "kitchen/candle/04e4354b5c5048a69f03597c3e5872d2.glb",
+    "sha256": "cf96c8b6d91b1bfbfadf82fe0d3d9b5510cf7e4f979424c8557fa3012e983788"
+   },
+   {
+    "class": "candle",
+    "subset": "kitchen",
+    "objaverse_uid": "30256f207c5e4500befb371273ab6878",
+    "file": "kitchen/candle/30256f207c5e4500befb371273ab6878.glb",
+    "sha256": "888e65cb92495736abdc3c425302afa7ce11131d23b54921725ab18b94115c6d"
+   },
+   {
+    "class": "candle",
+    "subset": "kitchen",
+    "objaverse_uid": "847d5c24a19847f385468c163a367050",
+    "file": "kitchen/candle/847d5c24a19847f385468c163a367050.glb",
+    "sha256": "71ad88c70c4530ca00ef96614ba7a08379ffd709acfe071f61d00ecce9e3a7c7"
+   },
+   {
+    "class": "candle",
+    "subset": "kitchen",
+    "objaverse_uid": "d9f66a5fd13945429f1a1896c1102e9f",
+    "file": "kitchen/candle/d9f66a5fd13945429f1a1896c1102e9f.glb",
+    "sha256": "b10a03624b6f4125815d3699f2a412e994422509f6bd0c3d96ffcb418ce7568a"
+   },
+   {
+    "class": "candle",
+    "subset": "kitchen",
+    "objaverse_uid": "fa6c823459404713b64f128766c1c12c",
+    "file": "kitchen/candle/fa6c823459404713b64f128766c1c12c.glb",
+    "sha256": "d8ce03d87ef56b9491c0492ea136c55514a482ea6cc55a66e1be9f12b82af823"
+   },
+   {
+    "class": "fig",
+    "subset": "kitchen",
+    "objaverse_uid": "8ec6c29fcfc34f5899418787039e9ead",
+    "file": "kitchen/fig/8ec6c29fcfc34f5899418787039e9ead.glb",
+    "sha256": "65d8ead2de1e94b9bd43ce5c69202ea3c09efe83c2a1aebce1450df520562b1f"
+   },
+   {
+    "class": "fig",
+    "subset": "kitchen",
+    "objaverse_uid": "af8d7467c8264bc7bbd556253a88cdd5",
+    "file": "kitchen/fig/af8d7467c8264bc7bbd556253a88cdd5.glb",
+    "sha256": "258f6c3e9e4a4c88f18ed8cfd992d6dd7ddcbfc6d1cee066b86fc77da20e2634"
+   },
+   {
+    "class": "fig",
+    "subset": "kitchen",
+    "objaverse_uid": "b5b6f83f6c6442e9888949b724843408",
+    "file": "kitchen/fig/b5b6f83f6c6442e9888949b724843408.glb",
+    "sha256": "147180f5100521d5b69ab813b317932e8371ac61c8248e26f00786659a91001f"
+   },
+   {
+    "class": "fig",
+    "subset": "kitchen",
+    "objaverse_uid": "f7fadf43cedb4f83a7edb28e3aa595b4",
+    "file": "kitchen/fig/f7fadf43cedb4f83a7edb28e3aa595b4.glb",
+    "sha256": "d51dc8f6f9050d06eb7ec417acd85f96294114c45466a5a79b09912b127afe42"
+   },
+   {
+    "class": "fig",
+    "subset": "kitchen",
+    "objaverse_uid": "fde4ceab6eb645a2b42fdbf9c638c1a5",
+    "file": "kitchen/fig/fde4ceab6eb645a2b42fdbf9c638c1a5.glb",
+    "sha256": "58525bdefe9e90a7d7f43af6b11bde8e81bd87059960dedfef7e7588ec24b77f"
+   },
+   {
+    "class": "apple",
+    "subset": "kitchen",
+    "objaverse_uid": "3ce1f25066bf497fb64f6384b62157fe",
+    "file": "kitchen/apple/3ce1f25066bf497fb64f6384b62157fe.glb",
+    "sha256": "7150e2b145550bdc092a7f4be5368fbfb2980d9469f12b8202b53c9dbd2ff077"
+   },
+   {
+    "class": "apple",
+    "subset": "kitchen",
+    "objaverse_uid": "4e05c41fd5c14f84bea8af99c10a9d9f",
+    "file": "kitchen/apple/4e05c41fd5c14f84bea8af99c10a9d9f.glb",
+    "sha256": "16f54df7290ecbfdb23fa1eb0f39a885926a9a0c8b3f0c8b15b7dbaf5f9f6339"
+   },
+   {
+    "class": "apple",
+    "subset": "kitchen",
+    "objaverse_uid": "5948de6770a5491ea158cd9e921ebce9",
+    "file": "kitchen/apple/5948de6770a5491ea158cd9e921ebce9.glb",
+    "sha256": "0e52acd071de78be42219973e54f4d3a62394877283a21f686b3d7e6ec297b20"
+   },
+   {
+    "class": "apple",
+    "subset": "kitchen",
+    "objaverse_uid": "5fcf38f9a98945e7bb714efad89a073f",
+    "file": "kitchen/apple/5fcf38f9a98945e7bb714efad89a073f.glb",
+    "sha256": "2955055d3ceae6797c8aa7c71576f0c747b57e31567264c45b94c8ed4b930431"
+   },
+   {
+    "class": "apple",
+    "subset": "kitchen",
+    "objaverse_uid": "7b8302b818b742faaa0e34214bfe1ef6",
+    "file": "kitchen/apple/7b8302b818b742faaa0e34214bfe1ef6.glb",
+    "sha256": "da1c92e476e3e96660fbd363463bdb8d5cc12f76a59424c1effb10d2fa9e1ff3"
+   },
+   {
+    "class": "banana",
+    "subset": "kitchen",
+    "objaverse_uid": "0238adfcca3e4727b9c36eba3a9eb7cb",
+    "file": "kitchen/banana/0238adfcca3e4727b9c36eba3a9eb7cb.glb",
+    "sha256": "ddca69271e7413383c490e9a0914b5ef50c8c43ca78df7a56b99cd7a425ced82"
+   },
+   {
+    "class": "banana",
+    "subset": "kitchen",
+    "objaverse_uid": "03c53bd7f7644377996e5b2437ff93cb",
+    "file": "kitchen/banana/03c53bd7f7644377996e5b2437ff93cb.glb",
+    "sha256": "16da34dc111395e1fd53732afa619d65ef754b411dc94492bfb81cb3fcdabcda"
+   },
+   {
+    "class": "banana",
+    "subset": "kitchen",
+    "objaverse_uid": "49a9b8df2a364a42bbebbdec30e7fca5",
+    "file": "kitchen/banana/49a9b8df2a364a42bbebbdec30e7fca5.glb",
+    "sha256": "f88d22081b01afeec66ef311bdfe6fcf720dfb4d9d9c86c85f51c824b6e7b196"
+   },
+   {
+    "class": "banana",
+    "subset": "kitchen",
+    "objaverse_uid": "ade2b59ff37c44059433414f39c94abe",
+    "file": "kitchen/banana/ade2b59ff37c44059433414f39c94abe.glb",
+    "sha256": "d3eeac15fe794f751f771759aafe918bb07f6b1a0768ace9ebd39df7f9d6a21b"
+   },
+   {
+    "class": "banana",
+    "subset": "kitchen",
+    "objaverse_uid": "ff9fb3fc5bfa4fa19a4e8f07141fa4df",
+    "file": "kitchen/banana/ff9fb3fc5bfa4fa19a4e8f07141fa4df.glb",
+    "sha256": "5f766a9ec6f155558baac7851057fd51310239a9c8db570ed5ac9076987e7e39"
+   },
+   {
+    "class": "orange",
+    "subset": "kitchen",
+    "objaverse_uid": "0318b84b37804cd2a9806d0947fa459b",
+    "file": "kitchen/orange/0318b84b37804cd2a9806d0947fa459b.glb",
+    "sha256": "d27bf66251d3d95e3851a1314b76c5cf84a18f6611555e27f908f772735ac2b3"
+   },
+   {
+    "class": "orange",
+    "subset": "kitchen",
+    "objaverse_uid": "035c9c52469e476f9448b197e295f70d",
+    "file": "kitchen/orange/035c9c52469e476f9448b197e295f70d.glb",
+    "sha256": "5e726b9e24eaef8e703ea996c137c61ec43e654e529eaab5862fed2190e2779e"
+   },
+   {
+    "class": "orange",
+    "subset": "kitchen",
+    "objaverse_uid": "685241120ef4496d8fef824ade8de929",
+    "file": "kitchen/orange/685241120ef4496d8fef824ade8de929.glb",
+    "sha256": "3577d02d807a11981f28225dec11f9348ec4c74358bc0265531a4d2b64fe0f06"
+   },
+   {
+    "class": "orange",
+    "subset": "kitchen",
+    "objaverse_uid": "c9925cafa26845069f58eb0ee90679ea",
+    "file": "kitchen/orange/c9925cafa26845069f58eb0ee90679ea.glb",
+    "sha256": "962a961cea053d9c7e33be612978221c32c651f671078745a96f3910017ebeb3"
+   },
+   {
+    "class": "orange",
+    "subset": "kitchen",
+    "objaverse_uid": "d4b6090d1e8e424792c683ccaf31f2a8",
+    "file": "kitchen/orange/d4b6090d1e8e424792c683ccaf31f2a8.glb",
+    "sha256": "2bb2309051a2b27abdeb20dc989ccc0e5b8074dc3d7af1c530581dbf2bd3612c"
+   },
+   {
+    "class": "strawberry",
+    "subset": "kitchen",
+    "objaverse_uid": "00380c3f5cf548c9846faf3c42dfd6db",
+    "file": "kitchen/strawberry/00380c3f5cf548c9846faf3c42dfd6db.glb",
+    "sha256": "cafc719d0bef9a28a77d10aa6829dfea777f0c31d7dcb4a4bf22e07a799d18db"
+   },
+   {
+    "class": "strawberry",
+    "subset": "kitchen",
+    "objaverse_uid": "06c6f236b7c74c85972b91bf9c522725",
+    "file": "kitchen/strawberry/06c6f236b7c74c85972b91bf9c522725.glb",
+    "sha256": "bb83521e5396f2119517966fdb56c817a028928fc933ca81fc7d611128e94066"
+   },
+   {
+    "class": "strawberry",
+    "subset": "kitchen",
+    "objaverse_uid": "1e81e965fbba41baa12be165f1410d65",
+    "file": "kitchen/strawberry/1e81e965fbba41baa12be165f1410d65.glb",
+    "sha256": "17d844804fbc290ef7952715afaa5452832f9bff101fb1879a5992bcbc3aebab"
+   },
+   {
+    "class": "strawberry",
+    "subset": "kitchen",
+    "objaverse_uid": "549897d7b43c490ea755ccef5d6f9100",
+    "file": "kitchen/strawberry/549897d7b43c490ea755ccef5d6f9100.glb",
+    "sha256": "f1b765b868b94fd199dc848c7063f7f7803352516d6651d7cf0522f362784e54"
+   },
+   {
+    "class": "strawberry",
+    "subset": "kitchen",
+    "objaverse_uid": "b23047086bb54eb7a0b7ce5d61cadec2",
+    "file": "kitchen/strawberry/b23047086bb54eb7a0b7ce5d61cadec2.glb",
+    "sha256": "ad5594a5efb2874bd5d2beb3076e13a423dc782f9597f4ece12d76045f71488a"
+   },
+   {
+    "class": "lemon",
+    "subset": "kitchen",
+    "objaverse_uid": "1fbade868cbb40a698ad768f18a26303",
+    "file": "kitchen/lemon/1fbade868cbb40a698ad768f18a26303.glb",
+    "sha256": "baec12847563ecfdb20ea1e3f551a7daa4cb9f5c0e6a42ce1c2dc8e4f4ccd29a"
+   },
+   {
+    "class": "lemon",
+    "subset": "kitchen",
+    "objaverse_uid": "558bab97e1b4404a8222418ca9c3636c",
+    "file": "kitchen/lemon/558bab97e1b4404a8222418ca9c3636c.glb",
+    "sha256": "e95cf93d66a688df53fc4f70530c6783a8eba8ee14fdd7725673f9c99093f323"
+   },
+   {
+    "class": "lemon",
+    "subset": "kitchen",
+    "objaverse_uid": "5913807043744e2782fc841d52ae6e7b",
+    "file": "kitchen/lemon/5913807043744e2782fc841d52ae6e7b.glb",
+    "sha256": "186c756f17f86c6f6fca181692957b75d69f2e3692da09b5635743580183476a"
+   },
+   {
+    "class": "lemon",
+    "subset": "kitchen",
+    "objaverse_uid": "5afaf3ae0c6d496e94f9ba733e0042a7",
+    "file": "kitchen/lemon/5afaf3ae0c6d496e94f9ba733e0042a7.glb",
+    "sha256": "9497269080357fbd7a73ac37110f6c59e1c098e3256f0c3c917c2a86409e78a4"
+   },
+   {
+    "class": "lemon",
+    "subset": "kitchen",
+    "objaverse_uid": "b2e5732dd9584e57ab9857d3a8b0350c",
+    "file": "kitchen/lemon/b2e5732dd9584e57ab9857d3a8b0350c.glb",
+    "sha256": "ff10a29c668979e3a373895e8105c61701a74ae4fd538b5abbc98beb329b14cd"
+   },
+   {
+    "class": "tomato",
+    "subset": "kitchen",
+    "objaverse_uid": "017e5dfc6d0d4c12b3f1196d85a16c9b",
+    "file": "kitchen/tomato/017e5dfc6d0d4c12b3f1196d85a16c9b.glb",
+    "sha256": "a380350eecc9f542b1575b1e5489ffe2a16985c03a4b4359596d40c1f39536cc"
+   },
+   {
+    "class": "tomato",
+    "subset": "kitchen",
+    "objaverse_uid": "017eaa0c64f749dfbf60e16c67ebd421",
+    "file": "kitchen/tomato/017eaa0c64f749dfbf60e16c67ebd421.glb",
+    "sha256": "5f806d1ef3ce174c075658b9f50f5d171d7701dfb81a4e1d1aa9a40ffbdf485f"
+   },
+   {
+    "class": "tomato",
+    "subset": "kitchen",
+    "objaverse_uid": "0419bd8379344124bf29cf488da98528",
+    "file": "kitchen/tomato/0419bd8379344124bf29cf488da98528.glb",
+    "sha256": "1b65e3de3dab5be35310c39d0db9f8747db3369ed24e5c6599e5876112d7de83"
+   },
+   {
+    "class": "tomato",
+    "subset": "kitchen",
+    "objaverse_uid": "a83251eb76fb44d59e5bd62bda3dffd8",
+    "file": "kitchen/tomato/a83251eb76fb44d59e5bd62bda3dffd8.glb",
+    "sha256": "d9cee474e3ea7c76d8d004ec18b0cfb9bd9082ce83a78c7aa6d728c887908696"
+   },
+   {
+    "class": "tomato",
+    "subset": "kitchen",
+    "objaverse_uid": "e0b559690e384fc0a9f3a05913f609c4",
+    "file": "kitchen/tomato/e0b559690e384fc0a9f3a05913f609c4.glb",
+    "sha256": "de75082a7e83c12696ea5ed48c2104da43f1e3dedb961d22831329dd0030360a"
+   },
+   {
+    "class": "bread",
+    "subset": "kitchen",
+    "objaverse_uid": "0222b2e45aa64d2198af548ea107a64a",
+    "file": "kitchen/bread/0222b2e45aa64d2198af548ea107a64a.glb",
+    "sha256": "547377364abaa93b579018ba76346224bfe34008f0f277b3f69b120ede1d1855"
+   },
+   {
+    "class": "bread",
+    "subset": "kitchen",
+    "objaverse_uid": "03cc1e92bbdc4d448701ac8979a6a4f6",
+    "file": "kitchen/bread/03cc1e92bbdc4d448701ac8979a6a4f6.glb",
+    "sha256": "d3205390fd889d39dce9f6455dc4b1eb6e239d488978f73a509dcec49ca40e67"
+   },
+   {
+    "class": "bread",
+    "subset": "kitchen",
+    "objaverse_uid": "3dc1e779dee34dc98bdbe06b51419ff6",
+    "file": "kitchen/bread/3dc1e779dee34dc98bdbe06b51419ff6.glb",
+    "sha256": "fdcc33f513b74bc7ee98acf76e2badffa7b89355506a484621a03f05a863d545"
+   },
+   {
+    "class": "bread",
+    "subset": "kitchen",
+    "objaverse_uid": "c2f9b76e6b184138a23dfda89829fa8b",
+    "file": "kitchen/bread/c2f9b76e6b184138a23dfda89829fa8b.glb",
+    "sha256": "a50d8b4a6ea31f62a290a0c1d3fa70f61cd94e63868ce5b530ac71971fbe30ab"
+   },
+   {
+    "class": "bread",
+    "subset": "kitchen",
+    "objaverse_uid": "c32ef4a9fc9d479cad4a8f488fb19313",
+    "file": "kitchen/bread/c32ef4a9fc9d479cad4a8f488fb19313.glb",
+    "sha256": "6d0089e444f7ac5b4971686d1535009c4e5be04510b415b151b05a3561657efe"
+   },
+   {
+    "class": "cookie",
+    "subset": "kitchen",
+    "objaverse_uid": "00880e3095534192973a34ba730c45c9",
+    "file": "kitchen/cookie/00880e3095534192973a34ba730c45c9.glb",
+    "sha256": "827023e3da54708897edfa0a8e7818fcc0e638a7151af4b69ba2127b7ba9a8ac"
+   },
+   {
+    "class": "cookie",
+    "subset": "kitchen",
+    "objaverse_uid": "04441342ab4247a8a6bcab1d96a927ee",
+    "file": "kitchen/cookie/04441342ab4247a8a6bcab1d96a927ee.glb",
+    "sha256": "5ce95ebaec0c1c770c9b187ab51ad5bfc19017f17a07ec21ff4a2a6b9122fc3d"
+   },
+   {
+    "class": "cookie",
+    "subset": "kitchen",
+    "objaverse_uid": "56cd6b67cb70411ca1e19f55ddeba4ab",
+    "file": "kitchen/cookie/56cd6b67cb70411ca1e19f55ddeba4ab.glb",
+    "sha256": "b1226f89b5eec2f01dbba0fe9ff207864adaf3d82a4f963178f990cb2313cabe"
+   },
+   {
+    "class": "cookie",
+    "subset": "kitchen",
+    "objaverse_uid": "c2a7c16b8cdb483f8d47d628073979c2",
+    "file": "kitchen/cookie/c2a7c16b8cdb483f8d47d628073979c2.glb",
+    "sha256": "bbf330c3bb3e66b9b9250995392fd40653d516aa41611e8392db7ea48bca0fca"
+   },
+   {
+    "class": "cookie",
+    "subset": "kitchen",
+    "objaverse_uid": "e5c60c137592496888be9759d6a83a69",
+    "file": "kitchen/cookie/e5c60c137592496888be9759d6a83a69.glb",
+    "sha256": "fcd76576550578b6178e6ee2ce457fa1d527fbab77885f51662cbd875fd93edb"
+   },
+   {
+    "class": "doughnut",
+    "subset": "kitchen",
+    "objaverse_uid": "1df7f3b3ce3c444c89f2e3b5660ca638",
+    "file": "kitchen/doughnut/1df7f3b3ce3c444c89f2e3b5660ca638.glb",
+    "sha256": "da1de9797a4380ef6cab0a85e88e2525c52509597abfc5cef84a7af9494f3382"
+   },
+   {
+    "class": "doughnut",
+    "subset": "kitchen",
+    "objaverse_uid": "309c1d959ae84fd1b4c48ddecf6fbb8f",
+    "file": "kitchen/doughnut/309c1d959ae84fd1b4c48ddecf6fbb8f.glb",
+    "sha256": "1ee8c8b709af64c21b91ce9d285cbfdfdd233aa5c67a540cf61df7a57061449c"
+   },
+   {
+    "class": "doughnut",
+    "subset": "kitchen",
+    "objaverse_uid": "33d98be6ffc84acb8aca4d15fb6c1755",
+    "file": "kitchen/doughnut/33d98be6ffc84acb8aca4d15fb6c1755.glb",
+    "sha256": "b5471ea076a064a393d094f4113b0ac64dc7e89336ec5eb443ca5111824cef2b"
+   },
+   {
+    "class": "doughnut",
+    "subset": "kitchen",
+    "objaverse_uid": "b4d50597ef97453fbae92d276ba2de4a",
+    "file": "kitchen/doughnut/b4d50597ef97453fbae92d276ba2de4a.glb",
+    "sha256": "79ae75bdcae004d305b4319aa15f0e30616c023e5d6aa6bd8250fe3e22ea0a9b"
+   },
+   {
+    "class": "doughnut",
+    "subset": "kitchen",
+    "objaverse_uid": "f454bca8383044f28e45f3b65a15c14f",
+    "file": "kitchen/doughnut/f454bca8383044f28e45f3b65a15c14f.glb",
+    "sha256": "f761e7bb11836af3ad8abcac65a42bf13b3c1d7ea78348a006f34017cf6ac837"
+   },
+   {
+    "class": "cake",
+    "subset": "kitchen",
+    "objaverse_uid": "0002c6eafa154e8bb08ebafb715a8d46",
+    "file": "kitchen/cake/0002c6eafa154e8bb08ebafb715a8d46.glb",
+    "sha256": "240e6c3d2117eb4bb2c1995bd197c574cec8e492940f84984ac35e5dca582121"
+   },
+   {
+    "class": "cake",
+    "subset": "kitchen",
+    "objaverse_uid": "01e6aa0666a64738994b8ffa8a1a6e15",
+    "file": "kitchen/cake/01e6aa0666a64738994b8ffa8a1a6e15.glb",
+    "sha256": "3dd62df881b769b4b6680790a2e17475f616d5c2632cb7a9c1ab262ed0f294c4"
+   },
+   {
+    "class": "cake",
+    "subset": "kitchen",
+    "objaverse_uid": "03e84c43e4994bfcb851013c7d7791ca",
+    "file": "kitchen/cake/03e84c43e4994bfcb851013c7d7791ca.glb",
+    "sha256": "0530a2e7f41a92f63adb38a4c144571d78d35498308b6d50e57cf8f9573dd564"
+   },
+   {
+    "class": "cake",
+    "subset": "kitchen",
+    "objaverse_uid": "71ac952cbbc644c8b39265c124370885",
+    "file": "kitchen/cake/71ac952cbbc644c8b39265c124370885.glb",
+    "sha256": "5857ed4877e8ca111bcc7d7e9d5d396f671e39d802b662cea0e8c5a587ca2d96"
+   },
+   {
+    "class": "cake",
+    "subset": "kitchen",
+    "objaverse_uid": "b51c7c0437bb4fb48619b7052dafba4c",
+    "file": "kitchen/cake/b51c7c0437bb4fb48619b7052dafba4c.glb",
+    "sha256": "563c53674b3117c8c60aba2ff6296ee497e1a2551d1c5514f7a1359f7ae4967d"
+   },
+   {
+    "class": "vase",
+    "subset": "kitchen",
+    "objaverse_uid": "04bef8e589524b8c9d7a3bb206b206a8",
+    "file": "kitchen/vase/04bef8e589524b8c9d7a3bb206b206a8.glb",
+    "sha256": "c9dd2f690488431cb86ddad19339014b99e3e6255d8a280172926f36cd49dac0"
+   },
+   {
+    "class": "vase",
+    "subset": "kitchen",
+    "objaverse_uid": "057589dce19147cba5ed0ad4ad09212d",
+    "file": "kitchen/vase/057589dce19147cba5ed0ad4ad09212d.glb",
+    "sha256": "5adc9588d370bd03411909f4ce569c3af8c0d1de8b7b7016cbe07b2d0959d4e7"
+   },
+   {
+    "class": "vase",
+    "subset": "kitchen",
+    "objaverse_uid": "2509e00082b047c4809080ad835b3c60",
+    "file": "kitchen/vase/2509e00082b047c4809080ad835b3c60.glb",
+    "sha256": "84e1d354a2c20ba9bf25ed96732c339f8eb4ea26ca98bf1111236a23c41c6bae"
+   },
+   {
+    "class": "vase",
+    "subset": "kitchen",
+    "objaverse_uid": "5ae0508720f84273bb3e96dc58ef2368",
+    "file": "kitchen/vase/5ae0508720f84273bb3e96dc58ef2368.glb",
+    "sha256": "d7f68540fd1127e83732363daa278441997d01708406c0ab33521fcf2ec518db"
+   },
+   {
+    "class": "vase",
+    "subset": "kitchen",
+    "objaverse_uid": "b70633c767274ae6a1bc0bbe2e400b13",
+    "file": "kitchen/vase/b70633c767274ae6a1bc0bbe2e400b13.glb",
+    "sha256": "ab3eb337a64e74208df51f5c55c6594402f8e3d32508b2bd2dcae75c8fdeee7c"
+   },
+   {
+    "class": "pot",
+    "subset": "kitchen",
+    "objaverse_uid": "01146261d288473f84208b818579e3c5",
+    "file": "kitchen/pot/01146261d288473f84208b818579e3c5.glb",
+    "sha256": "70406127240c15b7423c27958fcfda74fbf9cec11cba75727fedc7fb71ee3b00"
+   },
+   {
+    "class": "pot",
+    "subset": "kitchen",
+    "objaverse_uid": "057934f97c4042e09a9882543dd5341e",
+    "file": "kitchen/pot/057934f97c4042e09a9882543dd5341e.glb",
+    "sha256": "56fff50d864389a3b117a0fb682952d1fdefe64c0e175e9140d3677aa3d7a5be"
+   },
+   {
+    "class": "pot",
+    "subset": "kitchen",
+    "objaverse_uid": "16ebf15281a34764bfd07a8f6bc362a3",
+    "file": "kitchen/pot/16ebf15281a34764bfd07a8f6bc362a3.glb",
+    "sha256": "1ab6df122f6b8bfdd1dafcc45ad701141e03278af3b4c1a9e1eae8f1d1662a8c"
+   },
+   {
+    "class": "pot",
+    "subset": "kitchen",
+    "objaverse_uid": "a27b5683a13d4ead90d0cdfef9da6da0",
+    "file": "kitchen/pot/a27b5683a13d4ead90d0cdfef9da6da0.glb",
+    "sha256": "8227d3ca05a69c0898534c620c9d4dea19427e408492418a72b6670e96e49d1a"
+   },
+   {
+    "class": "pot",
+    "subset": "kitchen",
+    "objaverse_uid": "d75e06c3ff8f44f9a9b163399e43f0fd",
+    "file": "kitchen/pot/d75e06c3ff8f44f9a9b163399e43f0fd.glb",
+    "sha256": "3e7c76cf89bd6adad170a2aeff0d945fd72582aa7b5399bcebc8ce2befa85917"
+   },
+   {
+    "class": "pan",
+    "subset": "kitchen",
+    "objaverse_uid": "3b8974956355439a8ebff8ed4036e588",
+    "file": "kitchen/pan/3b8974956355439a8ebff8ed4036e588.glb",
+    "sha256": "808929dcaa137c8f6b7c4d5f2e4f1541657f275d662ce715e1d3433a1e9aefc3"
+   },
+   {
+    "class": "pan",
+    "subset": "kitchen",
+    "objaverse_uid": "47c4277a3e414b9084da8ae51cc15c87",
+    "file": "kitchen/pan/47c4277a3e414b9084da8ae51cc15c87.glb",
+    "sha256": "9eaf7365b9d0f1b06110f491b4770501a5fc9a45a18865a188b20ea337110135"
+   },
+   {
+    "class": "pan",
+    "subset": "kitchen",
+    "objaverse_uid": "ad93241454534401a44bc18597125e25",
+    "file": "kitchen/pan/ad93241454534401a44bc18597125e25.glb",
+    "sha256": "02175926196bf84446fba4517292b419fb100c53067dc126a348e6f0445c4391"
+   },
+   {
+    "class": "pan",
+    "subset": "kitchen",
+    "objaverse_uid": "b5e7351d4615441196bb5121eab214de",
+    "file": "kitchen/pan/b5e7351d4615441196bb5121eab214de.glb",
+    "sha256": "a41900b954abbffb77a150aaf1fca071b27052c32528e0bab8fc31b3b29c28c5"
+   },
+   {
+    "class": "pan",
+    "subset": "kitchen",
+    "objaverse_uid": "e61a6257ad184791a7b807ce001ee443",
+    "file": "kitchen/pan/e61a6257ad184791a7b807ce001ee443.glb",
+    "sha256": "4c3b72c98729dc8d270a757ad3afade46ce5cb2bda5d5e1b91a98ef2f02bffc2"
+   },
+   {
+    "class": "spatula",
+    "subset": "kitchen",
+    "objaverse_uid": "5c63082ac660433587087affa86bc073",
+    "file": "kitchen/spatula/5c63082ac660433587087affa86bc073.glb",
+    "sha256": "4f1be5549d1a07300cbc1aad047542272a182505cdc599b6ec5787afb12eff6e"
+   },
+   {
+    "class": "spatula",
+    "subset": "kitchen",
+    "objaverse_uid": "7e5d8eb8aa2943e19d067239bec39618",
+    "file": "kitchen/spatula/7e5d8eb8aa2943e19d067239bec39618.glb",
+    "sha256": "72ffcc3fc32a1dfcebf9c0b85218a2842e961caf4438cd85d9022f3cff5e2a15"
+   },
+   {
+    "class": "spatula",
+    "subset": "kitchen",
+    "objaverse_uid": "947753cea4e64737a3b7023e216a70d9",
+    "file": "kitchen/spatula/947753cea4e64737a3b7023e216a70d9.glb",
+    "sha256": "3237cef4e2509a744d42b507714fac12147678dd6eeb4c0e089a5b24f4c5dde7"
+   },
+   {
+    "class": "spatula",
+    "subset": "kitchen",
+    "objaverse_uid": "956a499a753c4a0eb4e6ac30a856f002",
+    "file": "kitchen/spatula/956a499a753c4a0eb4e6ac30a856f002.glb",
+    "sha256": "458b3f908fc1c0011408213922796ae37e7f54233894fb7aa7b254b585d34fd3"
+   },
+   {
+    "class": "spatula",
+    "subset": "kitchen",
+    "objaverse_uid": "c23d1553c62e4cf69ffee18830bcecb5",
+    "file": "kitchen/spatula/c23d1553c62e4cf69ffee18830bcecb5.glb",
+    "sha256": "116bdb79712553307a96a7faec0c8a6a0d2bf8aa46e32b09718b7c57b8600fd6"
+   },
+   {
+    "class": "cutting board",
+    "subset": "kitchen",
+    "objaverse_uid": "8c8e0a8d0d344afbbae2912d16313d58",
+    "file": "kitchen/cutting_board/8c8e0a8d0d344afbbae2912d16313d58.glb",
+    "sha256": "3e52265b0920770b8f72ab6b20800dc1def776df3bb432e20140eb21d9931a87"
+   },
+   {
+    "class": "cutting board",
+    "subset": "kitchen",
+    "objaverse_uid": "8e7de830aa97442084c081aac6d25377",
+    "file": "kitchen/cutting_board/8e7de830aa97442084c081aac6d25377.glb",
+    "sha256": "0f58ecc6c030d0ebce9e051498d6f92efa733f3d481fb1c8f8fc3780805a3df3"
+   },
+   {
+    "class": "cutting board",
+    "subset": "kitchen",
+    "objaverse_uid": "a0216d3d531d4fe58fed2ef751000751",
+    "file": "kitchen/cutting_board/a0216d3d531d4fe58fed2ef751000751.glb",
+    "sha256": "e5a3944479e52841eb8932eb043ff151f9deb76cba2ffac12f946f7033c3382f"
+   },
+   {
+    "class": "cutting board",
+    "subset": "kitchen",
+    "objaverse_uid": "c1e6ac573c37485f9e7acaaae418df30",
+    "file": "kitchen/cutting_board/c1e6ac573c37485f9e7acaaae418df30.glb",
+    "sha256": "970fb8c1e1879812add6218903973415ac53bbd3df103a28c27531b4964117cf"
+   },
+   {
+    "class": "cutting board",
+    "subset": "kitchen",
+    "objaverse_uid": "ce34c8bf389d4053aae98b9d2752a7b9",
+    "file": "kitchen/cutting_board/ce34c8bf389d4053aae98b9d2752a7b9.glb",
+    "sha256": "83e642ef072506955a177f1769face51edcb61f1dff53e99e9a0c37bdde1e1ed"
+   },
+   {
+    "class": "pitcher",
+    "subset": "kitchen",
+    "objaverse_uid": "0e4c1aaba78242c4bcd2b2a240d91a35",
+    "file": "kitchen/pitcher/0e4c1aaba78242c4bcd2b2a240d91a35.glb",
+    "sha256": "105cc6e3ae0923939e8db5945393f5a5335c26ebd5f4ca340dfe0e075e4840cc"
+   },
+   {
+    "class": "pitcher",
+    "subset": "kitchen",
+    "objaverse_uid": "7b911df6404546a5ab5589d1cbabb8f5",
+    "file": "kitchen/pitcher/7b911df6404546a5ab5589d1cbabb8f5.glb",
+    "sha256": "1d4ba878e153d9eff5be050cdec44d5cdf2fbb920a2463d0da0208b7fbf17c1b"
+   },
+   {
+    "class": "pitcher",
+    "subset": "kitchen",
+    "objaverse_uid": "ccf51a3783cb4889b2ff6211d2147dc6",
+    "file": "kitchen/pitcher/ccf51a3783cb4889b2ff6211d2147dc6.glb",
+    "sha256": "b37283d073649bf40ab65f29a50225ae48e9c3ee897800e02f92dfab9a6fa054"
+   },
+   {
+    "class": "pitcher",
+    "subset": "kitchen",
+    "objaverse_uid": "dd1436c8136541438bcf131f0cd25d54",
+    "file": "kitchen/pitcher/dd1436c8136541438bcf131f0cd25d54.glb",
+    "sha256": "eabee4175fa589a4181609c7ff50ce17e13dad624188c613ce26abb7cf004da4"
+   },
+   {
+    "class": "pitcher",
+    "subset": "kitchen",
+    "objaverse_uid": "f6680a5a9b5647a4816959e28c7789b0",
+    "file": "kitchen/pitcher/f6680a5a9b5647a4816959e28c7789b0.glb",
+    "sha256": "300b786479c4ae15350da9f2e7a2df6c44955c42b80d0670cc67555ff4793420"
+   },
+   {
+    "class": "teapot",
+    "subset": "kitchen",
+    "objaverse_uid": "15141904e5e7418eaf536d5c073bdc67",
+    "file": "kitchen/teapot/15141904e5e7418eaf536d5c073bdc67.glb",
+    "sha256": "643e31c359ece3ba4510921be30a511800887b4476bdced5c0814bae00bd2c05"
+   },
+   {
+    "class": "teapot",
+    "subset": "kitchen",
+    "objaverse_uid": "3abee9e4162b433c941698240cd2559d",
+    "file": "kitchen/teapot/3abee9e4162b433c941698240cd2559d.glb",
+    "sha256": "92767c211fa72f7014edb9b1db3d0caf16726937689ab54b251d259f0563be51"
+   },
+   {
+    "class": "teapot",
+    "subset": "kitchen",
+    "objaverse_uid": "73d7b6f9a0b7410b945205338b090566",
+    "file": "kitchen/teapot/73d7b6f9a0b7410b945205338b090566.glb",
+    "sha256": "5a8d0dbf81a54e931a03591b7f9554be59ccd8c90ef5b1c38664abb431039f9a"
+   },
+   {
+    "class": "teapot",
+    "subset": "kitchen",
+    "objaverse_uid": "917ca2439b014fcb981e4040bf65cfab",
+    "file": "kitchen/teapot/917ca2439b014fcb981e4040bf65cfab.glb",
+    "sha256": "f95d3c31b134f2e7f5248be7d0bd710e930ddc4573a08572b93adbd2afad8153"
+   },
+   {
+    "class": "teapot",
+    "subset": "kitchen",
+    "objaverse_uid": "ae49e732d4204f55b9b28fef53b05a89",
+    "file": "kitchen/teapot/ae49e732d4204f55b9b28fef53b05a89.glb",
+    "sha256": "57ff3d746d582d540ffa56b19fd0da665b016b39add6daad7577d4272c9d9625"
+   },
+   {
+    "class": "colander",
+    "subset": "kitchen",
+    "objaverse_uid": "477068da531c4c2cb5f5b49a062c7604",
+    "file": "kitchen/colander/477068da531c4c2cb5f5b49a062c7604.glb",
+    "sha256": "43b454a625adb6d1090d2df7f6e6d3b908b686642e9e8c369d0a42f5a3870c4f"
+   },
+   {
+    "class": "colander",
+    "subset": "kitchen",
+    "objaverse_uid": "72b6d65decf04cc1af6ddec643099866",
+    "file": "kitchen/colander/72b6d65decf04cc1af6ddec643099866.glb",
+    "sha256": "21fa0779becb88c0017a71540d621bf5e6f50c3dc4bb629c10f5270a7ad85581"
+   },
+   {
+    "class": "colander",
+    "subset": "kitchen",
+    "objaverse_uid": "7f3cd0e0ad2e4727a6956a50d8058895",
+    "file": "kitchen/colander/7f3cd0e0ad2e4727a6956a50d8058895.glb",
+    "sha256": "c49ca71d3526988121931c8f26ac4afbdf524f8ebf5a75c04fabb5008437a162"
+   },
+   {
+    "class": "colander",
+    "subset": "kitchen",
+    "objaverse_uid": "e650fec43e474baba5f76c8c41b9aa59",
+    "file": "kitchen/colander/e650fec43e474baba5f76c8c41b9aa59.glb",
+    "sha256": "321d44ac6c83d3145fa1196d6c6dbf3857d13b3f4bf41d5233d6f178c5df2020"
+   },
+   {
+    "class": "drill",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "023c84c399814304b3f876103faccb98",
+    "file": "hardware_and_stationery/drill/023c84c399814304b3f876103faccb98.glb",
+    "sha256": "a2159556742856d0f66070f66098d42b28dfff8d0a61f0c03412f7d03b214e58"
+   },
+   {
+    "class": "drill",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "032b4472d1364069bb58bf801b59dbff",
+    "file": "hardware_and_stationery/drill/032b4472d1364069bb58bf801b59dbff.glb",
+    "sha256": "725768e470941602394c316d81cc2a96dcf0efba15a37ab59000973cfa306869"
+   },
+   {
+    "class": "drill",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "18f788714b7c4fddb75a616523462304",
+    "file": "hardware_and_stationery/drill/18f788714b7c4fddb75a616523462304.glb",
+    "sha256": "d15b1b0415699dda12984a173f085369debffba48af17289bdb4371976bc3b08"
+   },
+   {
+    "class": "drill",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "a2ed01473ab249ac9d91bb14fd2f1271",
+    "file": "hardware_and_stationery/drill/a2ed01473ab249ac9d91bb14fd2f1271.glb",
+    "sha256": "f3b3c2c62e488948a26c4bc3127a3353148af906b3e0d6fc809863802b8f8535"
+   },
+   {
+    "class": "drill",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "e8695a56e49b4ac0a602744755a6e72b",
+    "file": "hardware_and_stationery/drill/e8695a56e49b4ac0a602744755a6e72b.glb",
+    "sha256": "672358ac7566e92a5918614b131df378ad56c38e484d0e649f119ee56b4a781b"
+   },
+   {
+    "class": "hammer",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "035efce4fae546009802ce2199e86d58",
+    "file": "hardware_and_stationery/hammer/035efce4fae546009802ce2199e86d58.glb",
+    "sha256": "b2f0e9da513b1c0fb1db4681b3169df4b17b2b8bd7a137e1401fb813329b3bca"
+   },
+   {
+    "class": "hammer",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "3812462cf5424282a7256bb76365dd68",
+    "file": "hardware_and_stationery/hammer/3812462cf5424282a7256bb76365dd68.glb",
+    "sha256": "e79b8a5e31596609f985c3b2e47a35f120e3935a4be2b5fee49851a8de8c4185"
+   },
+   {
+    "class": "hammer",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "4dfd32bbef3943b3959a6868227cf608",
+    "file": "hardware_and_stationery/hammer/4dfd32bbef3943b3959a6868227cf608.glb",
+    "sha256": "3d725d04ba375226a05fc30a3b7320675388528b71890d2572eaa6a10033cf61"
+   },
+   {
+    "class": "hammer",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "93ac3e247f77497e98235f77a2c24e95",
+    "file": "hardware_and_stationery/hammer/93ac3e247f77497e98235f77a2c24e95.glb",
+    "sha256": "37445bdf4e41615a6ef8c91f1e9283979b2b7326dc2ae0b27bb3ec58f5453dea"
+   },
+   {
+    "class": "hammer",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "976b4290ac7f4a6dab143572d457bbab",
+    "file": "hardware_and_stationery/hammer/976b4290ac7f4a6dab143572d457bbab.glb",
+    "sha256": "b50edeb1a587ffdf0df567e0488cff88acd8890d36ea780f7b3a4ea7c5d1099e"
+   },
+   {
+    "class": "screwdriver",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "2f28edffa22d4fd19bfd93a80d1581e8",
+    "file": "hardware_and_stationery/screwdriver/2f28edffa22d4fd19bfd93a80d1581e8.glb",
+    "sha256": "b30aaa12529395c2d15cd2da25432f50b2d9f42e0d1ac80950ad707049b18d95"
+   },
+   {
+    "class": "screwdriver",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "4f129c89ec6a4864a07cc8fcb79e0167",
+    "file": "hardware_and_stationery/screwdriver/4f129c89ec6a4864a07cc8fcb79e0167.glb",
+    "sha256": "4707e095af2b7f0cd36b470f75a1006246b91363ac983156432ca6bb953d7005"
+   },
+   {
+    "class": "screwdriver",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "5cef5d36107c43df94df547c54628a53",
+    "file": "hardware_and_stationery/screwdriver/5cef5d36107c43df94df547c54628a53.glb",
+    "sha256": "8e6323a3c8f2137425f62e28dea4fca0b2c6cbd0e795f7b458936741118ce7c8"
+   },
+   {
+    "class": "screwdriver",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "c31402b4cfc1401e8e147243a3251578",
+    "file": "hardware_and_stationery/screwdriver/c31402b4cfc1401e8e147243a3251578.glb",
+    "sha256": "3d5de8094762e1a21adc3f840cf3ecae8ee028dc64257a843953350105b14d17"
+   },
+   {
+    "class": "screwdriver",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "fe62725079ff44109560598d5154cb34",
+    "file": "hardware_and_stationery/screwdriver/fe62725079ff44109560598d5154cb34.glb",
+    "sha256": "5d137898aa2cfd60381c349a56453f32fb0d4fb1855e452895c105ebb19bb7b0"
+   },
+   {
+    "class": "scissors",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "001d8f96a18a49f2922d371afcca315e",
+    "file": "hardware_and_stationery/scissors/001d8f96a18a49f2922d371afcca315e.glb",
+    "sha256": "81eb8e18cd71e9891d766aee872cd1d226727853c02e4573602b460291e3b739"
+   },
+   {
+    "class": "scissors",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "0d26e1fdc4c34f5686b7382871519435",
+    "file": "hardware_and_stationery/scissors/0d26e1fdc4c34f5686b7382871519435.glb",
+    "sha256": "a35c24cc33c8d6c858ff355b522c3a28bb9291d1d76b635d2921785e1ce4048c"
+   },
+   {
+    "class": "scissors",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "3596c9550d1e4a19a7c910eefb36d1ed",
+    "file": "hardware_and_stationery/scissors/3596c9550d1e4a19a7c910eefb36d1ed.glb",
+    "sha256": "1ec1c30c9445f858c280d1c568387527866d45b234287c8e80c0373d57647e04"
+   },
+   {
+    "class": "scissors",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "7c483413eab340d9a5a838c89d503451",
+    "file": "hardware_and_stationery/scissors/7c483413eab340d9a5a838c89d503451.glb",
+    "sha256": "8ee51746a5304f14b2d16247c7e001ef74c91662d173798f7263e9155d189055"
+   },
+   {
+    "class": "scissors",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "83649af2f59d49d3854721a9ad2aa932",
+    "file": "hardware_and_stationery/scissors/83649af2f59d49d3854721a9ad2aa932.glb",
+    "sha256": "8bbac8fd157c1d852c0f0fd32fe7c958ad6061bcc2186d7760172a3b70ff27f9"
+   },
+   {
+    "class": "wrench",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "04ac24f004a24df5ae10443a3d7d5070",
+    "file": "hardware_and_stationery/wrench/04ac24f004a24df5ae10443a3d7d5070.glb",
+    "sha256": "68f9ae9c60814bec2e2e921822b21c97898d83d59b83f1461f65ccecddc38b89"
+   },
+   {
+    "class": "wrench",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "242d37a17a334d3cb1ab4fb978ae0ad9",
+    "file": "hardware_and_stationery/wrench/242d37a17a334d3cb1ab4fb978ae0ad9.glb",
+    "sha256": "2a78565216af25b1622a46409c8e8b798b61b1e1975e1ff539be2c3408888e93"
+   },
+   {
+    "class": "wrench",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "35dda11c35ba4d77b4b9ea79f50accf5",
+    "file": "hardware_and_stationery/wrench/35dda11c35ba4d77b4b9ea79f50accf5.glb",
+    "sha256": "925561c365476ae80d12b234a24be176b87ea79a17ae518b272157093c12070b"
+   },
+   {
+    "class": "wrench",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "4b3176e4258b4e0e8fb7f02f1f8d0515",
+    "file": "hardware_and_stationery/wrench/4b3176e4258b4e0e8fb7f02f1f8d0515.glb",
+    "sha256": "49e9d8912fef0dac4c44d73471d154f57b994f4732cc07838a499d5f19c6ce28"
+   },
+   {
+    "class": "wrench",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "c871c724955a46c1a50d4cae3ef3f1ee",
+    "file": "hardware_and_stationery/wrench/c871c724955a46c1a50d4cae3ef3f1ee.glb",
+    "sha256": "a22585b43c1a39b39ddbd3179f7e68bf3ba8422cb5af7edf319a801f0e925f46"
+   },
+   {
+    "class": "pliers",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "0079418517784f2bbf0aec6fd8de3cde",
+    "file": "hardware_and_stationery/pliers/0079418517784f2bbf0aec6fd8de3cde.glb",
+    "sha256": "92b1e3483f2157faf22504cd491e25d0f3483991bf40590b23263f5ba028d066"
+   },
+   {
+    "class": "pliers",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "0e6bc80088714c04a94f823ac7517136",
+    "file": "hardware_and_stationery/pliers/0e6bc80088714c04a94f823ac7517136.glb",
+    "sha256": "3187dfb6595a0a826c8fe24652ee55c259ca465b27792ff18b345bdbbdcb2a3a"
+   },
+   {
+    "class": "pliers",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "3a5c7febda0c4a41b278cb2eda8bb193",
+    "file": "hardware_and_stationery/pliers/3a5c7febda0c4a41b278cb2eda8bb193.glb",
+    "sha256": "0012171b43da3c38746aa0c0fa2338e06cf03bd3bcd1b07c715171f1d1cee23c"
+   },
+   {
+    "class": "pliers",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "c98bd7685f2644eabb232de750b9c072",
+    "file": "hardware_and_stationery/pliers/c98bd7685f2644eabb232de750b9c072.glb",
+    "sha256": "a470f6f9668321c4cfc2d73c9f41a1c0ada954dedf221642e95a1bc8c07e007a"
+   },
+   {
+    "class": "pliers",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "e3757fce61064938bddb229d43cd819a",
+    "file": "hardware_and_stationery/pliers/e3757fce61064938bddb229d43cd819a.glb",
+    "sha256": "ecf744565cd332dbb6ed91fb0a82b8df9a98db393ca40a6fdd305932fd0d3f19"
+   },
+   {
+    "class": "saw",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "00602ef508784e5384665aacaaf1f3a0",
+    "file": "hardware_and_stationery/saw/00602ef508784e5384665aacaaf1f3a0.glb",
+    "sha256": "9e4e6b8524e5b48e502007b849c20afb1bdd790467073cc59f6d9a7144ad4e39"
+   },
+   {
+    "class": "saw",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "04ad5288fef14bd4a332a30bab550dc3",
+    "file": "hardware_and_stationery/saw/04ad5288fef14bd4a332a30bab550dc3.glb",
+    "sha256": "bf642b88a134b3cbb2e80095b400630042fb787459b8e8e8e0765ca3a6959b54"
+   },
+   {
+    "class": "saw",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "4d987792c92842f08e3ea50674c3e23e",
+    "file": "hardware_and_stationery/saw/4d987792c92842f08e3ea50674c3e23e.glb",
+    "sha256": "c68928c819c1b47a2b9dc0adaf93f5a08debbc42b9c9695d863dddc2ec63010c"
+   },
+   {
+    "class": "saw",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "a1274c875aa249c58c39d667683eb061",
+    "file": "hardware_and_stationery/saw/a1274c875aa249c58c39d667683eb061.glb",
+    "sha256": "103d16a400b155427b23d68f7c990e04cbc48d541514c6972ac2ead4f28e4859"
+   },
+   {
+    "class": "saw",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "ed90d51ae99546358e8301920a856834",
+    "file": "hardware_and_stationery/saw/ed90d51ae99546358e8301920a856834.glb",
+    "sha256": "11d2ddcf6b33b8b759cdb857ffb225dc72559d19ff798fc78118dd3d15b06439"
+   },
+   {
+    "class": "ruler",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "0087a62214cd41859e4e8c273c118a26",
+    "file": "hardware_and_stationery/ruler/0087a62214cd41859e4e8c273c118a26.glb",
+    "sha256": "441beb3e21451c17e4521ccf90a56ce1e5a54ca907475f55b782cf3400f8e868"
+   },
+   {
+    "class": "ruler",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "5657ebac36544373a1d1103302de27dd",
+    "file": "hardware_and_stationery/ruler/5657ebac36544373a1d1103302de27dd.glb",
+    "sha256": "285aebea8c468517d2b1d68e344f409e9d4ef948087c12b733f2ecb24f686e7f"
+   },
+   {
+    "class": "ruler",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "91e4a821c997459ba62b650c0f47c59f",
+    "file": "hardware_and_stationery/ruler/91e4a821c997459ba62b650c0f47c59f.glb",
+    "sha256": "85010e76ff8c8801997cbfa629fd01fa4a438fb4b96896870d6f655ec8dea25e"
+   },
+   {
+    "class": "ruler",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "de691d14a054487e871f89d052c06a74",
+    "file": "hardware_and_stationery/ruler/de691d14a054487e871f89d052c06a74.glb",
+    "sha256": "a196d2dc9b1dd78b3f06c05862386b2c4afcb72149af08dc29fb8ee790fcf032"
+   },
+   {
+    "class": "ruler",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "e16849830e4c4d1aa89be7a1ed77dc32",
+    "file": "hardware_and_stationery/ruler/e16849830e4c4d1aa89be7a1ed77dc32.glb",
+    "sha256": "54f8ef917edae9323109dbf5356c9bbe47a1a59da63936387903ced2eb1af2f3"
+   },
+   {
+    "class": "stapler",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "0adcf1771a3c4b5c922c47dd09d149b0",
+    "file": "hardware_and_stationery/stapler/0adcf1771a3c4b5c922c47dd09d149b0.glb",
+    "sha256": "3b30536db78e7f9bb7fe697c871540682d1373089e2d86cf8fa1a1e1e8f89013"
+   },
+   {
+    "class": "stapler",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "36c8998a6cd64895a75a14232bb6f434",
+    "file": "hardware_and_stationery/stapler/36c8998a6cd64895a75a14232bb6f434.glb",
+    "sha256": "2416e3e80f7e56a33a7842222da54a7717b8f9686c09a3ef3e4bc1f9d4c396e2"
+   },
+   {
+    "class": "stapler",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "eb02cd20aafd4e21bc1a5f3252e8a914",
+    "file": "hardware_and_stationery/stapler/eb02cd20aafd4e21bc1a5f3252e8a914.glb",
+    "sha256": "be0314559e21182bf1352b44865a6e2f190886d882312c6bd9504b02161d6fba"
+   },
+   {
+    "class": "stapler",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "f4895029d3cb415ea1f4406d18c4b37e",
+    "file": "hardware_and_stationery/stapler/f4895029d3cb415ea1f4406d18c4b37e.glb",
+    "sha256": "079b3975ca9c7395ae0580a3351e74d7e2fde5d428b08f45634e89fc8e152e2f"
+   },
+   {
+    "class": "stapler",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "fa49952caaf147dca3fcfca12fa89d69",
+    "file": "hardware_and_stationery/stapler/fa49952caaf147dca3fcfca12fa89d69.glb",
+    "sha256": "151abc4b78d8b0bec29cdea65ec6d0d3ab20c0ea9fda2d6a6bcd555869e95462"
+   },
+   {
+    "class": "tape",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "2159e8b27b8647dd820145a128b9a887",
+    "file": "hardware_and_stationery/tape/2159e8b27b8647dd820145a128b9a887.glb",
+    "sha256": "b104553be0a3e452675edaf3d63526f25fd642e55fd56644482943c75cf8fec7"
+   },
+   {
+    "class": "tape",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "9b8f22416e1d4f0691f194fac3533e5e",
+    "file": "hardware_and_stationery/tape/9b8f22416e1d4f0691f194fac3533e5e.glb",
+    "sha256": "36e4f1ab2c2488e7c6b77bab138a7a451770709acce11a3147ccbdb4136721a3"
+   },
+   {
+    "class": "tape",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "c5c52334712048a199ec3764ca8aa7bf",
+    "file": "hardware_and_stationery/tape/c5c52334712048a199ec3764ca8aa7bf.glb",
+    "sha256": "01b84d3c2d4a1c0e63f97d4be7a4a92ded92fbf0a7a7633c02a9762456f51133"
+   },
+   {
+    "class": "tape",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "d3eaa3c222364b418e08a3e3d72d0485",
+    "file": "hardware_and_stationery/tape/d3eaa3c222364b418e08a3e3d72d0485.glb",
+    "sha256": "f6db1e420bb565e9178a4d4143b38c7acc659bd00c2692a8f28dd49d31e9fa90"
+   },
+   {
+    "class": "tape",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "d595b87c10d8405c96920dccbae45b17",
+    "file": "hardware_and_stationery/tape/d595b87c10d8405c96920dccbae45b17.glb",
+    "sha256": "eafbf22a3c97f46f7110432d13052f68985e18670205d395612899a2051be37b"
+   },
+   {
+    "class": "pen",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "03166e7f39484df6b60974792ad3da8d",
+    "file": "hardware_and_stationery/pen/03166e7f39484df6b60974792ad3da8d.glb",
+    "sha256": "338b86980026e5f946bc5e0d526f9c0841938d3d93477b9bbf61ca1655be22a9"
+   },
+   {
+    "class": "pen",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "0e57a865bdd149119026ad319f8b7787",
+    "file": "hardware_and_stationery/pen/0e57a865bdd149119026ad319f8b7787.glb",
+    "sha256": "2226e8acf32a3553a8ade84e17f2184c14f66f84dcb9bae62ca535a58a289687"
+   },
+   {
+    "class": "pen",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "151af3e845d9420287daa9c5320b9439",
+    "file": "hardware_and_stationery/pen/151af3e845d9420287daa9c5320b9439.glb",
+    "sha256": "bae764c1470be5e27aa69bb3de3020f798f447e89670efe733e4f429a21f3b3e"
+   },
+   {
+    "class": "pen",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "18e3dd35bbad47748a0bd546d520e83d",
+    "file": "hardware_and_stationery/pen/18e3dd35bbad47748a0bd546d520e83d.glb",
+    "sha256": "bafdbd17d8784393e4040b6b8eff85da8b4ebc244694318cbfa6bea068544ef0"
+   },
+   {
+    "class": "pen",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "392270b6df534e7f84669a1dfaab459d",
+    "file": "hardware_and_stationery/pen/392270b6df534e7f84669a1dfaab459d.glb",
+    "sha256": "15d8cd110ef52359030d103ef0c7f15107a464e84364ddd83d9090af7f327f70"
+   },
+   {
+    "class": "pencil",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "01e28caba4a64c408413e5f621a58365",
+    "file": "hardware_and_stationery/pencil/01e28caba4a64c408413e5f621a58365.glb",
+    "sha256": "b2ae6349628c23af9961575f45f8722f6a0a159a24906bc6927d9e50eb700d67"
+   },
+   {
+    "class": "pencil",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "04f0887da3a443ee87d22830ddc7c6f1",
+    "file": "hardware_and_stationery/pencil/04f0887da3a443ee87d22830ddc7c6f1.glb",
+    "sha256": "f13cf8b47171d04596faf647b1f8dbb0d7798eaf2b2d5bb7711422248ddc584f"
+   },
+   {
+    "class": "pencil",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "44b6c784e189434596f126df05b7dfe2",
+    "file": "hardware_and_stationery/pencil/44b6c784e189434596f126df05b7dfe2.glb",
+    "sha256": "0bdef1e33d00cac58842b17d0c8d825d0d5b76954ec5ff4503234fee2c7a8031"
+   },
+   {
+    "class": "pencil",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "5ada8b1b8ca045d2abdcb9a0eaead81f",
+    "file": "hardware_and_stationery/pencil/5ada8b1b8ca045d2abdcb9a0eaead81f.glb",
+    "sha256": "c551cc617bf1894ca320b114783050d7541cef1ce0f8cc7ece8276c46c53a773"
+   },
+   {
+    "class": "pencil",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "e642950d58964c7f88c9c25fd8c18072",
+    "file": "hardware_and_stationery/pencil/e642950d58964c7f88c9c25fd8c18072.glb",
+    "sha256": "b2abf1c0c01fed1816faf9e05782043c0dd5c645682bb9e7d68aeb836e2ad816"
+   },
+   {
+    "class": "eraser",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "4e08ec177cc9464f88e4c704eb08bd9c",
+    "file": "hardware_and_stationery/eraser/4e08ec177cc9464f88e4c704eb08bd9c.glb",
+    "sha256": "5a164fab4433c30a6af674d583a7f6c48a2ed82433e033a50a58493af896cfe0"
+   },
+   {
+    "class": "eraser",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "5d9c4951abec46a6b453d6b8de697c86",
+    "file": "hardware_and_stationery/eraser/5d9c4951abec46a6b453d6b8de697c86.glb",
+    "sha256": "b03cf1a29c288ef6a2e4d5c97c655bdd8e0d1c4aa700a916244a793e37b6e007"
+   },
+   {
+    "class": "eraser",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "92b7fe4f00444d22af701f37c8a509c1",
+    "file": "hardware_and_stationery/eraser/92b7fe4f00444d22af701f37c8a509c1.glb",
+    "sha256": "14a402869542726240e990e6891a2b915e1172de7b54399856fe1b29d1a9208f"
+   },
+   {
+    "class": "eraser",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "93b0b1db71574edd8bacc52ba2235841",
+    "file": "hardware_and_stationery/eraser/93b0b1db71574edd8bacc52ba2235841.glb",
+    "sha256": "8a2a72bd38944438de2d2c9807408c6cc9fa9092313fa468fc98a1ecc2190db1"
+   },
+   {
+    "class": "eraser",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "c4e7f8a99136452caaec666132ba29af",
+    "file": "hardware_and_stationery/eraser/c4e7f8a99136452caaec666132ba29af.glb",
+    "sha256": "8d5bbb6f7b4ae499c60863cad3b222cbaece2f5a2a75a45efe83220548fcb248"
+   },
+   {
+    "class": "notebook",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "79f30cb4af5a40c482e487c8e7c3c58d",
+    "file": "hardware_and_stationery/notebook/79f30cb4af5a40c482e487c8e7c3c58d.glb",
+    "sha256": "0a26bf2f2abfbb6a01f6289ec8ffbac5e47ea640ff67e70a6227cd60f307f1a9"
+   },
+   {
+    "class": "notebook",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "a5483e74a73143cdb3a453ebd167ce06",
+    "file": "hardware_and_stationery/notebook/a5483e74a73143cdb3a453ebd167ce06.glb",
+    "sha256": "54d620bc9ecdcea5c2e934fe50791c4f613c7af7da0e8282d65a069e110ffe69"
+   },
+   {
+    "class": "notebook",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "e35406e626264ef9ba988c8c8344f32c",
+    "file": "hardware_and_stationery/notebook/e35406e626264ef9ba988c8c8344f32c.glb",
+    "sha256": "0311784c60fd47a860300b90253bd2024bde77fb9890a36b5427f2dfafdeab50"
+   },
+   {
+    "class": "notebook",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "f4299cc43d0a48859ad4079ebd2a61ed",
+    "file": "hardware_and_stationery/notebook/f4299cc43d0a48859ad4079ebd2a61ed.glb",
+    "sha256": "cbe39c53baa8135d09eba4eb304b193a4820800ea17881aa5e96526fce28dc37"
+   },
+   {
+    "class": "notebook",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "fccc83cc82484a7583fb3325431e5257",
+    "file": "hardware_and_stationery/notebook/fccc83cc82484a7583fb3325431e5257.glb",
+    "sha256": "d84e4a841db96433424bd5de839b3ef468deeb43bd4c82081effd28f5b0030c4"
+   },
+   {
+    "class": "book",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "02230deb5a8c4050824692b2ca4e9ba1",
+    "file": "hardware_and_stationery/book/02230deb5a8c4050824692b2ca4e9ba1.glb",
+    "sha256": "576ff8502d73494e55574d0f1bad8f825ebd27bb8d36c4b05527cd12d250c013"
+   },
+   {
+    "class": "book",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "0283a4e6c0364efc812e11ac5473137c",
+    "file": "hardware_and_stationery/book/0283a4e6c0364efc812e11ac5473137c.glb",
+    "sha256": "8f6848c89d818f9c327fab21c27a06a98a6495295ffcec1e846b62b0278d99df"
+   },
+   {
+    "class": "book",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "0574df9de0884e7da4564f37fe37e439",
+    "file": "hardware_and_stationery/book/0574df9de0884e7da4564f37fe37e439.glb",
+    "sha256": "40679b3df26a4c39b11ae83a7ae2124f93a09ac2e2d4ec90948c9c6ca0a2c6b0"
+   },
+   {
+    "class": "book",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "30dddadabd2a4115b4f16e4afb4c98ef",
+    "file": "hardware_and_stationery/book/30dddadabd2a4115b4f16e4afb4c98ef.glb",
+    "sha256": "c266028dc2d565715bdc6ebe09d52736324640cf8fab41913335b497e4fb77da"
+   },
+   {
+    "class": "book",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "a98eb89f0f2343fe96a1c8c8f78c1c0c",
+    "file": "hardware_and_stationery/book/a98eb89f0f2343fe96a1c8c8f78c1c0c.glb",
+    "sha256": "e6cfddf0b1d808f23c601767af73e9a164bbd745947e81e9c13e2432a94640f3"
+   },
+   {
+    "class": "soccer ball",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "00ad7478cf0447f3b3494c00e7037177",
+    "file": "hardware_and_stationery/soccer_ball/00ad7478cf0447f3b3494c00e7037177.glb",
+    "sha256": "dae9f52b5c2a3e1fd7c4ce100c83f646dc3a16661dc50956fa50fcbdc3720b6b"
+   },
+   {
+    "class": "soccer ball",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "0a96f1f19afc432bb22c3d74da546338",
+    "file": "hardware_and_stationery/soccer_ball/0a96f1f19afc432bb22c3d74da546338.glb",
+    "sha256": "8a58adaed9d5969be6336fd04d8fe1ea03539c70bc87bd84ea37ca0531da98e3"
+   },
+   {
+    "class": "soccer ball",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "2f77a26ab3ec4cbb9e8f0b17f2af2786",
+    "file": "hardware_and_stationery/soccer_ball/2f77a26ab3ec4cbb9e8f0b17f2af2786.glb",
+    "sha256": "30125cbfa6225a39724ca189b887fe6c6ea3af8b57069aa27122874ba461c3b9"
+   },
+   {
+    "class": "soccer ball",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "607bca1f9bb2447eaa67143515b73ca7",
+    "file": "hardware_and_stationery/soccer_ball/607bca1f9bb2447eaa67143515b73ca7.glb",
+    "sha256": "b0bf45792f5911d9ddd52283acbc6b31b7becd7ac86a2ab3cee82da10097da21"
+   },
+   {
+    "class": "soccer ball",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "e393be9a47a24a7cae6142e13f5686d1",
+    "file": "hardware_and_stationery/soccer_ball/e393be9a47a24a7cae6142e13f5686d1.glb",
+    "sha256": "c92f34b7318561dd45518c8e2ec7bbf8564054751eb1db2b5c46e00775c31693"
+   },
+   {
+    "class": "tape measure",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "11307d06bb254318b95021d68c6fa12f",
+    "file": "hardware_and_stationery/tape_measure/11307d06bb254318b95021d68c6fa12f.glb",
+    "sha256": "5ea1453da478d00523d564e92d507ee0a6060708b549d75b565d03dfb66b233a"
+   },
+   {
+    "class": "tape measure",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "5737180a77a2417aa1997d9d823a0fe6",
+    "file": "hardware_and_stationery/tape_measure/5737180a77a2417aa1997d9d823a0fe6.glb",
+    "sha256": "4a24c6c5993cf512f1c129e2f2577ba55d090cc443169059167dc18d17c4c11c"
+   },
+   {
+    "class": "tape measure",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "95882cadeeef441ca38ce7b1c48d1705",
+    "file": "hardware_and_stationery/tape_measure/95882cadeeef441ca38ce7b1c48d1705.glb",
+    "sha256": "cb9589a7eb2f11f518d13184bc9a21f2d92c37fa4c8ca1f2bd28c42a9dffd40d"
+   },
+   {
+    "class": "tape measure",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "d1d1c4b27f5c45a29910830e268f7ee2",
+    "file": "hardware_and_stationery/tape_measure/d1d1c4b27f5c45a29910830e268f7ee2.glb",
+    "sha256": "79bebdc9f2d2fa3dd03afc898cc2903742deb42211b48acc8ca1218a73392402"
+   },
+   {
+    "class": "tape measure",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "e074099f0ce948acb1c7b875fec45edf",
+    "file": "hardware_and_stationery/tape_measure/e074099f0ce948acb1c7b875fec45edf.glb",
+    "sha256": "b8887b0a9ec5bf78b34f2c00a236f2a8ddaf04b57f91ce6abee7502d1604e078"
+   },
+   {
+    "class": "level",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "51c8e8de8010487783dfc2d361584aad",
+    "file": "hardware_and_stationery/level/51c8e8de8010487783dfc2d361584aad.glb",
+    "sha256": "6349c0590a922b812205a1c65cc306d9f2134ea1342840ca11bec8eb20664067"
+   },
+   {
+    "class": "level",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "5d48aad5e4b444119b4e91a24bf0f22a",
+    "file": "hardware_and_stationery/level/5d48aad5e4b444119b4e91a24bf0f22a.glb",
+    "sha256": "cacbf4af46d447965b193f44663f8f2568a389790523ef95fe3b200bd4b42e64"
+   },
+   {
+    "class": "level",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "6ab27cc4a57946a790e0df33169d2e02",
+    "file": "hardware_and_stationery/level/6ab27cc4a57946a790e0df33169d2e02.glb",
+    "sha256": "1c9699ff5734a138700f459ea71ea2b45da5b4a9ab39ab1ee76c4d40040b9f3c"
+   },
+   {
+    "class": "level",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "6b38d70f3d384e7cbf7a96e5a4afe2f8",
+    "file": "hardware_and_stationery/level/6b38d70f3d384e7cbf7a96e5a4afe2f8.glb",
+    "sha256": "e4bd3c94371c9d20aa2b4a989fe2030b8b1932b7295666c844a3fbcf58a3269a"
+   },
+   {
+    "class": "level",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "b6838aaff5c64b6ebbaa7b974fecf385",
+    "file": "hardware_and_stationery/level/b6838aaff5c64b6ebbaa7b974fecf385.glb",
+    "sha256": "38f42493ed403a93cbb7e04dcfc045c50a0357750bcc04e2eaa3fa0a5e194a8b"
+   },
+   {
+    "class": "paint brush",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "55ef65b7add44d6682aa0251e6ca0fb2",
+    "file": "hardware_and_stationery/paint_brush/55ef65b7add44d6682aa0251e6ca0fb2.glb",
+    "sha256": "b16d6cd756f74763a4910e2cc9a0425018ad1721b060a0b4f572a4b268dcbed6"
+   },
+   {
+    "class": "paint brush",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "5e68e46fe7c146e298e81a31f6454ac8",
+    "file": "hardware_and_stationery/paint_brush/5e68e46fe7c146e298e81a31f6454ac8.glb",
+    "sha256": "a9f72eb34cb95cbfaba6ad6a701c570caf03c4803d145a121963092d6c52e9ae"
+   },
+   {
+    "class": "paint brush",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "87952732b2854a61a300062bc1eb95db",
+    "file": "hardware_and_stationery/paint_brush/87952732b2854a61a300062bc1eb95db.glb",
+    "sha256": "bd9ed2d9c8beea7fa3af19fba4bbbbd5ae471ea375dc4a8f87f20c35f18d22c5"
+   },
+   {
+    "class": "paint brush",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "bb0132a6ec3d4af9ac7ad553bda92e2d",
+    "file": "hardware_and_stationery/paint_brush/bb0132a6ec3d4af9ac7ad553bda92e2d.glb",
+    "sha256": "cbc913bab50f8cd723578a4753aa39954eae112ffed812dac9b8917b3cbb6877"
+   },
+   {
+    "class": "paint brush",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "f74bfe01ca1e459b8c730a8881ea88bb",
+    "file": "hardware_and_stationery/paint_brush/f74bfe01ca1e459b8c730a8881ea88bb.glb",
+    "sha256": "76a8ccdc1cd0a37e689c4d9c653f2945c8493200a1cd3200a21d67bb4e738643"
+   },
+   {
+    "class": "calculator",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "054be0c3f09143f38c4d8038eb2588c6",
+    "file": "hardware_and_stationery/calculator/054be0c3f09143f38c4d8038eb2588c6.glb",
+    "sha256": "5be2670f288c481add3b3381ba40f49d07e188009c5b58b7f0b292d406716aea"
+   },
+   {
+    "class": "calculator",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "17be370cc3174514ada2efd217042525",
+    "file": "hardware_and_stationery/calculator/17be370cc3174514ada2efd217042525.glb",
+    "sha256": "4b865d69e9ef41b8a93715974216141d9d3e6c2a9d95bbc4b7daa64bbfa31841"
+   },
+   {
+    "class": "calculator",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "4517087c2557468dbc0b9adacbcfba1a",
+    "file": "hardware_and_stationery/calculator/4517087c2557468dbc0b9adacbcfba1a.glb",
+    "sha256": "5a7af4a18cc467850c6b8fe35339f0276dc3060c9b3ea7e073d919b86e940187"
+   },
+   {
+    "class": "calculator",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "4fc9664b36f44f109f512e462d6a3c94",
+    "file": "hardware_and_stationery/calculator/4fc9664b36f44f109f512e462d6a3c94.glb",
+    "sha256": "910087c98260527ca0d21b0ec2bc9cebac2766bf8dc3adb7e6c21a1a5f36a558"
+   },
+   {
+    "class": "calculator",
+    "subset": "hardware_and_stationery",
+    "objaverse_uid": "85e43288cd4f432cb1c6ade8423cc445",
+    "file": "hardware_and_stationery/calculator/85e43288cd4f432cb1c6ade8423cc445.glb",
+    "sha256": "8e293f97890fdedadb37ce8d054994b8d2132e3f8243a11214fdab2b48ded1c8"
+   },
+   {
+    "class": "detergent",
+    "subset": "daily_necessities",
+    "objaverse_uid": "072fe13c7a0d40819579ebdf7eb3dbba",
+    "file": "daily_necessities/detergent/072fe13c7a0d40819579ebdf7eb3dbba.glb",
+    "sha256": "db6366fc140d443d1c39f9d95e6830391154f7d1ea5af03f61af8c34e5b9f9f9"
+   },
+   {
+    "class": "detergent",
+    "subset": "daily_necessities",
+    "objaverse_uid": "4401e6147cfa4c83887a2b7ff7079b40",
+    "file": "daily_necessities/detergent/4401e6147cfa4c83887a2b7ff7079b40.glb",
+    "sha256": "495bf830e0b817bdb06b6feca0c540891ba224874f539bdd3258bedf6ee85304"
+   },
+   {
+    "class": "detergent",
+    "subset": "daily_necessities",
+    "objaverse_uid": "68a23aa70dc84a9a8d27f902a9b3b5e4",
+    "file": "daily_necessities/detergent/68a23aa70dc84a9a8d27f902a9b3b5e4.glb",
+    "sha256": "454ab272d05cd34a03ebb66f85b978a35a5b4f8c748ad08225c73b7f873e7ddc"
+   },
+   {
+    "class": "detergent",
+    "subset": "daily_necessities",
+    "objaverse_uid": "811e2e25ca9144098222a5046238e17d",
+    "file": "daily_necessities/detergent/811e2e25ca9144098222a5046238e17d.glb",
+    "sha256": "effb074ba903eb1331d3b8d2e36c9dd5776ae815e2ac1b1e43a8e0605b89b2b7"
+   },
+   {
+    "class": "detergent",
+    "subset": "daily_necessities",
+    "objaverse_uid": "b75ebab85be94b6ca0d8ff66a948289d",
+    "file": "daily_necessities/detergent/b75ebab85be94b6ca0d8ff66a948289d.glb",
+    "sha256": "bac80dd2d9ed5f1210dbbea9e51abee4cd4febf219ce495fdd272a3f5931b989"
+   },
+   {
+    "class": "shampoo",
+    "subset": "daily_necessities",
+    "objaverse_uid": "03b4dc538afb409e8847bb39b704d059",
+    "file": "daily_necessities/shampoo/03b4dc538afb409e8847bb39b704d059.glb",
+    "sha256": "2763949801e3e5265128c554985f131070e58e08f200fd5cb86de09c91d32c30"
+   },
+   {
+    "class": "shampoo",
+    "subset": "daily_necessities",
+    "objaverse_uid": "2a4e2eba857a4cbdbd61fc780433f193",
+    "file": "daily_necessities/shampoo/2a4e2eba857a4cbdbd61fc780433f193.glb",
+    "sha256": "86f0f29a330a67e3ff65b524c9b405678d25167c301fd4b9a49c8db957e3df70"
+   },
+   {
+    "class": "shampoo",
+    "subset": "daily_necessities",
+    "objaverse_uid": "58a02d153ab347419a303b4421746baf",
+    "file": "daily_necessities/shampoo/58a02d153ab347419a303b4421746baf.glb",
+    "sha256": "f240f2ad82fae3d0eeb04dee6998e4ccab94a3de3eb182b0de6a0ddb40401a99"
+   },
+   {
+    "class": "shampoo",
+    "subset": "daily_necessities",
+    "objaverse_uid": "96a1f4716a6440fcb38c5dfffa3c72b0",
+    "file": "daily_necessities/shampoo/96a1f4716a6440fcb38c5dfffa3c72b0.glb",
+    "sha256": "0efff5c231387cafee7c59bb224e7df8b70eac5d4758ce1080fe15f447ea28da"
+   },
+   {
+    "class": "shampoo",
+    "subset": "daily_necessities",
+    "objaverse_uid": "c67fae2350d94e30aff6ca21e27fe92d",
+    "file": "daily_necessities/shampoo/c67fae2350d94e30aff6ca21e27fe92d.glb",
+    "sha256": "f687f7e9218033b688dc36fc6ede2d1bce3a8b3b060cd832c92c228fa0266791"
+   },
+   {
+    "class": "soap",
+    "subset": "daily_necessities",
+    "objaverse_uid": "127148e2c75d459ba192d0e4a4c5b60a",
+    "file": "daily_necessities/soap/127148e2c75d459ba192d0e4a4c5b60a.glb",
+    "sha256": "4f49aa0c527ed2553eaf3eae273d77733b8ed4e29deebf07088f8be16dff89e0"
+   },
+   {
+    "class": "soap",
+    "subset": "daily_necessities",
+    "objaverse_uid": "4632433de0934b0584b488bcc1831d5c",
+    "file": "daily_necessities/soap/4632433de0934b0584b488bcc1831d5c.glb",
+    "sha256": "8bb675f72698e337698679693c92880e84ca7da24e4415ea21d134fe512cbdaa"
+   },
+   {
+    "class": "soap",
+    "subset": "daily_necessities",
+    "objaverse_uid": "528f0249f5d148a2879d862b8d41fcbe",
+    "file": "daily_necessities/soap/528f0249f5d148a2879d862b8d41fcbe.glb",
+    "sha256": "6ab5dad65daf8ad93bdcc65c7ce73f4712c1ca9abfa2d9c5abf04af5c400e23e"
+   },
+   {
+    "class": "soap",
+    "subset": "daily_necessities",
+    "objaverse_uid": "a453b2a175ee405593b7fc29784ebaf0",
+    "file": "daily_necessities/soap/a453b2a175ee405593b7fc29784ebaf0.glb",
+    "sha256": "75dee03ad5dc4fb454eaa9db4523ceae8a57eb3f077bf56ab3c455a3dfc01679"
+   },
+   {
+    "class": "soap",
+    "subset": "daily_necessities",
+    "objaverse_uid": "b53852c259fd4a9898455bfe70d493bd",
+    "file": "daily_necessities/soap/b53852c259fd4a9898455bfe70d493bd.glb",
+    "sha256": "21616c8f132fcf30d5ef6688309cf764485366cb1bd59118ddce828d076655e1"
+   },
+   {
+    "class": "toothbrush",
+    "subset": "daily_necessities",
+    "objaverse_uid": "2ddde85e7c1740bf80bd6eef04c3db2a",
+    "file": "daily_necessities/toothbrush/2ddde85e7c1740bf80bd6eef04c3db2a.glb",
+    "sha256": "288080f2571a59663730a16e3f46f1ffb0df335eec1d767534dda4783d9babcb"
+   },
+   {
+    "class": "toothbrush",
+    "subset": "daily_necessities",
+    "objaverse_uid": "7b9cb39ee5a946f5ad00eed0e3e6ee2c",
+    "file": "daily_necessities/toothbrush/7b9cb39ee5a946f5ad00eed0e3e6ee2c.glb",
+    "sha256": "89109bcd7f7391a5f7bff20e833e2d8fe7df7e5a8a96644c8e544b5c73225889"
+   },
+   {
+    "class": "toothbrush",
+    "subset": "daily_necessities",
+    "objaverse_uid": "920597e8c86a4e9fa5f1085c91c41436",
+    "file": "daily_necessities/toothbrush/920597e8c86a4e9fa5f1085c91c41436.glb",
+    "sha256": "2a8b12b06bf1c0cb8992b33d673c67209ea90256a4cc73a9aafb4e47eaa172c6"
+   },
+   {
+    "class": "toothbrush",
+    "subset": "daily_necessities",
+    "objaverse_uid": "c4d91f74196746739ee9016b2f70ad63",
+    "file": "daily_necessities/toothbrush/c4d91f74196746739ee9016b2f70ad63.glb",
+    "sha256": "0eec805485933f9e27a90da8fdb8b9f1f66e6b098cb83472abba7e5cfce26838"
+   },
+   {
+    "class": "toothbrush",
+    "subset": "daily_necessities",
+    "objaverse_uid": "f3e2ea0d2794455b83941cd351922e80",
+    "file": "daily_necessities/toothbrush/f3e2ea0d2794455b83941cd351922e80.glb",
+    "sha256": "03432666e07b295551eb249efc403d70e9eee568bd086e2045075be48253ccce"
+   },
+   {
+    "class": "toothpaste",
+    "subset": "daily_necessities",
+    "objaverse_uid": "109c4312840843a092d17f03db1eff44",
+    "file": "daily_necessities/toothpaste/109c4312840843a092d17f03db1eff44.glb",
+    "sha256": "2383434dbc9e04df65213e5fa1ab5d8ef2692cc05f0ee2a8b033979620dd30ab"
+   },
+   {
+    "class": "toothpaste",
+    "subset": "daily_necessities",
+    "objaverse_uid": "2b198a4b95084f5e913a51f66c2be914",
+    "file": "daily_necessities/toothpaste/2b198a4b95084f5e913a51f66c2be914.glb",
+    "sha256": "638fa3698650daf12e32615dc34d6542064abb156f9cc752fd8e8f47327a3ab5"
+   },
+   {
+    "class": "toothpaste",
+    "subset": "daily_necessities",
+    "objaverse_uid": "4fb86aec89ff44e0b1a82ebed9a7451b",
+    "file": "daily_necessities/toothpaste/4fb86aec89ff44e0b1a82ebed9a7451b.glb",
+    "sha256": "c3a4f83cc56313c82a55ea5f9c713a12970abe46c3330fed173010f13da68ecb"
+   },
+   {
+    "class": "toothpaste",
+    "subset": "daily_necessities",
+    "objaverse_uid": "b9b93c83af804889a10cde92337174e5",
+    "file": "daily_necessities/toothpaste/b9b93c83af804889a10cde92337174e5.glb",
+    "sha256": "993c860516b152f9580eafb5803410c309e68106013f2fcd35f2074f16adbd6d"
+   },
+   {
+    "class": "toothpaste",
+    "subset": "daily_necessities",
+    "objaverse_uid": "fca3e3840555487380e0c533b53a1d72",
+    "file": "daily_necessities/toothpaste/fca3e3840555487380e0c533b53a1d72.glb",
+    "sha256": "e5a57c400d0c62d1e6763570f55aece7963c5ac7e18344eefa9eb08a6fcecd2d"
+   },
+   {
+    "class": "vial",
+    "subset": "daily_necessities",
+    "objaverse_uid": "29a888287df1449ea879db43c47fe7c5",
+    "file": "daily_necessities/vial/29a888287df1449ea879db43c47fe7c5.glb",
+    "sha256": "96a08d19cf98d77644a4e154adb1ba529c1aa38764c9a085fed4b108656d88d5"
+   },
+   {
+    "class": "vial",
+    "subset": "daily_necessities",
+    "objaverse_uid": "3d8de612d4e442d49629edc1c5304e39",
+    "file": "daily_necessities/vial/3d8de612d4e442d49629edc1c5304e39.glb",
+    "sha256": "f8e0a8fba9ba8d3be71e33c854cb3edf5236deae96561a30dd44a2434d3de995"
+   },
+   {
+    "class": "vial",
+    "subset": "daily_necessities",
+    "objaverse_uid": "c3a7aa8dbaac40cb85312291b30f8589",
+    "file": "daily_necessities/vial/c3a7aa8dbaac40cb85312291b30f8589.glb",
+    "sha256": "f1106c77714023ef71dbf450b0827f3204621c3e626ef4e46879a7cea376d844"
+   },
+   {
+    "class": "vial",
+    "subset": "daily_necessities",
+    "objaverse_uid": "e7a4a2bf00fc47979d9ba9e23d09a321",
+    "file": "daily_necessities/vial/e7a4a2bf00fc47979d9ba9e23d09a321.glb",
+    "sha256": "42ff3eb2b7bb2a63f1c7282cddf3e6f0577544b69617876ab1cd9a5cdb8e8b71"
+   },
+   {
+    "class": "medicine",
+    "subset": "daily_necessities",
+    "objaverse_uid": "0dad0475745c4ef5930811886743302f",
+    "file": "daily_necessities/medicine/0dad0475745c4ef5930811886743302f.glb",
+    "sha256": "77cc896f83e6b8ff19e4350281fc55af68f2ea5ce776a8eb20f9334609facee5"
+   },
+   {
+    "class": "medicine",
+    "subset": "daily_necessities",
+    "objaverse_uid": "4bc52e02577c4c5794fa31cd3045a34e",
+    "file": "daily_necessities/medicine/4bc52e02577c4c5794fa31cd3045a34e.glb",
+    "sha256": "00acd625ec4400b34a58310a597e13e380312fed2f4e65916a222d6ecdd1f3b1"
+   },
+   {
+    "class": "medicine",
+    "subset": "daily_necessities",
+    "objaverse_uid": "6dfc256e90504f20be7896aa3b392540",
+    "file": "daily_necessities/medicine/6dfc256e90504f20be7896aa3b392540.glb",
+    "sha256": "5f210ff6b435d7b56c843a0d4235b64ff96c8be296d869351a798049b6326dbf"
+   },
+   {
+    "class": "medicine",
+    "subset": "daily_necessities",
+    "objaverse_uid": "c5c360e292be4e8fb957991bbfff3a1a",
+    "file": "daily_necessities/medicine/c5c360e292be4e8fb957991bbfff3a1a.glb",
+    "sha256": "50cc8326fe2bb7e30d5ea4840f3e9e17b6d78a901ac61a2cea10e5a7741a3d61"
+   },
+   {
+    "class": "medicine",
+    "subset": "daily_necessities",
+    "objaverse_uid": "e1ef0cd124134ab9a2c75338c8a9b955",
+    "file": "daily_necessities/medicine/e1ef0cd124134ab9a2c75338c8a9b955.glb",
+    "sha256": "960d6ae69c226d249d45660893f5aaf3509bfaffc355fa3a9dc60f367139f0f3"
+   },
+   {
+    "class": "pill bottle",
+    "subset": "daily_necessities",
+    "objaverse_uid": "3075564ada9e4753bea1986e5f82811d",
+    "file": "daily_necessities/pill_bottle/3075564ada9e4753bea1986e5f82811d.glb",
+    "sha256": "b7298bebc72e2b2ae9b78019b958e2054b0c8c2d03bf78f3f8f61db06ddf4472"
+   },
+   {
+    "class": "pill bottle",
+    "subset": "daily_necessities",
+    "objaverse_uid": "a617998f72574da0b20c0803d1db61a9",
+    "file": "daily_necessities/pill_bottle/a617998f72574da0b20c0803d1db61a9.glb",
+    "sha256": "d5879bd2d1bb2c53a2a1568570fdc48972af860c6be5bf2bb6cc916bfa98b928"
+   },
+   {
+    "class": "pill bottle",
+    "subset": "daily_necessities",
+    "objaverse_uid": "b4ac78873641461fa1b68453b3a9ac4b",
+    "file": "daily_necessities/pill_bottle/b4ac78873641461fa1b68453b3a9ac4b.glb",
+    "sha256": "e802293649294d62f134ec24aba1c805d4c8b824067d7c70c086c57fdb51c0bd"
+   },
+   {
+    "class": "pill bottle",
+    "subset": "daily_necessities",
+    "objaverse_uid": "c5bfdf003ead4c4793f4e9b93a9b1b79",
+    "file": "daily_necessities/pill_bottle/c5bfdf003ead4c4793f4e9b93a9b1b79.glb",
+    "sha256": "fbba246124e648b831153b5794aa07f538210fdab3d4123a537e0afd6ee3771d"
+   },
+   {
+    "class": "pill bottle",
+    "subset": "daily_necessities",
+    "objaverse_uid": "c922326181b943ebbb6daa5376a247b8",
+    "file": "daily_necessities/pill_bottle/c922326181b943ebbb6daa5376a247b8.glb",
+    "sha256": "a8513240eef08f24d57f22479c97a5cd41dabd5578f60fd08349b2a2f6469878"
+   },
+   {
+    "class": "controller",
+    "subset": "daily_necessities",
+    "objaverse_uid": "043dc9a9464a4a09b6b1384777022a2d",
+    "file": "daily_necessities/controller/043dc9a9464a4a09b6b1384777022a2d.glb",
+    "sha256": "01f45721eefb430be85f6a9dadc16f133372830167d35cfa5657fe22545fccec"
+   },
+   {
+    "class": "controller",
+    "subset": "daily_necessities",
+    "objaverse_uid": "0a7d9f70a6774519810c3cc027cb7740",
+    "file": "daily_necessities/controller/0a7d9f70a6774519810c3cc027cb7740.glb",
+    "sha256": "7b4df5456e8e694354dc5430ae876c7276c28b47f774dcac4288a8d5c72f4967"
+   },
+   {
+    "class": "controller",
+    "subset": "daily_necessities",
+    "objaverse_uid": "332c4b913ca1421b8b6001dc0b7a214b",
+    "file": "daily_necessities/controller/332c4b913ca1421b8b6001dc0b7a214b.glb",
+    "sha256": "2219975ec0d9af5d3574f1bc69686e57899d50afac3e3bd1d5d91a6a1e4038c2"
+   },
+   {
+    "class": "controller",
+    "subset": "daily_necessities",
+    "objaverse_uid": "78f6b3449ed5463ea43b26e29bdaf198",
+    "file": "daily_necessities/controller/78f6b3449ed5463ea43b26e29bdaf198.glb",
+    "sha256": "1326b7c6ab12de8ca3fe0f7a4299302b8cac7bff4f44e4f377a2011f20b12459"
+   },
+   {
+    "class": "controller",
+    "subset": "daily_necessities",
+    "objaverse_uid": "bd954304702f40018765b347636fcb36",
+    "file": "daily_necessities/controller/bd954304702f40018765b347636fcb36.glb",
+    "sha256": "19523bcef2aa3e2ecdd5b4c7b43bd849f8932769affc56492e4917d2c75ce3da"
+   },
+   {
+    "class": "phone",
+    "subset": "daily_necessities",
+    "objaverse_uid": "2094c2498e9846ad849113a98f4b8eb9",
+    "file": "daily_necessities/phone/2094c2498e9846ad849113a98f4b8eb9.glb",
+    "sha256": "7a6654ae01ce438ab96f2d1b7d974ac1fd4c76531c8f3af1654211599eaaf65e"
+   },
+   {
+    "class": "phone",
+    "subset": "daily_necessities",
+    "objaverse_uid": "5c416044a05241728e7b5b076e1065c3",
+    "file": "daily_necessities/phone/5c416044a05241728e7b5b076e1065c3.glb",
+    "sha256": "e8904254d03afb183629de1e9cd438470beddc5d7d7e78e9794ebd47b59f0e4c"
+   },
+   {
+    "class": "phone",
+    "subset": "daily_necessities",
+    "objaverse_uid": "e730b4ef77154496944270ec99431f9e",
+    "file": "daily_necessities/phone/e730b4ef77154496944270ec99431f9e.glb",
+    "sha256": "eb5aac23baaf03507cf10be24a0fcbd040c119696ac052993f163edc025eeb62"
+   },
+   {
+    "class": "phone",
+    "subset": "daily_necessities",
+    "objaverse_uid": "e8b5f720f70d4a7da0889aed0ed9731b",
+    "file": "daily_necessities/phone/e8b5f720f70d4a7da0889aed0ed9731b.glb",
+    "sha256": "9f0697e7281cacdbd5c237ed65c462f0e109c85316123b68ed2db4efdf3bc5d4"
+   },
+   {
+    "class": "phone",
+    "subset": "daily_necessities",
+    "objaverse_uid": "ea423c67f4db409dbb93803c59aaac74",
+    "file": "daily_necessities/phone/ea423c67f4db409dbb93803c59aaac74.glb",
+    "sha256": "dd866ea91fff2a4da91909254ae2aff0b7b5f46b43c3cdd0e1f31c7d394910fd"
+   },
+   {
+    "class": "headphones",
+    "subset": "daily_necessities",
+    "objaverse_uid": "334a59d1a86f40aa9a710f02ff6fae47",
+    "file": "daily_necessities/headphones/334a59d1a86f40aa9a710f02ff6fae47.glb",
+    "sha256": "796bf62782fc87bb71328ab2fb53637ce0f7698342afc7e216e79fec75fcaf0c"
+   },
+   {
+    "class": "headphones",
+    "subset": "daily_necessities",
+    "objaverse_uid": "4c7376288b05447c9d70acb84e93649a",
+    "file": "daily_necessities/headphones/4c7376288b05447c9d70acb84e93649a.glb",
+    "sha256": "5f192f6a65cb4eaac4bdb5fc7f5bcb46062ac2e8cd8061c88f6a99a1137fffdd"
+   },
+   {
+    "class": "headphones",
+    "subset": "daily_necessities",
+    "objaverse_uid": "557164977dfc49f2903d77510a0ff502",
+    "file": "daily_necessities/headphones/557164977dfc49f2903d77510a0ff502.glb",
+    "sha256": "9ce318fa758d1a1427b510dd3a6d485c15c5a75919a04d9c54e385d0d183a97e"
+   },
+   {
+    "class": "headphones",
+    "subset": "daily_necessities",
+    "objaverse_uid": "7a093bca3275487a901149acc18509a5",
+    "file": "daily_necessities/headphones/7a093bca3275487a901149acc18509a5.glb",
+    "sha256": "d37135c24548373841b16bb8527340970471cafbbf9e3be3bcb09e077b172e90"
+   },
+   {
+    "class": "headphones",
+    "subset": "daily_necessities",
+    "objaverse_uid": "bb0a6552410e4485babe3dc34f3cf6f6",
+    "file": "daily_necessities/headphones/bb0a6552410e4485babe3dc34f3cf6f6.glb",
+    "sha256": "9afb8424236705f532e9643630adc5e488e5d8f2a2a7b9f098c58f8f4b90233d"
+   },
+   {
+    "class": "wallet",
+    "subset": "daily_necessities",
+    "objaverse_uid": "25e82e5c50fd4a05a2259b1da4ee5db0",
+    "file": "daily_necessities/wallet/25e82e5c50fd4a05a2259b1da4ee5db0.glb",
+    "sha256": "25102a9ca7b7bdf352f54ea1dcd9c0c91237e99dc89882532081f2149789f5cf"
+   },
+   {
+    "class": "wallet",
+    "subset": "daily_necessities",
+    "objaverse_uid": "25ea4bd81d58410485424c863bddf94c",
+    "file": "daily_necessities/wallet/25ea4bd81d58410485424c863bddf94c.glb",
+    "sha256": "01b2f4f78c4783c4e03056242f9eae4cf735f07f271921bd2d51bbed5d843aff"
+   },
+   {
+    "class": "wallet",
+    "subset": "daily_necessities",
+    "objaverse_uid": "53ab0dbbc5784d4fb48c5b8d1db4d81c",
+    "file": "daily_necessities/wallet/53ab0dbbc5784d4fb48c5b8d1db4d81c.glb",
+    "sha256": "29d7d49d30da2859cf68ed0da95c060b4efed3b6de3ec205144b182741fe865c"
+   },
+   {
+    "class": "wallet",
+    "subset": "daily_necessities",
+    "objaverse_uid": "ccfcc4ae6efa44a2ba34c4c479be7daf",
+    "file": "daily_necessities/wallet/ccfcc4ae6efa44a2ba34c4c479be7daf.glb",
+    "sha256": "aca23ad45cdea5889eab495b730d07050b74b0363a77895cd9d67a049d0db5c8"
+   },
+   {
+    "class": "wallet",
+    "subset": "daily_necessities",
+    "objaverse_uid": "dbb07d13a33546f09ac8ca98b1ddef20",
+    "file": "daily_necessities/wallet/dbb07d13a33546f09ac8ca98b1ddef20.glb",
+    "sha256": "3ab32acb31254addcc9047522f6955a641f62f05b493ef29fa036df18b49c641"
+   },
+   {
+    "class": "sunglasses",
+    "subset": "daily_necessities",
+    "objaverse_uid": "00d1cb5aa82745228a3b764c97f867de",
+    "file": "daily_necessities/sunglasses/00d1cb5aa82745228a3b764c97f867de.glb",
+    "sha256": "0b451ae77d125dfff18b4b25734d7bdaca5d2bfbcc15b63c3617f54d1e4c483f"
+   },
+   {
+    "class": "sunglasses",
+    "subset": "daily_necessities",
+    "objaverse_uid": "1b89502851754885934d3857e0cda3ae",
+    "file": "daily_necessities/sunglasses/1b89502851754885934d3857e0cda3ae.glb",
+    "sha256": "945a9d833d7f69a51ac907a96f6d529e94bf16736734bc9286adc3c76507c1e1"
+   },
+   {
+    "class": "sunglasses",
+    "subset": "daily_necessities",
+    "objaverse_uid": "69d530f7e6bd45b9b3d9f16dae627348",
+    "file": "daily_necessities/sunglasses/69d530f7e6bd45b9b3d9f16dae627348.glb",
+    "sha256": "2bc8f8b4363c9996d6e6b4ddc12ce083bf7f969e11d03f1e25427b9aee56e79f"
+   },
+   {
+    "class": "sunglasses",
+    "subset": "daily_necessities",
+    "objaverse_uid": "7d9529afd2604bb991a00581d7d8770c",
+    "file": "daily_necessities/sunglasses/7d9529afd2604bb991a00581d7d8770c.glb",
+    "sha256": "e4229db03725b5c6becea358632e01d763df1e4e66b59cf30f02e2230edf9d05"
+   },
+   {
+    "class": "sunglasses",
+    "subset": "daily_necessities",
+    "objaverse_uid": "f8e2ff2b17244f6a8a2d80111ead02cc",
+    "file": "daily_necessities/sunglasses/f8e2ff2b17244f6a8a2d80111ead02cc.glb",
+    "sha256": "449d255122975f1fa6f28719cb66e8a0a3ac798e90cd63efd16ad3f32f47d2d0"
+   },
+   {
+    "class": "watch",
+    "subset": "daily_necessities",
+    "objaverse_uid": "000f88bb21164319ae797d315be6bc0e",
+    "file": "daily_necessities/watch/000f88bb21164319ae797d315be6bc0e.glb",
+    "sha256": "9bd3717f3223df76fd66d1ff248704ebf5982551859ba6f98d4fa2527b8cadbe"
+   },
+   {
+    "class": "watch",
+    "subset": "daily_necessities",
+    "objaverse_uid": "0c8cd63076de4f7f84fe0148cbcd25fd",
+    "file": "daily_necessities/watch/0c8cd63076de4f7f84fe0148cbcd25fd.glb",
+    "sha256": "5860cb28eb6c22ec438df69528076240756540af3f880a41bd41e3ec3e76fbd0"
+   },
+   {
+    "class": "watch",
+    "subset": "daily_necessities",
+    "objaverse_uid": "7b8302b818b742faaa0e34214bfe1ef6",
+    "file": "daily_necessities/watch/7b8302b818b742faaa0e34214bfe1ef6.glb",
+    "sha256": "da1c92e476e3e96660fbd363463bdb8d5cc12f76a59424c1effb10d2fa9e1ff3"
+   },
+   {
+    "class": "watch",
+    "subset": "daily_necessities",
+    "objaverse_uid": "af31e83769ec495ab03d1a1b96754309",
+    "file": "daily_necessities/watch/af31e83769ec495ab03d1a1b96754309.glb",
+    "sha256": "a86b88c151abe42eab264b2523110d6d7cd95ef22a894aa8c9a299729a46142b"
+   },
+   {
+    "class": "watch",
+    "subset": "daily_necessities",
+    "objaverse_uid": "b6838aaff5c64b6ebbaa7b974fecf385",
+    "file": "daily_necessities/watch/b6838aaff5c64b6ebbaa7b974fecf385.glb",
+    "sha256": "38f42493ed403a93cbb7e04dcfc045c50a0357750bcc04e2eaa3fa0a5e194a8b"
+   },
+   {
+    "class": "umbrella",
+    "subset": "daily_necessities",
+    "objaverse_uid": "123096fa63924cd9b7535816dc3f7ff3",
+    "file": "daily_necessities/umbrella/123096fa63924cd9b7535816dc3f7ff3.glb",
+    "sha256": "9dd56a9c5673d148f229880352105cf3d259d78f1d6c07ed503c1a5abb6fb9e6"
+   },
+   {
+    "class": "umbrella",
+    "subset": "daily_necessities",
+    "objaverse_uid": "6c4cdf271285434da113b02286747239",
+    "file": "daily_necessities/umbrella/6c4cdf271285434da113b02286747239.glb",
+    "sha256": "9b5c1479373f0427fa2c310520a7ca09e1ac83b4c9749c3cd24863a2960c7949"
+   },
+   {
+    "class": "umbrella",
+    "subset": "daily_necessities",
+    "objaverse_uid": "bac8486298ab41ab884fccb867f1527b",
+    "file": "daily_necessities/umbrella/bac8486298ab41ab884fccb867f1527b.glb",
+    "sha256": "20f265f6fcb7f622dae379c7ffe37f166f0050eb7e7ef83eb73d3198d4f0a20a"
+   },
+   {
+    "class": "umbrella",
+    "subset": "daily_necessities",
+    "objaverse_uid": "c3788fd68cc0423b92f3faa9f7fd0ac6",
+    "file": "daily_necessities/umbrella/c3788fd68cc0423b92f3faa9f7fd0ac6.glb",
+    "sha256": "2df97de23c41033ce3e8c74787b3a36f06cfafc2f3a8709d9bf4467f1dd12f0e"
+   },
+   {
+    "class": "umbrella",
+    "subset": "daily_necessities",
+    "objaverse_uid": "f21a2fe135c14509a7a50ca98b50fc84",
+    "file": "daily_necessities/umbrella/f21a2fe135c14509a7a50ca98b50fc84.glb",
+    "sha256": "e5f36cd2065bc029cec9ae94fbda424d4a09cf100d20131e3e30f8531df1332f"
+   },
+   {
+    "class": "lighter",
+    "subset": "daily_necessities",
+    "objaverse_uid": "2661cf97b7c84197a3c4a6e66769692c",
+    "file": "daily_necessities/lighter/2661cf97b7c84197a3c4a6e66769692c.glb",
+    "sha256": "633c109f771d2468202f868501e5596aad11d49c86d2ee2250d4c167801f6d8d"
+   },
+   {
+    "class": "lighter",
+    "subset": "daily_necessities",
+    "objaverse_uid": "a14fe35b864b401aa7a6ae1595db622a",
+    "file": "daily_necessities/lighter/a14fe35b864b401aa7a6ae1595db622a.glb",
+    "sha256": "a2bc6cdcda9d94c3233d8d40597f48242ad4560dc72788c625e5c18100b9388a"
+   },
+   {
+    "class": "lighter",
+    "subset": "daily_necessities",
+    "objaverse_uid": "b8ef7ff0581648abbc4447fb5f86dcea",
+    "file": "daily_necessities/lighter/b8ef7ff0581648abbc4447fb5f86dcea.glb",
+    "sha256": "8816216394aae8fa82518b59fc681e64a18f40fd52f95ed1c40c4d343edfe5c8"
+   },
+   {
+    "class": "lighter",
+    "subset": "daily_necessities",
+    "objaverse_uid": "e58ee4e0ae04416e8cdc028aa2ebfde7",
+    "file": "daily_necessities/lighter/e58ee4e0ae04416e8cdc028aa2ebfde7.glb",
+    "sha256": "c5445da691d564b868bfa61a336d59f79a17289fea11b340d695664539ff2844"
+   },
+   {
+    "class": "lighter",
+    "subset": "daily_necessities",
+    "objaverse_uid": "faca79d0e96442e0b329b205628238dc",
+    "file": "daily_necessities/lighter/faca79d0e96442e0b329b205628238dc.glb",
+    "sha256": "b12830d30532d9cd578f59b34c51f6de8e0da8a723f36b6574eda9faffa73bb1"
+   },
+   {
+    "class": "cigarettes",
+    "subset": "daily_necessities",
+    "objaverse_uid": "0b5d6a9919bd438e83ea0e665fcac456",
+    "file": "daily_necessities/cigarettes/0b5d6a9919bd438e83ea0e665fcac456.glb",
+    "sha256": "c205383bd4b887b81abd0fd81eece52b48c3122d64a2dd20f57dfd7a86040af3"
+   },
+   {
+    "class": "cigarettes",
+    "subset": "daily_necessities",
+    "objaverse_uid": "73663d0f60334992bfc3860e8b1f0416",
+    "file": "daily_necessities/cigarettes/73663d0f60334992bfc3860e8b1f0416.glb",
+    "sha256": "5d98929a7d9c8fde683e0afd725ab79bc3adc2d72b93d273089979212c497c6e"
+   },
+   {
+    "class": "cigarettes",
+    "subset": "daily_necessities",
+    "objaverse_uid": "7a89051127924a2ba793a72d092abe74",
+    "file": "daily_necessities/cigarettes/7a89051127924a2ba793a72d092abe74.glb",
+    "sha256": "28e615565db3f2b0a8c2900eb1bf5c9d72701e2385c4be3432d4d884b9c093e9"
+   },
+   {
+    "class": "cigarettes",
+    "subset": "daily_necessities",
+    "objaverse_uid": "9df990ed741349c5b0aa4cb7d0e6570f",
+    "file": "daily_necessities/cigarettes/9df990ed741349c5b0aa4cb7d0e6570f.glb",
+    "sha256": "892b16af33507eaa5253d9f2250707cbe1e97f64c546aa2279c7e67b2fd39630"
+   },
+   {
+    "class": "cigarettes",
+    "subset": "daily_necessities",
+    "objaverse_uid": "a20b66a6cc9a4a65b61039a2fce4eee6",
+    "file": "daily_necessities/cigarettes/a20b66a6cc9a4a65b61039a2fce4eee6.glb",
+    "sha256": "463f817a6775f13e868a8f999941844e76e1115c8eccbde6de4603c0747e29be"
+   },
+   {
+    "class": "spray bottle",
+    "subset": "daily_necessities",
+    "objaverse_uid": "821d73fb6ff2472b813025aa82ddc385",
+    "file": "daily_necessities/spray_bottle/821d73fb6ff2472b813025aa82ddc385.glb",
+    "sha256": "a2057054bd7ed8c5b1efb1bc11b27a67c1d466ee8a0d7d5711cd42dc1074b99b"
+   },
+   {
+    "class": "spray bottle",
+    "subset": "daily_necessities",
+    "objaverse_uid": "889b89ea393245958bdfde3cb444968c",
+    "file": "daily_necessities/spray_bottle/889b89ea393245958bdfde3cb444968c.glb",
+    "sha256": "e644f2cf9fc6f43856ba83d78054b2fe2ccfe81c02965eeba1499bd18fe0cabe"
+   },
+   {
+    "class": "spray bottle",
+    "subset": "daily_necessities",
+    "objaverse_uid": "ce1f5cfa69a74e0a93432da4bf8fcb94",
+    "file": "daily_necessities/spray_bottle/ce1f5cfa69a74e0a93432da4bf8fcb94.glb",
+    "sha256": "ea6ab75f64c624ee748d30346388e44f9663b6628d7091618fd9304e273b13b9"
+   },
+   {
+    "class": "spray bottle",
+    "subset": "daily_necessities",
+    "objaverse_uid": "dbf5eb754bed4d269047bc67f08d4701",
+    "file": "daily_necessities/spray_bottle/dbf5eb754bed4d269047bc67f08d4701.glb",
+    "sha256": "95b70604177995a7441deeb09c62e55d85e8564eca9cff91972960226dc5f104"
+   },
+   {
+    "class": "spray bottle",
+    "subset": "daily_necessities",
+    "objaverse_uid": "efbc8da1b1c2411d9162df959904e0bb",
+    "file": "daily_necessities/spray_bottle/efbc8da1b1c2411d9162df959904e0bb.glb",
+    "sha256": "74e9ce58c1494e4378d51a5d3b7a1fd5b8d799efb6276118af426ccc4b38aadf"
+   },
+   {
+    "class": "bleach",
+    "subset": "daily_necessities",
+    "objaverse_uid": "18bf5a0776bf4742bd587d035fec1cec",
+    "file": "daily_necessities/bleach/18bf5a0776bf4742bd587d035fec1cec.glb",
+    "sha256": "93d8733fd3d99294eae290a099b3e49ffbdf40f31a60013050fbf0223a2934e9"
+   },
+   {
+    "class": "bleach",
+    "subset": "daily_necessities",
+    "objaverse_uid": "204f94859eba43c2aa680c3cbbbb05d2",
+    "file": "daily_necessities/bleach/204f94859eba43c2aa680c3cbbbb05d2.glb",
+    "sha256": "ed38a2fa3a4d26b750ef9e0c091683af95c25c754eb9d6d1b452351c6b550444"
+   },
+   {
+    "class": "bleach",
+    "subset": "daily_necessities",
+    "objaverse_uid": "5c7b859d166542c3a342b314b8ad559f",
+    "file": "daily_necessities/bleach/5c7b859d166542c3a342b314b8ad559f.glb",
+    "sha256": "079926e5d2277a4217b9b78a6e64ba4feec4ef4f9de19c5382985421ae9b2571"
+   },
+   {
+    "class": "bleach",
+    "subset": "daily_necessities",
+    "objaverse_uid": "8cb58515c55943fa8549610124186414",
+    "file": "daily_necessities/bleach/8cb58515c55943fa8549610124186414.glb",
+    "sha256": "bb202e0b885591a8da74782b36f6288a04cd28ac2a5a7777984997b16ecef323"
+   },
+   {
+    "class": "bleach",
+    "subset": "daily_necessities",
+    "objaverse_uid": "c9511b4305c24c779d059f1cc212f05c",
+    "file": "daily_necessities/bleach/c9511b4305c24c779d059f1cc212f05c.glb",
+    "sha256": "0205fdb0cf4e81eced16351b658a6ff3281949031d53eac5914dfe5d86833db0"
+   },
+   {
+    "class": "perfume",
+    "subset": "daily_necessities",
+    "objaverse_uid": "17aad172171a4a6db610b54741a47d70",
+    "file": "daily_necessities/perfume/17aad172171a4a6db610b54741a47d70.glb",
+    "sha256": "c376afdf7934b7482be658507d3a4c669dd53eaa9e68a2fcddeb3f1922fcf87f"
+   },
+   {
+    "class": "perfume",
+    "subset": "daily_necessities",
+    "objaverse_uid": "7953e463523641afaa48cc841a1b2eed",
+    "file": "daily_necessities/perfume/7953e463523641afaa48cc841a1b2eed.glb",
+    "sha256": "181f5dde44acd410a541c7a35e106efabe3ba5789f3af25a480e67889443863c"
+   },
+   {
+    "class": "perfume",
+    "subset": "daily_necessities",
+    "objaverse_uid": "8a9782ade2764984a792f3fb553e27e5",
+    "file": "daily_necessities/perfume/8a9782ade2764984a792f3fb553e27e5.glb",
+    "sha256": "6ac1a0928f516698df9e61647546fb77e342a56e15938fadbe3320a8fd605b2e"
+   },
+   {
+    "class": "perfume",
+    "subset": "daily_necessities",
+    "objaverse_uid": "c5d4027044a740eb8ffcc17a20b9fce7",
+    "file": "daily_necessities/perfume/c5d4027044a740eb8ffcc17a20b9fce7.glb",
+    "sha256": "b86794c2bb42145460430bd5b0d1a82710a9ed10ef6237478b248b5a42819c9d"
+   },
+   {
+    "class": "perfume",
+    "subset": "daily_necessities",
+    "objaverse_uid": "e3e705c0e4d943958e2dc27104951d1a",
+    "file": "daily_necessities/perfume/e3e705c0e4d943958e2dc27104951d1a.glb",
+    "sha256": "e2f54f34a40e7410b589a8f6d2f04b011d395fdbbec410707c6ce1117034c28d"
+   }
+  ]
+ }
+}

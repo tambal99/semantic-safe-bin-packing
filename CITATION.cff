@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the manuscript below."
+title: "Semantic Safety in Robotic 3D Bin Packing Through Multi-Level LLM Reasoning (code)"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Tukhtapulatov
+    given-names: Ulugbek
+    affiliation: "Kimyo International University in Tashkent"
+  - family-names: Atadjanov
+    given-names: Ibragim
+    affiliation: "Central Asian University; Tashkent University of Information Technologies named after Muhammad al-Khwarizmi"
+  - family-names: Abdulali
+    given-names: Arsen
+    affiliation: "Queen Mary University of London"
+preferred-citation:
+  type: article
+  title: "Semantic Safety in Robotic 3D Bin Packing Through Multi-Level LLM Reasoning"
+  authors:
+    - family-names: Tukhtapulatov
+      given-names: Ulugbek
+    - family-names: Atadjanov
+      given-names: Ibragim
+    - family-names: Abdulali
+      given-names: Arsen
+  notes: "Manuscript under review. Journal, year and DOI to be added after acceptance."

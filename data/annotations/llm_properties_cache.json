@@ -1,0 +1,3507 @@
+{
+  "072-B Toy Airplane": {
+    "id": "072-B Toy Airplane",
+    "fragility": 0.3,
+    "max_load_kg": 2.0,
+    "material": "plastic"
+  },
+  "Tuna_Fish_Can": {
+    "id": "Tuna_Fish_Can",
+    "fragility": 0.1,
+    "max_load_kg": 7.0,
+    "material": "metal"
+  },
+  "Mini_Soccer_Ball": {
+    "id": "Mini_Soccer_Ball",
+    "fragility": 0.2,
+    "max_load_kg": 3.0,
+    "material": "rubber"
+  },
+  "Spoon": {
+    "id": "Spoon",
+    "fragility": 0.2,
+    "max_load_kg": 1.0,
+    "material": "metal"
+  },
+  "Lemon": {
+    "id": "Lemon",
+    "fragility": 0.7,
+    "max_load_kg": 0.5,
+    "material": "organic"
+  },
+  "Wine_Glass": {
+    "id": "Wine_Glass",
+    "fragility": 0.95,
+    "max_load_kg": 0.1,
+    "material": "Glass"
+  },
+  "063-A Marbles": {
+    "id": "063-A Marbles",
+    "fragility": 0.4,
+    "max_load_kg": 2.5,
+    "material": "glass"
+  },
+  "Knife": {
+    "id": "Knife",
+    "fragility": 0.2,
+    "max_load_kg": 1.0,
+    "material": "metal"
+  },
+  "Golf_Ball": {
+    "id": "Golf_Ball",
+    "fragility": 0.2,
+    "max_load_kg": 2.0,
+    "material": "rubber"
+  },
+  "Wood_Block": {
+    "id": "Wood_Block",
+    "fragility": 0.3,
+    "max_load_kg": 5.0,
+    "material": "wood"
+  },
+  "Baseball": {
+    "id": "Baseball",
+    "fragility": 0.3,
+    "max_load_kg": 2.0,
+    "material": "leather"
+  },
+  "073-J Lego Duplo": {
+    "id": "073-J Lego Duplo",
+    "fragility": 0.3,
+    "max_load_kg": 2.0,
+    "material": "plastic"
+  },
+  "Strawberry": {
+    "id": "Strawberry",
+    "fragility": 0.7,
+    "max_load_kg": 0.5,
+    "material": "organic"
+  },
+  "073-H Lego Duplo": {
+    "id": "073-H Lego Duplo",
+    "fragility": 0.3,
+    "max_load_kg": 2.0,
+    "material": "plastic"
+  },
+  "Foam_Brick": {
+    "id": "Foam_Brick",
+    "fragility": 0.1,
+    "max_load_kg": 1.0,
+    "material": "foam"
+  },
+  "Apple": {
+    "id": "Apple",
+    "fragility": 0.7,
+    "max_load_kg": 0.5,
+    "material": "organic"
+  },
+  "Scissors": {
+    "id": "Scissors",
+    "fragility": 0.2,
+    "max_load_kg": 1.0,
+    "material": "metal"
+  },
+  "059 Chain": {
+    "id": "059 Chain",
+    "fragility": 0.3,
+    "max_load_kg": 4.0,
+    "material": "metal"
+  },
+  "Fork": {
+    "id": "Fork",
+    "fragility": 0.2,
+    "max_load_kg": 1.0,
+    "material": "metal"
+  },
+  "Pear": {
+    "id": "Pear",
+    "fragility": 0.7,
+    "max_load_kg": 0.5,
+    "material": "organic"
+  },
+  "Spatula": {
+    "id": "Spatula",
+    "fragility": 0.2,
+    "max_load_kg": 1.0,
+    "material": "metal"
+  },
+  "073-G Lego Duplo": {
+    "id": "073-G Lego Duplo",
+    "fragility": 0.3,
+    "max_load_kg": 2.0,
+    "material": "plastic"
+  },
+  "Orange": {
+    "id": "Orange",
+    "fragility": 0.7,
+    "max_load_kg": 0.5,
+    "material": "organic"
+  },
+  "Windex_Bottle": {
+    "id": "Windex_Bottle",
+    "fragility": 0.3,
+    "max_load_kg": 3.0,
+    "material": "plastic"
+  },
+  "Bowl": {
+    "id": "Bowl",
+    "fragility": 0.8,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "Hammer": {
+    "id": "Hammer",
+    "fragility": 0.1,
+    "max_load_kg": 200,
+    "material": "steel"
+  },
+  "Power_Drill": {
+    "id": "Power_Drill",
+    "fragility": 0.3,
+    "max_load_kg": 50,
+    "material": "plastic"
+  },
+  "Mug": {
+    "id": "Mug",
+    "fragility": 0.9,
+    "max_load_kg": 0.2,
+    "material": "Ceramic"
+  },
+  "Plate": {
+    "id": "Plate",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "Banana": {
+    "id": "Banana",
+    "fragility": 0.7,
+    "max_load_kg": 0.1,
+    "material": "organic"
+  },
+  "Bleach_Cleanser": {
+    "id": "Bleach_Cleanser",
+    "fragility": 0.2,
+    "max_load_kg": 7,
+    "material": "plastic"
+  },
+  "Pitcher": {
+    "id": "Pitcher",
+    "fragility": 0.9,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "Peach": {
+    "id": "Peach",
+    "fragility": 0.7,
+    "max_load_kg": 0.1,
+    "material": "organic"
+  },
+  "Pudding_Box": {
+    "id": "Pudding_Box",
+    "fragility": 0.3,
+    "max_load_kg": 1.0,
+    "material": "plastic"
+  },
+  "Chips_Can": {
+    "id": "Chips_Can",
+    "fragility": 0.1,
+    "max_load_kg": 8,
+    "material": "metal"
+  },
+  "070-A Colored Wood Blocks": {
+    "id": "070-A Colored Wood Blocks",
+    "fragility": 0.6,
+    "max_load_kg": 3,
+    "material": "wood"
+  },
+  "Tennis_Ball": {
+    "id": "Tennis_Ball",
+    "fragility": 0.3,
+    "max_load_kg": 1,
+    "material": "rubber"
+  },
+  "065-I Cups": {
+    "id": "065-I Cups",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "Master_Chef_Can": {
+    "id": "Master_Chef_Can",
+    "fragility": 0.15,
+    "max_load_kg": 9,
+    "material": "metal"
+  },
+  "073-C Lego Duplo": {
+    "id": "073-C Lego Duplo",
+    "fragility": 0.4,
+    "max_load_kg": 2,
+    "material": "plastic"
+  },
+  "063-D Marbles": {
+    "id": "063-D Marbles",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "glass"
+  },
+  "Cracker_Box": {
+    "id": "Cracker_Box",
+    "fragility": 0.7,
+    "max_load_kg": 1.5,
+    "material": "cardboard"
+  },
+  "072-J Toy Airplane": {
+    "id": "072-J Toy Airplane",
+    "fragility": 0.5,
+    "max_load_kg": 1,
+    "material": "plastic"
+  },
+  "072-G Toy Airplane": {
+    "id": "072-G Toy Airplane",
+    "fragility": 0.5,
+    "max_load_kg": 1,
+    "material": "plastic"
+  },
+  "073-K Lego Duplo": {
+    "id": "073-K Lego Duplo",
+    "fragility": 0.4,
+    "max_load_kg": 2,
+    "material": "plastic"
+  },
+  "065-G Cups": {
+    "id": "065-G Cups",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "Key": {
+    "id": "Key",
+    "fragility": 0.2,
+    "max_load_kg": 10,
+    "material": "metal"
+  },
+  "073-M Lego Duplo": {
+    "id": "073-M Lego Duplo",
+    "fragility": 0.4,
+    "max_load_kg": 2,
+    "material": "plastic"
+  },
+  "Rubiks_Cube": {
+    "id": "Rubiks_Cube",
+    "fragility": 0.4,
+    "max_load_kg": 1.5,
+    "material": "plastic"
+  },
+  "072-E Toy Airplane": {
+    "id": "072-E Toy Airplane",
+    "fragility": 0.6,
+    "max_load_kg": 1.0,
+    "material": "plastic"
+  },
+  "Softball": {
+    "id": "Softball",
+    "fragility": 0.3,
+    "max_load_kg": 2.0,
+    "material": "rubber"
+  },
+  "Large_Clamp": {
+    "id": "Large_Clamp",
+    "fragility": 0.2,
+    "max_load_kg": 8.0,
+    "material": "metal"
+  },
+  "Plastic_Nut": {
+    "id": "Plastic_Nut",
+    "fragility": 0.4,
+    "max_load_kg": 0.5,
+    "material": "plastic"
+  },
+  "Large_Marker": {
+    "id": "Large_Marker",
+    "fragility": 0.5,
+    "max_load_kg": 0.2,
+    "material": "plastic"
+  },
+  "072-A Toy Airplane": {
+    "id": "072-A Toy Airplane",
+    "fragility": 0.6,
+    "max_load_kg": 1.0,
+    "material": "plastic"
+  },
+  "Sugar_Box": {
+    "id": "Sugar_Box",
+    "fragility": 0.7,
+    "max_load_kg": 1.5,
+    "material": "cardboard"
+  },
+  "072-K Toy Airplane": {
+    "id": "072-K Toy Airplane",
+    "fragility": 0.6,
+    "max_load_kg": 1.0,
+    "material": "plastic"
+  },
+  "Small_Clamp": {
+    "id": "Small_Clamp",
+    "fragility": 0.2,
+    "max_load_kg": 5.0,
+    "material": "metal"
+  },
+  "Flat_Screwdriver": {
+    "id": "Flat_Screwdriver",
+    "fragility": 0.3,
+    "max_load_kg": 7.0,
+    "material": "metal"
+  },
+  "065-J Cups": {
+    "id": "065-J Cups",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "073-A Lego Duplo": {
+    "id": "073-A Lego Duplo",
+    "fragility": 0.4,
+    "max_load_kg": 1.0,
+    "material": "plastic"
+  },
+  "Extra_Large_Clamp": {
+    "id": "Extra_Large_Clamp",
+    "fragility": 0.2,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Racquetball": {
+    "id": "Racquetball",
+    "fragility": 0.3,
+    "max_load_kg": 2.0,
+    "material": "rubber"
+  },
+  "065-E Cups": {
+    "id": "065-E Cups",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "072-H Toy Airplane": {
+    "id": "072-H Toy Airplane",
+    "fragility": 0.3,
+    "max_load_kg": 2.0,
+    "material": "plastic"
+  },
+  "073-I Lego Duplo": {
+    "id": "073-I Lego Duplo",
+    "fragility": 0.2,
+    "max_load_kg": 3.0,
+    "material": "plastic"
+  },
+  "Dice": {
+    "id": "Dice",
+    "fragility": 0.4,
+    "max_load_kg": 1.0,
+    "material": "plastic"
+  },
+  "Mustard_Bottle": {
+    "id": "Mustard_Bottle",
+    "fragility": 0.9,
+    "max_load_kg": 0.4,
+    "material": "glass"
+  },
+  "072-D Toy Airplane": {
+    "id": "072-D Toy Airplane",
+    "fragility": 0.3,
+    "max_load_kg": 2.0,
+    "material": "plastic"
+  },
+  "073-D Lego Duplo": {
+    "id": "073-D Lego Duplo",
+    "fragility": 0.2,
+    "max_load_kg": 3.0,
+    "material": "plastic"
+  },
+  "Plum": {
+    "id": "Plum",
+    "fragility": 0.7,
+    "max_load_kg": 0.1,
+    "material": "fruit"
+  },
+  "073-F Lego Duplo": {
+    "id": "073-F Lego Duplo",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "plastic"
+  },
+  "072-I Toy Airplane": {
+    "id": "072-I Toy Airplane",
+    "fragility": 0.3,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Tomato_Soup_Can": {
+    "id": "Tomato_Soup_Can",
+    "fragility": 0.2,
+    "max_load_kg": 8.0,
+    "material": "metal"
+  },
+  "Gelatin_Box": {
+    "id": "Gelatin_Box",
+    "fragility": 0.6,
+    "max_load_kg": 2.0,
+    "material": "cardboard"
+  },
+  "065-B Cups": {
+    "id": "065-B Cups",
+    "fragility": 0.7,
+    "max_load_kg": 1.0,
+    "material": "plastic"
+  },
+  "072-F Toy Airplane": {
+    "id": "072-F Toy Airplane",
+    "fragility": 0.3,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Potted_Meat_Can": {
+    "id": "Potted_Meat_Can",
+    "fragility": 0.2,
+    "max_load_kg": 8.0,
+    "material": "metal"
+  },
+  "073-L Lego Duplo": {
+    "id": "073-L Lego Duplo",
+    "fragility": 0.1,
+    "max_load_kg": 10,
+    "material": "plastic"
+  },
+  "073-E Lego Duplo": {
+    "id": "073-E Lego Duplo",
+    "fragility": 0.1,
+    "max_load_kg": 10,
+    "material": "plastic"
+  },
+  "Medium_Clamp": {
+    "id": "Medium_Clamp",
+    "fragility": 0.3,
+    "max_load_kg": 8,
+    "material": "metal"
+  },
+  "Small_Marker": {
+    "id": "Small_Marker",
+    "fragility": 0.4,
+    "max_load_kg": 1,
+    "material": "plastic"
+  },
+  "063-B Marbles": {
+    "id": "063-B Marbles",
+    "fragility": 0.7,
+    "max_load_kg": 0.5,
+    "material": "glass"
+  },
+  "Adjustable_Wrench": {
+    "id": "Adjustable_Wrench",
+    "fragility": 0.1,
+    "max_load_kg": 10,
+    "material": "metal"
+  },
+  "065-D Cups": {
+    "id": "065-D Cups",
+    "fragility": 0.6,
+    "max_load_kg": 1,
+    "material": "unknown"
+  },
+  "065-F Cups": {
+    "id": "065-F Cups",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "Phillips_Screwdriver": {
+    "id": "Phillips_Screwdriver",
+    "fragility": 0.2,
+    "max_load_kg": 8,
+    "material": "metal"
+  },
+  "Padlock": {
+    "id": "Padlock",
+    "fragility": 0.1,
+    "max_load_kg": 10,
+    "material": "metal"
+  },
+  "Timer": {
+    "id": "Timer",
+    "fragility": 0.5,
+    "max_load_kg": 1,
+    "material": "plastic"
+  },
+  "072-C Toy Airplane": {
+    "id": "072-C Toy Airplane",
+    "fragility": 0.6,
+    "max_load_kg": 1.5,
+    "material": "plastic"
+  },
+  "065-C Cups": {
+    "id": "065-C Cups",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "": {
+    "070-B Colored Wood Blocks": {
+      "fragility": 0.4,
+      "max_load_kg": 2.0,
+      "material": "wood"
+    }
+  },
+  "070-B Colored Wood Blocks": {
+    "id": "070-B Colored Wood Blocks",
+    "fragility": 0.3,
+    "max_load_kg": 5,
+    "material": "wood"
+  },
+  "071 Nine Hole Peg Test": {
+    "id": "071 Nine Hole Peg Test",
+    "fragility": 0.6,
+    "max_load_kg": 2,
+    "material": "plastic"
+  },
+  "sponge": {
+    "id": "sponge",
+    "fragility": 0.1,
+    "max_load_kg": 0.5,
+    "material": "foam"
+  },
+  "Sponge": {
+    "id": "Sponge",
+    "fragility": 0.1,
+    "max_load_kg": 0.2,
+    "material": "foam"
+  },
+  "073-B Lego Duplo": {
+    "id": "073-B Lego Duplo",
+    "fragility": 0.1,
+    "max_load_kg": 2.0,
+    "material": "plastic"
+  },
+  "065-H Cups": {
+    "id": "065-H Cups",
+    "fragility": 0.7,
+    "max_load_kg": 1.0,
+    "material": "plastic"
+  },
+  "065-A Cups": {
+    "id": "065-A Cups",
+    "fragility": 0.7,
+    "max_load_kg": 1.0,
+    "material": "plastic"
+  },
+  "can_poisson_016": {
+    "id": "can_poisson_016",
+    "fragility": 0.1,
+    "max_load_kg": 7.5,
+    "material": "metal"
+  },
+  "bowl_130_": {
+    "id": "bowl_130_",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "light_bulb_poisson_010": {
+    "id": "light_bulb_poisson_010",
+    "fragility": 0.9,
+    "max_load_kg": 0.2,
+    "material": "glass"
+  },
+  "toilet_paper_poisson_008": {
+    "id": "toilet_paper_poisson_008",
+    "fragility": 0.05,
+    "max_load_kg": 1.0,
+    "material": "paper"
+  },
+  "005_tomato_soup_can": {
+    "id": "005_tomato_soup_can",
+    "fragility": 0.1,
+    "max_load_kg": 7.5,
+    "material": "metal"
+  },
+  "bowl_85_": {
+    "id": "bowl_85_",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "toilet_paper_poisson_002": {
+    "id": "toilet_paper_poisson_002",
+    "fragility": 0.05,
+    "max_load_kg": 1.0,
+    "material": "paper"
+  },
+  "bowl_0003": {
+    "id": "bowl_0003",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_0028": {
+    "id": "bowl_0028",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_15_": {
+    "id": "bowl_15_",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "mushroom_poisson_013": {
+    "id": "mushroom_poisson_013",
+    "fragility": 0.7,
+    "max_load_kg": 0.1,
+    "material": "organic"
+  },
+  "can_poisson_018": {
+    "id": "can_poisson_018",
+    "fragility": 0.1,
+    "max_load_kg": 7.5,
+    "material": "metal"
+  },
+  "054_softball": {
+    "id": "054_softball",
+    "fragility": 0.3,
+    "max_load_kg": 2.0,
+    "material": "synthetic"
+  },
+  "mushroom_poisson_010": {
+    "id": "mushroom_poisson_010",
+    "fragility": 0.7,
+    "max_load_kg": 0.1,
+    "material": "organic"
+  },
+  "mushroom_poisson_004": {
+    "id": "mushroom_poisson_004",
+    "fragility": 0.7,
+    "max_load_kg": 0.1,
+    "material": "organic"
+  },
+  "063-a_marbles": {
+    "id": "063-a_marbles",
+    "fragility": 0.4,
+    "max_load_kg": 1.0,
+    "material": "glass"
+  },
+  "bowl_0073": {
+    "id": "bowl_0073",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_59_": {
+    "id": "bowl_59_",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "cup_0012": {
+    "id": "cup_0012",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "cup_0079": {
+    "id": "cup_0079",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "cup_0097": {
+    "id": "cup_0097",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "hunts_sauce": {
+    "id": "hunts_sauce",
+    "fragility": 0.1,
+    "max_load_kg": 7.5,
+    "material": "metal"
+  },
+  "013_apple": {
+    "id": "013_apple",
+    "fragility": 0.6,
+    "max_load_kg": 0.1,
+    "material": "organic"
+  },
+  "lemon_poisson_003": {
+    "id": "lemon_poisson_003",
+    "fragility": 0.6,
+    "max_load_kg": 0.1,
+    "material": "organic"
+  },
+  "v8_fusion_peach_mango": {
+    "id": "v8_fusion_peach_mango",
+    "fragility": 0.5,
+    "max_load_kg": 1.0,
+    "material": "plastic"
+  },
+  "bowl_109_": {
+    "id": "bowl_109_",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_0044": {
+    "id": "bowl_0044",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "017_orange": {
+    "id": "017_orange",
+    "fragility": 0.6,
+    "max_load_kg": 0.1,
+    "material": "organic"
+  },
+  "bowl_0027": {
+    "id": "bowl_0027",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "toilet_paper_poisson_003": {
+    "id": "toilet_paper_poisson_003",
+    "fragility": 0.05,
+    "max_load_kg": 1.0,
+    "material": "paper"
+  },
+  "lemon_poisson_001": {
+    "id": "lemon_poisson_001",
+    "fragility": 0.6,
+    "max_load_kg": 0.2,
+    "material": "organic"
+  },
+  "bowl_0062": {
+    "id": "bowl_0062",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "campbells_chicken_noodle_soup": {
+    "id": "campbells_chicken_noodle_soup",
+    "fragility": 0.1,
+    "max_load_kg": 7.5,
+    "material": "metal"
+  },
+  "cup_0080": {
+    "id": "cup_0080",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_0076": {
+    "id": "bowl_0076",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_68_": {
+    "id": "bowl_68_",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "cup_0018": {
+    "id": "cup_0018",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "cup_0087": {
+    "id": "cup_0087",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "rubber_duck_poisson_000": {
+    "id": "rubber_duck_poisson_000",
+    "fragility": 0.3,
+    "max_load_kg": 1.0,
+    "material": "rubber"
+  },
+  "bowl_0054": {
+    "id": "bowl_0054",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "cup_0083": {
+    "id": "cup_0083",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "BakingVanilla": {
+    "id": "BakingVanilla",
+    "fragility": 0.7,
+    "max_load_kg": 0.5,
+    "material": "glass"
+  },
+  "bowl_86_": {
+    "id": "bowl_86_",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_67_": {
+    "id": "bowl_67_",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_66_": {
+    "id": "bowl_66_",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_0002": {
+    "id": "bowl_0002",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_2_": {
+    "id": "bowl_2_",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_28_": {
+    "id": "bowl_28_",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "056_tennis_ball": {
+    "id": "056_tennis_ball",
+    "fragility": 0.3,
+    "max_load_kg": 2.0,
+    "material": "rubber"
+  },
+  "light_bulb_poisson_007": {
+    "id": "light_bulb_poisson_007",
+    "fragility": 0.9,
+    "max_load_kg": 0.2,
+    "material": "glass"
+  },
+  "nice_honey_roasted_almonds": {
+    "id": "nice_honey_roasted_almonds",
+    "fragility": 0.6,
+    "max_load_kg": 1.0,
+    "material": "plastic"
+  },
+  "avocado_poisson_001": {
+    "id": "avocado_poisson_001",
+    "fragility": 0.7,
+    "max_load_kg": 0.5,
+    "material": "organic"
+  },
+  "progresso_new_england_clam_chowder": {
+    "id": "progresso_new_england_clam_chowder",
+    "fragility": 0.1,
+    "max_load_kg": 7.0,
+    "material": "metal"
+  },
+  "v8_fusion_strawberry_banana": {
+    "id": "v8_fusion_strawberry_banana",
+    "fragility": 0.5,
+    "max_load_kg": 1.5,
+    "material": "plastic"
+  },
+  "mushroom_poisson_000": {
+    "id": "mushroom_poisson_000",
+    "fragility": 0.7,
+    "max_load_kg": 0.4,
+    "material": "organic"
+  },
+  "bowl_65_": {
+    "id": "bowl_65_",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_0045": {
+    "id": "bowl_0045",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "mushroom_poisson_006": {
+    "id": "mushroom_poisson_006",
+    "fragility": 0.7,
+    "max_load_kg": 0.4,
+    "material": "organic"
+  },
+  "egg_poisson_008": {
+    "id": "egg_poisson_008",
+    "fragility": 0.75,
+    "max_load_kg": 0.2,
+    "material": "organic"
+  },
+  "orange_poisson_001": {
+    "id": "orange_poisson_001",
+    "fragility": 0.75,
+    "max_load_kg": 0.3,
+    "material": "organic"
+  },
+  "board": {
+    "id": "board",
+    "fragility": 0.4,
+    "max_load_kg": 5.0,
+    "material": "wood"
+  },
+  "rubber_duck_poisson_001": {
+    "id": "rubber_duck_poisson_001",
+    "fragility": 0.3,
+    "max_load_kg": 2,
+    "material": "rubber"
+  },
+  "hunts_paste": {
+    "id": "hunts_paste",
+    "fragility": 0.1,
+    "max_load_kg": 8,
+    "material": "metal"
+  },
+  "bowl_83_": {
+    "id": "bowl_83_",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_44_": {
+    "id": "bowl_44_",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_147_": {
+    "id": "bowl_147_",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_0022": {
+    "id": "bowl_0022",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "mushroom_poisson_003": {
+    "id": "mushroom_poisson_003",
+    "fragility": 0.7,
+    "max_load_kg": 0.1,
+    "material": "organic"
+  },
+  "hersheys_cocoa": {
+    "id": "hersheys_cocoa",
+    "fragility": 0.15,
+    "max_load_kg": 7,
+    "material": "metal"
+  },
+  "bowl_73_": {
+    "id": "bowl_73_",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_0_": {
+    "id": "bowl_0_",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "mug_102_": {
+    "id": "mug_102_",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "016_pear": {
+    "id": "016_pear",
+    "fragility": 0.7,
+    "max_load_kg": 0.1,
+    "material": "organic"
+  },
+  "mushroom_poisson_014": {
+    "id": "mushroom_poisson_014",
+    "fragility": 0.7,
+    "max_load_kg": 0.2,
+    "material": "organic"
+  },
+  "lime_poisson_000": {
+    "id": "lime_poisson_000",
+    "fragility": 0.7,
+    "max_load_kg": 0.2,
+    "material": "organic"
+  },
+  "055_baseball": {
+    "id": "055_baseball",
+    "fragility": 0.3,
+    "max_load_kg": 1.0,
+    "material": "composite"
+  },
+  "rubber_duck_poisson_002": {
+    "id": "rubber_duck_poisson_002",
+    "fragility": 0.4,
+    "max_load_kg": 0.5,
+    "material": "rubber"
+  },
+  "tennis_ball_poisson_000": {
+    "id": "tennis_ball_poisson_000",
+    "fragility": 0.3,
+    "max_load_kg": 1.0,
+    "material": "composite"
+  },
+  "bowl_10_": {
+    "id": "bowl_10_",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "bowl_17_": {
+    "id": "bowl_17_",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "mushroom_poisson_005": {
+    "id": "mushroom_poisson_005",
+    "fragility": 0.7,
+    "max_load_kg": 0.2,
+    "material": "organic"
+  },
+  "can_poisson_019": {
+    "id": "can_poisson_019",
+    "fragility": 0.1,
+    "max_load_kg": 7.0,
+    "material": "metal"
+  },
+  "bowl_57_": {
+    "id": "bowl_57_",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "bowl_0067": {
+    "id": "bowl_0067",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "light_bulb_poisson_009": {
+    "id": "light_bulb_poisson_009",
+    "fragility": 0.9,
+    "max_load_kg": 0.2,
+    "material": "glass"
+  },
+  "cup_0039": {
+    "id": "cup_0039",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "haagen_dazs_cookie_dough": {
+    "id": "haagen_dazs_cookie_dough",
+    "fragility": 0.5,
+    "max_load_kg": 2,
+    "material": "unknown"
+  },
+  "can_poisson_022": {
+    "id": "can_poisson_022",
+    "fragility": 0.15,
+    "max_load_kg": 7,
+    "material": "metal"
+  },
+  "light_bulb_poisson_001": {
+    "id": "light_bulb_poisson_001",
+    "fragility": 0.9,
+    "max_load_kg": 0.2,
+    "material": "glass"
+  },
+  "bowl_4_": {
+    "id": "bowl_4_",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "bowl_0046": {
+    "id": "bowl_0046",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_0011": {
+    "id": "bowl_0011",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "cup_0008": {
+    "id": "cup_0008",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_0012": {
+    "id": "bowl_0012",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_103_": {
+    "id": "bowl_103_",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_169_": {
+    "id": "bowl_169_",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "bowl_0037": {
+    "id": "bowl_0037",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "rubik_cube_poisson_004": {
+    "id": "rubik_cube_poisson_004",
+    "fragility": 0.6,
+    "max_load_kg": 1,
+    "material": "plastic"
+  },
+  "ChocoIcing": {
+    "id": "ChocoIcing",
+    "fragility": 0.6,
+    "max_load_kg": 2.0,
+    "material": "plastic"
+  },
+  "Wine_Glass_0772bd24": {
+    "id": "Wine_Glass_0772bd24",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "glass"
+  },
+  "Cup_8a74ad02": {
+    "id": "Cup_8a74ad02",
+    "fragility": 0.9,
+    "max_load_kg": 0.2,
+    "material": "ceramic"
+  },
+  "Fig_fde4ceab": {
+    "id": "Fig_fde4ceab",
+    "fragility": 0.7,
+    "max_load_kg": 1.0,
+    "material": "organic"
+  },
+  "Plate_d2219bd6": {
+    "id": "Plate_d2219bd6",
+    "fragility": 0.85,
+    "max_load_kg": 0.1,
+    "material": "ceramic"
+  },
+  "Doughnut_f454bca8": {
+    "id": "Doughnut_f454bca8",
+    "fragility": 0.7,
+    "max_load_kg": 0.5,
+    "material": "organic"
+  },
+  "Bottle_c3de7f8b": {
+    "id": "Bottle_c3de7f8b",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "glass"
+  },
+  "Knife_7a974cb6": {
+    "id": "Knife_7a974cb6",
+    "fragility": 0.3,
+    "max_load_kg": 2.0,
+    "material": "metal"
+  },
+  "Banana_ff9fb3fc": {
+    "id": "Banana_ff9fb3fc",
+    "fragility": 0.75,
+    "max_load_kg": 0.05,
+    "material": "organic"
+  },
+  "Mug_56e92fcf": {
+    "id": "Mug_56e92fcf",
+    "fragility": 0.8,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "Candle_847d5c24": {
+    "id": "Candle_847d5c24",
+    "fragility": 0.7,
+    "max_load_kg": 0.2,
+    "material": "wax"
+  },
+  "Cookie_56cd6b67": {
+    "id": "Cookie_56cd6b67",
+    "fragility": 0.75,
+    "max_load_kg": 1.0,
+    "material": "organic"
+  },
+  "Spatula_5c63082a": {
+    "id": "Spatula_5c63082a",
+    "fragility": 0.3,
+    "max_load_kg": 2.0,
+    "material": "metal"
+  },
+  "Fork_39dd6225": {
+    "id": "Fork_39dd6225",
+    "fragility": 0.3,
+    "max_load_kg": 1.5,
+    "material": "metal"
+  },
+  "Teapot_ae49e732": {
+    "id": "Teapot_ae49e732",
+    "fragility": 0.85,
+    "max_load_kg": 0.25,
+    "material": "ceramic"
+  },
+  "Spoon_02c0dd0a": {
+    "id": "Spoon_02c0dd0a",
+    "fragility": 0.3,
+    "max_load_kg": 1.0,
+    "material": "metal"
+  },
+  "Colander_477068da": {
+    "id": "Colander_477068da",
+    "fragility": 0.2,
+    "max_load_kg": 8.0,
+    "material": "metal"
+  },
+  "Strawberry_1e81e965": {
+    "id": "Strawberry_1e81e965",
+    "fragility": 0.7,
+    "max_load_kg": 1.0,
+    "material": "organic"
+  },
+  "Cutting_Board_a0216d3d": {
+    "id": "Cutting_Board_a0216d3d",
+    "fragility": 0.5,
+    "max_load_kg": 0.5,
+    "material": "wood"
+  },
+  "Orange_035c9c52": {
+    "id": "Orange_035c9c52",
+    "fragility": 0.7,
+    "max_load_kg": 1.0,
+    "material": "organic"
+  },
+  "Bowl_4de5e01d": {
+    "id": "Bowl_4de5e01d",
+    "fragility": 0.8,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "Apple_4e05c41f": {
+    "id": "Apple_4e05c41f",
+    "fragility": 0.7,
+    "max_load_kg": 0.5,
+    "material": "organic"
+  },
+  "Tomato_017e5dfc": {
+    "id": "Tomato_017e5dfc",
+    "fragility": 0.7,
+    "max_load_kg": 0.2,
+    "material": "organic"
+  },
+  "Cake_b51c7c04": {
+    "id": "Cake_b51c7c04",
+    "fragility": 0.7,
+    "max_load_kg": 0.3,
+    "material": "organic"
+  },
+  "Lemon_558bab97": {
+    "id": "Lemon_558bab97",
+    "fragility": 0.7,
+    "max_load_kg": 1.0,
+    "material": "organic"
+  },
+  "Bread_c32ef4a9": {
+    "id": "Bread_c32ef4a9",
+    "fragility": 0.7,
+    "max_load_kg": 0.8,
+    "material": "organic"
+  },
+  "Pot_16ebf152": {
+    "id": "Pot_16ebf152",
+    "fragility": 0.2,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Pitcher_dd1436c8": {
+    "id": "Pitcher_dd1436c8",
+    "fragility": 0.9,
+    "max_load_kg": 0.4,
+    "material": "glass"
+  },
+  "Pan_3b897495": {
+    "id": "Pan_3b897495",
+    "fragility": 0.2,
+    "max_load_kg": 5.0,
+    "material": "metal"
+  },
+  "Vase_057589dc": {
+    "id": "Vase_057589dc",
+    "fragility": 0.9,
+    "max_load_kg": 0.2,
+    "material": "glass"
+  },
+  "Teapot_15141904": {
+    "id": "Teapot_15141904",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "Bowl_0d82cbd4": {
+    "id": "Bowl_0d82cbd4",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "Doughnut_309c1d95": {
+    "id": "Doughnut_309c1d95",
+    "fragility": 0.7,
+    "max_load_kg": 0.1,
+    "material": "organic"
+  },
+  "Strawberry_549897d7": {
+    "id": "Strawberry_549897d7",
+    "fragility": 0.7,
+    "max_load_kg": 0.05,
+    "material": "organic"
+  },
+  "Vase_04bef8e5": {
+    "id": "Vase_04bef8e5",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "glass"
+  },
+  "Wine_Glass_6a035d21": {
+    "id": "Wine_Glass_6a035d21",
+    "fragility": 0.95,
+    "max_load_kg": 0.1,
+    "material": "glass"
+  },
+  "Knife_24ade829": {
+    "id": "Knife_24ade829",
+    "fragility": 0.3,
+    "max_load_kg": 2.0,
+    "material": "metal"
+  },
+  "Fig_8ec6c29f": {
+    "id": "Fig_8ec6c29f",
+    "fragility": 0.7,
+    "max_load_kg": 0.05,
+    "material": "organic"
+  },
+  "Fork_c18cd11d": {
+    "id": "Fork_c18cd11d",
+    "fragility": 0.3,
+    "max_load_kg": 1.5,
+    "material": "metal"
+  },
+  "Colander_e650fec4": {
+    "id": "Colander_e650fec4",
+    "fragility": 0.2,
+    "max_load_kg": 6.0,
+    "material": "metal"
+  },
+  "Candle_30256f20": {
+    "id": "Candle_30256f20",
+    "fragility": 0.6,
+    "max_load_kg": 0.05,
+    "material": "wax"
+  },
+  "Pitcher_f6680a5a": {
+    "id": "Pitcher_f6680a5a",
+    "fragility": 0.8,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "Cutting_Board_8c8e0a8d": {
+    "id": "Cutting_Board_8c8e0a8d",
+    "fragility": 0.4,
+    "max_load_kg": 1.0,
+    "material": "wood"
+  },
+  "Lemon_b2e5732d": {
+    "id": "Lemon_b2e5732d",
+    "fragility": 0.7,
+    "max_load_kg": 0.1,
+    "material": "organic"
+  },
+  "Bread_c2f9b76e": {
+    "id": "Bread_c2f9b76e",
+    "fragility": 0.7,
+    "max_load_kg": 0.05,
+    "material": "organic"
+  },
+  "Banana_0238adfc": {
+    "id": "Banana_0238adfc",
+    "fragility": 0.7,
+    "max_load_kg": 0.05,
+    "material": "organic"
+  },
+  "Apple_5fcf38f9": {
+    "id": "Apple_5fcf38f9",
+    "fragility": 0.7,
+    "max_load_kg": 0.05,
+    "material": "organic"
+  },
+  "Orange_c9925caf": {
+    "id": "Orange_c9925caf",
+    "fragility": 0.7,
+    "max_load_kg": 0.05,
+    "material": "organic"
+  },
+  "Cup_89938b8e": {
+    "id": "Cup_89938b8e",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "Bottle_0c101570": {
+    "id": "Bottle_0c101570",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "glass"
+  },
+  "Wine_Glass_851aaf35": {
+    "id": "Wine_Glass_851aaf35",
+    "fragility": 0.95,
+    "max_load_kg": 0.2,
+    "material": "glass"
+  },
+  "Pan_ad932414": {
+    "id": "Pan_ad932414",
+    "fragility": 0.1,
+    "max_load_kg": 7,
+    "material": "metal"
+  },
+  "Candle_fa6c8234": {
+    "id": "Candle_fa6c8234",
+    "fragility": 0.7,
+    "max_load_kg": 0.05,
+    "material": "wax"
+  },
+  "Pot_01146261": {
+    "id": "Pot_01146261",
+    "fragility": 0.1,
+    "max_load_kg": 8,
+    "material": "metal"
+  },
+  "Spatula_956a499a": {
+    "id": "Spatula_956a499a",
+    "fragility": 0.2,
+    "max_load_kg": 6,
+    "material": "plastic"
+  },
+  "Banana_03c53bd7": {
+    "id": "Banana_03c53bd7",
+    "fragility": 0.6,
+    "max_load_kg": 0.1,
+    "material": "organic"
+  },
+  "Tomato_0419bd83": {
+    "id": "Tomato_0419bd83",
+    "fragility": 0.7,
+    "max_load_kg": 0.08,
+    "material": "organic"
+  },
+  "Fork_047d421f": {
+    "id": "Fork_047d421f",
+    "fragility": 0.2,
+    "max_load_kg": 5,
+    "material": "metal"
+  },
+  "Cookie_c2a7c16b": {
+    "id": "Cookie_c2a7c16b",
+    "fragility": 0.8,
+    "max_load_kg": 0.06,
+    "material": "baked_good"
+  },
+  "Apple_7b8302b8": {
+    "id": "Apple_7b8302b8",
+    "fragility": 0.7,
+    "max_load_kg": 0.07,
+    "material": "organic"
+  },
+  "Bowl_31cfa404": {
+    "id": "Bowl_31cfa404",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "Knife_00613a37": {
+    "id": "Knife_00613a37",
+    "fragility": 0.2,
+    "max_load_kg": 5,
+    "material": "metal"
+  },
+  "Colander_72b6d65d": {
+    "id": "Colander_72b6d65d",
+    "fragility": 0.1,
+    "max_load_kg": 8,
+    "material": "metal"
+  },
+  "Cake_03e84c43": {
+    "id": "Cake_03e84c43",
+    "fragility": 0.75,
+    "max_load_kg": 0.09,
+    "material": "baked_good"
+  },
+  "Teapot_917ca243": {
+    "id": "Teapot_917ca243",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "Plate_351d724e": {
+    "id": "Plate_351d724e",
+    "fragility": 0.8,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "Pitcher_0e4c1aab": {
+    "id": "Pitcher_0e4c1aab",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "Doughnut_b4d50597": {
+    "id": "Doughnut_b4d50597",
+    "fragility": 0.6,
+    "max_load_kg": 1.0,
+    "material": "organic"
+  },
+  "Pan_e61a6257": {
+    "id": "Pan_e61a6257",
+    "fragility": 0.2,
+    "max_load_kg": 8.0,
+    "material": "metal"
+  },
+  "Strawberry_06c6f236": {
+    "id": "Strawberry_06c6f236",
+    "fragility": 0.7,
+    "max_load_kg": 0.5,
+    "material": "organic"
+  },
+  "Cup_b829b92c": {
+    "id": "Cup_b829b92c",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "Tomato_e0b55969": {
+    "id": "Tomato_e0b55969",
+    "fragility": 0.7,
+    "max_load_kg": 0.6,
+    "material": "organic"
+  },
+  "Candle_04e4354b": {
+    "id": "Candle_04e4354b",
+    "fragility": 0.7,
+    "max_load_kg": 0.7,
+    "material": "wax"
+  },
+  "Bottle_efbc8da1": {
+    "id": "Bottle_efbc8da1",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "glass"
+  },
+  "Teapot_3abee9e4": {
+    "id": "Teapot_3abee9e4",
+    "fragility": 0.8,
+    "max_load_kg": 0.5,
+    "material": "ceramic"
+  },
+  "Pot_057934f9": {
+    "id": "Pot_057934f9",
+    "fragility": 0.2,
+    "max_load_kg": 8.0,
+    "material": "metal"
+  },
+  "Lemon_5afaf3ae": {
+    "id": "Lemon_5afaf3ae",
+    "fragility": 0.7,
+    "max_load_kg": 0.8,
+    "material": "organic"
+  },
+  "Wine_Glass_018dab01": {
+    "id": "Wine_Glass_018dab01",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "glass"
+  },
+  "Cake_01e6aa06": {
+    "id": "Cake_01e6aa06",
+    "fragility": 0.65,
+    "max_load_kg": 0.9,
+    "material": "organic"
+  },
+  "Apple_5948de67": {
+    "id": "Apple_5948de67",
+    "fragility": 0.7,
+    "max_load_kg": 0.7,
+    "material": "organic"
+  },
+  "Fig_f7fadf43": {
+    "id": "Fig_f7fadf43",
+    "fragility": 0.7,
+    "max_load_kg": 0.5,
+    "material": "organic"
+  },
+  "Spoon_4c7cd232": {
+    "id": "Spoon_4c7cd232",
+    "fragility": 0.3,
+    "max_load_kg": 7.0,
+    "material": "metal"
+  },
+  "Cutting_Board_8e7de830": {
+    "id": "Cutting_Board_8e7de830",
+    "fragility": 0.4,
+    "max_load_kg": 3,
+    "material": "wood"
+  },
+  "Cup_40e14910": {
+    "id": "Cup_40e14910",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "Teapot_73d7b6f9": {
+    "id": "Teapot_73d7b6f9",
+    "fragility": 0.9,
+    "max_load_kg": 0.2,
+    "material": "ceramic"
+  },
+  "Cookie_04441342": {
+    "id": "Cookie_04441342",
+    "fragility": 0.95,
+    "max_load_kg": 0.01,
+    "material": "baked_good"
+  },
+  "Bottle_06db9266": {
+    "id": "Bottle_06db9266",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "glass"
+  },
+  "Fork_306cb512": {
+    "id": "Fork_306cb512",
+    "fragility": 0.1,
+    "max_load_kg": 8,
+    "material": "metal"
+  },
+  "Bread_3dc1e779": {
+    "id": "Bread_3dc1e779",
+    "fragility": 0.98,
+    "max_load_kg": 0.005,
+    "material": "baked_good"
+  },
+  "Colander_7f3cd0e0": {
+    "id": "Colander_7f3cd0e0",
+    "fragility": 0.15,
+    "max_load_kg": 7,
+    "material": "metal"
+  },
+  "Strawberry_b2304708": {
+    "id": "Strawberry_b2304708",
+    "fragility": 0.9,
+    "max_load_kg": 0.1,
+    "material": "fruit"
+  },
+  "Spatula_947753ce": {
+    "id": "Spatula_947753ce",
+    "fragility": 0.2,
+    "max_load_kg": 6,
+    "material": "metal"
+  },
+  "Plate_052d76ff": {
+    "id": "Plate_052d76ff",
+    "fragility": 0.9,
+    "max_load_kg": 0.2,
+    "material": "ceramic"
+  },
+  "Candle_d9f66a5f": {
+    "id": "Candle_d9f66a5f",
+    "fragility": 0.7,
+    "max_load_kg": 0.5,
+    "material": "wax"
+  },
+  "Mug_8673add9": {
+    "id": "Mug_8673add9",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "Doughnut_1df7f3b3": {
+    "id": "Doughnut_1df7f3b3",
+    "fragility": 0.95,
+    "max_load_kg": 0.05,
+    "material": "baked_good"
+  },
+  "Bowl_4800e31e": {
+    "id": "Bowl_4800e31e",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "Pitcher_7b911df6": {
+    "id": "Pitcher_7b911df6",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "glass"
+  },
+  "Pan_b5e7351d": {
+    "id": "Pan_b5e7351d",
+    "fragility": 0.1,
+    "max_load_kg": 7,
+    "material": "metal"
+  },
+  "Lemon_1fbade86": {
+    "id": "Lemon_1fbade86",
+    "fragility": 0.4,
+    "max_load_kg": 1,
+    "material": "organic"
+  },
+  "Spatula_7e5d8eb8": {
+    "id": "Spatula_7e5d8eb8",
+    "fragility": 0.2,
+    "max_load_kg": 6,
+    "material": "metal"
+  },
+  "Bread_03cc1e92": {
+    "id": "Bread_03cc1e92",
+    "fragility": 0.5,
+    "max_load_kg": 0.8,
+    "material": "organic"
+  },
+  "Cup_609aed8d": {
+    "id": "Cup_609aed8d",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "Spoon_59086023": {
+    "id": "Spoon_59086023",
+    "fragility": 0.2,
+    "max_load_kg": 5,
+    "material": "metal"
+  },
+  "Cookie_00880e30": {
+    "id": "Cookie_00880e30",
+    "fragility": 0.7,
+    "max_load_kg": 0.3,
+    "material": "organic"
+  },
+  "Cake_71ac952c": {
+    "id": "Cake_71ac952c",
+    "fragility": 0.7,
+    "max_load_kg": 0.2,
+    "material": "organic"
+  },
+  "Knife_94db219c": {
+    "id": "Knife_94db219c",
+    "fragility": 0.2,
+    "max_load_kg": 5,
+    "material": "metal"
+  },
+  "Mug_c363504d": {
+    "id": "Mug_c363504d",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "Fig_b5b6f83f": {
+    "id": "Fig_b5b6f83f",
+    "fragility": 0.4,
+    "max_load_kg": 1,
+    "material": "organic"
+  },
+  "Vase_2509e000": {
+    "id": "Vase_2509e000",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "glass"
+  },
+  "Vase_b70633c7": {
+    "id": "Vase_b70633c7",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "Pitcher_ccf51a37": {
+    "id": "Pitcher_ccf51a37",
+    "fragility": 0.85,
+    "max_load_kg": 0.2,
+    "material": "ceramic"
+  },
+  "Spoon_e6823583": {
+    "id": "Spoon_e6823583",
+    "fragility": 0.1,
+    "max_load_kg": 7,
+    "material": "metal"
+  },
+  "Apple_3ce1f250": {
+    "id": "Apple_3ce1f250",
+    "fragility": 0.6,
+    "max_load_kg": 0.05,
+    "material": "organic"
+  },
+  "Cutting_Board_c1e6ac57": {
+    "id": "Cutting_Board_c1e6ac57",
+    "fragility": 0.4,
+    "max_load_kg": 1.0,
+    "material": "wood"
+  },
+  "Banana_49a9b8df": {
+    "id": "Banana_49a9b8df",
+    "fragility": 0.7,
+    "max_load_kg": 0.1,
+    "material": "organic"
+  },
+  "Plate_0287751e": {
+    "id": "Plate_0287751e",
+    "fragility": 0.8,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "Pot_d75e06c3": {
+    "id": "Pot_d75e06c3",
+    "fragility": 0.1,
+    "max_load_kg": 8,
+    "material": "metal"
+  },
+  "Cutting_Board_ce34c8bf": {
+    "id": "Cutting_Board_ce34c8bf",
+    "fragility": 0.3,
+    "max_load_kg": 3,
+    "material": "wood"
+  },
+  "Fork_1332dcaf": {
+    "id": "Fork_1332dcaf",
+    "fragility": 0.1,
+    "max_load_kg": 10,
+    "material": "metal"
+  },
+  "Knife_30e088cb": {
+    "id": "Knife_30e088cb",
+    "fragility": 0.1,
+    "max_load_kg": 10,
+    "material": "metal"
+  },
+  "Plate_d5f9587e": {
+    "id": "Plate_d5f9587e",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "Mug_0166cd30": {
+    "id": "Mug_0166cd30",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "Orange_0318b84b": {
+    "id": "Orange_0318b84b",
+    "fragility": 0.7,
+    "max_load_kg": 0.2,
+    "material": "organic"
+  },
+  "Pan": {
+    "id": "Pan",
+    "fragility": 0.1,
+    "max_load_kg": 8.0,
+    "material": "Metal"
+  },
+  "Fig": {
+    "id": "Fig",
+    "fragility": 0.7,
+    "max_load_kg": 0.5,
+    "material": "Organic"
+  },
+  "Cookie": {
+    "id": "Cookie",
+    "fragility": 0.85,
+    "max_load_kg": 0.1,
+    "material": "Organic"
+  },
+  "Pot": {
+    "id": "Pot",
+    "fragility": 0.15,
+    "max_load_kg": 9.0,
+    "material": "Metal"
+  },
+  "Tomato": {
+    "id": "Tomato",
+    "fragility": 0.75,
+    "max_load_kg": 0.5,
+    "material": "Organic"
+  },
+  "Mug_22eba4ae": {
+    "id": "Mug_22eba4ae",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "Pan_47c4277a": {
+    "id": "Pan_47c4277a",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Fig_af8d7467": {
+    "id": "Fig_af8d7467",
+    "fragility": 0.95,
+    "max_load_kg": 0.1,
+    "material": "organic"
+  },
+  "Cookie_e5c60c13": {
+    "id": "Cookie_e5c60c13",
+    "fragility": 0.9,
+    "max_load_kg": 0.1,
+    "material": "baked good"
+  },
+  "Wine_Glass_03673365": {
+    "id": "Wine_Glass_03673365",
+    "fragility": 0.98,
+    "max_load_kg": 0.2,
+    "material": "glass"
+  },
+  "Pot_a27b5683": {
+    "id": "Pot_a27b5683",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Tomato_a83251eb": {
+    "id": "Tomato_a83251eb",
+    "fragility": 0.95,
+    "max_load_kg": 0.2,
+    "material": "organic"
+  },
+  "Orange_d4b6090d": {
+    "id": "Orange_d4b6090d",
+    "fragility": 0.65,
+    "max_load_kg": 0.5,
+    "material": "Organic"
+  },
+  "Umbrella_123096fa": {
+    "id": "Umbrella_123096fa",
+    "fragility": 0.3,
+    "max_load_kg": 2.5,
+    "material": "mixed"
+  },
+  "Wrench_242d37a1": {
+    "id": "Wrench_242d37a1",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Soccer_Ball_00ad7478": {
+    "id": "Soccer_Ball_00ad7478",
+    "fragility": 0.1,
+    "max_load_kg": 1.0,
+    "material": "soft_plastic"
+  },
+  "Shampoo_03b4dc53": {
+    "id": "Shampoo_03b4dc53",
+    "fragility": 0.2,
+    "max_load_kg": 3.0,
+    "material": "plastic"
+  },
+  "Pill_Bottle_c9223261": {
+    "id": "Pill_Bottle_c9223261",
+    "fragility": 0.2,
+    "max_load_kg": 3.0,
+    "material": "plastic"
+  },
+  "Level_6b38d70f": {
+    "id": "Level_6b38d70f",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "mixed"
+  },
+  "Bleach_18bf5a07": {
+    "id": "Bleach_18bf5a07",
+    "fragility": 0.2,
+    "max_load_kg": 4.0,
+    "material": "plastic"
+  },
+  "Tape_Measure_e074099f": {
+    "id": "Tape_Measure_e074099f",
+    "fragility": 0.2,
+    "max_load_kg": 3.0,
+    "material": "mixed"
+  },
+  "Eraser_4e08ec17": {
+    "id": "Eraser_4e08ec17",
+    "fragility": 0.1,
+    "max_load_kg": 1.0,
+    "material": "rubber"
+  },
+  "Saw_a1274c87": {
+    "id": "Saw_a1274c87",
+    "fragility": 0.1,
+    "max_load_kg": 5.0,
+    "material": "metal/plastic"
+  },
+  "Cigarettes_a20b66a6": {
+    "id": "Cigarettes_a20b66a6",
+    "fragility": 0.6,
+    "max_load_kg": 0.8,
+    "material": "paper"
+  },
+  "Headphones_334a59d1": {
+    "id": "Headphones_334a59d1",
+    "fragility": 0.5,
+    "max_load_kg": 1.5,
+    "material": "mixed"
+  },
+  "Phone_2094c249": {
+    "id": "Phone_2094c249",
+    "fragility": 0.9,
+    "max_load_kg": 0.2,
+    "material": "mixed"
+  },
+  "Toothpaste_2b198a4b": {
+    "id": "Toothpaste_2b198a4b",
+    "fragility": 0.2,
+    "max_load_kg": 1.0,
+    "material": "plastic"
+  },
+  "Screwdriver_5cef5d36": {
+    "id": "Screwdriver_5cef5d36",
+    "fragility": 0.1,
+    "max_load_kg": 8.0,
+    "material": "metal/plastic"
+  },
+  "Paint_Brush_87952732": {
+    "id": "Paint_Brush_87952732",
+    "fragility": 0.4,
+    "max_load_kg": 0.5,
+    "material": "mixed"
+  },
+  "Soap_4632433d": {
+    "id": "Soap_4632433d",
+    "fragility": 0.3,
+    "max_load_kg": 1.5,
+    "material": "solid_chemical"
+  },
+  "Pen_0e57a865": {
+    "id": "Pen_0e57a865",
+    "fragility": 0.2,
+    "max_load_kg": 2.0,
+    "material": "Plastic_Metal"
+  },
+  "Stapler_36c8998a": {
+    "id": "Stapler_36c8998a",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "Metal_Plastic"
+  },
+  "Eraser_93b0b1db": {
+    "id": "Eraser_93b0b1db",
+    "fragility": 0.05,
+    "max_load_kg": 15.0,
+    "material": "Rubber"
+  },
+  "Pill_Bottle_b4ac7887": {
+    "id": "Pill_Bottle_b4ac7887",
+    "fragility": 0.15,
+    "max_load_kg": 3.0,
+    "material": "Plastic"
+  },
+  "Watch_000f88bb": {
+    "id": "Watch_000f88bb",
+    "fragility": 0.85,
+    "max_load_kg": 0.3,
+    "material": "Metal_Glass_Electronics"
+  },
+  "Cigarettes_9df990ed": {
+    "id": "Cigarettes_9df990ed",
+    "fragility": 0.2,
+    "max_load_kg": 0.5,
+    "material": "Paper_Tobacco"
+  },
+  "Perfume_8a9782ad": {
+    "id": "Perfume_8a9782ad",
+    "fragility": 0.9,
+    "max_load_kg": 0.2,
+    "material": "Glass_Liquid"
+  },
+  "Vial_3d8de612": {
+    "id": "Vial_3d8de612",
+    "fragility": 0.95,
+    "max_load_kg": 0.1,
+    "material": "Glass_Liquid"
+  },
+  "Drill_032b4472": {
+    "id": "Drill_032b4472",
+    "fragility": 0.3,
+    "max_load_kg": 5.0,
+    "material": "Metal_Plastic_Electronics"
+  },
+  "Umbrella_c3788fd6": {
+    "id": "Umbrella_c3788fd6",
+    "fragility": 0.1,
+    "max_load_kg": 2.0,
+    "material": "Fabric_Metal_Plastic"
+  },
+  "Headphones_bb0a6552": {
+    "id": "Headphones_bb0a6552",
+    "fragility": 0.4,
+    "max_load_kg": 1.0,
+    "material": "Plastic_Metal_Foam_Electronics"
+  },
+  "Tape_c5c52334": {
+    "id": "Tape_c5c52334",
+    "fragility": 0.1,
+    "max_load_kg": 5.0,
+    "material": "Plastic_Adhesive"
+  },
+  "Lighter_a14fe35b": {
+    "id": "Lighter_a14fe35b",
+    "fragility": 0.25,
+    "max_load_kg": 0.8,
+    "material": "Plastic_Metal_Fuel"
+  },
+  "Book_02230deb": {
+    "id": "Book_02230deb",
+    "fragility": 0.1,
+    "max_load_kg": 3.0,
+    "material": "Paper"
+  },
+  "Scissors_83649af2": {
+    "id": "Scissors_83649af2",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "Metal_Plastic"
+  },
+  "Screwdriver_2f28edff": {
+    "id": "Screwdriver_2f28edff",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "Metal_Plastic"
+  },
+  "Pencil_04f0887d": {
+    "id": "Pencil_04f0887d",
+    "fragility": 0.7,
+    "max_load_kg": 0.1,
+    "material": "Wood_Graphite"
+  },
+  "Sunglasses_f8e2ff2b": {
+    "id": "Sunglasses_f8e2ff2b",
+    "fragility": 0.8,
+    "max_load_kg": 0.3,
+    "material": "Plastic_Glass"
+  },
+  "Vial_e7a4a2bf": {
+    "id": "Vial_e7a4a2bf",
+    "fragility": 0.95,
+    "max_load_kg": 0.2,
+    "material": "glass"
+  },
+  "Saw_4d987792": {
+    "id": "Saw_4d987792",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Phone_e730b4ef": {
+    "id": "Phone_e730b4ef",
+    "fragility": 0.85,
+    "max_load_kg": 0.5,
+    "material": "electronics"
+  },
+  "Pen_392270b6": {
+    "id": "Pen_392270b6",
+    "fragility": 0.2,
+    "max_load_kg": 1.0,
+    "material": "plastic"
+  },
+  "Headphones_7a093bca": {
+    "id": "Headphones_7a093bca",
+    "fragility": 0.4,
+    "max_load_kg": 2.0,
+    "material": "plastic"
+  },
+  "Controller_78f6b344": {
+    "id": "Controller_78f6b344",
+    "fragility": 0.5,
+    "max_load_kg": 2.0,
+    "material": "plastic"
+  },
+  "Hammer_3812462c": {
+    "id": "Hammer_3812462c",
+    "fragility": 0.05,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Spray_Bottle_efbc8da1": {
+    "id": "Spray_Bottle_efbc8da1",
+    "fragility": 0.3,
+    "max_load_kg": 0.8,
+    "material": "plastic"
+  },
+  "Toothpaste_b9b93c83": {
+    "id": "Toothpaste_b9b93c83",
+    "fragility": 0.1,
+    "max_load_kg": 0.3,
+    "material": "plastic"
+  },
+  "Screwdriver_4f129c89": {
+    "id": "Screwdriver_4f129c89",
+    "fragility": 0.1,
+    "max_load_kg": 8.0,
+    "material": "metal"
+  },
+  "Drill_e8695a56": {
+    "id": "Drill_e8695a56",
+    "fragility": 0.3,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Wallet_dbb07d13": {
+    "id": "Wallet_dbb07d13",
+    "fragility": 0.05,
+    "max_load_kg": 5.0,
+    "material": "fabric"
+  },
+  "Soap_a453b2a1": {
+    "id": "Soap_a453b2a1",
+    "fragility": 0.1,
+    "max_load_kg": 2.5,
+    "material": "Soap"
+  },
+  "Bleach_204f9485": {
+    "id": "Bleach_204f9485",
+    "fragility": 0.2,
+    "max_load_kg": 4.0,
+    "material": "Plastic"
+  },
+  "Paint_Brush_bb0132a6": {
+    "id": "Paint_Brush_bb0132a6",
+    "fragility": 0.15,
+    "max_load_kg": 0.3,
+    "material": "Wood/Plastic/Bristles"
+  },
+  "Pencil_44b6c784": {
+    "id": "Pencil_44b6c784",
+    "fragility": 0.75,
+    "max_load_kg": 0.05,
+    "material": "Wood/Graphite"
+  },
+  "Tape_d3eaa3c2": {
+    "id": "Tape_d3eaa3c2",
+    "fragility": 0.1,
+    "max_load_kg": 7.0,
+    "material": "Plastic/Adhesive"
+  },
+  "Shampoo_c67fae23": {
+    "id": "Shampoo_c67fae23",
+    "fragility": 0.2,
+    "max_load_kg": 6.0,
+    "material": "Plastic"
+  },
+  "Sunglasses_1b895028": {
+    "id": "Sunglasses_1b895028",
+    "fragility": 0.8,
+    "max_load_kg": 0.4,
+    "material": "Plastic/Glass"
+  },
+  "Lighter_faca79d0": {
+    "id": "Lighter_faca79d0",
+    "fragility": 0.3,
+    "max_load_kg": 1.5,
+    "material": "Plastic/Metal"
+  },
+  "Calculator_4517087c": {
+    "id": "Calculator_4517087c",
+    "fragility": 0.4,
+    "max_load_kg": 2.0,
+    "material": "Plastic/Electronics"
+  },
+  "Spray_Bottle_821d73fb": {
+    "id": "Spray_Bottle_821d73fb",
+    "fragility": 0.25,
+    "max_load_kg": 5.0,
+    "material": "Plastic"
+  },
+  "Book_0283a4e6": {
+    "id": "Book_0283a4e6",
+    "fragility": 0.2,
+    "max_load_kg": 4.0,
+    "material": "Paper"
+  },
+  "Perfume_e3e705c0": {
+    "id": "Perfume_e3e705c0",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "Glass"
+  },
+  "Level_6ab27cc4": {
+    "id": "Level_6ab27cc4",
+    "fragility": 0.75,
+    "max_load_kg": 0.4,
+    "material": "Plastic/Glass/Metal"
+  },
+  "Umbrella_bac84862": {
+    "id": "Umbrella_bac84862",
+    "fragility": 0.3,
+    "max_load_kg": 2.0,
+    "material": "Metal"
+  },
+  "Perfume_7953e463": {
+    "id": "Perfume_7953e463",
+    "fragility": 0.9,
+    "max_load_kg": 0.1,
+    "material": "Glass"
+  },
+  "Soccer_Ball_2f77a26a": {
+    "id": "Soccer_Ball_2f77a26a",
+    "fragility": 0.1,
+    "max_load_kg": 0.5,
+    "material": "Synthetic"
+  },
+  "Pen_151af3e8": {
+    "id": "Pen_151af3e8",
+    "fragility": 0.2,
+    "max_load_kg": 0.1,
+    "material": "Plastic"
+  },
+  "Shampoo_96a1f471": {
+    "id": "Shampoo_96a1f471",
+    "fragility": 0.1,
+    "max_load_kg": 1.0,
+    "material": "Plastic"
+  },
+  "Sunglasses_00d1cb5a": {
+    "id": "Sunglasses_00d1cb5a",
+    "fragility": 0.7,
+    "max_load_kg": 0.2,
+    "material": "Plastic"
+  },
+  "Pencil_01e28cab": {
+    "id": "Pencil_01e28cab",
+    "fragility": 0.8,
+    "max_load_kg": 0.3,
+    "material": "Wood"
+  },
+  "Ruler_5657ebac": {
+    "id": "Ruler_5657ebac",
+    "fragility": 0.2,
+    "max_load_kg": 0.1,
+    "material": "Plastic"
+  },
+  "Paint_Brush_f74bfe01": {
+    "id": "Paint_Brush_f74bfe01",
+    "fragility": 0.2,
+    "max_load_kg": 0.1,
+    "material": "Wood"
+  },
+  "Pill_Bottle_a617998f": {
+    "id": "Pill_Bottle_a617998f",
+    "fragility": 0.1,
+    "max_load_kg": 5.0,
+    "material": "Plastic"
+  },
+  "Pliers_e3757fce": {
+    "id": "Pliers_e3757fce",
+    "fragility": 0.05,
+    "max_load_kg": 10.0,
+    "material": "Metal"
+  },
+  "Hammer_035efce4": {
+    "id": "Hammer_035efce4",
+    "fragility": 0.05,
+    "max_load_kg": 10.0,
+    "material": "Metal"
+  },
+  "Detergent_811e2e25": {
+    "id": "Detergent_811e2e25",
+    "fragility": 0.1,
+    "max_load_kg": 0.5,
+    "material": "Plastic"
+  },
+  "Bleach_5c7b859d": {
+    "id": "Bleach_5c7b859d",
+    "fragility": 0.1,
+    "max_load_kg": 0.2,
+    "material": "Plastic"
+  },
+  "Cigarettes_7a890511": {
+    "id": "Cigarettes_7a890511",
+    "fragility": 0.4,
+    "max_load_kg": 3.0,
+    "material": "Cardboard"
+  },
+  "Watch_7b8302b8": {
+    "id": "Watch_7b8302b8",
+    "fragility": 0.9,
+    "max_load_kg": 0.2,
+    "material": "Mixed"
+  },
+  "Phone_ea423c67": {
+    "id": "Phone_ea423c67",
+    "fragility": 0.9,
+    "max_load_kg": 0.1,
+    "material": "Mixed"
+  },
+  "Shampoo_2a4e2eba": {
+    "id": "Shampoo_2a4e2eba",
+    "fragility": 0.3,
+    "max_load_kg": 0.8,
+    "material": "Plastic"
+  },
+  "Detergent_4401e614": {
+    "id": "Detergent_4401e614",
+    "fragility": 0.2,
+    "max_load_kg": 7.0,
+    "material": "Plastic"
+  },
+  "Saw_04ad5288": {
+    "id": "Saw_04ad5288",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "Metal"
+  },
+  "Scissors_001d8f96": {
+    "id": "Scissors_001d8f96",
+    "fragility": 0.1,
+    "max_load_kg": 15.0,
+    "material": "Metal"
+  },
+  "Controller_043dc9a9": {
+    "id": "Controller_043dc9a9",
+    "fragility": 0.6,
+    "max_load_kg": 1.5,
+    "material": "Plastic"
+  },
+  "Vial_c3a7aa8d": {
+    "id": "Vial_c3a7aa8d",
+    "fragility": 0.95,
+    "max_load_kg": 0.3,
+    "material": "Glass"
+  },
+  "Toothpaste_109c4312": {
+    "id": "Toothpaste_109c4312",
+    "fragility": 0.1,
+    "max_load_kg": 0.8,
+    "material": "Plastic"
+  },
+  "Notebook_fccc83cc": {
+    "id": "Notebook_fccc83cc",
+    "fragility": 0.35,
+    "max_load_kg": 1.5,
+    "material": "Paper"
+  },
+  "Lighter_e58ee4e0": {
+    "id": "Lighter_e58ee4e0",
+    "fragility": 0.25,
+    "max_load_kg": 2.5,
+    "material": "Plastic"
+  },
+  "Tape_Measure_11307d06": {
+    "id": "Tape_Measure_11307d06",
+    "fragility": 0.15,
+    "max_load_kg": 7.0,
+    "material": "Plastic/Metal"
+  },
+  "Controller_0a7d9f70": {
+    "id": "Controller_0a7d9f70",
+    "fragility": 0.5,
+    "max_load_kg": 4.0,
+    "material": "Plastic/Electronics"
+  },
+  "Toothbrush_f3e2ea0d": {
+    "id": "Toothbrush_f3e2ea0d",
+    "fragility": 0.1,
+    "max_load_kg": 1.8,
+    "material": "Plastic"
+  },
+  "Stapler_fa49952c": {
+    "id": "Stapler_fa49952c",
+    "fragility": 0.1,
+    "max_load_kg": 6.0,
+    "material": "Metal/Plastic"
+  },
+  "Soap_528f0249": {
+    "id": "Soap_528f0249",
+    "fragility": 0.05,
+    "max_load_kg": 12.0,
+    "material": "Soap"
+  },
+  "Hammer_4dfd32bb": {
+    "id": "Hammer_4dfd32bb",
+    "fragility": 0.01,
+    "max_load_kg": 75.0,
+    "material": "Metal/Wood"
+  },
+  "Bleach_c9511b43": {
+    "id": "Bleach_c9511b43",
+    "fragility": 0.2,
+    "max_load_kg": 3.0,
+    "material": "Plastic"
+  },
+  "Eraser_c4e7f8a9": {
+    "id": "Eraser_c4e7f8a9",
+    "fragility": 0.1,
+    "max_load_kg": 0.5,
+    "material": "Rubber"
+  },
+  "Toothbrush_2ddde85e": {
+    "id": "Toothbrush_2ddde85e",
+    "fragility": 0.2,
+    "max_load_kg": 2.0,
+    "material": "Plastic"
+  },
+  "Calculator_054be0c3": {
+    "id": "Calculator_054be0c3",
+    "fragility": 0.6,
+    "max_load_kg": 1.0,
+    "material": "Plastic/Electronics"
+  },
+  "Spray_Bottle_889b89ea": {
+    "id": "Spray_Bottle_889b89ea",
+    "fragility": 0.3,
+    "max_load_kg": 2.0,
+    "material": "Plastic"
+  },
+  "Soap_b53852c2": {
+    "id": "Soap_b53852c2",
+    "fragility": 0.1,
+    "max_load_kg": 0.2,
+    "material": "Organic"
+  },
+  "Drill_023c84c3": {
+    "id": "Drill_023c84c3",
+    "fragility": 0.4,
+    "max_load_kg": 5.0,
+    "material": "Metal/Plastic"
+  },
+  "Cigarettes_73663d0f": {
+    "id": "Cigarettes_73663d0f",
+    "fragility": 0.6,
+    "max_load_kg": 0.5,
+    "material": "Paper/Tobacco"
+  },
+  "Level_5d48aad5": {
+    "id": "Level_5d48aad5",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "Plastic/Glass"
+  },
+  "Pill_Bottle_c5bfdf00": {
+    "id": "Pill_Bottle_c5bfdf00",
+    "fragility": 0.3,
+    "max_load_kg": 3.0,
+    "material": "Plastic"
+  },
+  "Pliers_c98bd768": {
+    "id": "Pliers_c98bd768",
+    "fragility": 0.1,
+    "max_load_kg": 50.0,
+    "material": "Metal"
+  },
+  "Umbrella_f21a2fe1": {
+    "id": "Umbrella_f21a2fe1",
+    "fragility": 0.4,
+    "max_load_kg": 1.0,
+    "material": "Fabric/Metal/Plastic"
+  },
+  "Tape_2159e8b2": {
+    "id": "Tape_2159e8b2",
+    "fragility": 0.2,
+    "max_load_kg": 0.5,
+    "material": "Plastic/Cardboard"
+  },
+  "Stapler_0adcf177": {
+    "id": "Stapler_0adcf177",
+    "fragility": 0.1,
+    "max_load_kg": 20.0,
+    "material": "Metal"
+  },
+  "Saw_00602ef5": {
+    "id": "Saw_00602ef5",
+    "fragility": 0.1,
+    "max_load_kg": 5.0,
+    "material": "metal"
+  },
+  "Detergent_072fe13c": {
+    "id": "Detergent_072fe13c",
+    "fragility": 0.3,
+    "max_load_kg": 2.5,
+    "material": "plastic"
+  },
+  "Vial_29a88828": {
+    "id": "Vial_29a88828",
+    "fragility": 0.9,
+    "max_load_kg": 0.2,
+    "material": "glass"
+  },
+  "Drill_a2ed0147": {
+    "id": "Drill_a2ed0147",
+    "fragility": 0.15,
+    "max_load_kg": 20.0,
+    "material": "metal/plastic composite"
+  },
+  "Watch_0c8cd630": {
+    "id": "Watch_0c8cd630",
+    "fragility": 0.85,
+    "max_load_kg": 1.0,
+    "material": "glass/metal composite"
+  },
+  "Medicine_0dad0475": {
+    "id": "Medicine_0dad0475",
+    "fragility": 0.4,
+    "max_load_kg": 1.5,
+    "material": "cardboard"
+  },
+  "board_8": {
+    "id": "board_8",
+    "fragility": 0.4,
+    "max_load_kg": 8.0,
+    "material": "Wood"
+  },
+  "board_10": {
+    "id": "board_10",
+    "fragility": 0.4,
+    "max_load_kg": 3.0,
+    "material": "Wood"
+  },
+  "board_18": {
+    "id": "board_18",
+    "fragility": 0.4,
+    "max_load_kg": 5.0,
+    "material": "Wood"
+  },
+  "board_2": {
+    "id": "board_2",
+    "fragility": 0.4,
+    "max_load_kg": 8.0,
+    "material": "Wood"
+  },
+  "board_9": {
+    "id": "board_9",
+    "fragility": 0.4,
+    "max_load_kg": 3.0,
+    "material": "Wood"
+  },
+  "board_7": {
+    "id": "board_7",
+    "fragility": 0.4,
+    "max_load_kg": 5.0,
+    "material": "Wood"
+  },
+  "board_17": {
+    "id": "board_17",
+    "fragility": 0.4,
+    "max_load_kg": 5.0,
+    "material": "Wood"
+  },
+  "board_13": {
+    "id": "board_13",
+    "fragility": 0.4,
+    "max_load_kg": 3.0,
+    "material": "Wood"
+  },
+  "board_6": {
+    "id": "board_6",
+    "fragility": 0.4,
+    "max_load_kg": 5.0,
+    "material": "wood"
+  },
+  "board_14": {
+    "id": "board_14",
+    "fragility": 0.4,
+    "max_load_kg": 5.0,
+    "material": "wood"
+  },
+  "board_19": {
+    "id": "board_19",
+    "fragility": 0.4,
+    "max_load_kg": 5.0,
+    "material": "wood"
+  },
+  "board_15": {
+    "id": "board_15",
+    "fragility": 0.4,
+    "max_load_kg": 5.0,
+    "material": "wood"
+  },
+  "board_1": {
+    "id": "board_1",
+    "fragility": 0.4,
+    "max_load_kg": 5.0,
+    "material": "wood"
+  },
+  "board_0": {
+    "id": "board_0",
+    "fragility": 0.3,
+    "max_load_kg": 3.0,
+    "material": "composite"
+  },
+  "bowl_94_": {
+    "id": "bowl_94_",
+    "fragility": 0.9,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "board_3": {
+    "id": "board_3",
+    "fragility": 0.35,
+    "max_load_kg": 8.0,
+    "material": "wood"
+  },
+  "board_12": {
+    "id": "board_12",
+    "fragility": 0.35,
+    "max_load_kg": 8.0,
+    "material": "wood"
+  },
+  "board_5": {
+    "id": "board_5",
+    "fragility": 0.45,
+    "max_load_kg": 5.0,
+    "material": "wood"
+  },
+  "board_4": {
+    "id": "board_4",
+    "fragility": 0.55,
+    "max_load_kg": 8.0,
+    "material": "wood composite"
+  },
+  "board_11": {
+    "id": "board_11",
+    "fragility": 0.35,
+    "max_load_kg": 10.0,
+    "material": "Wood composite"
+  },
+  "board_16": {
+    "id": "board_16",
+    "fragility": 0.3,
+    "max_load_kg": 3.5,
+    "material": "wood"
+  },
+  "can_poisson_007": {
+    "id": "can_poisson_007",
+    "fragility": 0.1,
+    "max_load_kg": 8.0,
+    "material": "metal"
+  },
+  "Doughnut_33d98be6": {
+    "id": "Doughnut_33d98be6",
+    "fragility": 0.7,
+    "max_load_kg": 0.1,
+    "material": "dough"
+  },
+  "Bowl_37823374": {
+    "id": "Bowl_37823374",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "ceramic"
+  },
+  "Orange_68524112": {
+    "id": "Orange_68524112",
+    "fragility": 0.6,
+    "max_load_kg": 0.15,
+    "material": "fruit"
+  },
+  "Lemon_59138070": {
+    "id": "Lemon_59138070",
+    "fragility": 0.6,
+    "max_load_kg": 2.5,
+    "material": "fruit"
+  },
+  "Bottle_26733e51": {
+    "id": "Bottle_26733e51",
+    "fragility": 0.85,
+    "max_load_kg": 0.4,
+    "material": "glass"
+  },
+  "Spatula_c23d1553": {
+    "id": "Spatula_c23d1553",
+    "fragility": 0.2,
+    "max_load_kg": 5.0,
+    "material": "metal"
+  },
+  "Tomato_017eaa0c": {
+    "id": "Tomato_017eaa0c",
+    "fragility": 0.7,
+    "max_load_kg": 0.3,
+    "material": "organic"
+  },
+  "toilet_paper": {
+    "id": "toilet_paper",
+    "fragility": 0.1,
+    "max_load_kg": 0.5,
+    "material": "paper"
+  },
+  "choco_pie_box": {
+    "id": "choco_pie_box",
+    "fragility": 0.1,
+    "max_load_kg": 1.0,
+    "material": "cardboard"
+  },
+  "mug": {
+    "id": "mug",
+    "fragility": 0.9,
+    "max_load_kg": 0.3,
+    "material": "ceramic"
+  },
+  "cream_bottle": {
+    "id": "cream_bottle",
+    "fragility": 0.1,
+    "max_load_kg": 0.5,
+    "material": "plastic"
+  },
+  "kitchen_knife": {
+    "id": "kitchen_knife",
+    "fragility": 0.05,
+    "max_load_kg": 2.0,
+    "material": "metal"
+  },
+  "orange_0": {
+    "id": "orange_0",
+    "fragility": 0.6,
+    "max_load_kg": 0.3,
+    "material": "fruit"
+  },
+  "screwdriver": {
+    "id": "screwdriver",
+    "fragility": 0.05,
+    "max_load_kg": 2.0,
+    "material": "metal"
+  },
+  "banana_0": {
+    "id": "banana_0",
+    "fragility": 0.5,
+    "max_load_kg": 0.3,
+    "material": "fruit"
+  },
+  "pliers": {
+    "id": "pliers",
+    "fragility": 0.1,
+    "max_load_kg": 3.0,
+    "material": "metal"
+  },
+  "orange_1": {
+    "id": "orange_1",
+    "fragility": 0.6,
+    "max_load_kg": 0.3,
+    "material": "fruit"
+  },
+  "banana_1": {
+    "id": "banana_1",
+    "fragility": 0.5,
+    "max_load_kg": 0.3,
+    "material": "fruit"
+  },
+  "thermos": {
+    "id": "thermos",
+    "fragility": 0.1,
+    "max_load_kg": 1.0,
+    "material": "metal"
+  },
+  "powder_box": {
+    "id": "powder_box",
+    "fragility": 0.1,
+    "max_load_kg": 0.7,
+    "material": "cardboard"
+  },
+  "tea_box": {
+    "id": "tea_box",
+    "fragility": 0.1,
+    "max_load_kg": 0.5,
+    "material": "cardboard"
+  },
+  "perfume_box": {
+    "id": "perfume_box",
+    "fragility": 0.3,
+    "max_load_kg": 0.3,
+    "material": "cardboard"
+  },
+  "ear_cleaner": {
+    "id": "ear_cleaner",
+    "fragility": 0.1,
+    "max_load_kg": 0.2,
+    "material": "plastic"
+  },
+  "Skillet_Lid": {
+    "id": "Skillet_Lid",
+    "fragility": 0.1,
+    "max_load_kg": 1.0,
+    "material": "metal"
+  },
+  "Banana_ade2b59f": {
+    "id": "Banana_ade2b59f",
+    "fragility": 0.6,
+    "max_load_kg": 0.5,
+    "material": "organic"
+  },
+  "Strawberry_00380c3f": {
+    "id": "Strawberry_00380c3f",
+    "fragility": 0.7,
+    "max_load_kg": 0.5,
+    "material": "organic"
+  },
+  "Bread_0222b2e4": {
+    "id": "Bread_0222b2e4",
+    "fragility": 0.6,
+    "max_load_kg": 0.5,
+    "material": "organic"
+  },
+  "Cake_0002c6ea": {
+    "id": "Cake_0002c6ea",
+    "fragility": 0.7,
+    "max_load_kg": 1.0,
+    "material": "organic"
+  },
+  "Vase_5ae05087": {
+    "id": "Vase_5ae05087",
+    "fragility": 0.9,
+    "max_load_kg": 0.5,
+    "material": "ceramic"
+  },
+  "Drill_18f78871": {
+    "id": "Drill_18f78871",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Hammer_93ac3e24": {
+    "id": "Hammer_93ac3e24",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Hammer_976b4290": {
+    "id": "Hammer_976b4290",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Screwdriver_c31402b4": {
+    "id": "Screwdriver_c31402b4",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Screwdriver_fe627250": {
+    "id": "Screwdriver_fe627250",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Scissors_0d26e1fd": {
+    "id": "Scissors_0d26e1fd",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Scissors_3596c955": {
+    "id": "Scissors_3596c955",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Scissors_7c483413": {
+    "id": "Scissors_7c483413",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Wrench_04ac24f0": {
+    "id": "Wrench_04ac24f0",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Wrench_35dda11c": {
+    "id": "Wrench_35dda11c",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Wrench_4b3176e4": {
+    "id": "Wrench_4b3176e4",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Wrench_c871c724": {
+    "id": "Wrench_c871c724",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Pliers_00794185": {
+    "id": "Pliers_00794185",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Pliers_0e6bc800": {
+    "id": "Pliers_0e6bc800",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Pliers_3a5c7feb": {
+    "id": "Pliers_3a5c7feb",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Saw_ed90d51a": {
+    "id": "Saw_ed90d51a",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "metal"
+  },
+  "Ruler_0087a622": {
+    "id": "Ruler_0087a622",
+    "fragility": 0.2,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Ruler_91e4a821": {
+    "id": "Ruler_91e4a821",
+    "fragility": 0.2,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Ruler_de691d14": {
+    "id": "Ruler_de691d14",
+    "fragility": 0.2,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Ruler_e1684983": {
+    "id": "Ruler_e1684983",
+    "fragility": 0.2,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Stapler_eb02cd20": {
+    "id": "Stapler_eb02cd20",
+    "fragility": 0.2,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Stapler_f4895029": {
+    "id": "Stapler_f4895029",
+    "fragility": 0.2,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Tape_9b8f2241": {
+    "id": "Tape_9b8f2241",
+    "fragility": 0.2,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Tape_d595b87c": {
+    "id": "Tape_d595b87c",
+    "fragility": 0.2,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Pen_03166e7f": {
+    "id": "Pen_03166e7f",
+    "fragility": 0.1,
+    "max_load_kg": 2.0,
+    "material": "plastic"
+  },
+  "Pen_18e3dd35": {
+    "id": "Pen_18e3dd35",
+    "fragility": 0.1,
+    "max_load_kg": 2.0,
+    "material": "plastic"
+  },
+  "Pencil_5ada8b1b": {
+    "id": "Pencil_5ada8b1b",
+    "fragility": 0.7,
+    "max_load_kg": 1.0,
+    "material": "wood"
+  },
+  "Pencil_e642950d": {
+    "id": "Pencil_e642950d",
+    "fragility": 0.7,
+    "max_load_kg": 1.0,
+    "material": "wood"
+  },
+  "Eraser_5d9c4951": {
+    "id": "Eraser_5d9c4951",
+    "fragility": 0.4,
+    "max_load_kg": 1.0,
+    "material": "rubber"
+  },
+  "Eraser_92b7fe4f": {
+    "id": "Eraser_92b7fe4f",
+    "fragility": 0.4,
+    "max_load_kg": 1.0,
+    "material": "rubber"
+  },
+  "Notebook_79f30cb4": {
+    "id": "Notebook_79f30cb4",
+    "fragility": 0.3,
+    "max_load_kg": 1.0,
+    "material": "paper"
+  },
+  "Notebook_a5483e74": {
+    "id": "Notebook_a5483e74",
+    "fragility": 0.3,
+    "max_load_kg": 1.0,
+    "material": "paper"
+  },
+  "Notebook_e35406e6": {
+    "id": "Notebook_e35406e6",
+    "fragility": 0.3,
+    "max_load_kg": 1.0,
+    "material": "paper"
+  },
+  "Notebook_f4299cc4": {
+    "id": "Notebook_f4299cc4",
+    "fragility": 0.3,
+    "max_load_kg": 1.0,
+    "material": "paper"
+  },
+  "Book_0574df9d": {
+    "id": "Book_0574df9d",
+    "fragility": 0.3,
+    "max_load_kg": 1.0,
+    "material": "paper"
+  },
+  "Book_30dddada": {
+    "id": "Book_30dddada",
+    "fragility": 0.3,
+    "max_load_kg": 1.0,
+    "material": "paper"
+  },
+  "Book_a98eb89f": {
+    "id": "Book_a98eb89f",
+    "fragility": 0.3,
+    "max_load_kg": 1.0,
+    "material": "paper"
+  },
+  "Soccer_Ball_0a96f1f1": {
+    "id": "Soccer_Ball_0a96f1f1",
+    "fragility": 0.5,
+    "max_load_kg": 2.0,
+    "material": "synthetic"
+  },
+  "Soccer_Ball_607bca1f": {
+    "id": "Soccer_Ball_607bca1f",
+    "fragility": 0.5,
+    "max_load_kg": 2.0,
+    "material": "synthetic"
+  },
+  "Soccer_Ball_e393be9a": {
+    "id": "Soccer_Ball_e393be9a",
+    "fragility": 0.5,
+    "max_load_kg": 2.0,
+    "material": "synthetic"
+  },
+  "Tape_Measure_5737180a": {
+    "id": "Tape_Measure_5737180a",
+    "fragility": 0.2,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Tape_Measure_95882cad": {
+    "id": "Tape_Measure_95882cad",
+    "fragility": 0.2,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Tape_Measure_d1d1c4b2": {
+    "id": "Tape_Measure_d1d1c4b2",
+    "fragility": 0.2,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Level_51c8e8de": {
+    "id": "Level_51c8e8de",
+    "fragility": 0.8,
+    "max_load_kg": 0.5,
+    "material": "metal"
+  },
+  "Level_b6838aaf": {
+    "id": "Level_b6838aaf",
+    "fragility": 0.8,
+    "max_load_kg": 0.5,
+    "material": "metal"
+  },
+  "Paint_Brush_55ef65b7": {
+    "id": "Paint_Brush_55ef65b7",
+    "fragility": 0.3,
+    "max_load_kg": 0.5,
+    "material": "wood"
+  },
+  "Paint_Brush_5e68e46f": {
+    "id": "Paint_Brush_5e68e46f",
+    "fragility": 0.3,
+    "max_load_kg": 0.5,
+    "material": "wood"
+  },
+  "Calculator_17be370c": {
+    "id": "Calculator_17be370c",
+    "fragility": 0.2,
+    "max_load_kg": 2.0,
+    "material": "plastic"
+  },
+  "Calculator_4fc9664b": {
+    "id": "Calculator_4fc9664b",
+    "fragility": 0.2,
+    "max_load_kg": 2.0,
+    "material": "plastic"
+  },
+  "Calculator_85e43288": {
+    "id": "Calculator_85e43288",
+    "fragility": 0.2,
+    "max_load_kg": 2.0,
+    "material": "plastic"
+  },
+  "Detergent_68a23aa7": {
+    "id": "Detergent_68a23aa7",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "plastic"
+  },
+  "Detergent_b75ebab8": {
+    "id": "Detergent_b75ebab8",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "plastic"
+  },
+  "Shampoo_58a02d15": {
+    "id": "Shampoo_58a02d15",
+    "fragility": 0.1,
+    "max_load_kg": 2.0,
+    "material": "plastic"
+  },
+  "Soap_127148e2": {
+    "id": "Soap_127148e2",
+    "fragility": 0.4,
+    "max_load_kg": 0.5,
+    "material": "organic"
+  },
+  "Toothbrush_7b9cb39e": {
+    "id": "Toothbrush_7b9cb39e",
+    "fragility": 0.3,
+    "max_load_kg": 0.5,
+    "material": "plastic"
+  },
+  "Toothbrush_920597e8": {
+    "id": "Toothbrush_920597e8",
+    "fragility": 0.3,
+    "max_load_kg": 0.5,
+    "material": "plastic"
+  },
+  "Toothbrush_c4d91f74": {
+    "id": "Toothbrush_c4d91f74",
+    "fragility": 0.3,
+    "max_load_kg": 0.5,
+    "material": "plastic"
+  },
+  "Toothpaste_4fb86aec": {
+    "id": "Toothpaste_4fb86aec",
+    "fragility": 0.1,
+    "max_load_kg": 1.0,
+    "material": "plastic"
+  },
+  "Toothpaste_fca3e384": {
+    "id": "Toothpaste_fca3e384",
+    "fragility": 0.1,
+    "max_load_kg": 1.0,
+    "material": "plastic"
+  },
+  "Medicine_4bc52e02": {
+    "id": "Medicine_4bc52e02",
+    "fragility": 0.5,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Medicine_6dfc256e": {
+    "id": "Medicine_6dfc256e",
+    "fragility": 0.5,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Medicine_c5c360e2": {
+    "id": "Medicine_c5c360e2",
+    "fragility": 0.5,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Medicine_e1ef0cd1": {
+    "id": "Medicine_e1ef0cd1",
+    "fragility": 0.5,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Pill_Bottle_3075564a": {
+    "id": "Pill_Bottle_3075564a",
+    "fragility": 0.5,
+    "max_load_kg": 5.0,
+    "material": "plastic"
+  },
+  "Controller_332c4b91": {
+    "id": "Controller_332c4b91",
+    "fragility": 0.3,
+    "max_load_kg": 2.0,
+    "material": "plastic"
+  },
+  "Controller_bd954304": {
+    "id": "Controller_bd954304",
+    "fragility": 0.3,
+    "max_load_kg": 2.0,
+    "material": "plastic"
+  },
+  "Phone_5c416044": {
+    "id": "Phone_5c416044",
+    "fragility": 0.8,
+    "max_load_kg": 1.0,
+    "material": "electronic"
+  },
+  "Phone_e8b5f720": {
+    "id": "Phone_e8b5f720",
+    "fragility": 0.8,
+    "max_load_kg": 1.0,
+    "material": "electronic"
+  },
+  "Headphones_4c737628": {
+    "id": "Headphones_4c737628",
+    "fragility": 0.5,
+    "max_load_kg": 1.0,
+    "material": "plastic"
+  },
+  "Headphones_55716497": {
+    "id": "Headphones_55716497",
+    "fragility": 0.5,
+    "max_load_kg": 1.0,
+    "material": "plastic"
+  },
+  "Wallet_25e82e5c": {
+    "id": "Wallet_25e82e5c",
+    "fragility": 0.3,
+    "max_load_kg": 0.5,
+    "material": "leather"
+  },
+  "Wallet_25ea4bd8": {
+    "id": "Wallet_25ea4bd8",
+    "fragility": 0.3,
+    "max_load_kg": 0.5,
+    "material": "leather"
+  },
+  "Wallet_53ab0dbb": {
+    "id": "Wallet_53ab0dbb",
+    "fragility": 0.3,
+    "max_load_kg": 0.5,
+    "material": "leather"
+  },
+  "Wallet_ccfcc4ae": {
+    "id": "Wallet_ccfcc4ae",
+    "fragility": 0.3,
+    "max_load_kg": 0.5,
+    "material": "leather"
+  },
+  "Sunglasses_69d530f7": {
+    "id": "Sunglasses_69d530f7",
+    "fragility": 0.8,
+    "max_load_kg": 0.5,
+    "material": "plastic"
+  },
+  "Sunglasses_7d9529af": {
+    "id": "Sunglasses_7d9529af",
+    "fragility": 0.8,
+    "max_load_kg": 0.5,
+    "material": "plastic"
+  },
+  "Watch_af31e837": {
+    "id": "Watch_af31e837",
+    "fragility": 0.7,
+    "max_load_kg": 1.0,
+    "material": "metal"
+  },
+  "Watch_b6838aaf": {
+    "id": "Watch_b6838aaf",
+    "fragility": 0.7,
+    "max_load_kg": 1.0,
+    "material": "metal"
+  },
+  "Umbrella_6c4cdf27": {
+    "id": "Umbrella_6c4cdf27",
+    "fragility": 0.2,
+    "max_load_kg": 1.0,
+    "material": "fabric"
+  },
+  "Lighter_2661cf97": {
+    "id": "Lighter_2661cf97",
+    "fragility": 0.2,
+    "max_load_kg": 0.5,
+    "material": "plastic"
+  },
+  "Lighter_b8ef7ff0": {
+    "id": "Lighter_b8ef7ff0",
+    "fragility": 0.2,
+    "max_load_kg": 0.5,
+    "material": "plastic"
+  },
+  "Cigarettes_0b5d6a99": {
+    "id": "Cigarettes_0b5d6a99",
+    "fragility": 0.2,
+    "max_load_kg": 0.5,
+    "material": "paper"
+  },
+  "Spray_Bottle_ce1f5cfa": {
+    "id": "Spray_Bottle_ce1f5cfa",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "plastic"
+  },
+  "Spray_Bottle_dbf5eb75": {
+    "id": "Spray_Bottle_dbf5eb75",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "plastic"
+  },
+  "Bleach_8cb58515": {
+    "id": "Bleach_8cb58515",
+    "fragility": 0.1,
+    "max_load_kg": 10.0,
+    "material": "plastic"
+  },
+  "Perfume_17aad172": {
+    "id": "Perfume_17aad172",
+    "fragility": 0.8,
+    "max_load_kg": 0.5,
+    "material": "glass"
+  },
+  "Perfume_c5d40270": {
+    "id": "Perfume_c5d40270",
+    "fragility": 0.8,
+    "max_load_kg": 0.5,
+    "material": "glass"
+  }
+}

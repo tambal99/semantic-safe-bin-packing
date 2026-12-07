@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semantic-packing"
+version = "1.0.0"
+description = "Semantic safety in robotic 3D bin packing through multi-level LLM reasoning (research code)"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+license = { text = "MIT" }
+authors = [
+    { name = "Ulugbek Tukhtapulatov" },
+    { name = "Ibragim Atadjanov" },
+    { name = "Arsen Abdulali" },
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

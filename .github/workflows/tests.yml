@@ -1,0 +1,23 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  cpu-tests:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: |
+          pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+          pip install -e .
+      - name: Tests (no datasets, no API key)
+        env:
+          MPLBACKEND: Agg
+        run: python -m pytest -q
+      - name: Offline reproduction of the manuscript tables
+        env:
+          MPLBACKEND: Agg
+        run: python experiments/reproduce_paper.py --offline

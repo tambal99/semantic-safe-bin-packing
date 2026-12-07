@@ -1,0 +1,2444 @@
+{
+ "description": "Stress-test instances of the manuscript: object ids in arrival order, frozen semantic tags and masses (kg) per seed. Produced by experiment.sample_batch(pool, seed) with the frozen labels; identical for every configuration of a seed.",
+ "instances": [
+  {
+   "seed": 0,
+   "object_ids": [
+    "073-H Lego Duplo",
+    "063-D Marbles",
+    "Large_Clamp",
+    "Master_Chef_Can",
+    "Timer",
+    "Tomato_Soup_Can",
+    "073-I Lego Duplo",
+    "Apple",
+    "065-E Cups",
+    "Wine_Glass",
+    "065-F Cups",
+    "070-B Colored Wood Blocks",
+    "Softball",
+    "Knife",
+    "071 Nine Hole Peg Test",
+    "065-B Cups",
+    "Fork",
+    "Skillet_Lid",
+    "Baseball",
+    "065-I Cups",
+    "072-F Toy Airplane",
+    "072-D Toy Airplane",
+    "Banana",
+    "073-F Lego Duplo",
+    "Phillips_Screwdriver",
+    "059 Chain",
+    "063-B Marbles",
+    "072-I Toy Airplane",
+    "Strawberry",
+    "073-A Lego Duplo"
+   ],
+   "oversized_ids": [],
+   "tags": {
+    "073-H Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "063-D Marbles": [
+     "fragile",
+     "glass",
+     "light",
+     "medium",
+     "rollable",
+     "spherical",
+     "unknown"
+    ],
+    "Large_Clamp": [
+     "heavy",
+     "tool"
+    ],
+    "Master_Chef_Can": [
+     "cylindrical",
+     "food_can",
+     "heavy",
+     "stackable"
+    ],
+    "Timer": [
+     "compact",
+     "medium",
+     "misc"
+    ],
+    "Tomato_Soup_Can": [
+     "cylindrical",
+     "food_can",
+     "medium",
+     "stackable"
+    ],
+    "073-I Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Apple": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "065-E Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "Wine_Glass": [
+     "dishware",
+     "fragile",
+     "glass",
+     "hollow"
+    ],
+    "065-F Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "070-B Colored Wood Blocks": [
+     "medium",
+     "rectangular",
+     "stackable",
+     "toy"
+    ],
+    "Softball": [
+     "medium",
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "Knife": [
+     "elongated",
+     "light",
+     "sharp",
+     "utensil"
+    ],
+    "071 Nine Hole Peg Test": [
+     "medium",
+     "unknown"
+    ],
+    "065-B Cups": [
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "Fork": [
+     "elongated",
+     "light",
+     "sharp",
+     "utensil"
+    ],
+    "Skillet_Lid": [
+     "circular",
+     "cookware",
+     "flat",
+     "stackable"
+    ],
+    "Baseball": [
+     "rollable",
+     "small",
+     "spherical",
+     "sports"
+    ],
+    "065-I Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "072-F Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "072-D Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "Banana": [
+     "curved",
+     "fragile",
+     "fruit",
+     "light"
+    ],
+    "073-F Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Phillips_Screwdriver": [
+     "elongated",
+     "medium",
+     "tool"
+    ],
+    "059 Chain": [
+     "medium",
+     "unknown"
+    ],
+    "063-B Marbles": [
+     "fragile",
+     "glass",
+     "light",
+     "medium",
+     "rollable",
+     "spherical",
+     "unknown"
+    ],
+    "072-I Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "Strawberry": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "073-A Lego Duplo": [
+     "medium",
+     "toy"
+    ]
+   },
+   "mass_kg": {
+    "073-H Lego Duplo": 0.3,
+    "063-D Marbles": 0.15,
+    "Large_Clamp": 0.262,
+    "Master_Chef_Can": 0.414,
+    "Timer": 0.13,
+    "Tomato_Soup_Can": 0.349,
+    "073-I Lego Duplo": 0.3,
+    "Apple": 0.068,
+    "065-E Cups": 0.15,
+    "Wine_Glass": 0.133,
+    "065-F Cups": 0.15,
+    "070-B Colored Wood Blocks": 0.3,
+    "Softball": 0.187,
+    "Knife": 0.029,
+    "071 Nine Hole Peg Test": 0.3,
+    "065-B Cups": 0.15,
+    "Fork": 0.034,
+    "Skillet_Lid": 0.206,
+    "Baseball": 0.148,
+    "065-I Cups": 0.15,
+    "072-F Toy Airplane": 0.3,
+    "072-D Toy Airplane": 0.3,
+    "Banana": 0.066,
+    "073-F Lego Duplo": 0.3,
+    "Phillips_Screwdriver": 0.097,
+    "059 Chain": 0.3,
+    "063-B Marbles": 0.15,
+    "072-I Toy Airplane": 0.3,
+    "Strawberry": 0.018,
+    "073-A Lego Duplo": 0.3
+   }
+  },
+  {
+   "seed": 1,
+   "object_ids": [
+    "Key",
+    "065-I Cups",
+    "073-F Lego Duplo",
+    "Tennis_Ball",
+    "Small_Clamp",
+    "Apple",
+    "063-D Marbles",
+    "072-A Toy Airplane",
+    "065-F Cups",
+    "Banana",
+    "Cracker_Box",
+    "Plastic_Nut",
+    "072-F Toy Airplane",
+    "073-J Lego Duplo",
+    "072-K Toy Airplane",
+    "065-J Cups",
+    "Bowl",
+    "Large_Marker",
+    "Master_Chef_Can",
+    "Fork",
+    "073-B Lego Duplo",
+    "Knife",
+    "Sponge",
+    "059 Chain",
+    "065-E Cups",
+    "Pudding_Box",
+    "Spoon",
+    "Orange",
+    "Windex_Bottle",
+    "Wood_Block"
+   ],
+   "oversized_ids": [
+    "Key",
+    "Plastic_Nut"
+   ],
+   "tags": {
+    "Key": [
+     "elongated",
+     "hardware",
+     "light",
+     "small"
+    ],
+    "065-I Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "073-F Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Tennis_Ball": [
+     "light",
+     "rollable",
+     "small",
+     "spherical",
+     "sports"
+    ],
+    "Small_Clamp": [
+     "medium",
+     "tool"
+    ],
+    "Apple": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "063-D Marbles": [
+     "fragile",
+     "glass",
+     "light",
+     "medium",
+     "rollable",
+     "spherical",
+     "unknown"
+    ],
+    "072-A Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "065-F Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "Banana": [
+     "curved",
+     "fragile",
+     "fruit",
+     "light"
+    ],
+    "Cracker_Box": [
+     "food_box",
+     "medium",
+     "rectangular",
+     "stackable"
+    ],
+    "Plastic_Nut": [
+     "hardware",
+     "light",
+     "small"
+    ],
+    "072-F Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "073-J Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "072-K Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "065-J Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "Bowl": [
+     "ceramic",
+     "dishware",
+     "fragile",
+     "hollow",
+     "stackable"
+    ],
+    "Large_Marker": [
+     "cylindrical",
+     "elongated",
+     "light",
+     "stationery"
+    ],
+    "Master_Chef_Can": [
+     "cylindrical",
+     "food_can",
+     "heavy",
+     "stackable"
+    ],
+    "Fork": [
+     "elongated",
+     "light",
+     "sharp",
+     "utensil"
+    ],
+    "073-B Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Knife": [
+     "elongated",
+     "light",
+     "sharp",
+     "utensil"
+    ],
+    "Sponge": [
+     "cleaning",
+     "deformable",
+     "light",
+     "soft"
+    ],
+    "059 Chain": [
+     "medium",
+     "unknown"
+    ],
+    "065-E Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "Pudding_Box": [
+     "food_box",
+     "rectangular",
+     "small",
+     "stackable"
+    ],
+    "Spoon": [
+     "elongated",
+     "light",
+     "utensil"
+    ],
+    "Orange": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "Windex_Bottle": [
+     "bottle",
+     "cylindrical",
+     "medium"
+    ],
+    "Wood_Block": [
+     "heavy",
+     "rectangular",
+     "stackable",
+     "toy"
+    ]
+   },
+   "mass_kg": {
+    "Key": 0.012,
+    "065-I Cups": 0.15,
+    "073-F Lego Duplo": 0.3,
+    "Tennis_Ball": 0.058,
+    "Small_Clamp": 0.125,
+    "Apple": 0.068,
+    "063-D Marbles": 0.15,
+    "072-A Toy Airplane": 0.3,
+    "065-F Cups": 0.15,
+    "Banana": 0.066,
+    "Cracker_Box": 0.411,
+    "Plastic_Nut": 0.003,
+    "072-F Toy Airplane": 0.3,
+    "073-J Lego Duplo": 0.3,
+    "072-K Toy Airplane": 0.3,
+    "065-J Cups": 0.15,
+    "Bowl": 0.147,
+    "Large_Marker": 0.016,
+    "Master_Chef_Can": 0.414,
+    "Fork": 0.034,
+    "073-B Lego Duplo": 0.3,
+    "Knife": 0.029,
+    "Sponge": 0.008,
+    "059 Chain": 0.3,
+    "065-E Cups": 0.15,
+    "Pudding_Box": 0.187,
+    "Spoon": 0.03,
+    "Orange": 0.047,
+    "Windex_Bottle": 0.625,
+    "Wood_Block": 0.729
+   }
+  },
+  {
+   "seed": 2,
+   "object_ids": [
+    "Lemon",
+    "Plum",
+    "Pitcher",
+    "Apple",
+    "072-G Toy Airplane",
+    "073-J Lego Duplo",
+    "065-J Cups",
+    "Fork",
+    "073-H Lego Duplo",
+    "Bleach_Cleanser",
+    "Orange",
+    "073-C Lego Duplo",
+    "065-C Cups",
+    "Wine_Glass",
+    "Wood_Block",
+    "Power_Drill",
+    "073-I Lego Duplo",
+    "Baseball",
+    "073-A Lego Duplo",
+    "Dice",
+    "Scissors",
+    "Peach",
+    "Softball",
+    "065-B Cups",
+    "Flat_Screwdriver",
+    "073-L Lego Duplo",
+    "Tomato_Soup_Can",
+    "Foam_Brick",
+    "Cracker_Box",
+    "063-B Marbles"
+   ],
+   "oversized_ids": [
+    "072-G Toy Airplane"
+   ],
+   "tags": {
+    "Lemon": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "Plum": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "Pitcher": [
+     "ceramic",
+     "dishware",
+     "fragile",
+     "handle",
+     "hollow"
+    ],
+    "Apple": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "072-G Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "073-J Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "065-J Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "Fork": [
+     "elongated",
+     "light",
+     "sharp",
+     "utensil"
+    ],
+    "073-H Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Bleach_Cleanser": [
+     "bottle",
+     "cylindrical",
+     "heavy",
+     "tall"
+    ],
+    "Orange": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "073-C Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "065-C Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "Wine_Glass": [
+     "dishware",
+     "fragile",
+     "glass",
+     "hollow"
+    ],
+    "Wood_Block": [
+     "heavy",
+     "rectangular",
+     "stackable",
+     "toy"
+    ],
+    "Power_Drill": [
+     "complex_shape",
+     "heavy",
+     "tool"
+    ],
+    "073-I Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Baseball": [
+     "rollable",
+     "small",
+     "spherical",
+     "sports"
+    ],
+    "073-A Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Dice": [
+     "cubic",
+     "light",
+     "small",
+     "toy"
+    ],
+    "Scissors": [
+     "elongated",
+     "sharp",
+     "tool"
+    ],
+    "Peach": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "Softball": [
+     "medium",
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "065-B Cups": [
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "Flat_Screwdriver": [
+     "elongated",
+     "medium",
+     "tool"
+    ],
+    "073-L Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Tomato_Soup_Can": [
+     "cylindrical",
+     "food_can",
+     "medium",
+     "stackable"
+    ],
+    "Foam_Brick": [
+     "light",
+     "rectangular",
+     "soft",
+     "stackable",
+     "toy"
+    ],
+    "Cracker_Box": [
+     "food_box",
+     "medium",
+     "rectangular",
+     "stackable"
+    ],
+    "063-B Marbles": [
+     "fragile",
+     "glass",
+     "light",
+     "medium",
+     "rollable",
+     "spherical",
+     "unknown"
+    ]
+   },
+   "mass_kg": {
+    "Lemon": 0.029,
+    "Plum": 0.025,
+    "Pitcher": 0.178,
+    "Apple": 0.068,
+    "072-G Toy Airplane": 0.3,
+    "073-J Lego Duplo": 0.3,
+    "065-J Cups": 0.15,
+    "Fork": 0.034,
+    "073-H Lego Duplo": 0.3,
+    "Bleach_Cleanser": 1.131,
+    "Orange": 0.047,
+    "073-C Lego Duplo": 0.3,
+    "065-C Cups": 0.15,
+    "Wine_Glass": 0.133,
+    "Wood_Block": 0.729,
+    "Power_Drill": 0.895,
+    "073-I Lego Duplo": 0.3,
+    "Baseball": 0.148,
+    "073-A Lego Duplo": 0.3,
+    "Dice": 0.005,
+    "Scissors": 0.082,
+    "Peach": 0.033,
+    "Softball": 0.187,
+    "065-B Cups": 0.15,
+    "Flat_Screwdriver": 0.098,
+    "073-L Lego Duplo": 0.3,
+    "Tomato_Soup_Can": 0.349,
+    "Foam_Brick": 0.028,
+    "Cracker_Box": 0.411,
+    "063-B Marbles": 0.15
+   }
+  },
+  {
+   "seed": 3,
+   "object_ids": [
+    "Gelatin_Box",
+    "Banana",
+    "065-J Cups",
+    "073-C Lego Duplo",
+    "065-G Cups",
+    "065-I Cups",
+    "Tomato_Soup_Can",
+    "063-D Marbles",
+    "Bleach_Cleanser",
+    "Pear",
+    "Flat_Screwdriver",
+    "Lemon",
+    "Power_Drill",
+    "073-B Lego Duplo",
+    "Orange",
+    "Golf_Ball",
+    "Spatula",
+    "073-D Lego Duplo",
+    "Strawberry",
+    "Plum",
+    "073-L Lego Duplo",
+    "Knife",
+    "063-A Marbles",
+    "Wood_Block",
+    "Mini_Soccer_Ball",
+    "Hammer",
+    "Fork",
+    "Tuna_Fish_Can",
+    "065-B Cups",
+    "Cracker_Box"
+   ],
+   "oversized_ids": [
+    "Hammer"
+   ],
+   "tags": {
+    "Gelatin_Box": [
+     "food_box",
+     "rectangular",
+     "small",
+     "stackable"
+    ],
+    "Banana": [
+     "curved",
+     "fragile",
+     "fruit",
+     "light"
+    ],
+    "065-J Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "073-C Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "065-G Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "065-I Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "Tomato_Soup_Can": [
+     "cylindrical",
+     "food_can",
+     "medium",
+     "stackable"
+    ],
+    "063-D Marbles": [
+     "fragile",
+     "glass",
+     "light",
+     "medium",
+     "rollable",
+     "spherical",
+     "unknown"
+    ],
+    "Bleach_Cleanser": [
+     "bottle",
+     "cylindrical",
+     "heavy",
+     "tall"
+    ],
+    "Pear": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "Flat_Screwdriver": [
+     "elongated",
+     "medium",
+     "tool"
+    ],
+    "Lemon": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "Power_Drill": [
+     "complex_shape",
+     "heavy",
+     "tool"
+    ],
+    "073-B Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Orange": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "Golf_Ball": [
+     "light",
+     "rollable",
+     "small",
+     "spherical",
+     "sports"
+    ],
+    "Spatula": [
+     "elongated",
+     "light",
+     "utensil"
+    ],
+    "073-D Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Strawberry": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "Plum": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "073-L Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Knife": [
+     "elongated",
+     "light",
+     "sharp",
+     "utensil"
+    ],
+    "063-A Marbles": [
+     "light",
+     "medium",
+     "rollable",
+     "spherical",
+     "unknown"
+    ],
+    "Wood_Block": [
+     "heavy",
+     "rectangular",
+     "stackable",
+     "toy"
+    ],
+    "Mini_Soccer_Ball": [
+     "medium",
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "Hammer": [
+     "elongated",
+     "heavy",
+     "tool"
+    ],
+    "Fork": [
+     "elongated",
+     "light",
+     "sharp",
+     "utensil"
+    ],
+    "Tuna_Fish_Can": [
+     "cylindrical",
+     "food_can",
+     "small",
+     "stackable"
+    ],
+    "065-B Cups": [
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "Cracker_Box": [
+     "food_box",
+     "medium",
+     "rectangular",
+     "stackable"
+    ]
+   },
+   "mass_kg": {
+    "Gelatin_Box": 0.097,
+    "Banana": 0.066,
+    "065-J Cups": 0.15,
+    "073-C Lego Duplo": 0.3,
+    "065-G Cups": 0.15,
+    "065-I Cups": 0.15,
+    "Tomato_Soup_Can": 0.349,
+    "063-D Marbles": 0.15,
+    "Bleach_Cleanser": 1.131,
+    "Pear": 0.049,
+    "Flat_Screwdriver": 0.098,
+    "Lemon": 0.029,
+    "Power_Drill": 0.895,
+    "073-B Lego Duplo": 0.3,
+    "Orange": 0.047,
+    "Golf_Ball": 0.046,
+    "Spatula": 0.051,
+    "073-D Lego Duplo": 0.3,
+    "Strawberry": 0.018,
+    "Plum": 0.025,
+    "073-L Lego Duplo": 0.3,
+    "Knife": 0.029,
+    "063-A Marbles": 0.15,
+    "Wood_Block": 0.729,
+    "Mini_Soccer_Ball": 0.123,
+    "Hammer": 0.665,
+    "Fork": 0.034,
+    "Tuna_Fish_Can": 0.171,
+    "065-B Cups": 0.15,
+    "Cracker_Box": 0.411
+   }
+  },
+  {
+   "seed": 4,
+   "object_ids": [
+    "073-L Lego Duplo",
+    "065-F Cups",
+    "Knife",
+    "072-K Toy Airplane",
+    "072-E Toy Airplane",
+    "Bleach_Cleanser",
+    "Hammer",
+    "Fork",
+    "Plate",
+    "072-D Toy Airplane",
+    "Wine_Glass",
+    "073-C Lego Duplo",
+    "059 Chain",
+    "Peach",
+    "Orange",
+    "072-J Toy Airplane",
+    "Foam_Brick",
+    "073-J Lego Duplo",
+    "063-D Marbles",
+    "Tomato_Soup_Can",
+    "065-J Cups",
+    "073-E Lego Duplo",
+    "Master_Chef_Can",
+    "071 Nine Hole Peg Test",
+    "073-I Lego Duplo",
+    "Medium_Clamp",
+    "Mustard_Bottle",
+    "072-G Toy Airplane",
+    "Small_Marker",
+    "063-B Marbles"
+   ],
+   "oversized_ids": [
+    "Hammer",
+    "Plate",
+    "072-G Toy Airplane"
+   ],
+   "tags": {
+    "073-L Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "065-F Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "Knife": [
+     "elongated",
+     "light",
+     "sharp",
+     "utensil"
+    ],
+    "072-K Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "072-E Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "Bleach_Cleanser": [
+     "bottle",
+     "cylindrical",
+     "heavy",
+     "tall"
+    ],
+    "Hammer": [
+     "elongated",
+     "heavy",
+     "tool"
+    ],
+    "Fork": [
+     "elongated",
+     "light",
+     "sharp",
+     "utensil"
+    ],
+    "Plate": [
+     "ceramic",
+     "dishware",
+     "flat",
+     "fragile",
+     "stackable"
+    ],
+    "072-D Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "Wine_Glass": [
+     "dishware",
+     "fragile",
+     "glass",
+     "hollow"
+    ],
+    "073-C Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "059 Chain": [
+     "medium",
+     "unknown"
+    ],
+    "Peach": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "Orange": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "072-J Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "Foam_Brick": [
+     "light",
+     "rectangular",
+     "soft",
+     "stackable",
+     "toy"
+    ],
+    "073-J Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "063-D Marbles": [
+     "fragile",
+     "glass",
+     "light",
+     "medium",
+     "rollable",
+     "spherical",
+     "unknown"
+    ],
+    "Tomato_Soup_Can": [
+     "cylindrical",
+     "food_can",
+     "medium",
+     "stackable"
+    ],
+    "065-J Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "073-E Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Master_Chef_Can": [
+     "cylindrical",
+     "food_can",
+     "heavy",
+     "stackable"
+    ],
+    "071 Nine Hole Peg Test": [
+     "medium",
+     "unknown"
+    ],
+    "073-I Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Medium_Clamp": [
+     "medium",
+     "tool"
+    ],
+    "Mustard_Bottle": [
+     "bottle",
+     "cylindrical",
+     "fragile",
+     "glass",
+     "medium"
+    ],
+    "072-G Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "Small_Marker": [
+     "cylindrical",
+     "light",
+     "small",
+     "stationery"
+    ],
+    "063-B Marbles": [
+     "fragile",
+     "glass",
+     "light",
+     "medium",
+     "rollable",
+     "spherical",
+     "unknown"
+    ]
+   },
+   "mass_kg": {
+    "073-L Lego Duplo": 0.3,
+    "065-F Cups": 0.15,
+    "Knife": 0.029,
+    "072-K Toy Airplane": 0.3,
+    "072-E Toy Airplane": 0.3,
+    "Bleach_Cleanser": 1.131,
+    "Hammer": 0.665,
+    "Fork": 0.034,
+    "Plate": 0.279,
+    "072-D Toy Airplane": 0.3,
+    "Wine_Glass": 0.133,
+    "073-C Lego Duplo": 0.3,
+    "059 Chain": 0.3,
+    "Peach": 0.033,
+    "Orange": 0.047,
+    "072-J Toy Airplane": 0.3,
+    "Foam_Brick": 0.028,
+    "073-J Lego Duplo": 0.3,
+    "063-D Marbles": 0.15,
+    "Tomato_Soup_Can": 0.349,
+    "065-J Cups": 0.15,
+    "073-E Lego Duplo": 0.3,
+    "Master_Chef_Can": 0.414,
+    "071 Nine Hole Peg Test": 0.3,
+    "073-I Lego Duplo": 0.3,
+    "Medium_Clamp": 0.193,
+    "Mustard_Bottle": 0.603,
+    "072-G Toy Airplane": 0.3,
+    "Small_Marker": 0.009,
+    "063-B Marbles": 0.15
+   }
+  },
+  {
+   "seed": 5,
+   "object_ids": [
+    "Chips_Can",
+    "Wood_Block",
+    "Adjustable_Wrench",
+    "Plum",
+    "065-H Cups",
+    "Racquetball",
+    "072-J Toy Airplane",
+    "073-B Lego Duplo",
+    "Large_Clamp",
+    "065-J Cups",
+    "Scissors",
+    "063-D Marbles",
+    "Mustard_Bottle",
+    "072-I Toy Airplane",
+    "Lemon",
+    "Mug",
+    "Softball",
+    "Banana",
+    "065-C Cups",
+    "072-G Toy Airplane",
+    "Knife",
+    "Spoon",
+    "Flat_Screwdriver",
+    "073-J Lego Duplo",
+    "073-I Lego Duplo",
+    "072-F Toy Airplane",
+    "065-G Cups",
+    "070-A Colored Wood Blocks",
+    "072-K Toy Airplane",
+    "Padlock"
+   ],
+   "oversized_ids": [
+    "072-G Toy Airplane"
+   ],
+   "tags": {
+    "Chips_Can": [
+     "cylindrical",
+     "food_can",
+     "medium",
+     "stackable"
+    ],
+    "Wood_Block": [
+     "heavy",
+     "rectangular",
+     "stackable",
+     "toy"
+    ],
+    "Adjustable_Wrench": [
+     "elongated",
+     "heavy",
+     "tool"
+    ],
+    "Plum": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "065-H Cups": [
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "Racquetball": [
+     "light",
+     "rollable",
+     "small",
+     "spherical",
+     "sports"
+    ],
+    "072-J Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "073-B Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Large_Clamp": [
+     "heavy",
+     "tool"
+    ],
+    "065-J Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "Scissors": [
+     "elongated",
+     "sharp",
+     "tool"
+    ],
+    "063-D Marbles": [
+     "fragile",
+     "glass",
+     "light",
+     "medium",
+     "rollable",
+     "spherical",
+     "unknown"
+    ],
+    "Mustard_Bottle": [
+     "bottle",
+     "cylindrical",
+     "fragile",
+     "glass",
+     "medium"
+    ],
+    "072-I Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "Lemon": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "Mug": [
+     "dishware",
+     "fragile",
+     "handle",
+     "hollow"
+    ],
+    "Softball": [
+     "medium",
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "Banana": [
+     "curved",
+     "fragile",
+     "fruit",
+     "light"
+    ],
+    "065-C Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "072-G Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "Knife": [
+     "elongated",
+     "light",
+     "sharp",
+     "utensil"
+    ],
+    "Spoon": [
+     "elongated",
+     "light",
+     "utensil"
+    ],
+    "Flat_Screwdriver": [
+     "elongated",
+     "medium",
+     "tool"
+    ],
+    "073-J Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "073-I Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "072-F Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "065-G Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "070-A Colored Wood Blocks": [
+     "medium",
+     "rectangular",
+     "stackable",
+     "toy"
+    ],
+    "072-K Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "Padlock": [
+     "compact",
+     "hardware",
+     "medium",
+     "metal"
+    ]
+   },
+   "mass_kg": {
+    "Chips_Can": 0.205,
+    "Wood_Block": 0.729,
+    "Adjustable_Wrench": 0.253,
+    "Plum": 0.025,
+    "065-H Cups": 0.15,
+    "Racquetball": 0.041,
+    "072-J Toy Airplane": 0.3,
+    "073-B Lego Duplo": 0.3,
+    "Large_Clamp": 0.262,
+    "065-J Cups": 0.15,
+    "Scissors": 0.082,
+    "063-D Marbles": 0.15,
+    "Mustard_Bottle": 0.603,
+    "072-I Toy Airplane": 0.3,
+    "Lemon": 0.029,
+    "Mug": 0.118,
+    "Softball": 0.187,
+    "Banana": 0.066,
+    "065-C Cups": 0.15,
+    "072-G Toy Airplane": 0.3,
+    "Knife": 0.029,
+    "Spoon": 0.03,
+    "Flat_Screwdriver": 0.098,
+    "073-J Lego Duplo": 0.3,
+    "073-I Lego Duplo": 0.3,
+    "072-F Toy Airplane": 0.3,
+    "065-G Cups": 0.15,
+    "070-A Colored Wood Blocks": 0.3,
+    "072-K Toy Airplane": 0.3,
+    "Padlock": 0.16
+   }
+  },
+  {
+   "seed": 6,
+   "object_ids": [
+    "065-B Cups",
+    "Mug",
+    "Plastic_Nut",
+    "Mustard_Bottle",
+    "Strawberry",
+    "Padlock",
+    "Tennis_Ball",
+    "065-G Cups",
+    "Sponge",
+    "070-A Colored Wood Blocks",
+    "Knife",
+    "072-A Toy Airplane",
+    "073-E Lego Duplo",
+    "Scissors",
+    "Power_Drill",
+    "Pitcher",
+    "Gelatin_Box",
+    "065-F Cups",
+    "063-B Marbles",
+    "Chips_Can",
+    "Bowl",
+    "Large_Clamp",
+    "073-K Lego Duplo",
+    "Fork",
+    "063-D Marbles",
+    "Phillips_Screwdriver",
+    "Apple",
+    "Sugar_Box",
+    "071 Nine Hole Peg Test",
+    "Softball"
+   ],
+   "oversized_ids": [
+    "Plastic_Nut"
+   ],
+   "tags": {
+    "065-B Cups": [
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "Mug": [
+     "dishware",
+     "fragile",
+     "handle",
+     "hollow"
+    ],
+    "Plastic_Nut": [
+     "hardware",
+     "light",
+     "small"
+    ],
+    "Mustard_Bottle": [
+     "bottle",
+     "cylindrical",
+     "fragile",
+     "glass",
+     "medium"
+    ],
+    "Strawberry": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "Padlock": [
+     "compact",
+     "hardware",
+     "medium",
+     "metal"
+    ],
+    "Tennis_Ball": [
+     "light",
+     "rollable",
+     "small",
+     "spherical",
+     "sports"
+    ],
+    "065-G Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "Sponge": [
+     "cleaning",
+     "deformable",
+     "light",
+     "soft"
+    ],
+    "070-A Colored Wood Blocks": [
+     "medium",
+     "rectangular",
+     "stackable",
+     "toy"
+    ],
+    "Knife": [
+     "elongated",
+     "light",
+     "sharp",
+     "utensil"
+    ],
+    "072-A Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "073-E Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Scissors": [
+     "elongated",
+     "sharp",
+     "tool"
+    ],
+    "Power_Drill": [
+     "complex_shape",
+     "heavy",
+     "tool"
+    ],
+    "Pitcher": [
+     "ceramic",
+     "dishware",
+     "fragile",
+     "handle",
+     "hollow"
+    ],
+    "Gelatin_Box": [
+     "food_box",
+     "rectangular",
+     "small",
+     "stackable"
+    ],
+    "065-F Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "063-B Marbles": [
+     "fragile",
+     "glass",
+     "light",
+     "medium",
+     "rollable",
+     "spherical",
+     "unknown"
+    ],
+    "Chips_Can": [
+     "cylindrical",
+     "food_can",
+     "medium",
+     "stackable"
+    ],
+    "Bowl": [
+     "ceramic",
+     "dishware",
+     "fragile",
+     "hollow",
+     "stackable"
+    ],
+    "Large_Clamp": [
+     "heavy",
+     "tool"
+    ],
+    "073-K Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Fork": [
+     "elongated",
+     "light",
+     "sharp",
+     "utensil"
+    ],
+    "063-D Marbles": [
+     "fragile",
+     "glass",
+     "light",
+     "medium",
+     "rollable",
+     "spherical",
+     "unknown"
+    ],
+    "Phillips_Screwdriver": [
+     "elongated",
+     "medium",
+     "tool"
+    ],
+    "Apple": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "Sugar_Box": [
+     "food_box",
+     "medium",
+     "rectangular",
+     "stackable"
+    ],
+    "071 Nine Hole Peg Test": [
+     "medium",
+     "unknown"
+    ],
+    "Softball": [
+     "medium",
+     "rollable",
+     "spherical",
+     "sports"
+    ]
+   },
+   "mass_kg": {
+    "065-B Cups": 0.15,
+    "Mug": 0.118,
+    "Plastic_Nut": 0.003,
+    "Mustard_Bottle": 0.603,
+    "Strawberry": 0.018,
+    "Padlock": 0.16,
+    "Tennis_Ball": 0.058,
+    "065-G Cups": 0.15,
+    "Sponge": 0.008,
+    "070-A Colored Wood Blocks": 0.3,
+    "Knife": 0.029,
+    "072-A Toy Airplane": 0.3,
+    "073-E Lego Duplo": 0.3,
+    "Scissors": 0.082,
+    "Power_Drill": 0.895,
+    "Pitcher": 0.178,
+    "Gelatin_Box": 0.097,
+    "065-F Cups": 0.15,
+    "063-B Marbles": 0.15,
+    "Chips_Can": 0.205,
+    "Bowl": 0.147,
+    "Large_Clamp": 0.262,
+    "073-K Lego Duplo": 0.3,
+    "Fork": 0.034,
+    "063-D Marbles": 0.15,
+    "Phillips_Screwdriver": 0.097,
+    "Apple": 0.068,
+    "Sugar_Box": 0.514,
+    "071 Nine Hole Peg Test": 0.3,
+    "Softball": 0.187
+   }
+  },
+  {
+   "seed": 7,
+   "object_ids": [
+    "072-D Toy Airplane",
+    "Dice",
+    "Tuna_Fish_Can",
+    "Wine_Glass",
+    "065-D Cups",
+    "063-B Marbles",
+    "Racquetball",
+    "Spoon",
+    "073-K Lego Duplo",
+    "Pear",
+    "Master_Chef_Can",
+    "Adjustable_Wrench",
+    "Small_Clamp",
+    "Strawberry",
+    "Fork",
+    "065-C Cups",
+    "Bowl",
+    "Extra_Large_Clamp",
+    "Orange",
+    "Tennis_Ball",
+    "Sponge",
+    "Apple",
+    "Scissors",
+    "063-D Marbles",
+    "072-B Toy Airplane",
+    "Sugar_Box",
+    "073-E Lego Duplo",
+    "065-E Cups",
+    "070-A Colored Wood Blocks",
+    "065-I Cups"
+   ],
+   "oversized_ids": [],
+   "tags": {
+    "072-D Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "Dice": [
+     "cubic",
+     "light",
+     "small",
+     "toy"
+    ],
+    "Tuna_Fish_Can": [
+     "cylindrical",
+     "food_can",
+     "small",
+     "stackable"
+    ],
+    "Wine_Glass": [
+     "dishware",
+     "fragile",
+     "glass",
+     "hollow"
+    ],
+    "065-D Cups": [
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "063-B Marbles": [
+     "fragile",
+     "glass",
+     "light",
+     "medium",
+     "rollable",
+     "spherical",
+     "unknown"
+    ],
+    "Racquetball": [
+     "light",
+     "rollable",
+     "small",
+     "spherical",
+     "sports"
+    ],
+    "Spoon": [
+     "elongated",
+     "light",
+     "utensil"
+    ],
+    "073-K Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Pear": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "Master_Chef_Can": [
+     "cylindrical",
+     "food_can",
+     "heavy",
+     "stackable"
+    ],
+    "Adjustable_Wrench": [
+     "elongated",
+     "heavy",
+     "tool"
+    ],
+    "Small_Clamp": [
+     "medium",
+     "tool"
+    ],
+    "Strawberry": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "Fork": [
+     "elongated",
+     "light",
+     "sharp",
+     "utensil"
+    ],
+    "065-C Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "Bowl": [
+     "ceramic",
+     "dishware",
+     "fragile",
+     "hollow",
+     "stackable"
+    ],
+    "Extra_Large_Clamp": [
+     "heavy",
+     "large",
+     "tool"
+    ],
+    "Orange": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "Tennis_Ball": [
+     "light",
+     "rollable",
+     "small",
+     "spherical",
+     "sports"
+    ],
+    "Sponge": [
+     "cleaning",
+     "deformable",
+     "light",
+     "soft"
+    ],
+    "Apple": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "Scissors": [
+     "elongated",
+     "sharp",
+     "tool"
+    ],
+    "063-D Marbles": [
+     "fragile",
+     "glass",
+     "light",
+     "medium",
+     "rollable",
+     "spherical",
+     "unknown"
+    ],
+    "072-B Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "Sugar_Box": [
+     "food_box",
+     "medium",
+     "rectangular",
+     "stackable"
+    ],
+    "073-E Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "065-E Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "070-A Colored Wood Blocks": [
+     "medium",
+     "rectangular",
+     "stackable",
+     "toy"
+    ],
+    "065-I Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ]
+   },
+   "mass_kg": {
+    "072-D Toy Airplane": 0.3,
+    "Dice": 0.005,
+    "Tuna_Fish_Can": 0.171,
+    "Wine_Glass": 0.133,
+    "065-D Cups": 0.15,
+    "063-B Marbles": 0.15,
+    "Racquetball": 0.041,
+    "Spoon": 0.03,
+    "073-K Lego Duplo": 0.3,
+    "Pear": 0.049,
+    "Master_Chef_Can": 0.414,
+    "Adjustable_Wrench": 0.253,
+    "Small_Clamp": 0.125,
+    "Strawberry": 0.018,
+    "Fork": 0.034,
+    "065-C Cups": 0.15,
+    "Bowl": 0.147,
+    "Extra_Large_Clamp": 0.39,
+    "Orange": 0.047,
+    "Tennis_Ball": 0.058,
+    "Sponge": 0.008,
+    "Apple": 0.068,
+    "Scissors": 0.082,
+    "063-D Marbles": 0.15,
+    "072-B Toy Airplane": 0.3,
+    "Sugar_Box": 0.514,
+    "073-E Lego Duplo": 0.3,
+    "065-E Cups": 0.15,
+    "070-A Colored Wood Blocks": 0.3,
+    "065-I Cups": 0.15
+   }
+  },
+  {
+   "seed": 8,
+   "object_ids": [
+    "073-G Lego Duplo",
+    "073-C Lego Duplo",
+    "Potted_Meat_Can",
+    "Knife",
+    "Mini_Soccer_Ball",
+    "Small_Clamp",
+    "065-I Cups",
+    "063-D Marbles",
+    "065-J Cups",
+    "059 Chain",
+    "Windex_Bottle",
+    "Adjustable_Wrench",
+    "Fork",
+    "Orange",
+    "Baseball",
+    "Plate",
+    "Wood_Block",
+    "Medium_Clamp",
+    "Hammer",
+    "Phillips_Screwdriver",
+    "070-B Colored Wood Blocks",
+    "065-F Cups",
+    "072-I Toy Airplane",
+    "073-J Lego Duplo",
+    "Plum",
+    "Small_Marker",
+    "Plastic_Nut",
+    "Apple",
+    "Tomato_Soup_Can",
+    "073-L Lego Duplo"
+   ],
+   "oversized_ids": [
+    "Plate",
+    "Hammer",
+    "Plastic_Nut"
+   ],
+   "tags": {
+    "073-G Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "073-C Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Potted_Meat_Can": [
+     "food_can",
+     "medium",
+     "rectangular"
+    ],
+    "Knife": [
+     "elongated",
+     "light",
+     "sharp",
+     "utensil"
+    ],
+    "Mini_Soccer_Ball": [
+     "medium",
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "Small_Clamp": [
+     "medium",
+     "tool"
+    ],
+    "065-I Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "063-D Marbles": [
+     "fragile",
+     "glass",
+     "light",
+     "medium",
+     "rollable",
+     "spherical",
+     "unknown"
+    ],
+    "065-J Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "059 Chain": [
+     "medium",
+     "unknown"
+    ],
+    "Windex_Bottle": [
+     "bottle",
+     "cylindrical",
+     "medium"
+    ],
+    "Adjustable_Wrench": [
+     "elongated",
+     "heavy",
+     "tool"
+    ],
+    "Fork": [
+     "elongated",
+     "light",
+     "sharp",
+     "utensil"
+    ],
+    "Orange": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "Baseball": [
+     "rollable",
+     "small",
+     "spherical",
+     "sports"
+    ],
+    "Plate": [
+     "ceramic",
+     "dishware",
+     "flat",
+     "fragile",
+     "stackable"
+    ],
+    "Wood_Block": [
+     "heavy",
+     "rectangular",
+     "stackable",
+     "toy"
+    ],
+    "Medium_Clamp": [
+     "medium",
+     "tool"
+    ],
+    "Hammer": [
+     "elongated",
+     "heavy",
+     "tool"
+    ],
+    "Phillips_Screwdriver": [
+     "elongated",
+     "medium",
+     "tool"
+    ],
+    "070-B Colored Wood Blocks": [
+     "medium",
+     "rectangular",
+     "stackable",
+     "toy"
+    ],
+    "065-F Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "072-I Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "073-J Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Plum": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "Small_Marker": [
+     "cylindrical",
+     "light",
+     "small",
+     "stationery"
+    ],
+    "Plastic_Nut": [
+     "hardware",
+     "light",
+     "small"
+    ],
+    "Apple": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "Tomato_Soup_Can": [
+     "cylindrical",
+     "food_can",
+     "medium",
+     "stackable"
+    ],
+    "073-L Lego Duplo": [
+     "medium",
+     "toy"
+    ]
+   },
+   "mass_kg": {
+    "073-G Lego Duplo": 0.3,
+    "073-C Lego Duplo": 0.3,
+    "Potted_Meat_Can": 0.37,
+    "Knife": 0.029,
+    "Mini_Soccer_Ball": 0.123,
+    "Small_Clamp": 0.125,
+    "065-I Cups": 0.15,
+    "063-D Marbles": 0.15,
+    "065-J Cups": 0.15,
+    "059 Chain": 0.3,
+    "Windex_Bottle": 0.625,
+    "Adjustable_Wrench": 0.253,
+    "Fork": 0.034,
+    "Orange": 0.047,
+    "Baseball": 0.148,
+    "Plate": 0.279,
+    "Wood_Block": 0.729,
+    "Medium_Clamp": 0.193,
+    "Hammer": 0.665,
+    "Phillips_Screwdriver": 0.097,
+    "070-B Colored Wood Blocks": 0.3,
+    "065-F Cups": 0.15,
+    "072-I Toy Airplane": 0.3,
+    "073-J Lego Duplo": 0.3,
+    "Plum": 0.025,
+    "Small_Marker": 0.009,
+    "Plastic_Nut": 0.003,
+    "Apple": 0.068,
+    "Tomato_Soup_Can": 0.349,
+    "073-L Lego Duplo": 0.3
+   }
+  },
+  {
+   "seed": 9,
+   "object_ids": [
+    "Small_Clamp",
+    "073-B Lego Duplo",
+    "Pitcher",
+    "Apple",
+    "Baseball",
+    "073-F Lego Duplo",
+    "Rubiks_Cube",
+    "Mini_Soccer_Ball",
+    "Plum",
+    "Scissors",
+    "Peach",
+    "Master_Chef_Can",
+    "Mug",
+    "065-E Cups",
+    "065-G Cups",
+    "063-D Marbles",
+    "063-A Marbles",
+    "Key",
+    "Cracker_Box",
+    "072-E Toy Airplane",
+    "073-M Lego Duplo",
+    "070-A Colored Wood Blocks",
+    "Strawberry",
+    "070-B Colored Wood Blocks",
+    "Knife",
+    "Plate",
+    "065-C Cups",
+    "071 Nine Hole Peg Test",
+    "073-C Lego Duplo",
+    "065-J Cups"
+   ],
+   "oversized_ids": [
+    "Key",
+    "Plate"
+   ],
+   "tags": {
+    "Small_Clamp": [
+     "medium",
+     "tool"
+    ],
+    "073-B Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Pitcher": [
+     "ceramic",
+     "dishware",
+     "fragile",
+     "handle",
+     "hollow"
+    ],
+    "Apple": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "Baseball": [
+     "rollable",
+     "small",
+     "spherical",
+     "sports"
+    ],
+    "073-F Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "Rubiks_Cube": [
+     "compact",
+     "cubic",
+     "medium",
+     "toy"
+    ],
+    "Mini_Soccer_Ball": [
+     "medium",
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "Plum": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "Scissors": [
+     "elongated",
+     "sharp",
+     "tool"
+    ],
+    "Peach": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "Master_Chef_Can": [
+     "cylindrical",
+     "food_can",
+     "heavy",
+     "stackable"
+    ],
+    "Mug": [
+     "dishware",
+     "fragile",
+     "handle",
+     "hollow"
+    ],
+    "065-E Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "065-G Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "063-D Marbles": [
+     "fragile",
+     "glass",
+     "light",
+     "medium",
+     "rollable",
+     "spherical",
+     "unknown"
+    ],
+    "063-A Marbles": [
+     "light",
+     "medium",
+     "rollable",
+     "spherical",
+     "unknown"
+    ],
+    "Key": [
+     "elongated",
+     "hardware",
+     "light",
+     "small"
+    ],
+    "Cracker_Box": [
+     "food_box",
+     "medium",
+     "rectangular",
+     "stackable"
+    ],
+    "072-E Toy Airplane": [
+     "medium",
+     "toy"
+    ],
+    "073-M Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "070-A Colored Wood Blocks": [
+     "medium",
+     "rectangular",
+     "stackable",
+     "toy"
+    ],
+    "Strawberry": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "070-B Colored Wood Blocks": [
+     "medium",
+     "rectangular",
+     "stackable",
+     "toy"
+    ],
+    "Knife": [
+     "elongated",
+     "light",
+     "sharp",
+     "utensil"
+    ],
+    "Plate": [
+     "ceramic",
+     "dishware",
+     "flat",
+     "fragile",
+     "stackable"
+    ],
+    "065-C Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ],
+    "071 Nine Hole Peg Test": [
+     "medium",
+     "unknown"
+    ],
+    "073-C Lego Duplo": [
+     "medium",
+     "toy"
+    ],
+    "065-J Cups": [
+     "ceramic",
+     "fragile",
+     "light",
+     "medium",
+     "unknown"
+    ]
+   },
+   "mass_kg": {
+    "Small_Clamp": 0.125,
+    "073-B Lego Duplo": 0.3,
+    "Pitcher": 0.178,
+    "Apple": 0.068,
+    "Baseball": 0.148,
+    "073-F Lego Duplo": 0.3,
+    "Rubiks_Cube": 0.089,
+    "Mini_Soccer_Ball": 0.123,
+    "Plum": 0.025,
+    "Scissors": 0.082,
+    "Peach": 0.033,
+    "Master_Chef_Can": 0.414,
+    "Mug": 0.118,
+    "065-E Cups": 0.15,
+    "065-G Cups": 0.15,
+    "063-D Marbles": 0.15,
+    "063-A Marbles": 0.15,
+    "Key": 0.012,
+    "Cracker_Box": 0.411,
+    "072-E Toy Airplane": 0.3,
+    "073-M Lego Duplo": 0.3,
+    "070-A Colored Wood Blocks": 0.3,
+    "Strawberry": 0.018,
+    "070-B Colored Wood Blocks": 0.3,
+    "Knife": 0.029,
+    "Plate": 0.279,
+    "065-C Cups": 0.15,
+    "071 Nine Hole Peg Test": 0.3,
+    "073-C Lego Duplo": 0.3,
+    "065-J Cups": 0.15
+   }
+  }
+ ],
+ "dataset": "YCB-Stress"
+}
