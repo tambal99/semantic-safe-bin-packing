@@ -15,6 +15,9 @@ authors = [
     { name = "Arsen Abdulali" },
 ]
 
+[project.urls]
+Repository = "https://github.com/tambal99/semantic-safe-bin-packing"
+
 [tool.setuptools.packages.find]
 where = ["src"]
 

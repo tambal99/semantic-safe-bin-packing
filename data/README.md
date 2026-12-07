@@ -4,7 +4,7 @@ Third-party meshes are **not** included. This folder contains only files created
 
 | File | Content |
 |---|---|
-| `annotations/llm_properties_cache.json` | frozen LLM property annotations (fragility, max. load, material): 584 entries covering every object of the three pools |
+| `annotations/llm_properties_cache.json` | frozen LLM property annotations (fragility, max. load, material): 584 entries covering every object of the three pools (491 from the first submission with `gemini-2.5-flash`, 93 added with `gemini-2.5-flash-lite`: 92 OPA, 1 YCB; see `docs/limitations.md`) |
 | `annotations/opa_annotations.json` | OPA-Pack class properties used by the OPA loader (copy to `opa_dataset/annotations.json`) |
 | `annotations/dataset_manifest.json` | every mesh file used, with SHA-256 checksum (and Objaverse UID for OPA) |
 | `splits/<dataset>.json` | the 10 stress-test instances per dataset: object ids in arrival order, frozen tags, masses |
@@ -32,6 +32,31 @@ extra objects would change the object pool and therefore the sampled instances.
 
 The OPA loader converts each mesh to metres on first use and caches it in
 `data/opa_dataset/_scaled_cache/`.
+
+## Experimental object pools
+
+| Dataset | Objects available to the loader | Notes |
+|---|---|---|
+| YCB-Stress | 98 | YCB objects for which a usable mesh exists (Berkeley `poisson`/`tsdf`, Google 16k for 3 objects) |
+| IR-BPP-Kitchen-Stress | 120 | the IR-BPP kitchen set; masses = mesh volume × category density (200–800 kg/m³) |
+| OPA-Full-Stress | 342 meshes, 69 classes | kitchen 143 meshes, hardware and stationery 100, daily necessities 99; 4–5 meshes per class |
+
+The counts are the entries of `annotations/dataset_manifest.json` and equal the `freeze.n_objects`
+values in `results/benchmark/run_metadata.json`. They are the pools available to the loaders, not
+the number of objects packed in a trial and not the size of the source benchmarks.
+
+**OPA-Pack and Objaverse.** OPA-Full-Stress is derived from OPA-Pack (arXiv:2505.13339) but does
+not use its meshes. From OPA-Pack it takes the 69 object classes, their grouping into three
+subsets and the per-class semantic properties (`annotations/opa_annotations.json`). For each class,
+4–5 meshes were taken from Objaverse 1.0 by class name; their UIDs, files and SHA-256 checksums are
+in the manifest. Every mesh of a class inherits the class properties. Mesh units are detected
+heuristically and masses are density class × mesh volume (see `docs/limitations.md`). Per seed,
+the sampler first draws one mesh per class, so a trial sees at most one mesh of each class.
+
+**Sampling.** The stress-test sampling procedure (quotas, overlapping categories, seeds, object
+order) is described in `docs/methodology.md`. The resulting 10 instances per dataset are stored in
+`splits/<dataset>.json` and are identical to the `batch_ids` of the archived records (checked by
+the tests).
 
 ## Semantic annotations
 

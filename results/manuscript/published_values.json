@@ -1,0 +1,818 @@
+{
+ "_source": "Values of the final revised manuscript (Tables 1-2, IR-BPP comparison, runtime and fragile-fall tables; Figures 4 and 6 bar/cell labels), extracted from its LaTeX source. Used only by scripts/manuscript_tables.py to check the regenerated values at the printed precision.",
+ "table1_cross_dataset": {
+  "YCB-Stress|DBLF_L0": {
+   "U": 78.9,
+   "Stab": 44.2,
+   "Viol": 1.5,
+   "SCS": 74.6
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L0": {
+   "U": 70.0,
+   "Stab": 30.4,
+   "Viol": 4.5,
+   "SCS": 30.7
+  },
+  "OPA-Full-Stress|DBLF_L0": {
+   "U": 80.2,
+   "Stab": 19.8,
+   "Viol": 1.6,
+   "SCS": 56.5
+  },
+  "YCB-Stress|FIRSTFIT_L0": {
+   "U": 76.3,
+   "Stab": 17.1,
+   "Viol": 1.7,
+   "SCS": 73.7
+  },
+  "IR-BPP-Kitchen-Stress|FIRSTFIT_L0": {
+   "U": 55.5,
+   "Stab": 32.1,
+   "Viol": 2.1,
+   "SCS": 32.5
+  },
+  "OPA-Full-Stress|FIRSTFIT_L0": {
+   "U": 70.3,
+   "Stab": 13.6,
+   "Viol": 2.9,
+   "SCS": 49.4
+  },
+  "YCB-Stress|HM_L0": {
+   "U": 79.5,
+   "Stab": 37.4,
+   "Viol": 2.4,
+   "SCS": 76.2
+  },
+  "IR-BPP-Kitchen-Stress|HM_L0": {
+   "U": 73.1,
+   "Stab": 30.8,
+   "Viol": 5.8,
+   "SCS": 29.4
+  },
+  "OPA-Full-Stress|HM_L0": {
+   "U": 81.0,
+   "Stab": 23.2,
+   "Viol": 2.2,
+   "SCS": 62.3
+  },
+  "YCB-Stress|DBLF_L1": {
+   "U": 72.0,
+   "Stab": 58.0,
+   "Viol": 0.5,
+   "SCS": 84.0
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L1": {
+   "U": 63.5,
+   "Stab": 42.5,
+   "Viol": 0.6,
+   "SCS": 47.5
+  },
+  "OPA-Full-Stress|DBLF_L1": {
+   "U": 67.0,
+   "Stab": 28.8,
+   "Viol": 0.3,
+   "SCS": 67.3
+  },
+  "YCB-Stress|FIRSTFIT_L1": {
+   "U": 72.2,
+   "Stab": 17.1,
+   "Viol": 0.6,
+   "SCS": 79.9
+  },
+  "IR-BPP-Kitchen-Stress|FIRSTFIT_L1": {
+   "U": 55.9,
+   "Stab": 34.5,
+   "Viol": 0.6,
+   "SCS": 55.9
+  },
+  "OPA-Full-Stress|FIRSTFIT_L1": {
+   "U": 58.1,
+   "Stab": 17.1,
+   "Viol": 0.0,
+   "SCS": 60.1
+  },
+  "YCB-Stress|HM_L1": {
+   "U": 64.7,
+   "Stab": 54.8,
+   "Viol": 0.8,
+   "SCS": 84.2
+  },
+  "IR-BPP-Kitchen-Stress|HM_L1": {
+   "U": 62.4,
+   "Stab": 44.5,
+   "Viol": 0.1,
+   "SCS": 42.7
+  },
+  "OPA-Full-Stress|HM_L1": {
+   "U": 60.3,
+   "Stab": 38.0,
+   "Viol": 0.5,
+   "SCS": 66.0
+  },
+  "YCB-Stress|DBLF_L2": {
+   "U": 72.2,
+   "Stab": 58.9,
+   "Viol": 0.2,
+   "SCS": 88.5
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L2": {
+   "U": 63.9,
+   "Stab": 41.0,
+   "Viol": 0.4,
+   "SCS": 41.9
+  },
+  "OPA-Full-Stress|DBLF_L2": {
+   "U": 64.8,
+   "Stab": 30.0,
+   "Viol": 0.3,
+   "SCS": 71.8
+  },
+  "YCB-Stress|FIRSTFIT_L2": {
+   "U": 69.8,
+   "Stab": 19.2,
+   "Viol": 0.5,
+   "SCS": 85.2
+  },
+  "IR-BPP-Kitchen-Stress|FIRSTFIT_L2": {
+   "U": 56.1,
+   "Stab": 33.6,
+   "Viol": 0.2,
+   "SCS": 55.9
+  },
+  "OPA-Full-Stress|FIRSTFIT_L2": {
+   "U": 58.8,
+   "Stab": 17.0,
+   "Viol": 0.0,
+   "SCS": 61.4
+  },
+  "YCB-Stress|HM_L2": {
+   "U": 68.5,
+   "Stab": 55.0,
+   "Viol": 0.5,
+   "SCS": 83.5
+  },
+  "IR-BPP-Kitchen-Stress|HM_L2": {
+   "U": 63.2,
+   "Stab": 45.9,
+   "Viol": 0.1,
+   "SCS": 43.8
+  },
+  "OPA-Full-Stress|HM_L2": {
+   "U": 60.3,
+   "Stab": 36.6,
+   "Viol": 0.5,
+   "SCS": 64.7
+  },
+  "YCB-Stress|META_L3": {
+   "U": 72.9,
+   "Stab": 41.3,
+   "Viol": 0.6,
+   "SCS": 88.8
+  },
+  "IR-BPP-Kitchen-Stress|META_L3": {
+   "U": 62.7,
+   "Stab": 44.0,
+   "Viol": 0.6,
+   "SCS": 42.2
+  },
+  "OPA-Full-Stress|META_L3": {
+   "U": 64.5,
+   "Stab": 27.6,
+   "Viol": 0.2,
+   "SCS": 73.5
+  },
+  "YCB-Stress|META_L4": {
+   "U": 69.7,
+   "Stab": 42.2,
+   "Viol": 0.3,
+   "SCS": 81.5
+  },
+  "IR-BPP-Kitchen-Stress|META_L4": {
+   "U": 63.5,
+   "Stab": 42.5,
+   "Viol": 0.2,
+   "SCS": 39.3
+  },
+  "OPA-Full-Stress|META_L4": {
+   "U": 67.5,
+   "Stab": 30.3,
+   "Viol": 0.4,
+   "SCS": 68.7
+  }
+ },
+ "table2_cost_benefit": {
+  "YCB-Stress|DBLF_L1": {
+   "dU": -6.8,
+   "dViol": -1.0,
+   "dSCS": 9.4,
+   "eta": 1.03
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L1": {
+   "dU": -6.5,
+   "dViol": -3.9,
+   "dSCS": 16.8,
+   "eta": 1.4
+  },
+  "OPA-Full-Stress|DBLF_L1": {
+   "dU": -13.2,
+   "dViol": -1.3,
+   "dSCS": 10.8,
+   "eta": 1.0
+  },
+  "YCB-Stress|FIRSTFIT_L1": {
+   "dU": -4.1,
+   "dViol": -1.1,
+   "dSCS": 6.1,
+   "eta": 1.02
+  },
+  "IR-BPP-Kitchen-Stress|FIRSTFIT_L1": {
+   "dU": 0.3,
+   "dViol": -1.5,
+   "dSCS": 23.4,
+   "eta": 1.73
+  },
+  "OPA-Full-Stress|FIRSTFIT_L1": {
+   "dU": -12.2,
+   "dViol": -2.9,
+   "dSCS": 10.7,
+   "eta": 1.01
+  },
+  "YCB-Stress|HM_L1": {
+   "dU": -14.8,
+   "dViol": -1.6,
+   "dSCS": 8.0,
+   "eta": 0.9
+  },
+  "IR-BPP-Kitchen-Stress|HM_L1": {
+   "dU": -10.6,
+   "dViol": -5.7,
+   "dSCS": 13.3,
+   "eta": 1.24
+  },
+  "OPA-Full-Stress|HM_L1": {
+   "dU": -20.7,
+   "dViol": -1.7,
+   "dSCS": 3.7,
+   "eta": 0.79
+  },
+  "YCB-Stress|DBLF_L2": {
+   "dU": -6.6,
+   "dViol": -1.3,
+   "dSCS": 13.9,
+   "eta": 1.09
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L2": {
+   "dU": -6.1,
+   "dViol": -4.1,
+   "dSCS": 11.2,
+   "eta": 1.25
+  },
+  "OPA-Full-Stress|DBLF_L2": {
+   "dU": -15.3,
+   "dViol": -1.3,
+   "dSCS": 15.3,
+   "eta": 1.03
+  },
+  "YCB-Stress|FIRSTFIT_L2": {
+   "dU": -6.6,
+   "dViol": -1.2,
+   "dSCS": 11.5,
+   "eta": 1.06
+  },
+  "IR-BPP-Kitchen-Stress|FIRSTFIT_L2": {
+   "dU": 0.5,
+   "dViol": -1.9,
+   "dSCS": 23.3,
+   "eta": 1.73
+  },
+  "OPA-Full-Stress|FIRSTFIT_L2": {
+   "dU": -11.6,
+   "dViol": -2.9,
+   "dSCS": 12.0,
+   "eta": 1.04
+  },
+  "YCB-Stress|HM_L2": {
+   "dU": -11.0,
+   "dViol": -1.9,
+   "dSCS": 7.3,
+   "eta": 0.94
+  },
+  "IR-BPP-Kitchen-Stress|HM_L2": {
+   "dU": -9.9,
+   "dViol": -5.7,
+   "dSCS": 14.4,
+   "eta": 1.29
+  },
+  "OPA-Full-Stress|HM_L2": {
+   "dU": -20.7,
+   "dViol": -1.7,
+   "dSCS": 2.4,
+   "eta": 0.77
+  },
+  "YCB-Stress|META_L3": {
+   "dU": -6.6,
+   "dViol": -1.8,
+   "dSCS": 12.6,
+   "eta": 1.07
+  },
+  "IR-BPP-Kitchen-Stress|META_L3": {
+   "dU": -10.4,
+   "dViol": -5.2,
+   "dSCS": 12.8,
+   "eta": 1.23
+  },
+  "OPA-Full-Stress|META_L3": {
+   "dU": -16.6,
+   "dViol": -2.0,
+   "dSCS": 11.2,
+   "eta": 0.94
+  },
+  "YCB-Stress|META_L4": {
+   "dU": -9.8,
+   "dViol": -2.1,
+   "dSCS": 5.3,
+   "eta": 0.94
+  },
+  "IR-BPP-Kitchen-Stress|META_L4": {
+   "dU": -9.6,
+   "dViol": -5.6,
+   "dSCS": 9.9,
+   "eta": 1.16
+  },
+  "OPA-Full-Stress|META_L4": {
+   "dU": -13.5,
+   "dViol": -1.8,
+   "dSCS": 6.4,
+   "eta": 0.92
+  }
+ },
+ "table_irbpp_comparison": {
+  "YCB-Stress|DBLF_L0": {
+   "U_mesh": 39.9,
+   "Packed": 25.2,
+   "Viol": 1.5,
+   "SCS": 74.6,
+   "Stab": 44.2
+  },
+  "YCB-Stress|HM_L1": {
+   "U_mesh": 32.9,
+   "Packed": 24.1,
+   "Viol": 0.8,
+   "SCS": 84.2,
+   "Stab": 54.8
+  },
+  "YCB-Stress|META_L3": {
+   "U_mesh": 36.8,
+   "Packed": 24.8,
+   "Viol": 0.6,
+   "SCS": 88.8,
+   "Stab": 41.3
+  },
+  "YCB-Stress|REF5": {
+   "U_mesh": 41.1,
+   "Packed": 25.7,
+   "Viol": 0.8,
+   "SCS": 75.5,
+   "Stab": 35.5
+  },
+  "YCB-Stress|REF5_L1": {
+   "U_mesh": 38.0,
+   "Packed": 25.4,
+   "Viol": 0.4,
+   "SCS": 77.0,
+   "Stab": 35.5
+  },
+  "YCB-Stress|REF5_LLM": {
+   "U_mesh": 37.1,
+   "Packed": 24.9,
+   "Viol": 0.5,
+   "SCS": 75.4,
+   "Stab": 40.4
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L0": {
+   "U_mesh": 45.5,
+   "Packed": 20.1,
+   "Viol": 4.5,
+   "SCS": 30.7,
+   "Stab": 30.4
+  },
+  "IR-BPP-Kitchen-Stress|HM_L1": {
+   "U_mesh": 39.2,
+   "Packed": 18.8,
+   "Viol": 0.1,
+   "SCS": 42.7,
+   "Stab": 44.5
+  },
+  "IR-BPP-Kitchen-Stress|META_L3": {
+   "U_mesh": 40.5,
+   "Packed": 18.7,
+   "Viol": 0.6,
+   "SCS": 42.2,
+   "Stab": 44.0
+  },
+  "IR-BPP-Kitchen-Stress|REF5": {
+   "U_mesh": 57.7,
+   "Packed": 23.3,
+   "Viol": 8.6,
+   "SCS": 26.1,
+   "Stab": 47.5
+  },
+  "IR-BPP-Kitchen-Stress|REF5_L1": {
+   "U_mesh": 47.4,
+   "Packed": 21.7,
+   "Viol": 4.7,
+   "SCS": 40.3,
+   "Stab": 54.6
+  },
+  "IR-BPP-Kitchen-Stress|REF5_LLM": {
+   "U_mesh": 47.1,
+   "Packed": 21.0,
+   "Viol": 4.0,
+   "SCS": 37.4,
+   "Stab": 55.5
+  },
+  "OPA-Full-Stress|DBLF_L0": {
+   "U_mesh": 43.5,
+   "Packed": 17.3,
+   "Viol": 1.6,
+   "SCS": 56.5,
+   "Stab": 19.8
+  },
+  "OPA-Full-Stress|HM_L1": {
+   "U_mesh": 31.1,
+   "Packed": 15.9,
+   "Viol": 0.5,
+   "SCS": 66.0,
+   "Stab": 38.0
+  },
+  "OPA-Full-Stress|META_L3": {
+   "U_mesh": 33.7,
+   "Packed": 15.8,
+   "Viol": 0.2,
+   "SCS": 73.5,
+   "Stab": 27.6
+  },
+  "OPA-Full-Stress|REF5": {
+   "U_mesh": 34.0,
+   "Packed": 16.0,
+   "Viol": 1.1,
+   "SCS": 54.4,
+   "Stab": 22.7
+  },
+  "OPA-Full-Stress|REF5_L1": {
+   "U_mesh": 32.3,
+   "Packed": 15.6,
+   "Viol": 1.9,
+   "SCS": 60.0,
+   "Stab": 22.2
+  },
+  "OPA-Full-Stress|REF5_LLM": {
+   "U_mesh": 31.1,
+   "Packed": 15.6,
+   "Viol": 3.0,
+   "SCS": 59.1,
+   "Stab": 19.5
+  }
+ },
+ "table_runtime": {
+  "YCB-Stress|DBLF_L0": {
+   "mean": 0.47,
+   "p95": 1.43
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L0": {
+   "mean": 0.07,
+   "p95": 0.16
+  },
+  "OPA-Full-Stress|DBLF_L0": {
+   "mean": 5.92,
+   "p95": 29.43
+  },
+  "YCB-Stress|FIRSTFIT_L0": {
+   "mean": 0.48,
+   "p95": 1.48
+  },
+  "IR-BPP-Kitchen-Stress|FIRSTFIT_L0": {
+   "mean": 0.07,
+   "p95": 0.15
+  },
+  "OPA-Full-Stress|FIRSTFIT_L0": {
+   "mean": 5.8,
+   "p95": 30.19
+  },
+  "YCB-Stress|HM_L0": {
+   "mean": 0.47,
+   "p95": 1.47
+  },
+  "IR-BPP-Kitchen-Stress|HM_L0": {
+   "mean": 0.07,
+   "p95": 0.15
+  },
+  "OPA-Full-Stress|HM_L0": {
+   "mean": 5.73,
+   "p95": 29.79
+  },
+  "YCB-Stress|DBLF_L1": {
+   "mean": 0.25,
+   "p95": 0.86
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L1": {
+   "mean": 0.04,
+   "p95": 0.07
+  },
+  "OPA-Full-Stress|DBLF_L1": {
+   "mean": 2.88,
+   "p95": 14.09
+  },
+  "YCB-Stress|FIRSTFIT_L1": {
+   "mean": 0.26,
+   "p95": 0.86
+  },
+  "IR-BPP-Kitchen-Stress|FIRSTFIT_L1": {
+   "mean": 0.04,
+   "p95": 0.07
+  },
+  "OPA-Full-Stress|FIRSTFIT_L1": {
+   "mean": 2.84,
+   "p95": 14.19
+  },
+  "YCB-Stress|HM_L1": {
+   "mean": 0.25,
+   "p95": 0.86
+  },
+  "IR-BPP-Kitchen-Stress|HM_L1": {
+   "mean": 0.04,
+   "p95": 0.07
+  },
+  "OPA-Full-Stress|HM_L1": {
+   "mean": 2.75,
+   "p95": 14.24
+  },
+  "YCB-Stress|DBLF_L2": {
+   "mean": 0.44,
+   "p95": 1.02
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L2": {
+   "mean": 0.05,
+   "p95": 0.09
+  },
+  "OPA-Full-Stress|DBLF_L2": {
+   "mean": 2.86,
+   "p95": 15.11
+  },
+  "YCB-Stress|FIRSTFIT_L2": {
+   "mean": 0.4,
+   "p95": 1.14
+  },
+  "IR-BPP-Kitchen-Stress|FIRSTFIT_L2": {
+   "mean": 0.11,
+   "p95": 0.68
+  },
+  "OPA-Full-Stress|FIRSTFIT_L2": {
+   "mean": 2.79,
+   "p95": 14.51
+  },
+  "YCB-Stress|HM_L2": {
+   "mean": 0.62,
+   "p95": 1.12
+  },
+  "IR-BPP-Kitchen-Stress|HM_L2": {
+   "mean": 0.23,
+   "p95": 0.1
+  },
+  "OPA-Full-Stress|HM_L2": {
+   "mean": 2.78,
+   "p95": 14.55
+  },
+  "YCB-Stress|META_L3": {
+   "mean": 0.99,
+   "p95": 2.48
+  },
+  "IR-BPP-Kitchen-Stress|META_L3": {
+   "mean": 1.01,
+   "p95": 1.48
+  },
+  "OPA-Full-Stress|META_L3": {
+   "mean": 3.14,
+   "p95": 15.9
+  },
+  "YCB-Stress|META_L4": {
+   "mean": 0.8,
+   "p95": 1.27
+  },
+  "IR-BPP-Kitchen-Stress|META_L4": {
+   "mean": 0.37,
+   "p95": 0.78
+  },
+  "OPA-Full-Stress|META_L4": {
+   "mean": 2.95,
+   "p95": 14.91
+  },
+  "YCB-Stress|REF5": {
+   "mean": 4.66,
+   "p95": 12.24
+  },
+  "IR-BPP-Kitchen-Stress|REF5": {
+   "mean": 2.66,
+   "p95": 9.92
+  },
+  "OPA-Full-Stress|REF5": {
+   "mean": 1.57,
+   "p95": 6.83
+  },
+  "YCB-Stress|REF5_L1": {
+   "mean": 4.45,
+   "p95": 12.07
+  },
+  "IR-BPP-Kitchen-Stress|REF5_L1": {
+   "mean": 1.72,
+   "p95": 6.51
+  },
+  "OPA-Full-Stress|REF5_L1": {
+   "mean": 1.45,
+   "p95": 6.4
+  },
+  "YCB-Stress|REF5_LLM": {
+   "mean": 5.08,
+   "p95": 13.33
+  },
+  "IR-BPP-Kitchen-Stress|REF5_LLM": {
+   "mean": 2.1,
+   "p95": 6.64
+  },
+  "OPA-Full-Stress|REF5_LLM": {
+   "mean": 2.04,
+   "p95": 8.2
+  }
+ },
+ "table_fragile_fall_rate": {
+  "YCB-Stress|DBLF_L0": {
+   "fragile_fall_rate": 18.9
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L0": {
+   "fragile_fall_rate": 11.8
+  },
+  "OPA-Full-Stress|DBLF_L0": {
+   "fragile_fall_rate": 28.4
+  },
+  "YCB-Stress|FIRSTFIT_L0": {
+   "fragile_fall_rate": 70.4
+  },
+  "IR-BPP-Kitchen-Stress|FIRSTFIT_L0": {
+   "fragile_fall_rate": 59.2
+  },
+  "OPA-Full-Stress|FIRSTFIT_L0": {
+   "fragile_fall_rate": 67.7
+  },
+  "YCB-Stress|HM_L0": {
+   "fragile_fall_rate": 20.5
+  },
+  "IR-BPP-Kitchen-Stress|HM_L0": {
+   "fragile_fall_rate": 13.8
+  },
+  "OPA-Full-Stress|HM_L0": {
+   "fragile_fall_rate": 27.9
+  },
+  "YCB-Stress|DBLF_L1": {
+   "fragile_fall_rate": 11.0
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L1": {
+   "fragile_fall_rate": 9.4
+  },
+  "OPA-Full-Stress|DBLF_L1": {
+   "fragile_fall_rate": 16.9
+  },
+  "YCB-Stress|FIRSTFIT_L1": {
+   "fragile_fall_rate": 73.0
+  },
+  "IR-BPP-Kitchen-Stress|FIRSTFIT_L1": {
+   "fragile_fall_rate": 56.1
+  },
+  "OPA-Full-Stress|FIRSTFIT_L1": {
+   "fragile_fall_rate": 46.0
+  },
+  "YCB-Stress|HM_L1": {
+   "fragile_fall_rate": 16.2
+  },
+  "IR-BPP-Kitchen-Stress|HM_L1": {
+   "fragile_fall_rate": 16.2
+  },
+  "OPA-Full-Stress|HM_L1": {
+   "fragile_fall_rate": 25.2
+  },
+  "YCB-Stress|DBLF_L2": {
+   "fragile_fall_rate": 8.5
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L2": {
+   "fragile_fall_rate": 13.8
+  },
+  "OPA-Full-Stress|DBLF_L2": {
+   "fragile_fall_rate": 14.3
+  },
+  "YCB-Stress|FIRSTFIT_L2": {
+   "fragile_fall_rate": 72.7
+  },
+  "IR-BPP-Kitchen-Stress|FIRSTFIT_L2": {
+   "fragile_fall_rate": 53.9
+  },
+  "OPA-Full-Stress|FIRSTFIT_L2": {
+   "fragile_fall_rate": 47.1
+  },
+  "YCB-Stress|HM_L2": {
+   "fragile_fall_rate": 13.1
+  },
+  "IR-BPP-Kitchen-Stress|HM_L2": {
+   "fragile_fall_rate": 17.9
+  },
+  "OPA-Full-Stress|HM_L2": {
+   "fragile_fall_rate": 26.9
+  },
+  "YCB-Stress|META_L3": {
+   "fragile_fall_rate": 36.0
+  },
+  "IR-BPP-Kitchen-Stress|META_L3": {
+   "fragile_fall_rate": 15.7
+  },
+  "OPA-Full-Stress|META_L3": {
+   "fragile_fall_rate": 36.4
+  },
+  "YCB-Stress|META_L4": {
+   "fragile_fall_rate": 30.3
+  },
+  "IR-BPP-Kitchen-Stress|META_L4": {
+   "fragile_fall_rate": 28.6
+  },
+  "OPA-Full-Stress|META_L4": {
+   "fragile_fall_rate": 32.6
+  },
+  "YCB-Stress|REF5": {
+   "fragile_fall_rate": 18.3
+  },
+  "IR-BPP-Kitchen-Stress|REF5": {
+   "fragile_fall_rate": 6.6
+  },
+  "OPA-Full-Stress|REF5": {
+   "fragile_fall_rate": 20.2
+  },
+  "YCB-Stress|REF5_L1": {
+   "fragile_fall_rate": 15.0
+  },
+  "IR-BPP-Kitchen-Stress|REF5_L1": {
+   "fragile_fall_rate": 2.4
+  },
+  "OPA-Full-Stress|REF5_L1": {
+   "fragile_fall_rate": 27.9
+  },
+  "YCB-Stress|REF5_LLM": {
+   "fragile_fall_rate": 15.6
+  },
+  "IR-BPP-Kitchen-Stress|REF5_LLM": {
+   "fragile_fall_rate": 2.9
+  },
+  "OPA-Full-Stress|REF5_LLM": {
+   "fragile_fall_rate": 25.1
+  }
+ },
+ "figure4_best_scs_by_level": {
+  "YCB-Stress": [
+   76,
+   84,
+   88,
+   89,
+   81
+  ],
+  "IR-BPP-Kitchen-Stress": [
+   33,
+   56,
+   56,
+   42,
+   39
+  ],
+  "OPA-Full-Stress": [
+   62,
+   67,
+   72,
+   74,
+   69
+  ]
+ },
+ "figure6_max_eta_by_level": {
+  "YCB-Stress": [
+   1.03,
+   1.09,
+   1.07,
+   0.94
+  ],
+  "IR-BPP-Kitchen-Stress": [
+   1.73,
+   1.73,
+   1.23,
+   1.16
+  ],
+  "OPA-Full-Stress": [
+   1.01,
+   1.04,
+   0.94,
+   0.92
+  ]
+ }
+}

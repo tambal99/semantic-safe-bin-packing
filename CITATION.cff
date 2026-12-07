@@ -4,6 +4,8 @@ title: "Semantic Safety in Robotic 3D Bin Packing Through Multi-Level LLM Reason
 type: software
 version: 1.0.0
 license: MIT
+repository-code: "https://github.com/tambal99/semantic-safe-bin-packing"
+url: "https://github.com/tambal99/semantic-safe-bin-packing"
 authors:
   - family-names: Tukhtapulatov
     given-names: Ulugbek

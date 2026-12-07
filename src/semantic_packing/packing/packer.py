@@ -267,7 +267,7 @@ class HeightmapSpace:
           DBLF      : (cx + cy) * res_act + 100 * posZ
           FIRSTFIT  : (cx + cy)
           HM        : (cx + cy) * res_act + 100 * sum(heightmap_after_placement)
-          MINZ      : posZ
+          MINZ      : posZ (not used in the experiments)
 
         Returns:
             list of (score, rot_id, lx, ly) sorted ascending (lower = better)
@@ -733,12 +733,15 @@ Reply ONLY JSON: {{"choice": "A", "reason": "one sentence explaining the decidin
 
 class UnifiedPacker:
     """
-    4-level bin packing with IR-BPP baseline.
+    Semantic-integration levels L0-L4 on top of heightmap candidate generation.
 
-    Level 0: IR-BPP heuristics (DBLF/FIRSTFIT/HM/MINZ) — all rotations, no rules
-    Level 1: + Semantic rotation filtering + hard safety rules
-    Level 2: + LLM tie-break when top-2 candidates ambiguous
-    Level 3: + LLM chooses between DBLF, FIRSTFIT, HM candidates
+    Level 0: one heuristic (DBLF, FIRSTFIT or HM), all 24 rotations, no rules
+    Level 1: + object-specific allowed rotations + deterministic hard rules
+    Level 2: + LLM tie-break between the top-2 passing candidates when they are ambiguous
+             (|s1 - s2| <= 0.05 and >= 5 cm apart)
+    Level 3: + LLM chooses among the best passing candidate of DBLF, FIRSTFIT and HM
+    Level 4: + top-3 passing candidates per heuristic, 2 cm de-duplication; LLM only if the
+             remaining candidates span >= 5 cm, otherwise the lowest raw score
     """
 
     ROTATIONS = Rotations24.generate_rotations_24()
@@ -873,7 +876,7 @@ class UnifiedPacker:
                                      placements, rotated_meshes, mesh_by_rot, item_properties)
 
         # Level 4: each method produces top-3 candidates → up to 9 total →
-        #          deduplicate → cluster check → LLM only if spread out
+        #          deduplicate → spread check → LLM only if spread out
         if self.experiment_level == 4:
             return self._pack_level4(item, item_props, container, space,
                                      placements, rotated_meshes, mesh_by_rot, item_properties)
@@ -1008,13 +1011,13 @@ class UnifiedPacker:
         candidates → up to 9 total.
 
         After position deduplication (2 cm threshold, keep lower score):
-          - If all unique candidates cluster tightly (max pairwise dist < 5 cm)
+          - If the maximum pairwise distance of the unique candidates is < 5 cm
             → pick the one with the best (lowest) score — no LLM needed.
           - If candidates are spatially spread out
             → LLM chooses from the diverse set.
         """
         TOP_K             = 3     # candidates per algorithm
-        CLUSTER_THRESHOLD = 0.05  # 5 cm — "same region, no LLM needed"
+        MIN_SPREAD_M      = 0.05  # 5 cm — below this spread no LLM is needed
 
         pos_z, valid, shots = space.get_valid_positions(rotated_meshes)
 
@@ -1066,7 +1069,7 @@ class UnifiedPacker:
         if len(unique) == 1:
             return unique[0][0], shots
 
-        # ── Step 3: cluster check ────────────────────────────────────────────
+        # ── Step 3: spread check (no clustering is performed) ───────────────
         positions = np.array(seen_pos)
         max_pairwise = 0.0
         for i in range(len(positions)):
@@ -1075,7 +1078,7 @@ class UnifiedPacker:
                 if d > max_pairwise:
                     max_pairwise = d
 
-        if max_pairwise < CLUSTER_THRESHOLD:
+        if max_pairwise < MIN_SPREAD_M:
             # All candidates in the same region → best score wins, skip LLM
             best = min(unique, key=lambda c: c[1])
             return best[0], shots

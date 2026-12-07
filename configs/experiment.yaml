@@ -39,14 +39,14 @@ semantic_rules:                                # packer.get_5side_context / chec
 llm_selection:
   model: gemini-2.5-flash-lite                 # experiment.DEFAULT_LLM_MODEL
   generation_parameters: API default (temperature not set), no system prompt
-  l2_score_diff_max: 0.05                      # ask the LLM only if |s1 - s2| <= 0.05 ...
+  l2_score_diff_max: 0.05                      # ask the LLM only if |s1 - s2| <= 0.05 (raw score units) ...
   l2_distance_min_m: 0.05                      # ... and the two candidates are >= 5 cm apart
   l3_dedup_m: 0.02
   l4_top_k: 3
   l4_dedup_m: 0.02
-  l4_cluster_threshold_m: 0.05
+  l4_min_spread_m: 0.05                        # LLM only if the de-duplicated candidates span >= 5 cm (no clustering)
   retries: 5                                   # quota errors: wait 30 + 15*attempt s; other errors: 2*(attempt+1) s
-  fallback: candidate A (first candidate) after failed retries; logged runs with such fallbacks are INVALID
+  fallback: candidate A (first candidate) after failed retries; runs with such fallbacks are marked INVALID (none in the archive)
   rate_limit_calls_per_minute: 100
 
 metrics:
