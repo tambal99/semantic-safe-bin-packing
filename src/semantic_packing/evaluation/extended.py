@@ -24,7 +24,7 @@ from ..geometry.mesh import TwoLevelGeometry
 from ..geometry.rotations import Rotations24
 
 STAB_THRESHOLD = 0.02   # m, paper §4.4
-FALL_DZ = 0.02          # m, drop in z counted as "fell" (E3 sub-category)
+FALL_DZ = 0.02          # m, drop in z counted as "fell" (fragile fall-rate proxy)
 
 
 def _is_fragile(item):

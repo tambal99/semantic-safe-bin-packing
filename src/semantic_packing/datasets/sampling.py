@@ -1,5 +1,5 @@
 """
-Stress-test sampling (manuscript Section 5.1): biased sampling that guarantees hazardous
+Stress-test sampling (manuscript Section 5.2): biased sampling that guarantees hazardous
 object combinations (fragile, heavy, rollable and sharp objects) in every batch.
 """
 import random

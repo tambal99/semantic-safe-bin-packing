@@ -3,8 +3,10 @@ Reproduce the results of the revised manuscript.
 
   python experiments/reproduce_paper.py --offline
       Level 1 (minutes, no datasets, no API key): regenerate all tables and figures from the
-      archived per-instance records (results/benchmark/*.jsonl) into results/generated/ and
-      check that the tables are identical to the archived ones (results/benchmark/tables/).
+      archived per-instance records (results/benchmark/*.jsonl) into results/generated/, check
+      that the tables are identical to the archived ones (results/benchmark/tables/ and
+      results/manuscript/), and check every manuscript table value and the values shown in
+      Figures 4 and 6 against the published values (scripts/manuscript_tables.py).
 
   python experiments/reproduce_paper.py --replay [--datasets ycb ir_bpp_kitchen opa] [--seeds 0-9]
       Level 2 (hours, datasets + IR-BPP required, no API key): re-run every configuration on the
@@ -24,6 +26,9 @@ REPO = Path(__file__).resolve().parents[1]
 ARCHIVE = REPO / "results" / "benchmark"
 TABLES = ["table_benchmark.csv", "table_benchmark.tex", "table_runtime.csv", "table_runtime.tex",
           "table_stability.csv", "table_stability.tex"]
+MANUSCRIPT = REPO / "results" / "manuscript"
+MANUSCRIPT_TABLES = [f"{t}.{ext}" for t in ("table1_cross_dataset", "table2_cost_benefit", "table_irbpp_comparison",
+                                             "table_runtime", "table_fragile_fall_rate") for ext in ("csv", "tex")]
 DATASET_FILE = {"ycb": "YCB_Stress", "ir_bpp_kitchen": "IR_BPP_Kitchen_Stress", "opa": "OPA_Full_Stress"}
 
 
@@ -39,8 +44,13 @@ def offline(out):
     bad = [t for t in TABLES if not filecmp.cmp(out / t, ARCHIVE / "tables" / t, shallow=False)]
     for t in TABLES:
         print(f"  {'identical' if t not in bad else 'DIFFERENT'}: {t}")
+    rc = run([sys.executable, REPO / "scripts" / "manuscript_tables.py", "--out", out / "manuscript"])
+    bad_m = [t for t in MANUSCRIPT_TABLES
+             if not filecmp.cmp(out / "manuscript" / t, MANUSCRIPT / t, shallow=False)]
+    for t in MANUSCRIPT_TABLES:
+        print(f"  {'identical' if t not in bad_m else 'DIFFERENT'}: manuscript/{t}")
     print(f"tables and figures written to {out}")
-    return 1 if bad else 0
+    return 1 if bad or bad_m or rc else 0
 
 
 def replay(out, datasets, seeds):

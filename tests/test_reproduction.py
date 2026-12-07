@@ -22,6 +22,18 @@ def test_published_tables_regenerate_from_archive(tmp_path):
         assert (tmp_path / name).read_bytes() == (REPO / "results" / "benchmark" / "tables" / name).read_bytes(), name
 
 
+def test_manuscript_tables_match_published_values(tmp_path):
+    """Tables 1-2, IR-BPP comparison, runtime, fragile fall rate and Figs. 4/6 values."""
+    r = subprocess.run([sys.executable, str(REPO / "scripts" / "manuscript_tables.py"), "--out", str(tmp_path),
+                        "--no-figures"], capture_output=True, text=True)
+    assert r.returncode == 0, r.stdout + r.stderr
+    for name in ["table1_cross_dataset", "table2_cost_benefit", "table_irbpp_comparison", "table_runtime",
+                 "table_fragile_fall_rate"]:
+        for ext in ("csv", "tex"):
+            f = f"{name}.{ext}"
+            assert (tmp_path / f).read_bytes() == (REPO / "results" / "manuscript" / f).read_bytes(), f
+
+
 def test_archive_is_complete_and_valid():
     for ds in ["ycb", "ir_bpp_kitchen", "opa"]:
         recs = [json.loads(l) for l in open(REPO / "results" / "benchmark" / f"{ds}.jsonl")]

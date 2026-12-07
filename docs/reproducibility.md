@@ -13,18 +13,66 @@ revised manuscript. Each record contains:
   `scs`, `stab`, `stab_detail.per_object` (displacement, stable, fell, fragile);
 - `timing`: per-object runtime components, LLM calls and tokens;
 - `llm_decisions`: every LLM request (exact prompt) with the model's choice and reason;
-- `llm_stats`, `llm_fallbacks`, `llm_silent_fallbacks`; IR-BPP runs also have `ref5_info`.
+- `llm_stats`, `llm_fallbacks`, `llm_silent_fallbacks` (see below); IR-BPP runs also have
+  `ref5_info`.
 
 The run protocol: container 0.32 × 0.32 × 0.20 m, 30 objects, container fit enforced, labels
-frozen once per object, `gemini-2.5-flash-lite` with API-default parameters. The tables and
-figures generated from the archive are in `results/benchmark/tables/`.
+frozen once per object, `gemini-2.5-flash-lite` with API-default parameters. Tables generated
+from the archive: `results/benchmark/tables/` (full tables) and `results/manuscript/` (manuscript
+tables and Figures 4 and 6).
+
+### LLM counters in the records
+
+| Field | Meaning |
+|---|---|
+| `llm_stats.calls` | placement-selection calls with at least two candidates |
+| `llm_decisions` | one entry per successful call (prompt, choice, reason) |
+| `llm_silent_fallbacks` | `calls − len(llm_decisions)`: decisions replaced by candidate A after a failed call. A value > 0 marks the run INVALID. It is 0 in all 420 archived records. |
+| `llm_fallbacks` | historical name, kept for compatibility. It counts failed attempts that raised a non-quota exception (API/network error, unparsable reply) and were retried; it does not count fallback decisions. Quota errors (HTTP 429) are retried without being counted. The archive contains 34 such attempts (YCB 13, IR-BPP-Kitchen 11, OPA 10), each followed by a successful attempt. |
+
+Retried attempts add to the measured runtime of the affected objects.
+
+### Run metadata
+
+`results/benchmark/run_metadata.json` is the metadata written by the original runs, one entry per
+run batch (`ycb_a`, `ycb_b`, `kitchen`, `opa_a`, `opa_b`, `opa_c`; the batches were merged into
+one file per dataset). Its values are archived unchanged, except that the absolute path of the
+Python interpreter in `command` was replaced by `python`.
+
+The archived experiments were executed on 2026-12-04 with the authors' experiment harness
+(`results/revision/code/harness.py` in their working tree), for example
+
+```
+python results/revision/code/harness.py --dataset IR-BPP-Kitchen-Stress --seeds 0-9 --configs all \
+    --enforce-fit --out results/revision/full/kitchen --llm-model gemini-2.5-flash-lite
+```
+
+That harness is not part of this repository. Its experiment logic was moved into
+`src/semantic_packing/experiment.py` and `experiments/run_benchmark.py`; the replay of all 420
+records (mode 2 below) shows that the move did not change any result. The currently supported
+commands that correspond to the historical runs are
+
+| Historical run | Supported command |
+|---|---|
+| exact re-execution with the archived LLM answers | `python experiments/run_benchmark.py --dataset ir_bpp_kitchen --seeds 0-9 --configs all --llm replay` |
+| re-execution with new LLM requests | `python experiments/run_benchmark.py --dataset ir_bpp_kitchen --seeds 0-9 --configs all --llm live` |
+
+(datasets `ycb`, `ir_bpp_kitchen`, `opa`). The container-fit check (`--enforce-fit` in the harness)
+is always on in this repository. Metadata of new runs is written next to their records and
+records `llm_mode`.
 
 To identify a published number: the dataset, configuration and seed are fields of the record; the
 sampled objects are `batch_ids` (also `data/splits/<dataset>.json`); the algorithm version is the
 code of this repository (release tag); the metrics are fields of the record; the aggregation script
 is `scripts/generate_tables.py`.
 
-## Three levels of reproduction
+## Three modes of reproduction
+
+| Mode | Computes | Needs | Exactness |
+|---|---|---|---|
+| 1. Regenerate tables from archived results | aggregation only; no packing, no LLM | nothing | exact |
+| 2. Replay with cached LLM responses | all packing runs and metrics; LLM answers taken from the archive | datasets, IR-BPP | exact (verified: 420/420) |
+| 3. New experiments | everything, with new LLM requests | datasets, IR-BPP, API key | deterministic configurations exact; LLM configurations statistical |
 
 ### 1. Tables from archived results (exact, minutes)
 
@@ -32,9 +80,23 @@ is `scripts/generate_tables.py`.
 python experiments/reproduce_paper.py --offline
 ```
 
-Regenerates every table and figure from the archived records into `results/generated/` and checks
-that the tables are byte-identical to `results/benchmark/tables/`. This needs no dataset, no
-IR-BPP and no API key. It is also part of the test suite.
+Regenerates every table and figure from the archived records into `results/generated/`:
+
+- the full tables (`scripts/generate_tables.py`), checked to be byte-identical to
+  `results/benchmark/tables/`;
+- the manuscript tables and Figures 4 and 6 (`scripts/manuscript_tables.py`): Table 1, Table 2
+  (index η with the baseline rule of the manuscript), the IR-BPP comparison, the runtime table
+  (mean and 95th percentile per object) and the fragile fall rate. They are checked to be
+  identical to `results/manuscript/`, and every value is compared with the published value
+  (`results/manuscript/published_values.json`; result per value in `comparison.csv`).
+
+Result for this release: 471 of 471 published values are reproduced (132 in Table 1, 96 in
+Table 2, 90 in the IR-BPP table, 84 in the runtime table, 42 in the fall-rate table, plus the 15
+bar labels of Figure 4 and the 12 cell values of Figure 6). Three of them lie at a rounding
+boundary: the manuscript rounded the 3-decimal archived value (Table 1, OPA L3 U: 64.4498 →
+64.450 → 64.5; fall rate OPA L1 HM 25.250 → 25.2 and Kitchen L2 DBLF+LLM 13.8501 → 13.850 → 13.8).
+
+This mode needs no dataset, no IR-BPP and no API key, and it is part of the test suite.
 
 ### 2. Exact replay with cached LLM responses (hours)
 
