@@ -1,0 +1,227 @@
+"""
+Experiment protocol of the revised manuscript ("Fit" protocol).
+
+  * datasets YCB-Stress, IR-BPP-Kitchen-Stress, OPA-Full-Stress; container 0.32 x 0.32 x 0.20 m;
+    30 objects per instance; seeds 0-9; biased stress-test sampling (datasets/sampling.py);
+  * semantic labels are frozen once per object before any run: tag dictionaries of the loaders
+    plus the cached LLM property enrichment (data/annotations/llm_properties_cache.json), applied
+    to the whole object pool, so that every configuration of a seed is run and evaluated on
+    identical labels; every configuration receives a deep copy of the seed's batch;
+  * container fit (manuscript Eq. 9) is enforced (packer.ENFORCE_CONTAINER_FIT);
+  * LLM: gemini-2.5-flash-lite, API-default generation parameters, no system prompt.
+
+Configurations: L0-L2 for each heuristic (DBLF, FIRSTFIT, HM), L3 and L4 (cross-heuristic),
+and IR-BPP [5] alone, with L1 rules, and with L1 rules + LLM selection.
+"""
+import copy
+import itertools
+import json
+import os
+import platform
+import random
+import shutil
+import sys
+import time
+from datetime import datetime
+from pathlib import Path
+
+import numpy as np
+
+from .schemas import Container
+from .packing import packer as up
+from .datasets.sampling import biased_sample
+from .evaluation import metrics as paper_metrics
+from .evaluation import extended as mx
+from .evaluation import instrumentation
+from .evaluation.instrumentation import REC
+from .geometry.mesh import TwoLevelGeometry
+from .llm.replay import ReplayClient
+
+instrumentation.install()
+
+REPO = Path(__file__).resolve().parents[2]
+DATA_ROOT = Path(os.getenv("SEMPACK_DATA", REPO / "data"))
+CACHE_ROOT = Path(os.getenv("SEMPACK_CACHE", REPO / "cache"))
+FROZEN_PROPERTIES = REPO / "data" / "annotations" / "llm_properties_cache.json"
+
+CONTAINER = Container(id="Box", size=(0.32, 0.32, 0.20), payload_limit_kg=100.0)
+NUM_ITEMS = 30
+DEFAULT_LLM_MODEL = "gemini-2.5-flash-lite"
+
+DATASETS = {"ycb": "YCB-Stress", "ir_bpp_kitchen": "IR-BPP-Kitchen-Stress", "opa": "OPA-Full-Stress"}
+
+PAPER_CONFIGS = [
+    ("DBLF_L0", "DBLF", 0), ("FIRSTFIT_L0", "FIRSTFIT", 0), ("HM_L0", "HM", 0),
+    ("DBLF_L1", "DBLF", 1), ("FIRSTFIT_L1", "FIRSTFIT", 1), ("HM_L1", "HM", 1),
+    ("DBLF_L2", "DBLF", 2), ("FIRSTFIT_L2", "FIRSTFIT", 2), ("HM_L2", "HM", 2),
+    ("META_L3", "DBLF", 3), ("META_L4", "DBLF", 4),
+]
+REF5_CONFIGS = [("REF5", None), ("REF5_L1", "L1"), ("REF5_LLM", "LLM")]
+ALL_CONFIGS = [c[0] for c in PAPER_CONFIGS] + [c[0] for c in REF5_CONFIGS]
+LLM_CONFIGS = {"DBLF_L2", "FIRSTFIT_L2", "HM_L2", "META_L3", "META_L4", "REF5_LLM"}
+DETERMINISTIC_CONFIGS = [c for c in ALL_CONFIGS if c not in LLM_CONFIGS]
+
+
+def uses_llm_config(name):
+    """Configurations that receive the LLM configuration (property enrichment and/or selection)."""
+    return name in LLM_CONFIGS or name.endswith("_L1")
+
+
+def load_pool(dataset):
+    if dataset == "YCB-Stress":
+        from .datasets.ycb import YCBLoader
+        return YCBLoader(str(DATA_ROOT / "YCB_Dataset")).load_all_items()
+    if dataset == "IR-BPP-Kitchen-Stress":
+        from .datasets.ir_bpp import IRBPPLoader
+        return IRBPPLoader(str(DATA_ROOT / "ir_bpp"), subset="kitchen").load_all_items()
+    if dataset == "OPA-Full-Stress":
+        from .datasets.opa import OPALoader
+        return OPALoader(str(DATA_ROOT / "opa_dataset"), subset=None).load_variants_by_class()
+    raise ValueError(f"unknown dataset: {dataset}")
+
+
+def oversized_ids(items):
+    """Objects that fit the container in no axis-aligned orientation."""
+    B = np.array(CONTAINER.size)
+    bad = []
+    for it in items:
+        ext = TwoLevelGeometry(it.mesh_path).mesh.extents
+        if not any(np.all(np.array(p) <= B + 1e-6) for p in itertools.permutations(ext)):
+            bad.append(it.id)
+    return bad
+
+
+def use_property_cache(path):
+    """Point LLMSelector at a working copy of the frozen property annotations."""
+    path = Path(path)
+    if not path.exists():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy(FROZEN_PROPERTIES, path)
+    up.LLMSelector.CACHE_FILE = str(path)
+
+
+def live_llm_config(model):
+    key = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")
+    return {"api_key": key, "model": model} if key else None
+
+
+def check_live_llm(cfg):
+    """One minimal request; returns (ok, message)."""
+    if not cfg:
+        return False, "no API key (set GEMINI_API_KEY)"
+    try:
+        import google.genai as genai
+        r = genai.Client(api_key=cfg["api_key"]).models.generate_content(
+            model=cfg["model"], contents="Reply with OK.")
+        return True, (r.text or "").strip()[:20]
+    except Exception as e:
+        return False, str(e)[:200]
+
+
+def replay_llm_config(model, decisions=None):
+    up._GLOBAL_RL._max = 10 ** 9      # client-side rate limit is irrelevant for replay
+    return {"client": ReplayClient(decisions), "model": model}
+
+
+def freeze_labels(pool, cfg):
+    """Apply tag-derived properties and the cached LLM enrichment once to every object."""
+    items = [it for v in pool.values() for it in v] if isinstance(pool, dict) else list(pool)
+    props = up.build_all_properties(items)
+    for it in items:
+        up.sync_tags_from_properties(it, props[it.id])
+    sel = up.LLMSelector(cfg)
+    n_uncached = sum(1 for it in items if it.id not in sel._props_cache)
+    props = sel.enrich_properties(items, props)
+    for it in items:
+        up.sync_tags_from_properties(it, props[it.id])
+    n_after = sum(1 for it in items if it.id not in sel._props_cache)
+    return {"n_objects": len(items), "n_uncached_before": n_uncached, "n_uncached_after": n_after,
+            "enrich_calls": sel.stats.get("enrichments", 0)}
+
+
+def sample_batch(pool, seed):
+    random.seed(seed)
+    np.random.seed(seed)
+    if isinstance(pool, dict):
+        one = [random.choice(v) for v in pool.values()]
+        return biased_sample(one, min(NUM_ITEMS, len(one)))
+    return biased_sample(pool, min(NUM_ITEMS, len(pool)))
+
+
+def run_config(name, items, dataset, cfg, seed):
+    REC.reset_instance()
+    t0 = time.time()
+    if name.startswith("REF5"):
+        from .baselines import ir_bpp_adapter as ra
+        sem = dict(REF5_CONFIGS)[name]
+        weights = "kitchen_online.pt" if dataset == "IR-BPP-Kitchen-Stress" else "general_online.pt"
+        res = ra.pack_ref5(items, CONTAINER, dataset, weights,
+                           mesh_dir=CACHE_ROOT / "ref5_meshes" / dataset / "objs",
+                           kitchen_root=DATA_ROOT / "ir_bpp" / "kitchen",
+                           semantic=sem, llm_config=cfg if sem else None, seed=seed)
+        decisions = res.llm_decisions
+        extra = {"ref5_info": res.ref5_info, "weights": weights}
+        llm_stats = res.llm_stats
+    else:
+        _, scoring, level = next(c for c in PAPER_CONFIGS if c[0] == name)
+        packer = up.UnifiedPacker(scoring_method=scoring, experiment_level=level,
+                                  llm_config=cfg if level > 0 else None)
+        res = packer.pack_items(items, CONTAINER)
+        decisions = packer.get_llm_decisions()
+        llm_stats = dict(packer.llm.stats) if packer.llm else {}
+        extra = {"packer_stats": packer.stats}
+    wall = time.time() - t0
+    return res, wall, REC.summary(), decisions, llm_stats, extra
+
+
+def evaluate(res, items):
+    vb = mx.violation_breakdown(res, items)
+    scs = paper_metrics.evaluate_6side_semantic_score(res, items)
+    st = mx.evaluate_stability_detailed(res, CONTAINER, items)
+    return {"uti": mx.utilization(res, items, CONTAINER),
+            "uti_mesh": mx.utilization_mesh(res, items, CONTAINER),
+            "aabb_overlap": mx.aabb_overlap_fraction(res, CONTAINER), "num": len(res.placements),
+            "failed": len(items) - len(res.placements), "scs": scs, "stab": st["stab"],
+            "stab_detail": st, **vb}
+
+
+def placements_json(res):
+    return [{"id": p.item_id, "xyz": [p.pose.x, p.pose.y, p.pose.z],
+             "aabb": list(map(float, p.aabb_rotated)), "rot_idx": int(p.rotation_idx),
+             "R": np.asarray(p.rotation_matrix).round(6).tolist() if p.rotation_matrix is not None else None}
+            for p in res.placements]
+
+
+def run_one(name, batch, dataset, cfg, seed, batch_oversized):
+    """Run one configuration on one instance and return the result record."""
+    items = copy.deepcopy(batch)
+    res, wall, timing, decisions, llm_stats, extra = run_config(name, items, dataset, cfg, seed)
+    ev = evaluate(res, items)
+    rec = {"dataset": dataset, "seed": seed, "config": name, "batch_ids": [it.id for it in batch],
+           "enforce_fit": bool(up.ENFORCE_CONTAINER_FIT), "batch_oversized": batch_oversized,
+           "packed_oversized": [p.item_id for p in res.placements if p.item_id in batch_oversized],
+           "item_tags": {it.id: sorted(it.tags) for it in items},
+           "item_mass": {it.id: it.mass_kg for it in items},
+           "wall_s": wall, "computation_time": res.computation_time,
+           **ev, "timing": timing, "llm_stats": llm_stats, "llm_decisions": decisions,
+           "placements": placements_json(res), **extra}
+    # LLMSelector.choose returns candidate A after repeated failures without logging a decision;
+    # every call with >= 2 candidates increments stats['calls'] and a success logs a decision.
+    silent = max(0, int(llm_stats.get("calls", 0) or 0) - len(decisions))
+    rec["llm_fallbacks"] = int(llm_stats.get("fallbacks", 0) or 0)
+    rec["llm_silent_fallbacks"] = silent
+    client = (cfg or {}).get("client")
+    if client is not None and getattr(client, "mismatches", 0):
+        rec["replay_mismatches"] = client.mismatches
+    if silent > 0:
+        rec["INVALID"] = f"{silent} LLM decision(s) replaced by candidate A (failed LLM call)"
+    return rec
+
+
+def run_metadata(dataset, seeds, configs, llm_mode, model, freeze):
+    return {"command": " ".join(Path(a).name if i == 0 else a for i, a in enumerate([sys.executable] + sys.argv)),
+            "started": datetime.now().isoformat(timespec="seconds"),
+            "dataset": dataset, "seeds": seeds, "configs": configs, "container": CONTAINER.size,
+            "num_items": NUM_ITEMS, "llm_mode": llm_mode, "llm_model": model,
+            "llm_temperature": "API default (not set)", "enforce_fit": bool(up.ENFORCE_CONTAINER_FIT),
+            "python": sys.version.split()[0], "platform": platform.platform(), "freeze": freeze}

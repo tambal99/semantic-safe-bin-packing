@@ -1,0 +1,70 @@
+# Experimental protocol of the revised manuscript ("Fit" protocol).
+# These values are defined in the source code; tests/test_reproduction.py checks that this
+# file and the code agree. Editing this file does not change the experiments.
+
+protocol:
+  datasets: [YCB-Stress, IR-BPP-Kitchen-Stress, OPA-Full-Stress]
+  seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  objects_per_instance: 30                     # experiment.NUM_ITEMS
+  container_m: [0.32, 0.32, 0.20]              # experiment.CONTAINER
+  enforce_container_fit: true                  # packer.ENFORCE_CONTAINER_FIT (Eq. 9)
+  frozen_property_annotations: data/annotations/llm_properties_cache.json
+
+stress_sampling:                               # datasets/sampling.py: biased_sample defaults
+  n_fragile: 4
+  heavy_threshold_kg: 0.3
+  n_heavy: 3
+  n_rollable: 2
+  n_sharp: 2
+  opa_variant_per_class: one random variant per class per seed (random.choice)
+
+geometry:                                      # packer.HeightmapSpace defaults
+  heightmap_resolution_m: 0.01
+  action_resolution_m: 0.02
+  rotations: "24 axis-aligned (L0 all; L1-L4 per-object allowed_rot_ids)"
+  rotation_dedup_decimals: 3                   # identical AABB extents -> one rotation
+  heuristics:
+    DBLF: "(cx + cy) * res_act + 100 * posZ"
+    FIRSTFIT: "(cx + cy)"
+    HM: "(cx + cy) * res_act + 100 * sum(heightmap after placement)"
+
+semantic_rules:                                # packer.get_5side_context / check_hard_rules (L1-L4)
+  wall_contact_m: 0.005
+  neighbour_proximity_m: 0.02
+  support_height_tolerance_m: 0.02
+  fragile_support_fragility: 0.7
+  fragile_support_min_mass_kg: 0.2
+  fragile_neighbour_fragility: 0.7
+
+llm_selection:
+  model: gemini-2.5-flash-lite                 # experiment.DEFAULT_LLM_MODEL
+  generation_parameters: API default (temperature not set), no system prompt
+  l2_score_diff_max: 0.05                      # ask the LLM only if |s1 - s2| <= 0.05 ...
+  l2_distance_min_m: 0.05                      # ... and the two candidates are >= 5 cm apart
+  l3_dedup_m: 0.02
+  l4_top_k: 3
+  l4_dedup_m: 0.02
+  l4_cluster_threshold_m: 0.05
+  retries: 5                                   # quota errors: wait 30 + 15*attempt s; other errors: 2*(attempt+1) s
+  fallback: candidate A (first candidate) after failed retries; logged runs with such fallbacks are INVALID
+  rate_limit_calls_per_minute: 100
+
+metrics:
+  scs_proximity_m: 0.03
+  scs_heavy_kg: 1.0
+  viol_support_height_tolerance_m: 0.01
+  viol_fragile_tags: [fragile, glass, ceramic, concave]
+  viol_fragile_max_load_kg: 0.3
+  neighbour_violation_proximity_m: 0.03
+  stability_simulation_s: 10.0
+  stability_timestep_s: 0.004166667            # 1/240
+  stability_threshold_m: 0.02
+  fall_drop_threshold_m: 0.02
+
+ir_bpp:
+  repository: https://github.com/alexfrom0815/IR-BPP
+  commit: 0951c4cccc10695b3d4dfd4f75e301ba51772e82
+  weights: {IR-BPP-Kitchen-Stress: kitchen_online.pt, YCB-Stress: general_online.pt, OPA-Full-Stress: general_online.pt}
+  z_rotations: 8
+  max_candidates: 500
+  semantic_llm_shortlist: 3

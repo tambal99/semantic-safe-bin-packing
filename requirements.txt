@@ -1,0 +1,19 @@
+# Versions used for the experiments of the revised manuscript (Python 3.11, Linux x86-64, CPU).
+# PyTorch: install the CPU build first (see README), e.g.
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
+numpy==2.4.4
+scipy==1.17.1
+trimesh==4.11.5
+rtree==1.4.1
+networkx==3.6.1
+pillow==12.2.0
+pybullet==3.2.7
+torch==2.11.0
+google-genai==1.73.1
+matplotlib==3.10.8
+opencv-python-headless==4.13.0.92
+transforms3d==0.4.2
+PyYAML==6.0.3
+pytest
+# Do NOT install embreex/pyembree: trimesh would switch to the Embree ray caster, whose
+# results can differ from the pure-Python ray caster used for the reported experiments.

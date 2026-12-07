@@ -1,0 +1,1110 @@
+"""
+Multi-level semantic packer (manuscript Section 3).
+
+Geometric candidate generation is a port of the heightmap packing logic of IR-BPP
+(Zhao et al., ACM TOG 2023; https://github.com/alexfrom0815/IR-BPP):
+  - dense 2D action grid (2 cm) over a 1 cm heightmap;
+  - each rotated item mesh is ray-cast to obtain bottom/top height maps;
+  - posZ of every grid cell is computed from the heightmap;
+  - candidates are scored with the IR-BPP heuristics DBLF, FIRSTFIT and HM.
+
+Semantic integration levels:
+  L0: geometry only, all 24 axis-aligned rotations, best-scoring candidate.
+  L1: semantic rotation filtering + deterministic hard rules (first passing candidate).
+  L2: L1 + LLM tie-break when the top-2 passing candidates are ambiguous.
+  L3: best passing candidate of DBLF, FIRSTFIT and HM; the LLM selects among them.
+  L4: top-3 passing candidates per heuristic (up to 9); the LLM selects only if the
+      de-duplicated candidates are spatially spread out.
+
+Container fit (manuscript Eq. 9): a rotation whose extent exceeds the container in X or Y
+has no valid position (ENFORCE_CONTAINER_FIT, enabled in all reported experiments).
+"""
+
+import json
+import time
+import numpy as np
+from typing import List, Dict, Optional, Tuple
+from dataclasses import dataclass
+
+from ..schemas import Item, Container, Placement, Pose6D, PackingResult, PackingMetrics
+from ..geometry.rotations import Rotations24
+
+# Reject rotations whose X or Y extent exceeds the container (manuscript Eq. 9).
+# All experiments reported in the revised manuscript use True.
+ENFORCE_CONTAINER_FIT = True
+
+
+# ═══════════════════════════════════════════════════════════════
+#  ITEM PROPERTIES
+# ═══════════════════════════════════════════════════════════════
+
+@dataclass
+class ItemProperties:
+    item_id: str
+    fragility: float = 0.1
+    max_load_kg: float = 10.0
+    material: str = "plastic"
+    can_be_base: bool = True
+    prefers_upright: bool = False
+    is_rollable: bool = False
+    is_sharp: bool = False
+
+
+def extract_properties_from_tags(item: Item) -> ItemProperties:
+    tags_str = " ".join(t.lower() for t in item.tags)
+    fragility = 0.1
+    if "fragile" in tags_str or "glass" in tags_str:
+        fragility = 0.9
+    elif "hollow" in tags_str or "concave" in tags_str:
+        fragility = 0.6
+    max_load = 10.0
+    if fragility > 0.7:
+        max_load = 0.3
+    elif fragility > 0.4:
+        max_load = 2.0
+    elif "stackable" in tags_str:
+        max_load = 15.0
+    material = "plastic"
+    if "glass" in tags_str:
+        material = "glass"
+    elif "metal" in tags_str:
+        material = "metal"
+    elif "soft" in tags_str:
+        material = "soft"
+    return ItemProperties(
+        item_id=item.id,
+        fragility=fragility,
+        max_load_kg=max_load,
+        material=material,
+        can_be_base=fragility < 0.5,
+        prefers_upright=fragility > 0.5 or "tall" in tags_str,
+        is_rollable="spherical" in tags_str or "rollable" in tags_str,
+        is_sharp="sharp" in tags_str,
+    )
+
+
+def sync_tags_from_properties(item: Item, props: ItemProperties) -> None:
+    """Add tags derived from the item properties (fragile, glass/ceramic, rollable)."""
+    tags = set(t.lower() for t in item.tags)
+    if props.fragility > 0.7:
+        tags.add("fragile")
+    if props.fragility > 0.4 and props.material in ("glass", "ceramic"):
+        tags.add(props.material)
+    if props.is_rollable:
+        tags.add("rollable")
+    item.tags = list(tags)
+
+
+def build_all_properties(items: List[Item]) -> Dict[str, ItemProperties]:
+    return {item.id: extract_properties_from_tags(item) for item in items}
+
+
+# ═══════════════════════════════════════════════════════════════
+#  IR-BPP RAY-CAST FUNCTIONS  (ported from IR-BPP/tools.py)
+# ═══════════════════════════════════════════════════════════════
+
+def _gen_rays(nx: int, ny: int, res_h: float, shift: float = 0.001):
+    """Port of IR-BPP tools.gen_ray_origin_direction."""
+    idx = np.arange(nx * ny).reshape((nx, ny))
+    origin = np.zeros((nx, ny, 3))
+    origin[:, :, 0] = idx // ny * res_h + shift
+    origin[:, :, 1] = idx % ny * res_h + shift
+    origin[:, :, 2] = -1000.0
+    direction = np.zeros_like(origin)
+    direction[:, :, 2] = 1.0
+    return origin, direction
+
+
+def _shot_mesh(mesh, ray_o: np.ndarray, ray_d: np.ndarray, nx: int, ny: int):
+    """
+    Port of IR-BPP tools.shot_item.
+    Ray-casts mesh to get bottom (hmB) and top (hmH) height maps.
+
+    Returns:
+        hmH : (nx, ny) top surface heights
+        hmB : (nx, ny) bottom surface heights
+        mH  : (nx, ny) mask where top ray hit
+        mB  : (nx, ny) mask where bottom ray hit
+    """
+    mesh = mesh.copy()
+    mesh.apply_translation(-mesh.bounding_box.vertices[0])
+
+    ro = ray_o[:nx, :ny].reshape(-1, 3).copy()
+    rd = ray_d[:nx, :ny].reshape(-1, 3).copy()
+
+    # Bottom rays: shoot upward from below
+    hmB = np.zeros(nx * ny)
+    mB = np.zeros(nx * ny)
+    _, idx_rayB, locsB = mesh.ray.intersects_id(
+        ray_origins=ro, ray_directions=rd,
+        return_locations=True, multiple_hits=False)
+    if len(idx_rayB):
+        hmB[idx_rayB] = locsB[:, 2]
+        mB[idx_rayB] = 1
+    else:
+        mB[:] = 1  # no surface found → treat as open bottom
+
+    # Top rays: shoot downward from above
+    ro2 = ro.copy()
+    rd2 = rd.copy()
+    ro2[:, 2] *= -1   # flip to above
+    rd2[:, 2] *= -1   # shoot downward
+    hmH = np.zeros(nx * ny)
+    mH = np.zeros(nx * ny)
+    _, idx_rayH, locsH = mesh.ray.intersects_id(
+        ray_origins=ro2, ray_directions=rd2,
+        return_locations=True, multiple_hits=False)
+    if len(idx_rayH):
+        hmH[idx_rayH] = locsH[:, 2]
+        mH[idx_rayH] = 1
+    else:
+        hmH[:] = mesh.extents[2]
+        mH[:] = 1
+
+    return hmH.reshape(nx, ny), hmB.reshape(nx, ny), mH.reshape(nx, ny), mB.reshape(nx, ny)
+
+
+# ═══════════════════════════════════════════════════════════════
+#  HEIGHTMAP SPACE  (port of IR-BPP environment/physics0/space.py)
+# ═══════════════════════════════════════════════════════════════
+
+class HeightmapSpace:
+    """
+    IR-BPP Space logic.
+
+    Uses a 2D heightmap + dense grid to:
+      1. Compute posZ for every (rotation, X, Y) grid cell
+      2. Score positions using IR-BPP exact formulas
+      3. Update heightmap after each placement
+    """
+
+    def __init__(self, bin_dim, resolution_act: float = 0.02, resolution_h: float = 0.01):
+        self.bin_dim = np.array(bin_dim)
+        self.res_h = resolution_h
+        self.res_act = resolution_act
+        self.step = int(round(resolution_act / resolution_h))
+
+        # Fine grid (heightmap resolution)
+        self.nx_h = int(np.ceil(bin_dim[0] / resolution_h))
+        self.ny_h = int(np.ceil(bin_dim[1] / resolution_h))
+        # Coarse grid (action resolution)
+        self.nx_a = int(np.ceil(bin_dim[0] / resolution_act))
+        self.ny_a = int(np.ceil(bin_dim[1] / resolution_act))
+
+        self.heightmap = np.zeros((self.nx_h, self.ny_h))
+        self._ray_o, self._ray_d = _gen_rays(self.nx_h, self.ny_h, resolution_h)
+
+        # Precompute grid coordinates for scoring (IR-BPP uses these)
+        idx = np.arange(self.nx_a * self.ny_a).reshape((self.nx_a, self.ny_a))
+        self.cx = idx // self.ny_a
+        self.cy = idx % self.ny_a
+
+    def get_valid_positions(self, rotated_meshes: List[Tuple]):
+        """
+        Port of IR-BPP Space.get_possible_position().
+
+        For each rotation, for each (X, Y) grid cell:
+          posZ = max((heightmap_region - item_bottom) * bottom_mask)
+          valid if posZ + item_height <= bin_height
+
+        Args:
+            rotated_meshes: list of (rot_id, trimesh.Trimesh)
+
+        Returns:
+            pos_z : {rot_id: (nx_a, ny_a) array of Z positions}
+            valid  : {rot_id: (nx_a, ny_a) binary array}
+            shots  : {rot_id: (hmH, hmB, mH, mB, bsize)}
+        """
+        pos_z, valid, shots = {}, {}, {}
+
+        for rot_id, mesh in rotated_meshes:
+            bsize = np.round(mesh.extents, 6)
+            # The footprint is capped to the grid size; oversized rotations are invalidated
+            # below when ENFORCE_CONTAINER_FIT is set.
+            nx_o = max(1, min(int(np.ceil(bsize[0] / self.res_h)), self.nx_h))
+            ny_o = max(1, min(int(np.ceil(bsize[1] / self.res_h)), self.ny_h))
+            nx_oa = max(1, min(int(np.ceil(bsize[0] / self.res_act)), self.nx_a))
+            ny_oa = max(1, min(int(np.ceil(bsize[1] / self.res_act)), self.ny_a))
+
+            hmH, hmB, mH, mB = _shot_mesh(mesh, self._ray_o, self._ray_d, nx_o, ny_o)
+            shots[rot_id] = (hmH, hmB, mH, mB, bsize)
+
+            pz = np.full((self.nx_a, self.ny_a), 1e3)
+            vm = np.zeros((self.nx_a, self.ny_a))
+
+            max_X = self.nx_a - nx_oa + 1
+            max_Y = self.ny_a - ny_oa + 1
+
+            for X in range(max(1, max_X)):
+                for Y in range(max(1, max_Y)):
+                    if X >= max_X or Y >= max_Y:
+                        break
+                    c_x, c_y = X * self.step, Y * self.step
+                    region = self.heightmap[c_x:c_x + nx_o, c_y:c_y + ny_o]
+                    if region.shape != hmB.shape:
+                        continue
+                    posZ = float(np.max((region - hmB) * mB))
+                    pz[X, Y] = posZ
+                    if np.round(posZ + bsize[2] - self.bin_dim[2], 6) <= 0:
+                        vm[X, Y] = 1
+
+            pos_z[rot_id] = pz
+            valid[rot_id] = vm
+
+        if ENFORCE_CONTAINER_FIT:
+            for rot_id, sh in shots.items():
+                bsize = sh[4]
+                if bsize[0] > self.bin_dim[0] + 1e-6 or bsize[1] > self.bin_dim[1] + 1e-6:
+                    valid[rot_id] = valid[rot_id] * 0
+
+        return pos_z, valid, shots
+
+    def score_all(self, method: str, pos_z: dict, valid: dict, shots: dict) -> List[Tuple]:
+        """
+        Port of IR-BPP Space.get_heuristic_action() — returns ALL valid candidates sorted.
+
+        IR-BPP exact formulas:
+          DBLF      : (cx + cy) * res_act + 100 * posZ
+          FIRSTFIT  : (cx + cy)
+          HM        : (cx + cy) * res_act + 100 * sum(heightmap_after_placement)
+          MINZ      : posZ
+
+        Returns:
+            list of (score, rot_id, lx, ly) sorted ascending (lower = better)
+        """
+        INF = 1e6
+        all_candidates = []
+
+        for rot_id, pz in pos_z.items():
+            vm = valid[rot_id]
+            if not vm.any():
+                continue
+
+            if method == 'MINZ':
+                sc = pz.copy()
+
+            elif method == 'DBLF':
+                sc = (self.cx + self.cy) * self.res_act + 100.0 * pz
+
+            elif method == 'FIRSTFIT':
+                sc = (self.cx + self.cy).astype(float)
+
+            elif method == 'HM':
+                sc = (self.cx + self.cy) * self.res_act
+                sc = sc.astype(float)
+                hmH, hmB, mH, mB, bsize = shots[rot_id]
+                nx_o = max(1, int(np.ceil(bsize[0] / self.res_h)))
+                ny_o = max(1, int(np.ceil(bsize[1] / self.res_h)))
+                for X in range(self.nx_a):
+                    for Y in range(self.ny_a):
+                        if vm[X, Y] == 0:
+                            continue
+                        c_x, c_y = X * self.step, Y * self.step
+                        region = self.heightmap[c_x:c_x + nx_o, c_y:c_y + ny_o]
+                        if region.shape == hmH.shape:
+                            hm_prime = np.maximum(hmH + pz[X, Y], region)
+                            sc[X, Y] += float(np.sum(hm_prime)) * 100.0
+            else:
+                raise ValueError(f"Unknown scoring method: {method}")
+
+            sc = np.round(sc, 6)
+            for X in range(self.nx_a):
+                for Y in range(self.ny_a):
+                    if vm[X, Y] == 1:
+                        all_candidates.append((sc[X, Y], rot_id, X, Y))
+
+        all_candidates.sort(key=lambda c: c[0])
+        return all_candidates
+
+    def update(self, rot_id: int, lx: int, ly: int, posZ: float, shots: dict):
+        """Update heightmap after placement. Port of Space.place_item_trimesh()."""
+        hmH, hmB, mH, mB, bsize = shots[rot_id]
+        nx_o = max(1, int(np.ceil(bsize[0] / self.res_h)))
+        ny_o = max(1, int(np.ceil(bsize[1] / self.res_h)))
+        c_x, c_y = lx * self.step, ly * self.step
+        region = self.heightmap[c_x:c_x + nx_o, c_y:c_y + ny_o]
+        if region.shape == hmH.shape:
+            # Only raise heightmap where the item has actual material (mH=1).
+            # Without this mask, cells outside non-rectangular items (spheres, cups, etc.)
+            # get inflated to posZ, forcing subsequent items to float above empty space.
+            new_heights = np.maximum(region, hmH + posZ)
+            self.heightmap[c_x:c_x + nx_o, c_y:c_y + ny_o] = np.where(mH > 0, new_heights, region)
+
+    def to_xyz(self, lx: int, ly: int, posZ: float) -> Tuple[float, float, float]:
+        return float(lx * self.res_act), float(ly * self.res_act), float(posZ)
+
+
+# ═══════════════════════════════════════════════════════════════
+#  5-SIDE CONTEXT (for hard rules + LLM prompt)
+# ═══════════════════════════════════════════════════════════════
+
+def get_5side_context(position, aabb_rotated, placements: List[Placement],
+                      item_properties: dict, container: Container) -> dict:
+    x, y, z = position
+    dx, dy, dz = aabb_rotated
+    cx, cy, cz = container.size
+
+    context = {
+        "bottom": {"type": "floor", "item_id": None, "fragile": False},
+        "neg_x": {"type": "empty", "item_id": None, "distance": x},
+        "pos_x": {"type": "empty", "item_id": None, "distance": cx - (x + dx)},
+        "neg_y": {"type": "empty", "item_id": None, "distance": y},
+        "pos_y": {"type": "empty", "item_id": None, "distance": cy - (y + dy)},
+    }
+
+    wall_t = 0.005
+    if x < wall_t:          context["neg_x"] = {"type": "wall", "item_id": None, "distance": 0}
+    if x + dx > cx - wall_t: context["pos_x"] = {"type": "wall", "item_id": None, "distance": 0}
+    if y < wall_t:          context["neg_y"] = {"type": "wall", "item_id": None, "distance": 0}
+    if y + dy > cy - wall_t: context["pos_y"] = {"type": "wall", "item_id": None, "distance": 0}
+
+    proximity = 0.02
+    bottom_supports = []
+
+    for placed in placements:
+        px, py, pz = placed.pose.x, placed.pose.y, placed.pose.z
+        pdx, pdy, pdz = placed.aabb_rotated
+        overlap_x = (x < px + pdx) and (x + dx > px)
+        overlap_y = (y < py + pdy) and (y + dy > py)
+
+        if overlap_x and overlap_y and abs((pz + pdz) - z) < 0.02:
+            props = item_properties.get(placed.item_id, ItemProperties(placed.item_id))
+            bottom_supports.append({
+                "type": "item", "item_id": placed.item_id,
+                "fragile": props.fragility > 0.5,
+                "fragility": props.fragility,
+                "max_load_kg": props.max_load_kg,
+            })
+
+        if overlap_y and abs(pz - z) < max(dz, pdz):
+            if abs((px + pdx) - x) < proximity:
+                context["neg_x"] = {"type": "item", "item_id": placed.item_id, "distance": abs((px + pdx) - x)}
+            if abs((x + dx) - px) < proximity:
+                context["pos_x"] = {"type": "item", "item_id": placed.item_id, "distance": abs((x + dx) - px)}
+        if overlap_x and abs(pz - z) < max(dz, pdz):
+            if abs((py + pdy) - y) < proximity:
+                context["neg_y"] = {"type": "item", "item_id": placed.item_id, "distance": abs((py + pdy) - y)}
+            if abs((y + dy) - py) < proximity:
+                context["pos_y"] = {"type": "item", "item_id": placed.item_id, "distance": abs((y + dy) - py)}
+
+    if bottom_supports:
+        worst = max(bottom_supports, key=lambda s: s["fragility"])
+        context["bottom"] = worst
+        context["bottom_all"] = bottom_supports
+
+    return context
+
+
+def context_to_text(context: dict, item_properties: dict) -> str:
+    lines = []
+    names = {"bottom": "Bottom", "neg_x": "Left", "pos_x": "Right",
+             "neg_y": "Front", "pos_y": "Back"}
+    for key, label in names.items():
+        info = context[key]
+        if info["type"] == "floor":
+            lines.append(f"  {label}: FLOOR")
+        elif info["type"] == "wall":
+            lines.append(f"  {label}: WALL")
+        elif info["type"] == "item":
+            item_id = info["item_id"]
+            props = item_properties.get(item_id, ItemProperties(item_id))
+            frag = " FRAGILE" if props.fragility > 0.5 else ""
+            lines.append(f"  {label}: {item_id}{frag} (max_load: {props.max_load_kg:.1f}kg)")
+        else:
+            lines.append(f"  {label}: EMPTY ({info.get('distance', 0) * 100:.0f}cm)")
+    return "\n".join(lines)
+
+
+# ═══════════════════════════════════════════════════════════════
+#  HARD RULES  (Level 1+)
+# ═══════════════════════════════════════════════════════════════
+
+def check_hard_rules(item: Item, item_props: ItemProperties,
+                     context: dict, item_properties: dict) -> Tuple[bool, str]:
+    tags_str = " ".join(t.lower() for t in item.tags)
+
+    # Rule 1: heavy item on fragile support
+    bottom_list = context.get("bottom_all", [])
+    if not bottom_list and context["bottom"]["type"] == "item":
+        bottom_list = [context["bottom"]]
+
+    for bottom in bottom_list:
+        if bottom.get("type") != "item":
+            continue
+        sup = item_properties.get(bottom["item_id"], ItemProperties(bottom["item_id"]))
+        if item.mass_kg > sup.max_load_kg:
+            return False, f"HEAVY: {item.id} ({item.mass_kg:.2f}kg) > {bottom['item_id']} ({sup.max_load_kg:.1f}kg)"
+        if sup.fragility > 0.7 and item.mass_kg > 0.2:
+            return False, f"FRAGILE: {item.id} on {bottom['item_id']}"
+
+    # Rule 2: rollable item needs at least 1 lateral support if placed on another item
+    # (floor placement is always fine — container walls prevent rolling)
+    if item_props.is_rollable:
+        sides = sum(1 for s in ["neg_x", "pos_x", "neg_y", "pos_y"]
+                    if context[s]["type"] in ("wall", "item"))
+        if context["bottom"]["type"] == "item" and sides < 1:
+            return False, f"ROLL: {item.id} may roll (no lateral support)"
+
+    # Rule 3: sharp item must not be adjacent to rollable or fragile neighbors
+    if "sharp" in tags_str:
+        for side in ["neg_x", "pos_x", "neg_y", "pos_y"]:
+            neighbor = context[side]
+            if neighbor["type"] != "item":
+                continue
+            nid = neighbor["item_id"]
+            nprops = item_properties.get(nid, ItemProperties(nid))
+            if nprops.is_rollable:
+                return False, f"SHARP_ROLL: {item.id} (sharp) adjacent to {nid} (rollable)"
+            if nprops.fragility > 0.7:
+                return False, f"SHARP_FRAGILE: {item.id} (sharp) adjacent to {nid} (fragile)"
+
+    # Rule 4 (mirror of Rule 3): fragile/rollable item next to an already-placed sharp neighbor.
+    # evaluate_violations checks both directions — we must too, or L3 gets post-hoc violations.
+    if item_props.fragility > 0.7 or item_props.is_rollable:
+        for side in ["neg_x", "pos_x", "neg_y", "pos_y"]:
+            neighbor = context[side]
+            if neighbor["type"] != "item":
+                continue
+            nid = neighbor["item_id"]
+            nprops = item_properties.get(nid, ItemProperties(nid))
+            if nprops.is_sharp:
+                return False, f"SHARP_ADJ: {nid} (sharp) adjacent to {item.id} (fragile/rollable)"
+
+    return True, "OK"
+
+
+# ═══════════════════════════════════════════════════════════════
+#  LLM SELECTOR  (Level 2 + 3)
+# ═══════════════════════════════════════════════════════════════
+
+class _RateLimiter:
+    """Token-bucket: at most max_calls per 60-second window."""
+    def __init__(self, max_calls=12):
+        self._max = max_calls
+        self._calls = []
+
+    def wait(self):
+        now = time.time()
+        self._calls = [t for t in self._calls if now - t < 60]
+        if len(self._calls) >= self._max:
+            sleep_for = 60 - (now - self._calls[0]) + 1
+            print(f"  Rate limit: waiting {sleep_for:.0f}s...")
+            time.sleep(sleep_for)
+            self._calls = [t for t in self._calls if time.time() - t < 60]
+        self._calls.append(time.time())
+
+
+# Shared across all LLMSelector instances so sequential experiments don't burst.
+# Tier 1 Postpay = 2000 RPM; 100 is a safe ceiling that avoids 429.
+_GLOBAL_RL = _RateLimiter(max_calls=100)
+
+
+class LLMSelector:
+    CACHE_FILE = "llm_properties_cache.json"
+
+    def __init__(self, llm_config=None):
+        self.client = None
+        self.model = "gemini-2.5-flash"
+        self.stats = {'calls': 0, 'fallbacks': 0, 'enrichments': 0}
+        self.decision_log = []   # saved prompts + choices for every LLM call
+        self._props_cache = self._load_cache()
+        self._rl = _GLOBAL_RL
+
+        if llm_config and llm_config.get('client') is not None:
+            # Injected client (offline replay of archived LLM responses, see llm/replay.py)
+            self.client = llm_config['client']
+            self.model = llm_config.get('model', self.model)
+        elif llm_config and llm_config.get('api_key'):
+            try:
+                import google.genai as genai
+                self.client = genai.Client(api_key=llm_config['api_key'])
+                self.model = llm_config.get('model', self.model)
+                print(f"  LLM: {self.model}")
+            except Exception as e:
+                print(f"  LLM init failed: {e}")
+
+    def _load_cache(self):
+        try:
+            with open(self.CACHE_FILE, 'r') as f:
+                return json.load(f)
+        except:
+            return {}
+
+    def _save_cache(self):
+        with open(self.CACHE_FILE, 'w') as f:
+            json.dump(self._props_cache, f, indent=2)
+
+    def enrich_properties(self, items: List[Item],
+                          properties: Dict[str, ItemProperties]) -> Dict[str, ItemProperties]:
+        """Enrich item properties via LLM (batch, cached)."""
+        if not self.client:
+            return properties
+
+        uncached = [it for it in items if it.id not in self._props_cache]
+
+        # Apply cached results first
+        for item in items:
+            if item.id in self._props_cache:
+                c = self._props_cache[item.id]
+                if item.id in properties:
+                    properties[item.id].fragility = c.get('fragility', properties[item.id].fragility)
+                    properties[item.id].max_load_kg = c.get('max_load_kg', properties[item.id].max_load_kg)
+                    properties[item.id].material = c.get('material', properties[item.id].material)
+
+        if not uncached:
+            print(f"  All {len(items)} items from LLM cache")
+            return properties
+
+        desc = "\n".join([
+            f"- {it.id}: mass={it.mass_kg:.2f}kg, "
+            f"size={it.aabb[0]:.2f}x{it.aabb[1]:.2f}x{it.aabb[2]:.2f}m, tags={it.tags}"
+            for it in uncached
+        ])
+        prompt = f"""You are a physics engineer analyzing items for a packing robot.
+For each item, determine physical properties.
+
+ITEMS:
+{desc}
+
+Reply STRICTLY in JSON array:
+[{{"id": "name", "fragility": 0.0-1.0, "max_load_kg": number, "material": "type"}}]
+
+Rules: Glass/ceramic fragility>0.8 max_load<0.5. Metal cans fragility<0.2 max_load 5-10."""
+
+        for attempt in range(5):
+            try:
+                self._rl.wait()
+                resp = self.client.models.generate_content(model=self.model, contents=prompt)
+                text = resp.text.strip()
+                if "```json" in text: text = text.split("```json")[1].split("```")[0]
+                elif "```" in text: text = text.split("```")[1].split("```")[0]
+                data = json.loads(text.strip())
+                for obj in data:
+                    iid = obj.get("id", "")
+                    if iid in properties:
+                        properties[iid].fragility = obj.get("fragility", properties[iid].fragility)
+                        properties[iid].max_load_kg = obj.get("max_load_kg", properties[iid].max_load_kg)
+                        properties[iid].material = obj.get("material", properties[iid].material)
+                    self._props_cache[iid] = obj
+                self._save_cache()
+                self.stats['enrichments'] += 1
+                print(f"  LLM enriched {len(data)} items")
+                return properties
+            except Exception as e:
+                if "429" in str(e) or "quota" in str(e).lower():
+                    wait = 30 + attempt * 15
+                    print(f"  API quota (attempt {attempt+1}/5). Waiting {wait}s...")
+                    time.sleep(wait)
+                else:
+                    print(f"  LLM enrich failed: {e}")
+                    break
+        return properties
+
+    @staticmethod
+    def _build_candidate_summary(i: int, pl, sc, ctx: dict,
+                                 method: str, item_properties: dict) -> Tuple[str, int]:
+        """
+        Build a concise, physics-rich summary for one candidate.
+        Returns (text, lateral_count).
+        """
+        # Count lateral supports (walls + touching items on 4 sides)
+        lateral = sum(1 for s in ["neg_x", "pos_x", "neg_y", "pos_y"]
+                      if ctx[s]["type"] in ("wall", "item"))
+
+        # Base description
+        bottom = ctx["bottom"]
+        if bottom["type"] == "floor":
+            base_desc = "FLOOR"
+        elif bottom["type"] == "item":
+            bid = bottom.get("item_id", "?")
+            bprops = item_properties.get(bid, ItemProperties(bid))
+            base_desc = f"ON {bid} (fragility={bprops.fragility:.1f}, max_load={bprops.max_load_kg:.1f}kg)"
+        else:
+            base_desc = "UNKNOWN"
+
+        # Side summary
+        side_map = {"neg_x": "L", "pos_x": "R", "neg_y": "F", "pos_y": "B"}
+        sides = []
+        for key, label in side_map.items():
+            info = ctx[key]
+            if info["type"] == "wall":
+                sides.append(f"{label}:WALL")
+            elif info["type"] == "item":
+                nid = info["item_id"]
+                nprops = item_properties.get(nid, ItemProperties(nid))
+                tag = "fragile" if nprops.fragility > 0.5 else "solid"
+                sides.append(f"{label}:{nid}({tag})")
+            else:
+                dist_cm = info.get("distance", 0) * 100
+                sides.append(f"{label}:EMPTY({dist_cm:.0f}cm)")
+
+        height_cm = pl.pose.z * 100
+        label = chr(65 + i)
+        text = (f"Candidate {label} [{method}]  lateral_supports={lateral}/4  base={base_desc}"
+                f"  height={height_cm:.1f}cm\n"
+                f"  Sides: {' | '.join(sides)}\n")
+        return text, lateral
+
+    def choose(self, candidates_to_eval: List[Tuple], item: Item,
+               item_properties: dict, log_prefix: str = "LLM") -> Optional[Placement]:
+        """
+        Ask LLM to choose between physically distinct placement candidates.
+
+        candidates_to_eval: list of (Placement, score, context, method_name)
+        """
+        if not candidates_to_eval:
+            return None
+        if not self.client or len(candidates_to_eval) == 1:
+            return candidates_to_eval[0][0]
+
+        self.stats['calls'] += 1
+        item_props = item_properties.get(item.id, ItemProperties(item.id))
+
+        cand_text = ""
+        lateral_counts = []
+        for i, cand_tuple in enumerate(candidates_to_eval):
+            pl, sc, ctx = cand_tuple[0], cand_tuple[1], cand_tuple[2]
+            method = cand_tuple[3] if len(cand_tuple) > 3 else "Algorithm"
+            summary, lat = self._build_candidate_summary(i, pl, sc, ctx, method, item_properties)
+            cand_text += summary + "\n"
+            lateral_counts.append(lat)
+
+        prompt = f"""You are a physics-aware bin packing robot. Select the SAFEST and most STABLE placement.
+
+ITEM: {item.id}  size={item.aabb[0]:.3f}x{item.aabb[1]:.3f}x{item.aabb[2]:.3f}m | mass={item.mass_kg:.2f}kg | material={item_props.material} | fragility={item_props.fragility:.2f} | rollable={item_props.is_rollable}
+
+{cand_text}
+SELECTION RULES (apply strictly in this order):
+1. SEMANTIC SAFETY (highest priority — eliminates candidates):
+   - NEVER place a sharp item adjacent (any side) to a fragile or rollable item.
+   - NEVER place a heavy item (mass > 1kg) directly on top of a fragile item.
+   - Eliminate any candidate that violates these rules before comparing others.
+2. STABILITY (most important for remaining candidates):
+   - Prefer the candidate with the highest lateral_supports count (walls + touching items).
+   - More lateral supports = less chance of tipping under gravity = better stability.
+   - Stacking on a solid non-fragile item (fragility < 0.3) is FINE and often more stable than floor placement.
+3. BASE SAFETY: if base is ON-ITEM, verify that item.mass_kg <= base max_load_kg. If not, prefer alternative.
+4. HEIGHT: last tiebreaker — prefer lower placement height (more compact = more stable overall).
+
+Reply ONLY JSON: {{"choice": "A", "reason": "one sentence explaining the deciding rule"}}"""
+
+        for attempt in range(5):
+            try:
+                self._rl.wait()
+                resp = self.client.models.generate_content(model=self.model, contents=prompt)
+                text = resp.text.strip()
+                if "```" in text:
+                    text = (text.split("```json")[-1].split("```")[0]
+                            if "```json" in text else text.split("```")[1].split("```")[0])
+                result = json.loads(text.strip())
+                choice = result.get("choice", "A").upper()
+                reason = result.get("reasoning", result.get("reason", ""))
+                idx = ord(choice) - ord('A')
+                if 0 <= idx < len(candidates_to_eval):
+                    print(f"    LLM ({log_prefix}) -> {choice}: {reason}")
+                    self.decision_log.append({
+                        "item_id": item.id,
+                        "prompt": prompt,
+                        "choice": choice,
+                        "reason": reason,
+                        "n_candidates": len(candidates_to_eval),
+                    })
+                    return candidates_to_eval[idx][0]
+                break
+            except Exception as e:
+                if "429" in str(e) or "quota" in str(e).lower():
+                    wait = 30 + attempt * 15
+                    print(f"    LLM quota (attempt {attempt+1}/5), waiting {wait}s...")
+                    time.sleep(wait)
+                else:
+                    self.stats['fallbacks'] += 1
+                    print(f"    LLM error (attempt {attempt+1}/5): {e}")
+                    if attempt < 4:
+                        time.sleep(2 * (attempt + 1))
+                    else:
+                        break
+
+        return candidates_to_eval[0][0]
+
+
+# ═══════════════════════════════════════════════════════════════
+#  UNIFIED PACKER
+# ═══════════════════════════════════════════════════════════════
+
+class UnifiedPacker:
+    """
+    4-level bin packing with IR-BPP baseline.
+
+    Level 0: IR-BPP heuristics (DBLF/FIRSTFIT/HM/MINZ) — all rotations, no rules
+    Level 1: + Semantic rotation filtering + hard safety rules
+    Level 2: + LLM tie-break when top-2 candidates ambiguous
+    Level 3: + LLM chooses between DBLF, FIRSTFIT, HM candidates
+    """
+
+    ROTATIONS = Rotations24.generate_rotations_24()
+
+    def __init__(self, scoring_method: str = "DBLF",
+                 experiment_level: int = 0,
+                 llm_config: Dict = None):
+        self.scoring_method = scoring_method
+        self.experiment_level = experiment_level
+        self.llm = LLMSelector(llm_config) if experiment_level > 0 else None
+        self.stats = {'hard_blocks': 0, 'llm_calls': 0, 'llm_fallbacks': 0,
+                      'llm_diverged': 0, 'llm_contested': 0}
+
+    def get_llm_decisions(self):
+        """Return the list of LLM decision dicts recorded during the last pack_items call."""
+        return self.llm.decision_log if self.llm else []
+
+    def pack_items(self, items: List[Item], container: Container) -> PackingResult:
+        start = time.time()
+
+        item_properties = build_all_properties(items)
+        for item in items:
+            sync_tags_from_properties(item, item_properties[item.id])
+
+        # Level 1+: LLM enriches properties before packing
+        if self.experiment_level > 0 and self.llm:
+            item_properties = self.llm.enrich_properties(items, item_properties)
+            for item in items:
+                sync_tags_from_properties(item, item_properties[item.id])
+
+        label = f"{self.scoring_method} (Level {self.experiment_level})"
+        print(f"\n  [{label}] Packing {len(items)} items...")
+
+        space = HeightmapSpace(container.size)
+
+        # Lazy mesh loading: one item at a time to limit memory use
+        from ..geometry.mesh import TwoLevelGeometry
+
+        placements: List[Placement] = []
+        total_weight = 0.0
+
+        for item in items:
+            item_props = item_properties.get(item.id, ItemProperties(item.id))
+
+            # Load geometry for THIS item only
+            try:
+                geom = TwoLevelGeometry(item.mesh_path)
+            except Exception as e:
+                print(f"  Mesh load failed for {item.id}: {e}")
+                continue
+            geometries = {item.id: geom}  # single-item dict for API compat
+
+            placement, shots_used = self._pack_single(
+                item, item_props, container, space, placements, geometries, item_properties
+            )
+
+            if placement:
+                placements.append(placement)
+                # Update heightmap using the shots computed for this placement
+                if shots_used is not None:
+                    space.update(placement.rotation_idx,
+                                 int(round(placement.pose.x / space.res_act)),
+                                 int(round(placement.pose.y / space.res_act)),
+                                 placement.pose.z, shots_used)
+                total_weight += item.mass_kg
+
+            # Free mesh memory immediately after this item is packed
+            del geom, geometries
+            if hasattr(item, '_geometry_cache'):
+                del item._geometry_cache
+
+        if self.llm:
+            self.stats['llm_calls'] = self.llm.stats.get('calls', 0)
+            self.stats['llm_fallbacks'] = self.llm.stats.get('fallbacks', 0)
+
+        items_dict = {it.id: it for it in items}
+        real_vol = sum(items_dict[p.item_id].volume_m3
+                       for p in placements if p.item_id in items_dict)
+
+        metrics = PackingMetrics(
+            volume_utilization=min(real_vol / container.volume(), 1.0),
+            weight_utilization=total_weight / container.payload_limit_kg,
+            stability_score=0.0,
+            num_violations=0,
+            total_items=len(items),
+            packed_items=len(placements),
+        )
+
+        self._last_space = space
+
+        return PackingResult(
+            status="completed",
+            placements=placements,
+            metrics=metrics,
+            containers_used=[container.id],
+            computation_time=time.time() - start,
+            algorithm_used=label,
+        )
+
+    def _pack_single(self, item: Item, item_props: ItemProperties,
+                     container: Container, space: HeightmapSpace,
+                     placements: List[Placement], geometries: dict,
+                     item_properties: dict) -> Tuple[Optional[Placement], Optional[dict]]:
+        """Pack one item. Returns (Placement, shots_dict) or (None, None)."""
+
+        # Build list of (rot_id, rotated_mesh) for allowed rotations
+        geom = geometries[item.id]
+        if self.experiment_level == 0:
+            allowed = list(range(24))
+        else:
+            allowed = list(item.allowed_rot_ids)
+
+        # Deduplicate rotations by bounding box extents (identical AABB → same result)
+        seen_extents = set()
+        rotated_meshes = []
+        mesh_by_rot = {}
+        for rot_id in allowed:
+            rm = Rotations24.apply_rotation_to_mesh(geom.mesh, rot_id)
+            ext = tuple(np.round(rm.extents, 3))
+            if ext in seen_extents:
+                continue
+            seen_extents.add(ext)
+            rotated_meshes.append((rot_id, rm))
+            mesh_by_rot[rot_id] = rm
+
+        if not rotated_meshes:
+            return None, None
+
+        # Level 3: each method produces its best candidate → LLM picks
+        if self.experiment_level == 3:
+            return self._pack_level3(item, item_props, container, space,
+                                     placements, rotated_meshes, mesh_by_rot, item_properties)
+
+        # Level 4: each method produces top-3 candidates → up to 9 total →
+        #          deduplicate → cluster check → LLM only if spread out
+        if self.experiment_level == 4:
+            return self._pack_level4(item, item_props, container, space,
+                                     placements, rotated_meshes, mesh_by_rot, item_properties)
+
+        # Compute valid positions for all rotations (IR-BPP heightmap)
+        pos_z, valid, shots = space.get_valid_positions(rotated_meshes)
+
+        if not any(v.any() for v in valid.values()):
+            return None, None
+
+        # Score all positions using IR-BPP formula
+        candidates = space.score_all(self.scoring_method, pos_z, valid, shots)
+
+        if not candidates:
+            return None, None
+
+        # Level 0: take best IR-BPP candidate directly, no rules
+        if self.experiment_level == 0:
+            sc, rot_id, lx, ly = candidates[0]
+            posZ = pos_z[rot_id][lx, ly]
+            aabb = tuple(shots[rot_id][4])  # bsize from shots
+            return self._make_placement(item, rot_id, lx, ly, posZ, aabb, space), shots
+
+        # Level 1+: iterate candidates, apply hard rules, keep first passing
+        passing = []
+        for sc, rot_id, lx, ly in candidates:
+            posZ = pos_z[rot_id][lx, ly]
+            x, y, z = space.to_xyz(lx, ly, posZ)
+            aabb = tuple(shots[rot_id][4])  # bsize stored in shots
+            ctx = get_5side_context((x, y, z), aabb, placements, item_properties, container)
+            ok, reason = check_hard_rules(item, item_props, ctx, item_properties)
+            if not ok:
+                self.stats['hard_blocks'] += 1
+                continue
+            passing.append((sc, rot_id, lx, ly, posZ, aabb, ctx))
+            if self.experiment_level == 1:
+                break  # Level 1: first passing candidate
+            if len(passing) >= 3:
+                break  # Level 2: top-3 for LLM
+
+        if not passing:
+            return None, None
+
+        if self.experiment_level == 1:
+            sc, rot_id, lx, ly, posZ, aabb, ctx = passing[0]
+            return self._make_placement(item, rot_id, lx, ly, posZ, aabb, space), shots
+
+        # Level 2: LLM tie-break when top-2 ambiguous
+        eval_candidates = []
+        for sc, rot_id, lx, ly, posZ, aabb, ctx in passing:
+            pl = self._make_placement(item, rot_id, lx, ly, posZ, aabb, space)
+            eval_candidates.append((pl, sc, ctx, self.scoring_method))
+
+        if len(eval_candidates) < 2:
+            return eval_candidates[0][0], shots
+
+        top1, top2 = eval_candidates[0], eval_candidates[1]
+        score_diff = abs(top1[1] - top2[1])
+        pos1 = np.array([top1[0].pose.x, top1[0].pose.y, top1[0].pose.z])
+        pos2 = np.array([top2[0].pose.x, top2[0].pose.y, top2[0].pose.z])
+        dist = np.linalg.norm(pos1 - pos2)
+
+        if score_diff <= 0.05 and dist >= 0.05:
+            print(f"    Level 2 ambiguity (diff={score_diff:.3f}, dist={dist*100:.1f}cm). Asking LLM...")
+            chosen = self.llm.choose(eval_candidates[:2], item, item_properties, "Tie-Break")
+        else:
+            chosen = eval_candidates[0][0]
+
+        return chosen, shots
+
+    def _pack_level3(self, item: Item, item_props: ItemProperties,
+                     container: Container, space: HeightmapSpace,
+                     placements: List[Placement], rotated_meshes: List[Tuple],
+                     mesh_by_rot: dict, item_properties: dict
+                     ) -> Tuple[Optional[Placement], Optional[dict]]:
+        """
+        Level 3: Run DBLF, FIRSTFIT, HM separately → best passing from each →
+        LLM picks the strategy.
+        """
+        pos_z, valid, shots = space.get_valid_positions(rotated_meshes)
+
+        if not any(v.any() for v in valid.values()):
+            return None, None
+
+        method_candidates = []
+        for method in ["DBLF", "FIRSTFIT", "HM"]:
+            scored = space.score_all(method, pos_z, valid, shots)
+            for sc, rot_id, lx, ly in scored:
+                posZ = pos_z[rot_id][lx, ly]
+                x, y, z = space.to_xyz(lx, ly, posZ)
+                aabb = tuple(shots[rot_id][4])
+                ctx = get_5side_context((x, y, z), aabb, placements, item_properties, container)
+                ok, _ = check_hard_rules(item, item_props, ctx, item_properties)
+                if ok:
+                    pl = self._make_placement(item, rot_id, lx, ly, posZ, aabb, space)
+                    method_candidates.append((pl, sc, ctx, method))
+                    break  # best passing candidate per method
+
+        if not method_candidates:
+            return None, None
+
+        # Remove duplicates (different methods → same physical position)
+        unique = []
+        seen_pos = []
+        for cand in method_candidates:
+            pos = np.array([cand[0].pose.x, cand[0].pose.y, cand[0].pose.z])
+            if not any(np.linalg.norm(pos - sp) < 0.02 for sp in seen_pos):
+                unique.append(cand)
+                seen_pos.append(pos)
+
+        if self.llm and len(unique) > 1:
+            self.stats['llm_contested'] += 1
+            dblf_pos = np.array([unique[0][0].pose.x, unique[0][0].pose.y, unique[0][0].pose.z])
+            chosen = self.llm.choose(unique, item, item_properties, "Strategy")
+            chosen_pos = np.array([chosen.pose.x, chosen.pose.y, chosen.pose.z])
+            if np.linalg.norm(chosen_pos - dblf_pos) > 0.02:
+                self.stats['llm_diverged'] += 1
+        else:
+            chosen = unique[0][0]
+
+        return chosen, shots
+
+    def _pack_level4(self, item: Item, item_props: ItemProperties,
+                     container: Container, space: HeightmapSpace,
+                     placements: List[Placement], rotated_meshes: List[Tuple],
+                     mesh_by_rot: dict, item_properties: dict
+                     ) -> Tuple[Optional[Placement], Optional[dict]]:
+        """
+        Level 4: Expanded Meta-Agent.
+
+        Each algorithm (DBLF, FIRSTFIT, HM) contributes its top-3 passing
+        candidates → up to 9 total.
+
+        After position deduplication (2 cm threshold, keep lower score):
+          - If all unique candidates cluster tightly (max pairwise dist < 5 cm)
+            → pick the one with the best (lowest) score — no LLM needed.
+          - If candidates are spatially spread out
+            → LLM chooses from the diverse set.
+        """
+        TOP_K             = 3     # candidates per algorithm
+        CLUSTER_THRESHOLD = 0.05  # 5 cm — "same region, no LLM needed"
+
+        pos_z, valid, shots = space.get_valid_positions(rotated_meshes)
+
+        if not any(v.any() for v in valid.values()):
+            return None, None
+
+        # ── Step 1: collect top-K passing candidates per algorithm ──────────
+        all_candidates = []
+        for method in ["DBLF", "FIRSTFIT", "HM"]:
+            scored = space.score_all(method, pos_z, valid, shots)
+            found = 0
+            for sc, rot_id, lx, ly in scored:
+                posZ = pos_z[rot_id][lx, ly]
+                x, y, z = space.to_xyz(lx, ly, posZ)
+                aabb = tuple(shots[rot_id][4])
+                ctx = get_5side_context(
+                    (x, y, z), aabb, placements, item_properties, container
+                )
+                ok, _ = check_hard_rules(item, item_props, ctx, item_properties)
+                if ok:
+                    pl = self._make_placement(item, rot_id, lx, ly, posZ, aabb, space)
+                    all_candidates.append((pl, sc, ctx, method))
+                    found += 1
+                    if found >= TOP_K:
+                        break
+
+        if not all_candidates:
+            return None, None
+
+        # ── Step 2: deduplicate by position (2 cm), keep lower score ────────
+        unique: List[Tuple] = []
+        seen_pos: List[np.ndarray] = []
+        for cand in all_candidates:
+            pos = np.array([cand[0].pose.x, cand[0].pose.y, cand[0].pose.z])
+            dup_idx = next(
+                (i for i, sp in enumerate(seen_pos)
+                 if np.linalg.norm(pos - sp) < 0.02),
+                None
+            )
+            if dup_idx is None:
+                unique.append(cand)
+                seen_pos.append(pos)
+            else:
+                # Replace if this candidate has a better (lower) score
+                if cand[1] < unique[dup_idx][1]:
+                    unique[dup_idx] = cand
+                    seen_pos[dup_idx] = pos
+
+        if len(unique) == 1:
+            return unique[0][0], shots
+
+        # ── Step 3: cluster check ────────────────────────────────────────────
+        positions = np.array(seen_pos)
+        max_pairwise = 0.0
+        for i in range(len(positions)):
+            for j in range(i + 1, len(positions)):
+                d = float(np.linalg.norm(positions[i] - positions[j]))
+                if d > max_pairwise:
+                    max_pairwise = d
+
+        if max_pairwise < CLUSTER_THRESHOLD:
+            # All candidates in the same region → best score wins, skip LLM
+            best = min(unique, key=lambda c: c[1])
+            return best[0], shots
+
+        # ── Step 4: spread-out candidates → LLM decides ─────────────────────
+        if self.llm:
+            self.stats['llm_contested'] += 1
+            best_pos = np.array([unique[0][0].pose.x,
+                                 unique[0][0].pose.y,
+                                 unique[0][0].pose.z])
+            chosen = self.llm.choose(unique, item, item_properties, "Strategy")
+            chosen_pos = np.array([chosen.pose.x, chosen.pose.y, chosen.pose.z])
+            if np.linalg.norm(chosen_pos - best_pos) > 0.02:
+                self.stats['llm_diverged'] += 1
+            return chosen, shots
+
+        # No LLM available → best score
+        best = min(unique, key=lambda c: c[1])
+        return best[0], shots
+
+    def _make_placement(self, item: Item, rot_id: int,
+                        lx: int, ly: int, posZ: float,
+                        aabb_rotated: tuple, space: HeightmapSpace) -> Placement:
+        x, y, z = space.to_xyz(lx, ly, posZ)
+        return Placement(
+            item_id=item.id,
+            container_id="Box",
+            pose=Pose6D(x, y, z, 0, 0, 0),
+            rotation_idx=rot_id,
+            aabb_rotated=aabb_rotated,
+            rotation_matrix=self.ROTATIONS[rot_id],
+        )

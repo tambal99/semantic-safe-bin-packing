@@ -1,0 +1,2618 @@
+{
+ "description": "Stress-test instances of the manuscript: object ids in arrival order, frozen semantic tags and masses (kg) per seed. Produced by experiment.sample_batch(pool, seed) with the frozen labels; identical for every configuration of a seed.",
+ "instances": [
+  {
+   "seed": 0,
+   "object_ids": [
+    "light_bulb_poisson_007",
+    "063-a_marbles",
+    "hunts_paste",
+    "light_bulb_poisson_010",
+    "board_8",
+    "orange_poisson_001",
+    "board_10",
+    "board_18",
+    "hersheys_cocoa",
+    "055_baseball",
+    "board_2",
+    "light_bulb_poisson_009",
+    "board_9",
+    "cup_0008",
+    "bowl_85_",
+    "hunts_sauce",
+    "board_7",
+    "bowl_0011",
+    "054_softball",
+    "mushroom_poisson_013",
+    "rubber_duck_poisson_001",
+    "board_17",
+    "cup_0097",
+    "board_13",
+    "bowl_65_",
+    "cup_0087",
+    "bowl_103_",
+    "mushroom_poisson_000",
+    "013_apple",
+    "bowl_57_"
+   ],
+   "oversized_ids": [],
+   "tags": {
+    "light_bulb_poisson_007": [
+     "electronics",
+     "fragile",
+     "glass"
+    ],
+    "063-a_marbles": [
+     "rollable",
+     "small",
+     "spherical",
+     "sports"
+    ],
+    "hunts_paste": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "light_bulb_poisson_010": [
+     "electronics",
+     "fragile",
+     "glass"
+    ],
+    "board_8": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "orange_poisson_001": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "board_10": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "board_18": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "hersheys_cocoa": [
+     "can",
+     "rectangular",
+     "stackable"
+    ],
+    "055_baseball": [
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "board_2": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "light_bulb_poisson_009": [
+     "electronics",
+     "fragile",
+     "glass"
+    ],
+    "board_9": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "cup_0008": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_85_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "hunts_sauce": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "board_7": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "bowl_0011": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "054_softball": [
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "mushroom_poisson_013": [
+     "complex_shape",
+     "food",
+     "fragile",
+     "light"
+    ],
+    "rubber_duck_poisson_001": [
+     "complex_shape",
+     "light",
+     "soft",
+     "toy"
+    ],
+    "board_17": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "cup_0097": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_13": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "bowl_65_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "cup_0087": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_103_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "mushroom_poisson_000": [
+     "complex_shape",
+     "food",
+     "fragile",
+     "light"
+    ],
+    "013_apple": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "bowl_57_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ]
+   },
+   "mass_kg": {
+    "light_bulb_poisson_007": 0.2533559877970013,
+    "063-a_marbles": 0.0604653598086511,
+    "hunts_paste": 0.2869309293442704,
+    "light_bulb_poisson_010": 0.09666909841445916,
+    "board_8": 0.5630261643860879,
+    "orange_poisson_001": 0.15106645093650403,
+    "board_10": 0.33566719240004594,
+    "board_18": 0.3603391781963926,
+    "hersheys_cocoa": 0.5526983183389834,
+    "055_baseball": 0.05884030115996684,
+    "board_2": 0.5864759309939749,
+    "light_bulb_poisson_009": 0.10431296581222334,
+    "board_9": 0.3434001267881997,
+    "cup_0008": 0.26205049862331664,
+    "bowl_85_": 0.27554063391042766,
+    "hunts_sauce": 0.34385549734683735,
+    "board_7": 0.3609465404177449,
+    "bowl_0011": 0.4040272009553227,
+    "054_softball": 0.1353132474968754,
+    "mushroom_poisson_013": 0.0829771752216432,
+    "rubber_duck_poisson_001": 0.040334697284039406,
+    "board_17": 0.36588653896980106,
+    "cup_0097": 2.1988844820580042,
+    "board_13": 0.24340694342913413,
+    "bowl_65_": 0.3400490954286357,
+    "cup_0087": 0.9840664878565045,
+    "bowl_103_": 0.8238977465841695,
+    "mushroom_poisson_000": 0.23048840717261307,
+    "013_apple": 0.14679607550076668,
+    "bowl_57_": 0.0909703664458799
+   }
+  },
+  {
+   "seed": 1,
+   "object_ids": [
+    "board_7",
+    "016_pear",
+    "bowl_4_",
+    "rubber_duck_poisson_001",
+    "board_9",
+    "lemon_poisson_003",
+    "board_17",
+    "bowl_0_",
+    "055_baseball",
+    "bowl_0003",
+    "board_6",
+    "mushroom_poisson_005",
+    "bowl_0054",
+    "bowl_2_",
+    "light_bulb_poisson_010",
+    "egg_poisson_008",
+    "bowl_0027",
+    "bowl_68_",
+    "bowl_0022",
+    "board_14",
+    "board_19",
+    "bowl_44_",
+    "v8_fusion_peach_mango",
+    "toilet_paper_poisson_008",
+    "bowl_0028",
+    "board_15",
+    "board_1",
+    "cup_0039",
+    "board_13",
+    "mushroom_poisson_006"
+   ],
+   "oversized_ids": [],
+   "tags": {
+    "board_7": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "016_pear": [
+     "fragile",
+     "fruit",
+     "light"
+    ],
+    "bowl_4_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "rubber_duck_poisson_001": [
+     "complex_shape",
+     "light",
+     "soft",
+     "toy"
+    ],
+    "board_9": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "lemon_poisson_003": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "board_17": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "bowl_0_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "055_baseball": [
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "bowl_0003": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_6": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "mushroom_poisson_005": [
+     "complex_shape",
+     "food",
+     "fragile",
+     "light"
+    ],
+    "bowl_0054": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_2_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "light_bulb_poisson_010": [
+     "electronics",
+     "fragile",
+     "glass"
+    ],
+    "egg_poisson_008": [
+     "food",
+     "fragile",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "bowl_0027": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_68_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_0022": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_14": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "board_19": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "bowl_44_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "v8_fusion_peach_mango": [
+     "bottle",
+     "cylindrical",
+     "tall"
+    ],
+    "toilet_paper_poisson_008": [
+     "cylindrical",
+     "household",
+     "light",
+     "soft"
+    ],
+    "bowl_0028": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_15": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "board_1": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "cup_0039": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_13": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "mushroom_poisson_006": [
+     "complex_shape",
+     "food",
+     "fragile",
+     "light"
+    ]
+   },
+   "mass_kg": {
+    "board_7": 0.3609465404177449,
+    "016_pear": 0.11808012176534129,
+    "bowl_4_": 0.11922389620108058,
+    "rubber_duck_poisson_001": 0.040334697284039406,
+    "board_9": 0.3434001267881997,
+    "lemon_poisson_003": 0.3326565634266084,
+    "board_17": 0.36588653896980106,
+    "bowl_0_": 0.38302098105235355,
+    "055_baseball": 0.05884030115996684,
+    "bowl_0003": 0.4936352074416954,
+    "board_6": 0.32842005151517045,
+    "mushroom_poisson_005": 0.1194702766518902,
+    "bowl_0054": 0.47953226010478345,
+    "bowl_2_": 0.1912382081919254,
+    "light_bulb_poisson_010": 0.09666909841445916,
+    "egg_poisson_008": 0.0961493886521401,
+    "bowl_0027": 0.11482190535277356,
+    "bowl_68_": 0.23134245459339542,
+    "bowl_0022": 0.213352404163348,
+    "board_14": 0.33267053716443973,
+    "board_19": 0.5778950954370472,
+    "bowl_44_": 0.4863089269626167,
+    "v8_fusion_peach_mango": 0.32224707000147423,
+    "toilet_paper_poisson_008": 0.48025820440679723,
+    "bowl_0028": 0.28914244874554235,
+    "board_15": 0.3444129731001097,
+    "board_1": 0.35972100597443835,
+    "cup_0039": 0.39149281211424386,
+    "board_13": 0.24340694342913413,
+    "mushroom_poisson_006": 0.16050023227863988
+   }
+  },
+  {
+   "seed": 2,
+   "object_ids": [
+    "board_0",
+    "054_softball",
+    "lime_poisson_000",
+    "mushroom_poisson_005",
+    "bowl_57_",
+    "hunts_paste",
+    "v8_fusion_peach_mango",
+    "nice_honey_roasted_almonds",
+    "bowl_2_",
+    "056_tennis_ball",
+    "board_2",
+    "board_7",
+    "haagen_dazs_cookie_dough",
+    "bowl_94_",
+    "bowl_0054",
+    "board_18",
+    "can_poisson_016",
+    "orange_poisson_001",
+    "bowl_73_",
+    "bowl_68_",
+    "bowl_4_",
+    "bowl_0073",
+    "mushroom_poisson_014",
+    "board_19",
+    "lemon_poisson_001",
+    "rubik_cube_poisson_004",
+    "cup_0083",
+    "lemon_poisson_003",
+    "bowl_0002",
+    "bowl_109_"
+   ],
+   "oversized_ids": [],
+   "tags": {
+    "board_0": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "054_softball": [
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "lime_poisson_000": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "mushroom_poisson_005": [
+     "complex_shape",
+     "food",
+     "fragile",
+     "light"
+    ],
+    "bowl_57_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "hunts_paste": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "v8_fusion_peach_mango": [
+     "bottle",
+     "cylindrical",
+     "tall"
+    ],
+    "nice_honey_roasted_almonds": [
+     "food",
+     "light",
+     "small"
+    ],
+    "bowl_2_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "056_tennis_ball": [
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "board_2": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "board_7": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "haagen_dazs_cookie_dough": [
+     "delicate",
+     "food",
+     "fragile"
+    ],
+    "bowl_94_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_0054": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_18": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "can_poisson_016": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "orange_poisson_001": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "bowl_73_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_68_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_4_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_0073": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "mushroom_poisson_014": [
+     "complex_shape",
+     "food",
+     "fragile",
+     "light"
+    ],
+    "board_19": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "lemon_poisson_001": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "rubik_cube_poisson_004": [
+     "rectangular",
+     "small",
+     "toy"
+    ],
+    "cup_0083": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "lemon_poisson_003": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "bowl_0002": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_109_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ]
+   },
+   "mass_kg": {
+    "board_0": 0.4520795323611071,
+    "054_softball": 0.1353132474968754,
+    "lime_poisson_000": 0.11807388048281589,
+    "mushroom_poisson_005": 0.1194702766518902,
+    "bowl_57_": 0.0909703664458799,
+    "hunts_paste": 0.2869309293442704,
+    "v8_fusion_peach_mango": 0.32224707000147423,
+    "nice_honey_roasted_almonds": 0.388693152068912,
+    "bowl_2_": 0.1912382081919254,
+    "056_tennis_ball": 0.046609827095914005,
+    "board_2": 0.5864759309939749,
+    "board_7": 0.3609465404177449,
+    "haagen_dazs_cookie_dough": 0.3352941019865534,
+    "bowl_94_": 0.5119141004565186,
+    "bowl_0054": 0.47953226010478345,
+    "board_18": 0.3603391781963926,
+    "can_poisson_016": 0.32832865991491383,
+    "orange_poisson_001": 0.15106645093650403,
+    "bowl_73_": 0.5146477977968392,
+    "bowl_68_": 0.23134245459339542,
+    "bowl_4_": 0.11922389620108058,
+    "bowl_0073": 0.2551353260278713,
+    "mushroom_poisson_014": 0.10929012269134158,
+    "board_19": 0.5778950954370472,
+    "lemon_poisson_001": 0.11732647207239628,
+    "rubik_cube_poisson_004": 0.2316507668992661,
+    "cup_0083": 0.4936352074416954,
+    "lemon_poisson_003": 0.3326565634266084,
+    "bowl_0002": 0.08363955138769166,
+    "bowl_109_": 0.555650967425141
+   }
+  },
+  {
+   "seed": 3,
+   "object_ids": [
+    "board_6",
+    "board_10",
+    "board_19",
+    "hunts_sauce",
+    "avocado_poisson_001",
+    "toilet_paper_poisson_002",
+    "bowl_0073",
+    "hunts_paste",
+    "board_3",
+    "board_12",
+    "board_7",
+    "055_baseball",
+    "board_15",
+    "bowl_73_",
+    "BakingVanilla",
+    "bowl_0067",
+    "013_apple",
+    "tennis_ball_poisson_000",
+    "light_bulb_poisson_007",
+    "lemon_poisson_001",
+    "board_5",
+    "bowl_17_",
+    "063-a_marbles",
+    "board_18",
+    "board_2",
+    "v8_fusion_strawberry_banana",
+    "mug_102_",
+    "bowl_57_",
+    "board_8",
+    "bowl_66_"
+   ],
+   "oversized_ids": [],
+   "tags": {
+    "board_6": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "board_10": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "board_19": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "hunts_sauce": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "avocado_poisson_001": [
+     "fragile",
+     "fruit",
+     "light"
+    ],
+    "toilet_paper_poisson_002": [
+     "cylindrical",
+     "household",
+     "light",
+     "soft"
+    ],
+    "bowl_0073": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "hunts_paste": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "board_3": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "board_12": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "board_7": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "055_baseball": [
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "board_15": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "bowl_73_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "BakingVanilla": [
+     "bottle",
+     "cylindrical",
+     "fragile",
+     "glass",
+     "tall"
+    ],
+    "bowl_0067": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "013_apple": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "tennis_ball_poisson_000": [
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "light_bulb_poisson_007": [
+     "electronics",
+     "fragile",
+     "glass"
+    ],
+    "lemon_poisson_001": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "board_5": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "bowl_17_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "063-a_marbles": [
+     "rollable",
+     "small",
+     "spherical",
+     "sports"
+    ],
+    "board_18": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "board_2": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "v8_fusion_strawberry_banana": [
+     "bottle",
+     "cylindrical",
+     "tall"
+    ],
+    "mug_102_": [
+     "ceramic",
+     "dishware",
+     "fragile",
+     "handle",
+     "hollow"
+    ],
+    "bowl_57_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_8": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "bowl_66_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ]
+   },
+   "mass_kg": {
+    "board_6": 0.32842005151517045,
+    "board_10": 0.33566719240004594,
+    "board_19": 0.5778950954370472,
+    "hunts_sauce": 0.34385549734683735,
+    "avocado_poisson_001": 0.1566187409618314,
+    "toilet_paper_poisson_002": 0.5249215175018177,
+    "bowl_0073": 0.2551353260278713,
+    "hunts_paste": 0.2869309293442704,
+    "board_3": 0.39133073002588115,
+    "board_12": 0.2982171203499117,
+    "board_7": 0.3609465404177449,
+    "055_baseball": 0.05884030115996684,
+    "board_15": 0.3444129731001097,
+    "bowl_73_": 0.5146477977968392,
+    "BakingVanilla": 0.1573034755080112,
+    "bowl_0067": 0.9462169445415396,
+    "013_apple": 0.14679607550076668,
+    "tennis_ball_poisson_000": 0.156209033448249,
+    "light_bulb_poisson_007": 0.2533559877970013,
+    "lemon_poisson_001": 0.11732647207239628,
+    "board_5": 0.2195345877379021,
+    "bowl_17_": 0.1719894756423223,
+    "063-a_marbles": 0.0604653598086511,
+    "board_18": 0.3603391781963926,
+    "board_2": 0.5864759309939749,
+    "v8_fusion_strawberry_banana": 0.3217846898086732,
+    "mug_102_": 0.8335818921132279,
+    "bowl_57_": 0.0909703664458799,
+    "board_8": 0.5630261643860879,
+    "bowl_66_": 0.1152833386335546
+   }
+  },
+  {
+   "seed": 4,
+   "object_ids": [
+    "board_18",
+    "055_baseball",
+    "cup_0097",
+    "bowl_0054",
+    "board_9",
+    "haagen_dazs_cookie_dough",
+    "board_15",
+    "board_7",
+    "cup_0087",
+    "bowl_28_",
+    "bowl_44_",
+    "board_19",
+    "017_orange",
+    "avocado_poisson_001",
+    "mushroom_poisson_003",
+    "mushroom_poisson_013",
+    "progresso_new_england_clam_chowder",
+    "board_4",
+    "egg_poisson_008",
+    "light_bulb_poisson_007",
+    "bowl_130_",
+    "hunts_paste",
+    "bowl_59_",
+    "can_poisson_018",
+    "tennis_ball_poisson_000",
+    "BakingVanilla",
+    "orange_poisson_001",
+    "bowl_4_",
+    "bowl_2_",
+    "bowl_0027"
+   ],
+   "oversized_ids": [],
+   "tags": {
+    "board_18": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "055_baseball": [
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "cup_0097": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_0054": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_9": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "haagen_dazs_cookie_dough": [
+     "delicate",
+     "food",
+     "fragile"
+    ],
+    "board_15": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "board_7": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "cup_0087": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_28_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_44_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_19": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "017_orange": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "avocado_poisson_001": [
+     "fragile",
+     "fruit",
+     "light"
+    ],
+    "mushroom_poisson_003": [
+     "complex_shape",
+     "food",
+     "fragile",
+     "light"
+    ],
+    "mushroom_poisson_013": [
+     "complex_shape",
+     "food",
+     "fragile",
+     "light"
+    ],
+    "progresso_new_england_clam_chowder": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "board_4": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "egg_poisson_008": [
+     "food",
+     "fragile",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "light_bulb_poisson_007": [
+     "electronics",
+     "fragile",
+     "glass"
+    ],
+    "bowl_130_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "hunts_paste": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "bowl_59_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "can_poisson_018": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "tennis_ball_poisson_000": [
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "BakingVanilla": [
+     "bottle",
+     "cylindrical",
+     "fragile",
+     "glass",
+     "tall"
+    ],
+    "orange_poisson_001": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "bowl_4_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_2_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_0027": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ]
+   },
+   "mass_kg": {
+    "board_18": 0.3603391781963926,
+    "055_baseball": 0.05884030115996684,
+    "cup_0097": 2.1988844820580042,
+    "bowl_0054": 0.47953226010478345,
+    "board_9": 0.3434001267881997,
+    "haagen_dazs_cookie_dough": 0.3352941019865534,
+    "board_15": 0.3444129731001097,
+    "board_7": 0.3609465404177449,
+    "cup_0087": 0.9840664878565045,
+    "bowl_28_": 0.3578784081373155,
+    "bowl_44_": 0.4863089269626167,
+    "board_19": 0.5778950954370472,
+    "017_orange": 0.1167438778331725,
+    "avocado_poisson_001": 0.1566187409618314,
+    "mushroom_poisson_003": 0.0808664152316886,
+    "mushroom_poisson_013": 0.0829771752216432,
+    "progresso_new_england_clam_chowder": 0.4897350031244394,
+    "board_4": 0.6458001043461272,
+    "egg_poisson_008": 0.0961493886521401,
+    "light_bulb_poisson_007": 0.2533559877970013,
+    "bowl_130_": 0.19223462705834057,
+    "hunts_paste": 0.2869309293442704,
+    "bowl_59_": 0.24822578984574034,
+    "can_poisson_018": 0.3412786799231765,
+    "tennis_ball_poisson_000": 0.156209033448249,
+    "BakingVanilla": 0.1573034755080112,
+    "orange_poisson_001": 0.15106645093650403,
+    "bowl_4_": 0.11922389620108058,
+    "bowl_2_": 0.1912382081919254,
+    "bowl_0027": 0.11482190535277356
+   }
+  },
+  {
+   "seed": 5,
+   "object_ids": [
+    "v8_fusion_strawberry_banana",
+    "bowl_83_",
+    "bowl_59_",
+    "v8_fusion_peach_mango",
+    "lime_poisson_000",
+    "bowl_66_",
+    "can_poisson_019",
+    "017_orange",
+    "cup_0079",
+    "progresso_new_england_clam_chowder",
+    "board_6",
+    "rubber_duck_poisson_000",
+    "mushroom_poisson_004",
+    "can_poisson_018",
+    "bowl_0067",
+    "hunts_paste",
+    "light_bulb_poisson_009",
+    "board_14",
+    "board_4",
+    "bowl_0073",
+    "board_11",
+    "orange_poisson_001",
+    "board_2",
+    "lemon_poisson_001",
+    "can_poisson_016",
+    "063-a_marbles",
+    "board_3",
+    "mushroom_poisson_010",
+    "board_7",
+    "light_bulb_poisson_001"
+   ],
+   "oversized_ids": [],
+   "tags": {
+    "v8_fusion_strawberry_banana": [
+     "bottle",
+     "cylindrical",
+     "tall"
+    ],
+    "bowl_83_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_59_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "v8_fusion_peach_mango": [
+     "bottle",
+     "cylindrical",
+     "tall"
+    ],
+    "lime_poisson_000": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "bowl_66_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "can_poisson_019": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "017_orange": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "cup_0079": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "progresso_new_england_clam_chowder": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "board_6": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "rubber_duck_poisson_000": [
+     "complex_shape",
+     "light",
+     "soft",
+     "toy"
+    ],
+    "mushroom_poisson_004": [
+     "complex_shape",
+     "food",
+     "fragile",
+     "light"
+    ],
+    "can_poisson_018": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "bowl_0067": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "hunts_paste": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "light_bulb_poisson_009": [
+     "electronics",
+     "fragile",
+     "glass"
+    ],
+    "board_14": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "board_4": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "bowl_0073": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_11": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "orange_poisson_001": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "board_2": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "lemon_poisson_001": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "can_poisson_016": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "063-a_marbles": [
+     "rollable",
+     "small",
+     "spherical",
+     "sports"
+    ],
+    "board_3": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "mushroom_poisson_010": [
+     "complex_shape",
+     "food",
+     "fragile",
+     "light"
+    ],
+    "board_7": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "light_bulb_poisson_001": [
+     "electronics",
+     "fragile",
+     "glass"
+    ]
+   },
+   "mass_kg": {
+    "v8_fusion_strawberry_banana": 0.3217846898086732,
+    "bowl_83_": 0.2536068873251136,
+    "bowl_59_": 0.24822578984574034,
+    "v8_fusion_peach_mango": 0.32224707000147423,
+    "lime_poisson_000": 0.11807388048281589,
+    "bowl_66_": 0.1152833386335546,
+    "can_poisson_019": 0.26400954363581697,
+    "017_orange": 0.1167438778331725,
+    "cup_0079": 1.3609419007983776,
+    "progresso_new_england_clam_chowder": 0.4897350031244394,
+    "board_6": 0.32842005151517045,
+    "rubber_duck_poisson_000": 0.05761304992276807,
+    "mushroom_poisson_004": 0.044141295138554894,
+    "can_poisson_018": 0.3412786799231765,
+    "bowl_0067": 0.9462169445415396,
+    "hunts_paste": 0.2869309293442704,
+    "light_bulb_poisson_009": 0.10431296581222334,
+    "board_14": 0.33267053716443973,
+    "board_4": 0.6458001043461272,
+    "bowl_0073": 0.2551353260278713,
+    "board_11": 0.3310046621080934,
+    "orange_poisson_001": 0.15106645093650403,
+    "board_2": 0.5864759309939749,
+    "lemon_poisson_001": 0.11732647207239628,
+    "can_poisson_016": 0.32832865991491383,
+    "063-a_marbles": 0.0604653598086511,
+    "board_3": 0.39133073002588115,
+    "mushroom_poisson_010": 0.19434324636925926,
+    "board_7": 0.3609465404177449,
+    "light_bulb_poisson_001": 0.077074807911667
+   }
+  },
+  {
+   "seed": 6,
+   "object_ids": [
+    "toilet_paper_poisson_008",
+    "bowl_0_",
+    "board_4",
+    "tennis_ball_poisson_000",
+    "054_softball",
+    "cup_0083",
+    "bowl_0073",
+    "056_tennis_ball",
+    "board_7",
+    "cup_0080",
+    "rubber_duck_poisson_001",
+    "bowl_66_",
+    "orange_poisson_001",
+    "013_apple",
+    "board_11",
+    "can_poisson_018",
+    "campbells_chicken_noodle_soup",
+    "bowl_0076",
+    "bowl_0046",
+    "board_0",
+    "toilet_paper_poisson_003",
+    "bowl_15_",
+    "bowl_28_",
+    "bowl_57_",
+    "bowl_0054",
+    "bowl_65_",
+    "board_3",
+    "cup_0039",
+    "cup_0008",
+    "board_16"
+   ],
+   "oversized_ids": [],
+   "tags": {
+    "toilet_paper_poisson_008": [
+     "cylindrical",
+     "household",
+     "light",
+     "soft"
+    ],
+    "bowl_0_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_4": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "tennis_ball_poisson_000": [
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "054_softball": [
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "cup_0083": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_0073": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "056_tennis_ball": [
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "board_7": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "cup_0080": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "rubber_duck_poisson_001": [
+     "complex_shape",
+     "light",
+     "soft",
+     "toy"
+    ],
+    "bowl_66_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "orange_poisson_001": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "013_apple": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "board_11": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "can_poisson_018": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "campbells_chicken_noodle_soup": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "bowl_0076": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_0046": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_0": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "toilet_paper_poisson_003": [
+     "cylindrical",
+     "household",
+     "light",
+     "soft"
+    ],
+    "bowl_15_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_28_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_57_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_0054": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_65_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_3": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "cup_0039": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "cup_0008": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_16": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ]
+   },
+   "mass_kg": {
+    "toilet_paper_poisson_008": 0.48025820440679723,
+    "bowl_0_": 0.38302098105235355,
+    "board_4": 0.6458001043461272,
+    "tennis_ball_poisson_000": 0.156209033448249,
+    "054_softball": 0.1353132474968754,
+    "cup_0083": 0.4936352074416954,
+    "bowl_0073": 0.2551353260278713,
+    "056_tennis_ball": 0.046609827095914005,
+    "board_7": 0.3609465404177449,
+    "cup_0080": 0.8857986903389563,
+    "rubber_duck_poisson_001": 0.040334697284039406,
+    "bowl_66_": 0.1152833386335546,
+    "orange_poisson_001": 0.15106645093650403,
+    "013_apple": 0.14679607550076668,
+    "board_11": 0.3310046621080934,
+    "can_poisson_018": 0.3412786799231765,
+    "campbells_chicken_noodle_soup": 0.48131662470387987,
+    "bowl_0076": 0.15811141686563987,
+    "bowl_0046": 0.12942745279703266,
+    "board_0": 0.4520795323611071,
+    "toilet_paper_poisson_003": 0.4512262749608159,
+    "bowl_15_": 0.5921098960400597,
+    "bowl_28_": 0.3578784081373155,
+    "bowl_57_": 0.0909703664458799,
+    "bowl_0054": 0.47953226010478345,
+    "bowl_65_": 0.3400490954286357,
+    "board_3": 0.39133073002588115,
+    "cup_0039": 0.39149281211424386,
+    "cup_0008": 0.26205049862331664,
+    "board_16": 0.3177957267177882
+   }
+  },
+  {
+   "seed": 7,
+   "object_ids": [
+    "board_15",
+    "light_bulb_poisson_007",
+    "board_18",
+    "lemon_poisson_001",
+    "017_orange",
+    "board_4",
+    "board_16",
+    "orange_poisson_001",
+    "can_poisson_022",
+    "056_tennis_ball",
+    "mushroom_poisson_000",
+    "board_7",
+    "bowl_67_",
+    "bowl_0073",
+    "v8_fusion_peach_mango",
+    "055_baseball",
+    "egg_poisson_008",
+    "light_bulb_poisson_001",
+    "avocado_poisson_001",
+    "013_apple",
+    "bowl_0054",
+    "campbells_chicken_noodle_soup",
+    "board_3",
+    "nice_honey_roasted_almonds",
+    "can_poisson_007",
+    "board_17",
+    "mushroom_poisson_005",
+    "tennis_ball_poisson_000",
+    "bowl_169_",
+    "board_6"
+   ],
+   "oversized_ids": [],
+   "tags": {
+    "board_15": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "light_bulb_poisson_007": [
+     "electronics",
+     "fragile",
+     "glass"
+    ],
+    "board_18": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "lemon_poisson_001": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "017_orange": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "board_4": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "board_16": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "orange_poisson_001": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "can_poisson_022": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "056_tennis_ball": [
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "mushroom_poisson_000": [
+     "complex_shape",
+     "food",
+     "fragile",
+     "light"
+    ],
+    "board_7": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "bowl_67_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_0073": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "v8_fusion_peach_mango": [
+     "bottle",
+     "cylindrical",
+     "tall"
+    ],
+    "055_baseball": [
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "egg_poisson_008": [
+     "food",
+     "fragile",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "light_bulb_poisson_001": [
+     "electronics",
+     "fragile",
+     "glass"
+    ],
+    "avocado_poisson_001": [
+     "fragile",
+     "fruit",
+     "light"
+    ],
+    "013_apple": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "bowl_0054": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "campbells_chicken_noodle_soup": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "board_3": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "nice_honey_roasted_almonds": [
+     "food",
+     "light",
+     "small"
+    ],
+    "can_poisson_007": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "board_17": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "mushroom_poisson_005": [
+     "complex_shape",
+     "food",
+     "fragile",
+     "light"
+    ],
+    "tennis_ball_poisson_000": [
+     "rollable",
+     "spherical",
+     "sports"
+    ],
+    "bowl_169_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_6": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ]
+   },
+   "mass_kg": {
+    "board_15": 0.3444129731001097,
+    "light_bulb_poisson_007": 0.2533559877970013,
+    "board_18": 0.3603391781963926,
+    "lemon_poisson_001": 0.11732647207239628,
+    "017_orange": 0.1167438778331725,
+    "board_4": 0.6458001043461272,
+    "board_16": 0.3177957267177882,
+    "orange_poisson_001": 0.15106645093650403,
+    "can_poisson_022": 0.24576119279203623,
+    "056_tennis_ball": 0.046609827095914005,
+    "mushroom_poisson_000": 0.23048840717261307,
+    "board_7": 0.3609465404177449,
+    "bowl_67_": 0.31661485330903316,
+    "bowl_0073": 0.2551353260278713,
+    "v8_fusion_peach_mango": 0.32224707000147423,
+    "055_baseball": 0.05884030115996684,
+    "egg_poisson_008": 0.0961493886521401,
+    "light_bulb_poisson_001": 0.077074807911667,
+    "avocado_poisson_001": 0.1566187409618314,
+    "013_apple": 0.14679607550076668,
+    "bowl_0054": 0.47953226010478345,
+    "campbells_chicken_noodle_soup": 0.48131662470387987,
+    "board_3": 0.39133073002588115,
+    "nice_honey_roasted_almonds": 0.388693152068912,
+    "can_poisson_007": 0.2629326638747939,
+    "board_17": 0.36588653896980106,
+    "mushroom_poisson_005": 0.1194702766518902,
+    "tennis_ball_poisson_000": 0.156209033448249,
+    "bowl_169_": 0.5782125120314778,
+    "board_6": 0.32842005151517045
+   }
+  },
+  {
+   "seed": 8,
+   "object_ids": [
+    "bowl_65_",
+    "board_14",
+    "cup_0018",
+    "board_9",
+    "toilet_paper_poisson_008",
+    "bowl_15_",
+    "bowl_0002",
+    "013_apple",
+    "cup_0087",
+    "lemon_poisson_001",
+    "light_bulb_poisson_007",
+    "v8_fusion_peach_mango",
+    "board_17",
+    "board_16",
+    "hunts_paste",
+    "board_10",
+    "016_pear",
+    "can_poisson_016",
+    "mushroom_poisson_004",
+    "board_2",
+    "campbells_chicken_noodle_soup",
+    "board_5",
+    "bowl_0044",
+    "haagen_dazs_cookie_dough",
+    "can_poisson_019",
+    "board_4",
+    "cup_0097",
+    "bowl_85_",
+    "v8_fusion_strawberry_banana",
+    "orange_poisson_001"
+   ],
+   "oversized_ids": [],
+   "tags": {
+    "bowl_65_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_14": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "cup_0018": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_9": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "toilet_paper_poisson_008": [
+     "cylindrical",
+     "household",
+     "light",
+     "soft"
+    ],
+    "bowl_15_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_0002": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "013_apple": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "cup_0087": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "lemon_poisson_001": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "light_bulb_poisson_007": [
+     "electronics",
+     "fragile",
+     "glass"
+    ],
+    "v8_fusion_peach_mango": [
+     "bottle",
+     "cylindrical",
+     "tall"
+    ],
+    "board_17": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "board_16": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "hunts_paste": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "board_10": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "016_pear": [
+     "fragile",
+     "fruit",
+     "light"
+    ],
+    "can_poisson_016": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "mushroom_poisson_004": [
+     "complex_shape",
+     "food",
+     "fragile",
+     "light"
+    ],
+    "board_2": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "campbells_chicken_noodle_soup": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "board_5": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "bowl_0044": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "haagen_dazs_cookie_dough": [
+     "delicate",
+     "food",
+     "fragile"
+    ],
+    "can_poisson_019": [
+     "can",
+     "cylindrical",
+     "stackable"
+    ],
+    "board_4": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "cup_0097": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_85_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "v8_fusion_strawberry_banana": [
+     "bottle",
+     "cylindrical",
+     "tall"
+    ],
+    "orange_poisson_001": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ]
+   },
+   "mass_kg": {
+    "bowl_65_": 0.3400490954286357,
+    "board_14": 0.33267053716443973,
+    "cup_0018": 0.6975418177679243,
+    "board_9": 0.3434001267881997,
+    "toilet_paper_poisson_008": 0.48025820440679723,
+    "bowl_15_": 0.5921098960400597,
+    "bowl_0002": 0.08363955138769166,
+    "013_apple": 0.14679607550076668,
+    "cup_0087": 0.9840664878565045,
+    "lemon_poisson_001": 0.11732647207239628,
+    "light_bulb_poisson_007": 0.2533559877970013,
+    "v8_fusion_peach_mango": 0.32224707000147423,
+    "board_17": 0.36588653896980106,
+    "board_16": 0.3177957267177882,
+    "hunts_paste": 0.2869309293442704,
+    "board_10": 0.33566719240004594,
+    "016_pear": 0.11808012176534129,
+    "can_poisson_016": 0.32832865991491383,
+    "mushroom_poisson_004": 0.044141295138554894,
+    "board_2": 0.5864759309939749,
+    "campbells_chicken_noodle_soup": 0.48131662470387987,
+    "board_5": 0.2195345877379021,
+    "bowl_0044": 0.2560362192322805,
+    "haagen_dazs_cookie_dough": 0.3352941019865534,
+    "can_poisson_019": 0.26400954363581697,
+    "board_4": 0.6458001043461272,
+    "cup_0097": 2.1988844820580042,
+    "bowl_85_": 0.27554063391042766,
+    "v8_fusion_strawberry_banana": 0.3217846898086732,
+    "orange_poisson_001": 0.15106645093650403
+   }
+  },
+  {
+   "seed": 9,
+   "object_ids": [
+    "lime_poisson_000",
+    "bowl_86_",
+    "v8_fusion_peach_mango",
+    "mushroom_poisson_003",
+    "bowl_2_",
+    "bowl_17_",
+    "hersheys_cocoa",
+    "board_16",
+    "board_10",
+    "016_pear",
+    "cup_0079",
+    "bowl_0011",
+    "017_orange",
+    "light_bulb_poisson_007",
+    "063-a_marbles",
+    "board_4",
+    "mushroom_poisson_010",
+    "bowl_66_",
+    "bowl_130_",
+    "cup_0012",
+    "board_1",
+    "BakingVanilla",
+    "cup_0008",
+    "board_11",
+    "bowl_4_",
+    "mushroom_poisson_004",
+    "haagen_dazs_cookie_dough",
+    "bowl_109_",
+    "lemon_poisson_003",
+    "board_14"
+   ],
+   "oversized_ids": [],
+   "tags": {
+    "lime_poisson_000": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "bowl_86_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "v8_fusion_peach_mango": [
+     "bottle",
+     "cylindrical",
+     "tall"
+    ],
+    "mushroom_poisson_003": [
+     "complex_shape",
+     "food",
+     "fragile",
+     "light"
+    ],
+    "bowl_2_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_17_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "hersheys_cocoa": [
+     "can",
+     "rectangular",
+     "stackable"
+    ],
+    "board_16": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "board_10": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "016_pear": [
+     "fragile",
+     "fruit",
+     "light"
+    ],
+    "cup_0079": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_0011": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "017_orange": [
+     "fragile",
+     "fruit",
+     "light",
+     "rollable",
+     "spherical"
+    ],
+    "light_bulb_poisson_007": [
+     "electronics",
+     "fragile",
+     "glass"
+    ],
+    "063-a_marbles": [
+     "rollable",
+     "small",
+     "spherical",
+     "sports"
+    ],
+    "board_4": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "mushroom_poisson_010": [
+     "complex_shape",
+     "food",
+     "fragile",
+     "light"
+    ],
+    "bowl_66_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "bowl_130_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "cup_0012": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_1": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "BakingVanilla": [
+     "bottle",
+     "cylindrical",
+     "fragile",
+     "glass",
+     "tall"
+    ],
+    "cup_0008": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "board_11": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ],
+    "bowl_4_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "mushroom_poisson_004": [
+     "complex_shape",
+     "food",
+     "fragile",
+     "light"
+    ],
+    "haagen_dazs_cookie_dough": [
+     "delicate",
+     "food",
+     "fragile"
+    ],
+    "bowl_109_": [
+     "ceramic",
+     "concave",
+     "dishware",
+     "fragile",
+     "hollow"
+    ],
+    "lemon_poisson_003": [
+     "fragile",
+     "fruit",
+     "light",
+     "small"
+    ],
+    "board_14": [
+     "board",
+     "flat",
+     "rectangular",
+     "sharp",
+     "stackable"
+    ]
+   },
+   "mass_kg": {
+    "lime_poisson_000": 0.11807388048281589,
+    "bowl_86_": 0.2664852868855451,
+    "v8_fusion_peach_mango": 0.32224707000147423,
+    "mushroom_poisson_003": 0.0808664152316886,
+    "bowl_2_": 0.1912382081919254,
+    "bowl_17_": 0.1719894756423223,
+    "hersheys_cocoa": 0.5526983183389834,
+    "board_16": 0.3177957267177882,
+    "board_10": 0.33566719240004594,
+    "016_pear": 0.11808012176534129,
+    "cup_0079": 1.3609419007983776,
+    "bowl_0011": 0.4040272009553227,
+    "017_orange": 0.1167438778331725,
+    "light_bulb_poisson_007": 0.2533559877970013,
+    "063-a_marbles": 0.0604653598086511,
+    "board_4": 0.6458001043461272,
+    "mushroom_poisson_010": 0.19434324636925926,
+    "bowl_66_": 0.1152833386335546,
+    "bowl_130_": 0.19223462705834057,
+    "cup_0012": 0.562076283509559,
+    "board_1": 0.35972100597443835,
+    "BakingVanilla": 0.1573034755080112,
+    "cup_0008": 0.26205049862331664,
+    "board_11": 0.3310046621080934,
+    "bowl_4_": 0.11922389620108058,
+    "mushroom_poisson_004": 0.044141295138554894,
+    "haagen_dazs_cookie_dough": 0.3352941019865534,
+    "bowl_109_": 0.555650967425141,
+    "lemon_poisson_003": 0.3326565634266084,
+    "board_14": 0.33267053716443973
+   }
+  }
+ ],
+ "dataset": "IR-BPP-Kitchen-Stress"
+}

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets
+.env
+
+# Datasets, third-party weights and generated caches (see data/README.md)
+data/YCB_Dataset/
+data/ir_bpp/
+data/opa_dataset/
+third_party/IR-BPP-weights/
+cache/
+
+# Newly generated results (archived results live in results/benchmark/)
+results/new/
+results/generated/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/

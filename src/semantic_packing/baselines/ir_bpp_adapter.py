@@ -1,0 +1,344 @@
+"""
+Adapter: run IR-BPP (Zhao et al., "Learning Physically Realizable Skills for Online Packing
+of General 3D Shapes", ACM TOG 42(5), 2023; reference [5] of the manuscript) on our instances.
+
+The IR-BPP code (https://github.com/alexfrom0815/IR-BPP, MIT License, commit
+0951c4cccc10695b3d4dfd4f75e301ba51772e82) is imported unmodified from ``IRBPP_ROOT``
+(default: third_party/IR-BPP). Only compatibility shims for Python 3.11 / numpy 2 are
+added (third_party/irbpp_shims: a minimal ``gym`` stub; numpy aliases restored below).
+The released pretrained ONLINE location policies are used:
+  IR-BPP-Kitchen  -> kitchen_online.pt   (trained on this very object set)
+  YCB, OPA        -> general_online.pt   (trained on IR-BPP's 'general' set)
+
+Per object, exactly as IR-BPP's PackingGame (environment/physics0/binPhy.py):
+  1. Space.get_possible_position (heightmap, 8 Z-rotations, 2 cm action grid)
+  2. getConvexHullActions -> up to 500 candidates (sorted by height)
+  3. observation = [candidates(500x5), item vec(9), heightmap(32x32)]
+  4. DQN (eval mode) -> expected Q per candidate, invalid masked
+  5. place in PyBullet (IR-BPP Interface, scale x100), simulate to quasi-static
+  6. heightmap re-shot from the simulated scene (globalView)
+
+Protocol alignment with our paper (documented deviations):
+  * bin 0.32 x 0.32 x 0.20 m (IR-BPP uses height 0.30; XY and resolutions equal)
+  * sequence = our biased-sampled 30 objects in the same order
+  * an object with no feasible candidate is SKIPPED and packing continues
+    (IR-BPP would end the episode); same rule as our L0-L4 (paper Alg. 1)
+  * an object that falls out of the bin in IR-BPP's simulation is removed
+    (IR-BPP behaviour) and counted as a failed placement
+  * object pose: IR-BPP-Kitchen meshes already are planar-stable poses (as in
+    IR-BPP); for YCB/OPA the most probable planar-stable pose of the convex
+    hull is used (trimesh.poses.compute_stable_poses), then 8 Z-rotations.
+
+Semantic plug-in on top of [5] (packer-agnostic use of our framework):
+  * mode 'L1'  : candidates ranked by IR-BPP Q; the first that passes our
+                 deterministic rules (check_hard_rules, identical to paper L1)
+  * mode 'LLM' : top-3 rule-passing candidates by Q, positional dedup 2 cm,
+                 the LLM chooses with the identical L3 prompt if >1 remains
+                 (analogue of L3/L4: LLM selects among a packer-provided shortlist)
+"""
+import os
+import sys
+import time
+import types
+from pathlib import Path
+
+import numpy as np
+
+_REPO = Path(__file__).resolve().parents[3]
+REF5 = Path(os.getenv("IRBPP_ROOT", _REPO / "third_party" / "IR-BPP"))
+SHIMS = _REPO / "third_party" / "irbpp_shims"
+WEIGHTS = Path(os.getenv("IRBPP_WEIGHTS", _REPO / "third_party" / "IR-BPP-weights" / "IR_BPP_Model"))
+
+# numpy-2 removed aliases used by IR-BPP
+if not hasattr(np, "float"):
+    np.float = float
+if not hasattr(np, "int"):
+    np.int = int
+for pth in (str(SHIMS), str(REF5)):
+    if pth not in sys.path:
+        sys.path.insert(0, pth)
+os.environ.setdefault("MPLBACKEND", "Agg")
+
+import torch                                           # noqa: E402
+import trimesh                                         # noqa: E402
+import transforms3d                                    # noqa: E402
+import pybullet as p                                   # noqa: E402
+from tools import getRotationMatrix, shot_item, gen_ray_origin_direction  # noqa: E402
+from agent import Agent                                # noqa: E402
+from environment.physics0.space import Space           # noqa: E402
+from environment.physics0.Interface import Interface   # noqa: E402
+from environment.physics0.cvTools import getConvexHullActions  # noqa: E402
+
+from ..schemas import Placement, Pose6D, PackingResult, PackingMetrics  # noqa: E402
+from ..geometry.mesh import TwoLevelGeometry  # noqa: E402
+from ..packing import packer as up                    # noqa: E402
+from ..evaluation.instrumentation import REC           # noqa: E402
+
+RES_A, RES_H, ZROT, NSEL = 0.02, 0.01, 8, 500
+SCALE = [100, 100, 100]          # IR-BPP simulation scale (as in IR-BPP)
+NPTS = 20000
+
+_AGENTS = {}
+
+
+def _args(bin_dim, model_path, device):
+    a = types.SimpleNamespace()
+    a.action_space = NSEL; a.selectedAction = NSEL; a.atoms = 31; a.V_min = -1; a.V_max = 8
+    a.batch_size = 64; a.multi_step = 3; a.discount = 0.99; a.norm_clip = 10
+    a.learning_rate = 0.0000625; a.adam_eps = 1.5e-4; a.hidden_size = 128; a.noisy_std = 0.5
+    a.level = 'location'; a.heightMap = True; a.ZRotNum = ZROT; a.bin_dimension = bin_dim
+    a.resolutionH = RES_H; a.bufferSize = 1; a.samplePointsNum = 1024; a.device = device
+    a.model = str(model_path); a.shapeArray = np.zeros((1, NPTS, 3), dtype=np.float32)
+    return a
+
+
+def get_agent(weights_name, bin_dim):
+    key = (weights_name, tuple(bin_dim))
+    if key not in _AGENTS:
+        device = torch.device('cpu')
+        ag = Agent(_args(bin_dim, WEIGHTS / weights_name, device))
+        ag.online_net.eval()
+        _AGENTS[key] = ag
+    return _AGENTS[key]
+
+
+def _quat_transforms():
+    DownFaceList, ZRotList = getRotationMatrix(1, ZROT)
+    quats, mats = [], []
+    for d in DownFaceList:
+        for z in ZRotList:
+            m = np.dot(z, d)[0:3, 0:3]
+            q = transforms3d.quaternions.mat2quat(m)
+            quats.append([q[1], q[2], q[3], q[0]])   # xyzw
+            mats.append(m)
+    return np.array(quats), mats
+
+
+QUATS, ZMATS = _quat_transforms()
+
+
+class Ref5Shape:
+    """IR-BPP representation of one of our items."""
+
+    def __init__(self, item, dataset, mesh_dir, kitchen_root=None):
+        self.item = item
+        base = TwoLevelGeometry(item.mesh_path).mesh.copy()      # our frame (min corner 0)
+        self.base = base
+        self.R_s = np.eye(3)
+        self.name = f"{abs(hash(item.mesh_path)) % 10**12}_{Path(item.mesh_path).stem}"[:120]
+        obj_path = Path(mesh_dir) / f"{self.name}.obj"
+        pc = None
+        if dataset == "IR-BPP-Kitchen-Stress":
+            # IR-BPP's own planar-stable mesh and its pre-sampled point cloud
+            mp = Path(item.mesh_path)
+            rel = f"{mp.parent.name}/{mp.stem}"
+            npz = Path(kitchen_root) / "pointCloud" / f"{rel}.npz"
+            if npz.exists():
+                pc = np.load(npz)["points"]
+            stable = base
+            if not obj_path.exists():
+                os.symlink(mp.resolve(), obj_path)
+        else:
+            hull = base.convex_hull
+            # Degenerate (near-flat) hulls give a NaN centre of mass, and trimesh's COM rejection
+            # sampling then loops forever -> keep the loader pose for those.
+            with np.errstate(all="ignore"):
+                com = hull.center_mass if hull.volume > 1e-12 else np.full(3, np.nan)
+            try:
+                if not np.all(np.isfinite(com)):
+                    raise ValueError("degenerate hull")
+                tfs, probs = trimesh.poses.compute_stable_poses(hull, center_mass=com, n_samples=1)
+                T = tfs[int(np.argmax(probs))] if len(tfs) else np.eye(4)
+            except Exception:
+                T = np.eye(4)
+            self.R_s = T[:3, :3].copy()
+            stable = base.copy()
+            Tr = np.eye(4); Tr[:3, :3] = self.R_s
+            stable.apply_transform(Tr)
+            stable.apply_translation(-stable.bounds[0])
+            if not obj_path.exists():
+                h = stable.convex_hull
+                h.export(str(obj_path))
+        self.stable = stable
+        if pc is None:
+            pc = trimesh.sample.sample_surface(stable, NPTS, seed=0)[0]
+            pc = pc - stable.bounds[0]
+        idx = np.random.RandomState(0).randint(len(pc), size=NPTS)
+        self.pc = np.asarray(pc[idx], dtype=np.float32)
+        # 8 Z-rotated meshes (IR-BPP load_mesh_plain semantics: rotate about centroid, then FLB->0)
+        m0 = stable.copy(); m0.apply_translation(-m0.centroid)
+        self.meshes = []
+        for zm in ZMATS:
+            mm = m0.copy(); T4 = np.eye(4); T4[:3, :3] = zm
+            mm.apply_transform(T4)
+            self.meshes.append(mm)
+        self.shots = None
+
+    def shot_info(self, ray_o, ray_d):
+        if self.shots is None:
+            self.shots = []
+            for m in self.meshes:
+                bs = np.round(m.extents, 6)
+                rx, ry = np.ceil(bs[0:2] / RES_H).astype(np.int32)
+                self.shots.append(shot_item(m, ray_o, ray_d, rx, ry))
+        return self.shots
+
+
+def _placement_from_body(shape, interface, body_id, rot_label=-1):
+    """Final simulated pose of a body -> our Placement (AABB at placed orientation)."""
+    pos_base, quat = p.getBasePositionAndOrientation(body_id)
+    R_final = np.array(p.getMatrixFromQuaternion(quat)).reshape(3, 3)
+    R_total = R_final @ shape.R_s
+    m = shape.base.copy(); T4 = np.eye(4); T4[:3, :3] = R_total
+    m.apply_transform(T4)
+    flb, _ = interface.get_Wraped_Position_And_Orientation(body_id, inner=False)
+    return Placement(item_id=shape.item.id, container_id="Box",
+                     pose=Pose6D(float(flb[0]), float(flb[1]), float(flb[2]), 0, 0, 0),
+                     rotation_idx=rot_label, aabb_rotated=tuple(float(v) for v in m.extents),
+                     rotation_matrix=R_total)
+
+
+def pack_ref5(items, container, dataset, weights_name, mesh_dir, kitchen_root=None,
+              semantic=None, llm_config=None, seed=0):
+    """semantic in {None, 'L1', 'LLM'}. Returns PackingResult (+ .ref5_info)."""
+    t_start = time.time()
+    np.random.seed(seed); torch.manual_seed(seed)
+    bin_dim = np.round(np.array(container.size), 6)
+    agent = get_agent(weights_name, bin_dim)
+    net = agent.online_net
+
+    item_properties = up.build_all_properties(items)
+    for it in items:
+        up.sync_tags_from_properties(it, item_properties[it.id])
+    llm = None
+    if semantic is not None:
+        llm = up.LLMSelector(llm_config)      # same enrichment + same prompt as L1-L4
+        item_properties = llm.enrich_properties(items, item_properties)
+        for it in items:
+            up.sync_tags_from_properties(it, item_properties[it.id])
+    if semantic != 'LLM':
+        llm_for_choice = None
+    else:
+        llm_for_choice = llm
+
+    Path(mesh_dir).mkdir(parents=True, exist_ok=True)
+    shapes = [Ref5Shape(it, dataset, mesh_dir, kitchen_root) for it in items]
+    net.shapeArray = torch.tensor(np.stack([s.pc for s in shapes]), dtype=torch.float)
+    net.orginArray = net.shapeArray
+
+    rx_c, ry_c = np.ceil(bin_dim[0:2] / RES_H).astype(np.int32)
+    ray_o, ray_d = gen_ray_origin_direction(rx_c, ry_c, RES_H, False)
+    shot_info = {k: s.shot_info(ray_o, ray_d) for k, s in enumerate(shapes)}
+    space = Space(bin_dim, RES_A, RES_H, False, ZROT, shot_info, SCALE)
+    space.reset()
+    interface = Interface(bin=bin_dim, foldername=str(mesh_dir), visual=False,
+                          scale=SCALE, simulationScale=1, maxBatch=2)
+    support = agent.support
+
+    packed = []        # (shape, body_id)
+    info = {"no_candidate": 0, "fell_out": 0, "rule_blocked_all": 0, "llm_choices": 0}
+    try:
+        for k, shape in enumerate(shapes):
+            with REC.obj(shape.item.id) as rec:
+                t0 = time.perf_counter()
+                naive = space.get_possible_position(k, shape.meshes, NSEL)
+                cands = getConvexHullActions(space.posZValid, space.naiveMask, RES_H)
+                if cands is not None:
+                    if len(cands) > NSEL:
+                        cands = cands[np.argsort(cands[:, 3])[:NSEL]]
+                    elif len(cands) < NSEL:
+                        cands = np.concatenate((cands, np.zeros((NSEL - len(cands), 5))), 0)
+                rec["geo_s"] += time.perf_counter() - t0
+                if cands is None or naive.sum() == 0 or cands[:, 4].sum() == 0:
+                    info["no_candidate"] += 1
+                    continue
+                item_vec = np.zeros(9); item_vec[0] = k
+                obs = np.concatenate((cands.reshape(-1), item_vec, space.heightmapC.reshape(-1)))
+                t0 = time.perf_counter()
+                with torch.no_grad():
+                    st = torch.FloatTensor(obs).reshape(1, -1)
+                    q = (net(st) * support).sum(2).reshape(-1).numpy()
+                rec["net_s"] += time.perf_counter() - t0
+                mask = cands[:, 4] > 0
+                q[~mask] = -np.inf
+                order = [int(i) for i in np.argsort(-q) if np.isfinite(q[i])]
+
+                chosen = order[0]
+                t_sem = time.perf_counter()
+                if semantic is not None:
+                    placed_pl = [_placement_from_body(s, interface, b) for s, b in packed]
+                    passing = []
+                    for a in order:
+                        rot, lx, ly = cands[a][0:3].astype(int)
+                        posZ = float(space.posZmap[rot, lx, ly])
+                        aabb = tuple(float(v) for v in np.round(shape.meshes[rot].extents, 6))
+                        xyz = (lx * RES_A, ly * RES_A, posZ)
+                        ctx = up.get_5side_context(xyz, aabb, placed_pl, item_properties, container)
+                        ok, _ = up.check_hard_rules(shape.item, item_properties[shape.item.id],
+                                                     ctx, item_properties)
+                        if ok:
+                            pl = Placement(item_id=shape.item.id, container_id="Box",
+                                           pose=Pose6D(*xyz, 0, 0, 0), rotation_idx=int(rot),
+                                           aabb_rotated=aabb)
+                            passing.append((a, pl, float(q[a]), ctx))
+                            if semantic == 'L1' or len(passing) >= 3:
+                                break
+                    if not passing:
+                        info["rule_blocked_all"] += 1
+                        rec["sem_s"] += time.perf_counter() - t_sem
+                        continue
+                    chosen = passing[0][0]
+                    if semantic == 'LLM':
+                        uniq, seen = [], []
+                        for c in passing:
+                            pos = np.array([c[1].pose.x, c[1].pose.y, c[1].pose.z])
+                            if not any(np.linalg.norm(pos - s) < 0.02 for s in seen):
+                                uniq.append(c); seen.append(pos)
+                        if len(uniq) > 1 and llm_for_choice is not None:
+                            evals = [(c[1], c[2], c[3], "IR-BPP") for c in uniq]
+                            pl_sel = llm_for_choice.choose(evals, shape.item, item_properties, "Strategy")
+                            for c in uniq:
+                                if c[1] is pl_sel:
+                                    chosen = c[0]
+                            info["llm_choices"] += 1
+                    rec["sem_s"] += time.perf_counter() - t_sem   # rules + context + LLM (LLM also in llm_total_s)
+
+                # --- execute exactly like binPhy.step ---
+                t0 = time.perf_counter()
+                rot, lx, ly = cands[chosen][0:3].astype(int)
+                targetFLB = np.round((lx * RES_A, ly * RES_A, bin_dim[2]), 6)
+                ext = shape.meshes[rot].extents
+                ok_pre = not (np.round(targetFLB[0] + ext[0] - bin_dim[0], 6) > 0 or
+                              np.round(targetFLB[1] + ext[1] - bin_dim[1], 6) > 0)
+                if not ok_pre:
+                    info["no_candidate"] += 1
+                    rec["physics_s"] += time.perf_counter() - t0
+                    continue
+                bid = interface.addObject(shape.name, targetFLB=targetFLB,
+                                          rotation=list(QUATS[int(rot)]),
+                                          linearDamping=0.5, angularDamping=0.5)
+                interface.adjustHeight(bid, float(space.posZmap[rot, lx, ly]))
+                succ, sim_ok = interface.simulateToQuasistatic(givenId=bid, linearTol=0.01,
+                                                               angularTol=0.01)
+                if sim_ok:
+                    space.shot_whole()
+                    packed.append((shape, bid))
+                else:
+                    info["fell_out"] += 1
+                    interface.objs.pop()
+                    interface.removeBody(bid)
+                rec["physics_s"] += time.perf_counter() - t0
+
+        placements = [_placement_from_body(s, interface, b) for s, b in packed]
+    finally:
+        interface.close()
+
+    metrics = PackingMetrics(volume_utilization=0.0, weight_utilization=0.0, stability_score=0.0,
+                             num_violations=0, total_items=len(items), packed_items=len(placements))
+    res = PackingResult(status="completed", placements=placements, metrics=metrics,
+                        containers_used=[container.id], computation_time=time.time() - t_start,
+                        algorithm_used=f"IR-BPP[{weights_name}]" + (f"+{semantic}" if semantic else ""))
+    res.ref5_info = info
+    res.llm_stats = dict(llm.stats) if llm else {}
+    res.llm_decisions = list(llm.decision_log) if llm else []
+    return res
