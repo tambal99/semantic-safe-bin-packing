@@ -111,8 +111,10 @@ def check_live_llm(cfg):
         return False, "no API key (set GEMINI_API_KEY)"
     try:
         import google.genai as genai
-        r = genai.Client(api_key=cfg["api_key"]).models.generate_content(
-            model=cfg["model"], contents="Reply with OK.")
+        # Keep a reference to the client: google-genai closes a client that is garbage-collected,
+        # so a temporary Client(...).models.generate_content(...) fails ("client has been closed").
+        client = genai.Client(api_key=cfg["api_key"])
+        r = client.models.generate_content(model=cfg["model"], contents="Reply with OK.")
         return True, (r.text or "").strip()[:20]
     except Exception as e:
         return False, str(e)[:200]
