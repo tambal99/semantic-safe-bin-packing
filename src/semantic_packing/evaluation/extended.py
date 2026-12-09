@@ -23,6 +23,14 @@ from . import metrics as paper_metrics
 from ..geometry.mesh import TwoLevelGeometry
 from ..geometry.rotations import Rotations24
 
+# Common final evaluation geometry (Phase 2):
+#   legacy : bug-compatible with metrics.evaluate_stability / archived results. The collision hull
+#            is built from the ALREADY ROTATED mesh and the body is then given the rotation again
+#            (double rotation for every non-identity orientation; found in Phase 2).
+#   hull   : orientation applied once; convex hull per object.
+#   vhacd  : orientation applied once; convex decomposition (PyBullet V-HACD, cached) so that
+#            valid nesting in cavities is not turned into hull overlap (protocol v2.2).
+SIM_GEOM = os.getenv("SEMPACK_SIM_GEOM", "legacy")
 STAB_THRESHOLD = 0.02   # m, paper §4.4
 FALL_DZ = 0.02          # m, drop in z counted as "fell" (fragile fall-rate proxy)
 
@@ -62,6 +70,9 @@ def evaluate_stability_detailed(result, container, items):
             it = items_dict.get(pl.item_id)
             if it is None:
                 continue
+            if SIM_GEOM in ("hull", "vhacd"):
+                bodies.append(_create_body_fixed(p, pl, it))
+                continue
             geom = TwoLevelGeometry(it.mesh_path)
             if pl.rotation_matrix is not None:
                 mesh = geom.mesh.copy()
@@ -100,6 +111,7 @@ def evaluate_stability_detailed(result, container, items):
             bodies.append({'id': body, 'item_id': pl.item_id, 'start_pos': np.array(start_pos),
                            'verts': centered})
 
+        init_pen = _initial_penetration(p, bodies)
         for _ in range(int(10.0 * 240)):
             p.stepSimulation()
 
@@ -121,7 +133,7 @@ def evaluate_stability_detailed(result, container, items):
                         "settled_hi": [round(float(v), 5) for v in vw.max(0)]})
         n = len(per)
         out = {"stab": 100.0 * sum(o["stable"] for o in per) / n if n else 100.0,
-               "n": n, "per_object": per}
+               "n": n, "per_object": per, "sim_geom": SIM_GEOM, "initial_penetration": init_pen}
         return out
     except Exception as e:  # same fallback semantics as metrics.evaluate_stability (0 stable)
         out = {"stab": 0.0, "n": len(result.placements), "per_object": [], "error": str(e)}
@@ -133,6 +145,89 @@ def evaluate_stability_detailed(result, container, items):
             except Exception:
                 pass
         gc.collect()
+
+
+def _vhacd_parts(mesh_path, centred_mesh):
+    """Convex parts (list of vertex arrays, centred object frame) of the cached V-HACD
+    decomposition of the object mesh."""
+    import hashlib
+    import pybullet as p
+    import trimesh
+    root = os.path.join(os.getenv("SEMPACK_CACHE", "cache"), "vhacd_v1")
+    os.makedirs(root, exist_ok=True)
+    key = hashlib.sha256(open(mesh_path, "rb").read()).hexdigest()[:16]
+    out = os.path.join(root, key + ".obj")
+    if not os.path.exists(out):
+        tag = f"{key}_{os.getpid()}"
+        src, tmp_out = os.path.join(root, tag + "_in.obj"), os.path.join(root, tag + "_out.obj")
+        m = centred_mesh
+        if len(m.faces) > 200_000:
+            from ..geometry.solid import _decimate
+            m = _decimate(m, 200_000)
+        m.export(src)
+        p.vhacd(src, tmp_out, os.path.join(root, tag + ".log"), resolution=200000, depth=20,
+                concavity=0.0025, maxNumVerticesPerCH=64)
+        os.replace(tmp_out, out)                     # atomic: identical meshes in parallel workers
+        os.unlink(src)
+    parts, cur = [], []
+    for line in open(out):
+        if line.startswith("o ") and cur:
+            parts.append(np.array(cur)); cur = []
+        elif line.startswith("v "):
+            cur.append([float(x) for x in line.split()[1:4]])
+    if cur:
+        parts.append(np.array(cur))
+    return out, parts
+
+
+def _create_body_fixed(p, pl, it):
+    """Body with the placement orientation applied ONCE. Frame origin = object box centre (COM
+    approximation, as in the legacy evaluation); world position chosen so that the rotated mesh's
+    minimum corner is at the planned/recorded minimum corner."""
+    geom = TwoLevelGeometry(it.mesh_path)
+    m = geom.mesh.copy()
+    c = (m.bounds[0] + m.bounds[1]) / 2.0
+    m.apply_translation(-c)
+    R = np.asarray(pl.rotation_matrix if pl.rotation_matrix is not None
+                   else Rotations24.generate_rotations_24()[pl.rotation_idx], float)
+    if SIM_GEOM == "vhacd":
+        path, parts = _vhacd_parts(it.mesh_path, m)
+        shape = p.createCollisionShape(p.GEOM_MESH, fileName=path)
+        verts = np.vstack(parts)
+    else:
+        hull = m.convex_hull
+        fd, path = tempfile.mkstemp(suffix=".obj")
+        with os.fdopen(fd, "w") as f:
+            for v in hull.vertices:
+                f.write(f"v {v[0]:.6f} {v[1]:.6f} {v[2]:.6f}\n")
+            for face in hull.faces:
+                f.write(f"f {face[0]+1} {face[1]+1} {face[2]+1}\n")
+        shape = p.createCollisionShape(p.GEOM_MESH, fileName=path, flags=p.URDF_INITIALIZE_SAT_FEATURES)
+        os.unlink(path)
+        verts = hull.vertices
+    rv = m.vertices @ R.T
+    base = np.array([pl.pose.x, pl.pose.y, pl.pose.z]) - rv.min(0)
+    quat = Rot.from_matrix(R).as_quat()
+    body = p.createMultiBody(it.mass_kg, shape, basePosition=base.tolist(), baseOrientation=quat.tolist())
+    p.changeDynamics(body, -1, lateralFriction=0.5, rollingFriction=0.002, spinningFriction=0.001,
+                     restitution=0.0)
+    start_pos, _ = p.getBasePositionAndOrientation(body)
+    return {'id': body, 'item_id': pl.item_id, 'start_pos': np.array(start_pos), 'verts': np.asarray(verts)}
+
+
+def _initial_penetration(p, bodies, tol=0.002):
+    """Penetration between bodies in the SIMULATION geometry before the first step."""
+    # getClosestPoints does not touch the contact cache / warm starting (performCollisionDetection
+    # does, and changed the subsequent trajectory: legacy Stab must stay bit-identical)
+    worst = {}
+    for i in range(len(bodies)):
+        for j in range(i + 1, len(bodies)):
+            cps = p.getClosestPoints(bodies[i]['id'], bodies[j]['id'], 0.0)
+            d = min([c[8] for c in cps] or [0.0])
+            if d < 0:
+                worst[(bodies[i]['item_id'], bodies[j]['item_id'])] = d
+    return {"pairs_gt_tol": sum(1 for v in worst.values() if -v > tol),
+            "max_depth_m": round(float(-min(worst.values())), 5) if worst else 0.0, "tol_m": tol}
 
 
 def violation_breakdown(result, items):

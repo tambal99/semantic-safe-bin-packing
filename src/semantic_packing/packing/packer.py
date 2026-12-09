@@ -47,6 +47,71 @@ ALL_SIDE_NEIGHBOURS = os.getenv("SEMPACK_GATE_ALL_NEIGHBOURS", "0") == "1"
 # (archived OPA/YCB placements down to -2.75 cm). With FLOOR_CLAMP, posZ >= 0.
 FLOOR_CLAMP = os.getenv("SEMPACK_FLOOR_CLAMP", "0") == "1"
 
+# Protocol v2.2 (Phase 2): solid collision validation of every candidate before it can be
+# accepted or enter a shortlist (lazy, in ranking order). Solid proxies: geometry/solid.py.
+COLLISION_CHECK = os.getenv("SEMPACK_COLLISION", "0") == "1"
+COLLISION_TOL_M = float(os.getenv("SEMPACK_COLLISION_TOL", "0.002"))
+# Two-stage narrow phase: voxel-proxy depth d_p <= GREY_LO -> accept; d_p >= GREY_HI -> reject;
+# otherwise the exact sample-based GWN depth on the meshes decides. GREY_LO/GREY_HI are the
+# declared defaults; the planned calibration (audit/phase2/validate_proxy.py) was NOT run before
+# the Stage B pilot, and GREY_LO = 0 lets proxy false negatives through
+# (results/phase2/geometry_audit.md §4).
+# Prompt labels v2 (Phase 2, §4): the selector prompt marks a neighbour/support FRAGILE with the
+# same threshold as the rules and SCS (fragility > 0.7) and always shows the numeric value.
+# v1 (historical, archived L2/L3/L4 runs): FRAGILE when fragility > 0.5, no value.
+PROMPT_LABELS_V2 = os.getenv("SEMPACK_PROMPT_LABELS", "v1") == "v2"
+FRAGILE_LABEL_GT = 0.7 if PROMPT_LABELS_V2 else 0.5
+
+# Shortlist policy v2 (Phase 2, §5.2): rank-based merge across heuristics (no raw-score comparison
+# across heuristics), orientation-aware 2 cm de-duplication (first kept), fixed-order fallback.
+SHORTLIST_V2 = os.getenv("SEMPACK_SHORTLIST", "v1") == "v2"
+COLLISION_GREY_LO = float(os.getenv("SEMPACK_COLLISION_GREY_LO", "0.0"))
+COLLISION_GREY_HI = float(os.getenv("SEMPACK_COLLISION_GREY_HI", "0.008"))
+
+
+class CollisionChecker:
+    """Placed solids of one container; rejects a candidate whose estimated penetration depth with
+    any placed object exceeds COLLISION_TOL_M, or whose mesh box leaves the container.
+    Boundary contact (depth <= tolerance) is allowed."""
+
+    def __init__(self, container_size, tol: float = None):
+        self.C = np.asarray(container_size, float)
+        self.tol = COLLISION_TOL_M if tol is None else tol
+        self.placed = []                     # (item_id, rotated proxy, xyz, world mesh)
+        self.stats = {"checked": 0, "rejected_collision": 0, "rejected_container": 0, "time_s": 0.0,
+                      "exact_calls": 0}
+
+    def check(self, proxy, xyz, world_mesh_fn=None):
+        """world_mesh_fn(): the candidate's world mesh, built only if an exact check is needed."""
+        t0 = time.perf_counter()
+        self.stats["checked"] += 1
+        xyz = np.asarray(xyz, float)
+        res = {"ok": True, "depth_m": 0.0, "partner": None, "reason": ""}
+        if np.any(xyz < -1e-6) or np.any(xyz + proxy.extent > self.C + 1e-6):
+            res.update(ok=False, reason="container")
+            self.stats["rejected_container"] += 1
+        else:
+            from ..geometry.solid import pair_depth, exact_pair_depth
+            cand_mesh = None
+            for pid, pp, px, pm in self.placed:
+                d = pair_depth(proxy, xyz, pp, px)
+                if COLLISION_GREY_LO < d < COLLISION_GREY_HI and world_mesh_fn is not None and pm is not None:
+                    if cand_mesh is None:
+                        cand_mesh = world_mesh_fn()
+                    self.stats["exact_calls"] += 1
+                    d = exact_pair_depth(cand_mesh, pm)["depth"]
+                if d > res["depth_m"]:
+                    res["depth_m"], res["partner"] = d, pid
+                if d > self.tol:
+                    res.update(ok=False, reason="collision")
+                    self.stats["rejected_collision"] += 1
+                    break
+        self.stats["time_s"] += time.perf_counter() - t0
+        return res
+
+    def add(self, item_id, proxy, xyz, world_mesh=None):
+        self.placed.append((item_id, proxy, np.asarray(xyz, float), world_mesh))
+
 
 def _side_neighbours(context: dict, side: str) -> list:
     if ALL_SIDE_NEIGHBOURS and f"{side}_all" in context:
@@ -393,7 +458,7 @@ def get_5side_context(position, aabb_rotated, placements: List[Placement],
             props = item_properties.get(placed.item_id, ItemProperties(placed.item_id))
             bottom_supports.append({
                 "type": "item", "item_id": placed.item_id,
-                "fragile": props.fragility > 0.5,
+                "fragile": props.fragility > FRAGILE_LABEL_GT,
                 "fragility": props.fragility,
                 "max_load_kg": props.max_load_kg,
             })
@@ -435,8 +500,12 @@ def context_to_text(context: dict, item_properties: dict) -> str:
         elif info["type"] == "item":
             item_id = info["item_id"]
             props = item_properties.get(item_id, ItemProperties(item_id))
-            frag = " FRAGILE" if props.fragility > 0.5 else ""
-            lines.append(f"  {label}: {item_id}{frag} (max_load: {props.max_load_kg:.1f}kg)")
+            frag = " FRAGILE" if props.fragility > FRAGILE_LABEL_GT else ""
+            if PROMPT_LABELS_V2:
+                lines.append(f"  {label}: {item_id}{frag} (fragility: {props.fragility:.2f}, "
+                             f"max_load: {props.max_load_kg:.1f}kg)")
+            else:
+                lines.append(f"  {label}: {item_id}{frag} (max_load: {props.max_load_kg:.1f}kg)")
         else:
             lines.append(f"  {label}: EMPTY ({info.get('distance', 0) * 100:.0f}cm)")
     return "\n".join(lines)
@@ -703,8 +772,11 @@ Rules: Glass/ceramic fragility>0.8 max_load<0.5. Metal cans fragility<0.2 max_lo
             elif info["type"] == "item":
                 nid = info["item_id"]
                 nprops = item_properties.get(nid, ItemProperties(nid))
-                tag = "fragile" if nprops.fragility > 0.5 else "solid"
-                sides.append(f"{label}:{nid}({tag})")
+                tag = "fragile" if nprops.fragility > FRAGILE_LABEL_GT else "solid"
+                if PROMPT_LABELS_V2:
+                    sides.append(f"{label}:{nid}({tag}, fragility {nprops.fragility:.2f})")
+                else:
+                    sides.append(f"{label}:{nid}({tag})")
             else:
                 dist_cm = info.get("distance", 0) * 100
                 sides.append(f"{label}:EMPTY({dist_cm:.0f}cm)")
@@ -827,7 +899,7 @@ Reply ONLY JSON: {{"choice": "A", "reason": "one sentence explaining the decidin
 # If rule 1 excludes every candidate, the common fallback is candidate A (the LLM path also
 # falls back to candidate A). Unknown support properties are NOT treated as safe: a base item
 # missing from item_properties raises an error.
-DET_FRAGILE_LABEL = 0.5
+DET_FRAGILE_LABEL = FRAGILE_LABEL_GT      # follows the prompt label (0.5 v1 / 0.7 v2)
 DET_HEAVY_KG = 1.0
 
 
@@ -948,8 +1020,13 @@ class UnifiedPacker:
             self.llm = None
         elif selector == "det":
             self.llm = DeterministicSelector()
+        elif selector in ("ctx_llm", "ctx_det"):
+            from .context import make_contextual_selectors
+            CL, CD = make_contextual_selectors(LLMSelector, DeterministicSelector)
+            self.llm = CL(llm_config) if selector == "ctx_llm" else CD()
         else:
             self.llm = LLMSelector(llm_config)
+        self.selector_kind = selector
         self.stats = {'hard_blocks': 0, 'llm_calls': 0, 'llm_fallbacks': 0,
                       'llm_diverged': 0, 'llm_contested': 0}
 
@@ -970,10 +1047,14 @@ class UnifiedPacker:
             for item in items:
                 sync_tags_from_properties(item, item_properties[item.id])
 
+        self._tags_all = {it.id: set(t.lower() for t in it.tags) for it in items}
+        self._mass_of = {it.id: float(it.mass_kg) for it in items}
         label = f"{self.scoring_method} (Level {self.experiment_level})"
         print(f"\n  [{label}] Packing {len(items)} items...")
 
         space = HeightmapSpace(container.size)
+        self._coll = CollisionChecker(container.size) if COLLISION_CHECK else None
+        self._coll_rejects = []
 
         # Lazy mesh loading: one item at a time to limit memory use
         from ..geometry.mesh import TwoLevelGeometry
@@ -1005,6 +1086,11 @@ class UnifiedPacker:
 
             if placement:
                 placements.append(placement)
+                if self._coll is not None:
+                    from ..geometry.solid import placed_mesh
+                    xyz_p = (placement.pose.x, placement.pose.y, placement.pose.z)
+                    self._coll.add(item.id, self._rot_proxy(placement.rotation_idx), xyz_p,
+                                   placed_mesh(self._cur_cmesh, self.ROTATIONS[placement.rotation_idx], xyz_p))
                 # Update heightmap using the shots computed for this placement
                 if shots_used is not None:
                     space.update(placement.rotation_idx,
@@ -1081,6 +1167,13 @@ class UnifiedPacker:
         if not rotated_meshes:
             return None, None
 
+        if getattr(self, "_coll", None) is not None:
+            from ..geometry.solid import proxy_for, collision_mesh_for
+            self._cur_proxy = proxy_for(item.mesh_path, geom.mesh)
+            self._cur_cmesh = collision_mesh_for(item.mesh_path, geom.mesh)
+            self._cur_rot_proxies = {}
+            self._cur_coll_before = dict(self._coll.stats)
+
         # Level 3: each method produces its best candidate → LLM picks
         if self.experiment_level == 3:
             return self._pack_level3(item, item_props, container, space,
@@ -1108,11 +1201,16 @@ class UnifiedPacker:
 
         # Level 0: take best IR-BPP candidate directly, no rules
         if self.experiment_level == 0:
-            sc, rot_id, lx, ly = candidates[0]
-            posZ = pos_z[rot_id][lx, ly]
-            aabb = tuple(shots[rot_id][4])  # bsize from shots
-            DIAG.set(shortlist_n=1, trigger="none (level 0: best geometric candidate)")
-            return self._make_placement(item, rot_id, lx, ly, posZ, aabb, space), shots
+            for sc, rot_id, lx, ly in candidates:
+                posZ = pos_z[rot_id][lx, ly]
+                if not self._geom_ok(rot_id, space.to_xyz(lx, ly, posZ)):
+                    continue
+                aabb = tuple(shots[rot_id][4])  # bsize from shots
+                DIAG.set(shortlist_n=1, trigger="none (level 0: best geometric candidate)")
+                self._diag_coll()
+                return self._make_placement(item, rot_id, lx, ly, posZ, aabb, space), shots
+            self._diag_coll()
+            return None, None
 
         # Level 1+: iterate candidates, apply hard rules, keep first passing
         passing = []
@@ -1125,12 +1223,15 @@ class UnifiedPacker:
             if not ok:
                 self.stats['hard_blocks'] += 1
                 continue
+            if not self._geom_ok(rot_id, (x, y, z)):
+                continue
             passing.append((sc, rot_id, lx, ly, posZ, aabb, ctx))
             if self.experiment_level == 1:
                 break  # Level 1: first passing candidate
             if len(passing) >= 3:
                 break  # Level 2: top-3 for LLM
 
+        self._diag_coll()
         if not passing:
             return None, None
 
@@ -1187,22 +1288,29 @@ class UnifiedPacker:
                 aabb = tuple(shots[rot_id][4])
                 ctx = get_5side_context((x, y, z), aabb, placements, item_properties, container)
                 ok, _ = check_hard_rules(item, item_props, ctx, item_properties)
-                if ok:
+                if ok and self._geom_ok(rot_id, (x, y, z)):
                     pl = self._make_placement(item, rot_id, lx, ly, posZ, aabb, space)
+                    pl._prov = {"source": method, "rank": 1, "raw_score": float(sc), "rot": int(rot_id),
+                                "cell": [int(lx), int(ly)]}
                     method_candidates.append((pl, sc, ctx, method))
                     break  # best passing candidate per method
 
+        self._diag_coll()
         if not method_candidates:
             return None, None
 
-        # Remove duplicates (different methods → same physical position)
-        unique = []
-        seen_pos = []
-        for cand in method_candidates:
-            pos = np.array([cand[0].pose.x, cand[0].pose.y, cand[0].pose.z])
-            if not any(np.linalg.norm(pos - sp) < 0.02 for sp in seen_pos):
-                unique.append(cand)
-                seen_pos.append(pos)
+        if SHORTLIST_V2:
+            unique = self._dedup_v2(method_candidates)
+        else:
+            # Remove duplicates (different methods → same physical position)
+            unique = []
+            seen_pos = []
+            for cand in method_candidates:
+                pos = np.array([cand[0].pose.x, cand[0].pose.y, cand[0].pose.z])
+                if not any(np.linalg.norm(pos - sp) < 0.02 for sp in seen_pos):
+                    unique.append(cand)
+                    seen_pos.append(pos)
+        self._set_selector_state(placements, container, item_properties)
 
         self._diag_shortlist(method_candidates, unique, item, item_properties,
                              invoked=bool(self.llm and len(unique) > 1),
@@ -1262,15 +1370,22 @@ class UnifiedPacker:
                     (x, y, z), aabb, placements, item_properties, container
                 )
                 ok, _ = check_hard_rules(item, item_props, ctx, item_properties)
-                if ok:
+                if ok and self._geom_ok(rot_id, (x, y, z)):
                     pl = self._make_placement(item, rot_id, lx, ly, posZ, aabb, space)
+                    pl._prov = {"source": method, "rank": found + 1, "raw_score": float(sc),
+                                "rot": int(rot_id), "cell": [int(lx), int(ly)]}
                     all_candidates.append((pl, sc, ctx, method))
                     found += 1
                     if found >= TOP_K:
                         break
 
+        self._diag_coll()
         if not all_candidates:
             return None, None
+
+        self._set_selector_state(placements, container, item_properties)
+        if SHORTLIST_V2:
+            return self._level4_v2(all_candidates, item, item_properties, shots, MIN_SPREAD_M)
 
         # ── Step 2: deduplicate by position (2 cm), keep lower score ────────
         unique: List[Tuple] = []
@@ -1333,6 +1448,106 @@ class UnifiedPacker:
         best = min(unique, key=lambda c: c[1])
         return best[0], shots
 
+    def _level4_v2(self, all_candidates, item, item_properties, shots, min_spread):
+        """L4 with shortlist policy v2: rank-major merge (rank 1 of DBLF, FIRSTFIT, HM, then rank 2,
+        ...), orientation-aware first-kept de-duplication, positional spread rule unchanged (5 cm),
+        fixed-order fallback (first candidate of the merged order) instead of the cross-heuristic
+        raw-score minimum."""
+        order = {"DBLF": 0, "FIRSTFIT": 1, "HM": 2}
+        merged = sorted(all_candidates, key=lambda c: (c[0]._prov["rank"], order[c[3]]))
+        unique = self._dedup_v2(merged)
+        if len(unique) == 1:
+            self._diag_shortlist(merged, unique, item, item_properties, invoked=False,
+                                 reason="single distinct candidate after de-duplication")
+            return unique[0][0], shots
+        P = np.array([[c[0].pose.x, c[0].pose.y, c[0].pose.z] for c in unique])
+        spread = max(float(np.linalg.norm(P[i] - P[j])) for i in range(len(P)) for j in range(i + 1, len(P)))
+        if spread < min_spread:
+            self._diag_shortlist(merged, unique, item, item_properties, invoked=False,
+                                 reason=f"spread {spread*100:.1f} cm < 5 cm: fixed-order fallback (first)",
+                                 spread_m=spread)
+            return unique[0][0], shots
+        self._diag_shortlist(merged, unique, item, item_properties, invoked=bool(self.llm),
+                             reason=f"spread {spread*100:.1f} cm >= 5 cm", spread_m=spread)
+        if not self.llm:
+            return unique[0][0], shots
+        self.stats['llm_contested'] += 1
+        n_log = len(self.llm.decision_log)
+        chosen = self.llm.choose(unique, item, item_properties, "Strategy")
+        self._diag_selection(unique, chosen, n_log)
+        return chosen, shots
+
+    # ── shortlist policy v2 ────────────────────────────────────────────────
+    def _same_orientation(self, ra, rb) -> bool:
+        """Rotation equivalence: same rotation id, or (with solid proxies) identical rotated
+        occupancy grids, i.e. the rotations are indistinguishable at 2 mm for this object
+        (object symmetry). Without proxies only identical rotation ids are equivalent."""
+        if ra == rb:
+            return True
+        if getattr(self, "_coll", None) is None:
+            return False
+        a, b = self._rot_proxy(ra), self._rot_proxy(rb)
+        return a.occ.shape == b.occ.shape and bool(np.array_equal(a.occ, b.occ))
+
+    def _dedup_v2(self, ordered):
+        """First-kept de-duplication: a candidate is a duplicate of a kept one if the positions
+        (minimum corners, 3-D) are < 2 cm apart AND the orientations are equivalent."""
+        unique = []
+        for c in ordered:
+            pos = np.array([c[0].pose.x, c[0].pose.y, c[0].pose.z])
+            dup = any(np.linalg.norm(pos - np.array([u[0].pose.x, u[0].pose.y, u[0].pose.z])) < 0.02
+                      and self._same_orientation(c[0].rotation_idx, u[0].rotation_idx) for u in unique)
+            if not dup:
+                unique.append(c)
+        return unique
+
+    def _set_selector_state(self, placements, container, item_properties):
+        if self.llm is not None and hasattr(self.llm, "state"):
+            tags = {p.item_id: set(t.lower() for t in getattr(self, "_tags_of", {}).get(p.item_id, []))
+                    for p in placements}
+            self.llm.state = (placements, container, getattr(self, "_tags_all", {}),
+                              getattr(self, "_mass_of", {}))
+
+    # ── collision validation (v2.2) ────────────────────────────────────────
+    def _rot_proxy(self, rot_id):
+        rp = self._cur_rot_proxies.get(rot_id)
+        if rp is None:
+            rp = self._cur_proxy.rotated(self.ROTATIONS[rot_id])
+            self._cur_rot_proxies[rot_id] = rp
+        return rp
+
+    def _geom_ok(self, rot_id, xyz) -> bool:
+        """True if collision validation is off or the candidate passes it. Results are cached
+        per (rotation, position) so that the three heuristics of L3/L4 share them."""
+        if getattr(self, "_coll", None) is None:
+            return True
+        key = (int(rot_id), round(float(xyz[0]), 4), round(float(xyz[1]), 4), round(float(xyz[2]), 5))
+        cache = self.__dict__.setdefault("_geom_cache", {})
+        if cache.get("_item") is not self._cur_proxy:
+            cache.clear(); cache["_item"] = self._cur_proxy
+        if key not in cache:
+            from ..geometry.solid import placed_mesh
+            r = self._coll.check(self._rot_proxy(rot_id), xyz,
+                                 lambda: placed_mesh(self._cur_cmesh, self.ROTATIONS[rot_id], xyz))
+            cache[key] = r["ok"]
+            if not r["ok"]:
+                self._coll_rejects.append({"rot": int(rot_id), "xyz": [round(float(v), 4) for v in xyz],
+                                           "reason": r["reason"], "depth_mm": round(r["depth_m"] * 1000, 2),
+                                           "partner": r["partner"]})
+        return cache[key]
+
+    def _diag_coll(self):
+        if not DIAG_ENABLED or getattr(self, "_coll", None) is None:
+            return
+        b, a = self._cur_coll_before, self._coll.stats
+        DIAG.set(coll_checked=a["checked"] - b["checked"],
+                 coll_rejected_collision=a["rejected_collision"] - b["rejected_collision"],
+                 coll_rejected_container=a["rejected_container"] - b["rejected_container"],
+                 coll_time_s=round(a["time_s"] - b["time_s"], 4),
+                 coll_exact_calls=a["exact_calls"] - b["exact_calls"],
+                 coll_rejects=self._coll_rejects[-20:])
+        self._coll_rejects = []
+
     # ── diagnostics helpers (no effect on decisions) ──────────────────────
     def _diag_scan(self, item, item_props, space, pos_z, valid, shots, placements,
                    item_properties, container):
@@ -1357,6 +1572,16 @@ class UnifiedPacker:
         if not DIAG_ENABLED:
             return
         det = deterministic_choice(unique, item, item_properties) if len(unique) > 1 else None
+        if len(unique) > 1 and self.llm is not None and hasattr(self.llm, "state") and self.llm.state is not None:
+            from .context import build_records, contextual_det_choice
+            obj, recs = build_records(unique, item, item_properties, self.llm.state)
+            cdet = contextual_det_choice(obj, recs)
+            DIAG.set(ctx_records=recs, ctx_object=obj, ctx_det_index=cdet["index"],
+                     ctx_det_step=cdet["deciding_step"], ctx_det_tied_all=cdet["tied_under_all_priorities"],
+                     ctx_det_keys=cdet["keys"])
+        DIAG.set(shortlist_raw=[getattr(c[0], "_prov", None) for c in raw],
+                 shortlist_kept=[getattr(c[0], "_prov", None) for c in unique],
+                 shortlist_policy="v2" if SHORTLIST_V2 else "v1")
         DIAG.set(shortlist_before_dedup=len(raw), shortlist_n=len(unique),
                  shortlist=[{**candidate_features(c, item, item_properties), "score": float(c[1])}
                             for c in unique],

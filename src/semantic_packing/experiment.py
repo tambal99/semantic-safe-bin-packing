@@ -36,6 +36,7 @@ from .evaluation import instrumentation
 from .evaluation.instrumentation import REC
 from .evaluation.diagnostics import DIAG, ENABLED as DIAG_ENABLED
 from .evaluation.scs_all import evaluate_scs_all
+from .evaluation.phase2_metrics import evaluate_phase2
 from .geometry.mesh import TwoLevelGeometry
 from .llm.replay import ReplayClient
 
@@ -46,7 +47,8 @@ DATA_ROOT = Path(os.getenv("SEMPACK_DATA", REPO / "data"))
 CACHE_ROOT = Path(os.getenv("SEMPACK_CACHE", REPO / "cache"))
 FROZEN_PROPERTIES = REPO / "data" / "annotations" / "llm_properties_cache.json"
 
-CONTAINER = Container(id="Box", size=(0.32, 0.32, 0.20), payload_limit_kg=100.0)
+CONTAINER = Container(id="Box", size=(0.32, 0.32, float(os.getenv("SEMPACK_CONTAINER_H", "0.20"))),
+                      payload_limit_kg=100.0)   # height 0.30 only for the labelled 30 cm diagnostic
 NUM_ITEMS = 30
 DEFAULT_LLM_MODEL = "gemini-2.5-flash-lite"
 
@@ -67,10 +69,16 @@ ALL_CONFIGS = [c[0] for c in PAPER_CONFIGS] + [c[0] for c in REF5_CONFIGS]
 CONTROL_CONFIGS = [
     ("META_L3_DET", "DBLF", 3, "det"), ("META_L4_DET", "DBLF", 4, "det"),
     ("DBLF_L0_ORIENT", "DBLF", 0, "orient"), ("HM_L0_ORIENT", "HM", 0, "orient"),
+    # Phase 2: information-matched contextual selectors (shared records, shortlist policy v2)
+    ("META_L3_CTX_DET", "DBLF", 3, "ctx_det"), ("META_L3_CTX_LLM", "DBLF", 3, "ctx_llm"),
+    ("META_L4_CTX_DET", "DBLF", 4, "ctx_det"), ("META_L4_CTX_LLM", "DBLF", 4, "ctx_llm"),
 ]
-REF5_CONTROL_CONFIGS = [("REF5_DET_MATCHED", "LLM", "det")]
+REF5_CONTROL_CONFIGS = [("REF5_DET_MATCHED", "LLM", "det"),
+                        # Phase 2: information-matched contextual selectors (shared records)
+                        ("REF5_CTX_DET", "LLM", "ctx_det"), ("REF5_CTX_LLM", "LLM", "ctx_llm")]
 KNOWN_CONFIGS = ALL_CONFIGS + [c[0] for c in CONTROL_CONFIGS] + [c[0] for c in REF5_CONTROL_CONFIGS]
-LLM_CONFIGS = {"DBLF_L2", "FIRSTFIT_L2", "HM_L2", "META_L3", "META_L4", "REF5_LLM"}
+LLM_CONFIGS = {"DBLF_L2", "FIRSTFIT_L2", "HM_L2", "META_L3", "META_L4", "REF5_LLM",
+               "META_L3_CTX_LLM", "META_L4_CTX_LLM", "REF5_CTX_LLM"}
 DETERMINISTIC_CONFIGS = [c for c in ALL_CONFIGS if c not in LLM_CONFIGS]
 
 
@@ -228,7 +236,7 @@ def run_config(name, items, dataset, cfg, seed):
         res = ra.pack_ref5(items, CONTAINER, dataset, weights,
                            mesh_dir=CACHE_ROOT / "ref5_meshes" / dataset / "objs",
                            kitchen_root=DATA_ROOT / "ir_bpp" / "kitchen",
-                           semantic=sem, llm_config=cfg if (sem and selector == "llm") else None,
+                           semantic=sem, llm_config=cfg if (sem and selector in ("llm", "ctx_llm")) else None,
                            seed=seed, selector=selector)
         decisions = res.llm_decisions
         extra = {"ref5_info": res.ref5_info, "weights": weights}
@@ -236,7 +244,8 @@ def run_config(name, items, dataset, cfg, seed):
     elif name in [c[0] for c in CONTROL_CONFIGS]:
         _, scoring, level, kind = next(c for c in CONTROL_CONFIGS if c[0] == name)
         packer = up.UnifiedPacker(scoring_method=scoring, experiment_level=level,
-                                  selector="det" if kind == "det" else "llm",
+                                  llm_config=cfg if kind == "ctx_llm" else None,
+                                  selector={"det": "det", "ctx_det": "ctx_det", "ctx_llm": "ctx_llm"}.get(kind, "llm"),
                                   orient_only=(kind == "orient"))
         res = packer.pack_items(items, CONTAINER)
         decisions = packer.get_llm_decisions()
@@ -279,7 +288,12 @@ def evaluate(res, items):
                 "aabb": [h - l for h, l in zip(o["settled_hi"], o["settled_lo"])]}
                for o in st.get("per_object", []) if "settled_lo" in o]
     sa_settled = evaluate_scs_all(settled, info) if settled else None
-    return {"scs_all": sa["scs_all"], "scs_all_detail": sa,
+    r5 = getattr(res, "ref5_info", None) or {}
+    ph2 = evaluate_phase2(placements_json(res), st.get("per_object", []), info, len(items),
+                          {it.id: it.volume_m3 for it in items},
+                          stage=("irbpp_end_of_episode" if r5 else "planned"), C=tuple(CONTAINER.size),
+                          ref5_end=r5.get("end_of_episode"))
+    return {"phase2": ph2, "scs_info": info,"scs_all": sa["scs_all"], "scs_all_detail": sa,
             "scs_all_settled": sa_settled["scs_all"] if sa_settled else None,
             "scs_all_settled_detail": sa_settled,
             "uti": mx.utilization(res, items, CONTAINER),
@@ -314,6 +328,9 @@ def run_one(name, batch, dataset, cfg, seed, batch_oversized):
     rec["dataset_variant"] = dataset_variant(dataset)
     rec["gate_all_side_neighbours"] = bool(up.ALL_SIDE_NEIGHBOURS)
     rec["floor_clamp"] = bool(up.FLOOR_CLAMP)
+    rec["collision_check"] = bool(up.COLLISION_CHECK)
+    rec["collision_tol_m"] = up.COLLISION_TOL_M if up.COLLISION_CHECK else None
+    rec["container_m"] = list(CONTAINER.size)
     # LLMSelector.choose returns candidate A after repeated failures without logging a decision;
     # every call with >= 2 candidates increments stats['calls'] and a success logs a decision.
     silent = max(0, int(llm_stats.get("calls", 0) or 0) - len(decisions))

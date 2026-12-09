@@ -74,6 +74,7 @@ from ..geometry.mesh import TwoLevelGeometry  # noqa: E402
 from ..packing import packer as up                    # noqa: E402
 from ..evaluation.instrumentation import REC           # noqa: E402
 from ..evaluation.diagnostics import DIAG, ENABLED as DIAG_ENABLED, summarise_rule_scan  # noqa: E402
+from ..packing.context import build_records, contextual_det_choice  # noqa: E402
 
 RES_A, RES_H, ZROT, NSEL = 0.02, 0.01, 8, 500
 SCALE = [100, 100, 100]          # IR-BPP simulation scale (as in IR-BPP)
@@ -185,6 +186,42 @@ class Ref5Shape:
         return self.shots
 
 
+def _runtime_env(interface, bin_dim, dataset):
+    """Effective simulation domain of IR-BPP's in-loop physics, read back at runtime."""
+    prm = p.getPhysicsEngineParameters()
+    sc = np.asarray(interface.defaultScale, float)
+    return {"bin_sim_units": [float(v) for v in interface.bin],
+            "bin_m": [float(v) for v in np.asarray(interface.bin) / sc],
+            "bin_m_requested": [float(v) for v in bin_dim],
+            "wall_height_m": float(interface.bin[2] / sc[2]), "wall_thickness_m": 1.0 / sc[0],
+            "floor_thickness_m": 1.0 / sc[2], "floor_bodies": 5,
+            "simulation_scale": [float(v) for v in sc], "gravity_sim_units": list(interface.g),
+            "timestep_s": prm.get("fixedTimeStep"), "solver_iterations": prm.get("numSolverIterations"),
+            "settle_rule": "simulateToQuasistatic: <=5 batches x 100 steps, stop when the NEW body's "
+                           "linear/angular velocity < 0.01; fail if the new body's AABB centre leaves the bin",
+            "collision_geometry": ("IR-BPP mesh file (dynamic GEOM_MESH -> convex hull in PyBullet)"
+                                   if dataset == "IR-BPP-Kitchen-Stress" else
+                                   "convex hull of the stable-pose mesh (exported by the adapter)"),
+            "policy_training_bin_m": [0.32, 0.32, 0.30]}
+
+
+def _body_bounds(shape, interface, body_id):
+    """World bounds (m) of the object's full mesh at the body's current pose."""
+    pos_base, quat = p.getBasePositionAndOrientation(body_id)
+    flb, _ = interface.get_Wraped_Position_And_Orientation(body_id, inner=False)
+    R_final = np.array(p.getMatrixFromQuaternion(quat)).reshape(3, 3)
+    v = shape.base.vertices @ (R_final @ shape.R_s).T
+    v = v - v.min(0) + np.asarray(flb, float)
+    return v.min(0), v.max(0)
+
+
+def _stage_pose(shape, interface, body_id):
+    pos_base, quat = p.getBasePositionAndOrientation(body_id)
+    lo, hi = _body_bounds(shape, interface, body_id)
+    return {"quat_xyzw": [round(float(v), 6) for v in quat],
+            "lo": [round(float(v), 5) for v in lo], "hi": [round(float(v), 5) for v in hi]}
+
+
 def _placement_from_body(shape, interface, body_id, rot_label=-1):
     """Final simulated pose of a body -> our Placement (AABB at placed orientation)."""
     pos_base, quat = p.getBasePositionAndOrientation(body_id)
@@ -215,8 +252,13 @@ def pack_ref5(items, container, dataset, weights_name, mesh_dir, kitchen_root=No
         up.sync_tags_from_properties(it, item_properties[it.id])
     llm = None
     if semantic is not None:
-        llm = (up.DeterministicSelector() if selector == "det"
-               else up.LLMSelector(llm_config))      # same enrichment + same prompt as L1-L4
+        if selector in ("ctx_llm", "ctx_det"):
+            from ..packing.context import make_contextual_selectors
+            CL, CD = make_contextual_selectors(up.LLMSelector, up.DeterministicSelector)
+            llm = CL(llm_config) if selector == "ctx_llm" else CD()
+        else:
+            llm = (up.DeterministicSelector() if selector == "det"
+                   else up.LLMSelector(llm_config))      # same enrichment + same prompt as L1-L4
         item_properties = llm.enrich_properties(items, item_properties)
         for it in items:
             up.sync_tags_from_properties(it, item_properties[it.id])
@@ -241,6 +283,9 @@ def pack_ref5(items, container, dataset, weights_name, mesh_dir, kitchen_root=No
 
     packed = []        # (shape, body_id)
     info = {"no_candidate": 0, "fell_out": 0, "rule_blocked_all": 0, "llm_choices": 0}
+    info["runtime_env"] = _runtime_env(interface, bin_dim, dataset)
+    stages = []        # per attempted object: planned / accepted (pre-release) / in-loop settled
+    info["stages"] = stages
     try:
         for k, shape in enumerate(shapes):
             with REC.obj(shape.item.id) as rec:
@@ -304,6 +349,8 @@ def pack_ref5(items, container, dataset, weights_name, mesh_dir, kitchen_root=No
                             pl = Placement(item_id=shape.item.id, container_id="Box",
                                            pose=Pose6D(*xyz, 0, 0, 0), rotation_idx=int(rot),
                                            aabb_rotated=aabb)
+                            pl._prov = {"source": "IR-BPP", "rank": len(passing) + 1, "raw_score": float(q[a]),
+                                        "q_rank": int(order.index(a)) + 1, "rot": int(rot), "cell": [int(lx), int(ly)]}
                             passing.append((a, pl, float(q[a]), ctx))
                             if semantic == 'L1' or len(passing) >= 3:
                                 break
@@ -316,11 +363,26 @@ def pack_ref5(items, container, dataset, weights_name, mesh_dir, kitchen_root=No
                         uniq, seen = [], []
                         for c in passing:
                             pos = np.array([c[1].pose.x, c[1].pose.y, c[1].pose.z])
-                            if not any(np.linalg.norm(pos - s) < 0.02 for s in seen):
-                                uniq.append(c); seen.append(pos)
+                            # v2: duplicates must also share the rotation (8 Z-rotations; no
+                            # symmetry information is used for IR-BPP's rotations)
+                            if not any(np.linalg.norm(pos - s_[0]) < 0.02 and (not up.SHORTLIST_V2 or s_[1] == c[1].rotation_idx)
+                                       for s_ in seen):
+                                uniq.append(c); seen.append((pos, c[1].rotation_idx))
                         evals = [(c[1], c[2], c[3], "IR-BPP") for c in uniq]
+                        if llm is not None and hasattr(llm, "state"):
+                            llm.state = (placed_pl, container,
+                                         {it.id: set(t.lower() for t in it.tags) for it in items},
+                                         {it.id: float(it.mass_kg) for it in items})
                         if DIAG_ENABLED:
                             det = up.deterministic_choice(evals, shape.item, item_properties) if len(uniq) > 1 else None
+                            if len(uniq) > 1 and hasattr(llm, "state"):
+                                obj_r, recs_r = build_records(evals, shape.item, item_properties, llm.state)
+                                cdet = contextual_det_choice(obj_r, recs_r)
+                                DIAG.set(ctx_records=recs_r, ctx_object=obj_r, ctx_det_index=cdet["index"],
+                                         ctx_det_step=cdet["deciding_step"],
+                                         ctx_det_tied_all=cdet["tied_under_all_priorities"], ctx_det_keys=cdet["keys"])
+                            DIAG.set(shortlist_raw=[c[1]._prov for c in passing], shortlist_kept=[c[1]._prov for c in uniq],
+                                     shortlist_policy="v2" if up.SHORTLIST_V2 else "v1")
                             DIAG.set(shortlist_before_dedup=len(passing), shortlist_n=len(uniq),
                                      shortlist=[{**up.candidate_features(e, shape.item, item_properties),
                                                  "score": float(e[1])} for e in evals],
@@ -361,8 +423,15 @@ def pack_ref5(items, container, dataset, weights_name, mesh_dir, kitchen_root=No
                                           rotation=list(QUATS[int(rot)]),
                                           linearDamping=0.5, angularDamping=0.5)
                 interface.adjustHeight(bid, float(space.posZmap[rot, lx, ly]))
+                st = {"item_id": shape.item.id, "rot": int(rot),
+                      "planned_flb": [round(float(lx * RES_A), 5), round(float(ly * RES_A), 5),
+                                      round(float(space.posZmap[rot, lx, ly]), 5)],
+                      "accepted": _stage_pose(shape, interface, bid)}
                 succ, sim_ok = interface.simulateToQuasistatic(givenId=bid, linearTol=0.01,
                                                                angularTol=0.01)
+                st["in_loop_settled"] = _stage_pose(shape, interface, bid)
+                st["in_loop_ok"] = bool(sim_ok)
+                stages.append(st)
                 if sim_ok:
                     space.shot_whole()
                     packed.append((shape, bid))
@@ -376,6 +445,16 @@ def pack_ref5(items, container, dataset, weights_name, mesh_dir, kitchen_root=No
                 DIAG.set(step_s=round(time.perf_counter() - _tstep, 3))
 
         placements = [_placement_from_body(s, interface, b) for s, b in packed]
+        # end-of-episode stage (IR-BPP native): containment of every retained body
+        W, D, H = (float(v) for v in bin_dim)
+        end = []
+        for (s_, b_), pl in zip(packed, placements):
+            lo, hi = _body_bounds(s_, interface, b_)
+            out = max(0.0, float(-lo.min()), float(hi[0] - W), float(hi[1] - D), float(hi[2] - H))
+            end.append({"item_id": s_.item.id, "lo": [round(float(v), 5) for v in lo],
+                        "hi": [round(float(v), 5) for v in hi], "outside_m": round(out, 5),
+                        "below_floor": bool(hi[2] < 0)})
+        info["end_of_episode"] = end
     finally:
         interface.close()
 

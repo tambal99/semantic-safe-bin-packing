@@ -63,8 +63,18 @@ def _rests_on(a, b):
     return ax1 < bx2 and ax2 > bx1 and ay1 < by2 and ay2 > by1 and abs(az1 - bz2) < SUPPORT_TOL
 
 
-def evaluate_scs_all(placements, info):
+SUPPORT_MODES = ("order", "spatial")
+
+
+def evaluate_scs_all(placements, info, support_mode: str = "order"):
     """
+    support_mode:
+      'order'   (v2.1, planned poses of a sequential planner): b supports a only if b was placed
+                earlier (list order). Unsuitable for settled or simulated configurations.
+      'spatial' (v2.2, settled / simulated poses): b supports a if a rests on b geometrically and
+                b's bottom is lower than a's bottom (strictly, by more than 1 mm); pairs whose
+                bottoms are within 1 mm are ambiguous and are not treated as supports
+                (counted in 'ambiguous_support_pairs'). No placement order is used.
     placements: archived placement dicts ({'id','xyz','aabb'}) or Placement objects.
     info: {item_id: {'mass': kg, 'fragile': bool, 'sharp': bool, 'rollable': bool,
                      'max_load_kg': float or None}}  (None max_load -> overload not evaluated
@@ -78,9 +88,12 @@ def evaluate_scs_all(placements, info):
     fs02 = 0
     unknown = 0
     if n == 0:
-        return {"scs_all": None, "n_packed": 0, "events": {t: 0 for t in EVENT_TYPES},
+        return {"scs_all": None, "n_packed": 0, "n_compatible": 0, "events": {t: 0 for t in EVENT_TYPES},
                 "events_per_object": {t: None for t in EVENT_TYPES}, "unsafe_ids": [],
-                "fragile_support_0p2": 0, "unknown_load_supports": 0}
+                "fragile_support_0p2": 0, "unknown_load_supports": 0, "support_mode": support_mode,
+                "ambiguous_support_pairs": 0}
+    if support_mode not in SUPPORT_MODES:
+        raise ValueError(support_mode)
     for a, b in combinations(ids, 2):
         if not _contact(boxes[a], boxes[b]):
             continue
@@ -89,11 +102,23 @@ def evaluate_scs_all(placements, info):
             events["sharp_fragile"].append((a, b)); unsafe |= {a, b}
         if (ia["sharp"] and ib["rollable"]) or (ib["sharp"] and ia["rollable"]):
             events["sharp_rollable"].append((a, b)); unsafe |= {a, b}
-    supports = defaultdict(list)            # upper -> supports (placed earlier)
-    for ia, a in enumerate(ids):
-        for b in ids[:ia]:
-            if _rests_on(boxes[a], boxes[b]):
-                supports[a].append(b)
+    supports = defaultdict(list)            # upper -> supports
+    ambiguous = 0
+    if support_mode == "order":
+        for ia, a in enumerate(ids):
+            for b in ids[:ia]:
+                if _rests_on(boxes[a], boxes[b]):
+                    supports[a].append(b)
+    else:
+        for a in ids:
+            for b in ids:
+                if a == b or not _rests_on(boxes[a], boxes[b]):
+                    continue
+                dz = boxes[a][2] - boxes[b][2]          # bottom of a above bottom of b
+                if dz > 0.001:
+                    supports[a].append(b)
+                elif abs(dz) <= 0.001:
+                    ambiguous += 1
     load = defaultdict(float)
     loaders = defaultdict(list)
     for a, sups in supports.items():
@@ -111,7 +136,8 @@ def evaluate_scs_all(placements, info):
             continue
         if L > ml:
             events["overload"].append((b, round(L, 4), ml)); unsafe |= {b, *loaders[b]}
-    return {"scs_all": 100.0 * (n - len(unsafe)) / n, "n_packed": n,
+    return {"scs_all": 100.0 * (n - len(unsafe)) / n, "n_packed": n, "n_compatible": n - len(unsafe),
+            "support_mode": support_mode, "ambiguous_support_pairs": ambiguous // 2 if support_mode == "spatial" else 0,
             "events": {t: len(v) for t, v in events.items()},
             "events_per_object": {t: len(v) / n for t, v in events.items()},
             "event_detail": {t: v for t, v in events.items() if v},
