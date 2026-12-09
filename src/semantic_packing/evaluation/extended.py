@@ -97,21 +97,28 @@ def evaluate_stability_detailed(result, container, items):
             p.changeDynamics(body, -1, lateralFriction=0.5, rollingFriction=0.002,
                              spinningFriction=0.001, restitution=0.0)
             start_pos, _ = p.getBasePositionAndOrientation(body)
-            bodies.append({'id': body, 'item_id': pl.item_id, 'start_pos': np.array(start_pos)})
+            bodies.append({'id': body, 'item_id': pl.item_id, 'start_pos': np.array(start_pos),
+                           'verts': centered})
 
         for _ in range(int(10.0 * 240)):
             p.stepSimulation()
 
         per = []
         for b in bodies:
-            end = np.array(p.getBasePositionAndOrientation(b['id'])[0])
+            end, end_q = p.getBasePositionAndOrientation(b['id'])
+            end = np.array(end)
+            Rend = np.array(p.getMatrixFromQuaternion(end_q)).reshape(3, 3)
+            vw = b['verts'] @ Rend.T + end           # settled convex hull (world frame)
             disp = float(np.linalg.norm(end - b['start_pos']))
             dz = float(b['start_pos'][2] - end[2])
             it = items_dict[b['item_id']]
             per.append({"item_id": b['item_id'], "disp_m": disp, "drop_m": dz,
                         "stable": disp < STAB_THRESHOLD,
                         "fell": dz > FALL_DZ,
-                        "fragile": _is_fragile(it)})
+                        "fragile": _is_fragile(it),
+                        # settled pose bounds (convex hull), for post-settling containment / SCS_all
+                        "settled_lo": [round(float(v), 5) for v in vw.min(0)],
+                        "settled_hi": [round(float(v), 5) for v in vw.max(0)]})
         n = len(per)
         out = {"stab": 100.0 * sum(o["stable"] for o in per) / n if n else 100.0,
                "n": n, "per_object": per}

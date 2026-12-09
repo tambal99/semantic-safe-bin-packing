@@ -1,0 +1,769 @@
+test,dataset,seed,config,stage,kind,item,axis,magnitude_m
+,IR-BPP-Kitchen-Stress,0,META_L3,planned,interpenetration,board_10|mushroom_poisson_013,,0.00102
+,IR-BPP-Kitchen-Stress,0,META_L3,planned,interpenetration,bowl_94_|cup_0087,,0.00558
+,IR-BPP-Kitchen-Stress,0,META_L3,planned,interpenetration,005_tomato_soup_can|017_orange,,0.00108
+,IR-BPP-Kitchen-Stress,0,META_L3,planned,interpenetration,bowl_94_|mushroom_poisson_003,,0.02036
+,IR-BPP-Kitchen-Stress,0,META_L3,planned,interpenetration,063-a_marbles|board_7,,0.00167
+,IR-BPP-Kitchen-Stress,0,META_L3,planned,interpenetration,005_tomato_soup_can|cup_0087,,0.00105
+,IR-BPP-Kitchen-Stress,1,META_L3,planned,interpenetration,cup_0018|orange_poisson_001,,0.00319
+,IR-BPP-Kitchen-Stress,1,META_L3,planned,interpenetration,cup_0018|egg_poisson_008,,0.00113
+,IR-BPP-Kitchen-Stress,1,META_L3,planned,interpenetration,cup_0080|mushroom_poisson_013,,0.01377
+,IR-BPP-Kitchen-Stress,1,META_L3,planned,interpenetration,bowl_0037|cup_0018,,0.00598
+,IR-BPP-Kitchen-Stress,1,META_L3,planned,interpenetration,bowl_65_|cup_0080,,0.00103
+,IR-BPP-Kitchen-Stress,1,META_L3,planned,interpenetration,055_baseball|mushroom_poisson_003,,0.00487
+,IR-BPP-Kitchen-Stress,2,META_L3,planned,interpenetration,bowl_147_|mushroom_poisson_010,,0.01523
+,IR-BPP-Kitchen-Stress,2,META_L3,planned,interpenetration,egg_poisson_008|mushroom_poisson_010,,0.00371
+,IR-BPP-Kitchen-Stress,2,META_L3,planned,interpenetration,v8_fusion_strawberry_banana|ycb_Fork,,0.00238
+,IR-BPP-Kitchen-Stress,2,META_L3,planned,interpenetration,bowl_147_|bowl_44_,,0.00124
+,IR-BPP-Kitchen-Stress,2,META_L3,planned,interpenetration,017_orange|v8_fusion_strawberry_banana,,0.0011
+,IR-BPP-Kitchen-Stress,0,DBLF_L0,planned,interpenetration,063-a_marbles|v8_fusion_strawberry_banana,,0.00455
+,IR-BPP-Kitchen-Stress,0,DBLF_L0,planned,interpenetration,board_0|ycb_Knife,,0.00802
+,IR-BPP-Kitchen-Stress,0,DBLF_L0,planned,interpenetration,cup_0087|mushroom_poisson_003,,0.00812
+,IR-BPP-Kitchen-Stress,0,DBLF_L0,planned,interpenetration,bowl_2_|progresso_new_england_clam_chowder,,0.00364
+,IR-BPP-Kitchen-Stress,0,DBLF_L0,planned,interpenetration,017_orange|mushroom_poisson_013,,0.00187
+,IR-BPP-Kitchen-Stress,0,DBLF_L0,planned,interpenetration,063-a_marbles|board_10,,0.00119
+,IR-BPP-Kitchen-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,lemon_poisson_001|v8_fusion_strawberry_banana,,0.00318
+,IR-BPP-Kitchen-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,cup_0087|ycb_Scissors,,0.01654
+,IR-BPP-Kitchen-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,017_orange|ycb_Scissors,,0.00169
+,IR-BPP-Kitchen-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,bowl_0037|bowl_94_,,0.0067
+,IR-BPP-Kitchen-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,cup_0087|lemon_poisson_001,,0.00183
+,IR-BPP-Kitchen-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,bowl_94_|mushroom_poisson_003,,0.01401
+,IR-BPP-Kitchen-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,bowl_44_|orange_poisson_001,,0.00102
+,IR-BPP-Kitchen-Stress,0,DBLF_L1,planned,interpenetration,017_orange|cup_0087,,0.00786
+,IR-BPP-Kitchen-Stress,0,DBLF_L1,planned,interpenetration,bowl_0037|bowl_94_,,0.0067
+,IR-BPP-Kitchen-Stress,0,DBLF_L1,planned,interpenetration,bowl_0037|ycb_Fork,,0.00358
+,IR-BPP-Kitchen-Stress,0,DBLF_L1,planned,interpenetration,board_10|bowl_2_,,0.00216
+,IR-BPP-Kitchen-Stress,0,DBLF_L1,planned,interpenetration,bowl_67_|orange_poisson_001,,0.00119
+,IR-BPP-Kitchen-Stress,0,META_L3_DET,planned,interpenetration,lemon_poisson_001|progresso_new_england_clam_chowder,,0.00328
+,IR-BPP-Kitchen-Stress,0,META_L3_DET,planned,interpenetration,063-a_marbles|tennis_ball_poisson_000,,0.00169
+,IR-BPP-Kitchen-Stress,0,META_L3_DET,planned,interpenetration,bowl_83_|bowl_94_,,0.00464
+,IR-BPP-Kitchen-Stress,0,META_L3_DET,planned,interpenetration,egg_poisson_008|tennis_ball_poisson_000,,0.00206
+,IR-BPP-Kitchen-Stress,0,META_L3_DET,planned,interpenetration,cup_0087|egg_poisson_008,,0.00253
+,IR-BPP-Kitchen-Stress,0,META_L3_DET,planned,interpenetration,063-a_marbles|bowl_94_,,0.01679
+,IR-BPP-Kitchen-Stress,0,META_L3_DET,planned,interpenetration,orange_poisson_001|tennis_ball_poisson_000,,0.00567
+,IR-BPP-Kitchen-Stress,0,META_L3_DET,planned,interpenetration,egg_poisson_008|mushroom_poisson_003,,0.00275
+,IR-BPP-Kitchen-Stress,0,META_L4_DET,planned,interpenetration,lemon_poisson_001|orange_poisson_001,,0.00118
+,IR-BPP-Kitchen-Stress,0,META_L4_DET,planned,interpenetration,063-a_marbles|cup_0087,,0.00336
+,IR-BPP-Kitchen-Stress,0,META_L4_DET,planned,interpenetration,bowl_94_|cup_0087,,0.01004
+,IR-BPP-Kitchen-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,cup_0087,y<0,0.00179
+,IR-BPP-Kitchen-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,board_10,x<0,0.00191
+,IR-BPP-Kitchen-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,bowl_83_,y>0.32,0.00194
+,IR-BPP-Kitchen-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,progresso_new_england_clam_chowder,y>0.32,0.00216
+,IR-BPP-Kitchen-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,board_7|mushroom_poisson_003,,0.00338
+,IR-BPP-Kitchen-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_83_|mushroom_poisson_003,,0.001
+,IR-BPP-Kitchen-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_94_|cup_0087,,0.00436
+,IR-BPP-Kitchen-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,board_5|bowl_10_,,0.00107
+,IR-BPP-Kitchen-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,cup_0087|mushroom_poisson_003,,0.00124
+,IR-BPP-Kitchen-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,board_10|board_7,,0.0038
+,IR-BPP-Kitchen-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,017_orange|bowl_94_,,0.00662
+,IR-BPP-Kitchen-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,054_softball|bowl_10_,,0.00803
+,IR-BPP-Kitchen-Stress,0,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_94_|cup_0087,,0.00438
+,IR-BPP-Kitchen-Stress,0,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_67_|progresso_new_england_clam_chowder,,0.00209
+,IR-BPP-Kitchen-Stress,0,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_94_|lemon_poisson_001,,0.00462
+,IR-BPP-Kitchen-Stress,0,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,board_2|progresso_new_england_clam_chowder,,0.00456
+,IR-BPP-Kitchen-Stress,0,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_44_|orange_poisson_001,,0.00207
+,IR-BPP-Kitchen-Stress,0,META_L3,planned,interpenetration,lemon_poisson_001|progresso_new_england_clam_chowder,,0.00186
+,IR-BPP-Kitchen-Stress,0,META_L3,planned,interpenetration,063-a_marbles|bowl_67_,,0.00124
+,IR-BPP-Kitchen-Stress,0,META_L3,planned,interpenetration,063-a_marbles|mushroom_poisson_013,,0.00287
+,IR-BPP-Kitchen-Stress,0,META_L3,planned,interpenetration,bowl_83_|bowl_94_,,0.00461
+,IR-BPP-Kitchen-Stress,0,META_L3,planned,interpenetration,board_7|bowl_83_,,0.00179
+,IR-BPP-Kitchen-Stress,0,META_L3,planned,interpenetration,egg_poisson_008|v8_fusion_strawberry_banana,,0.00261
+,IR-BPP-Kitchen-Stress,0,META_L3,planned,interpenetration,005_tomato_soup_can|bowl_83_,,0.00186
+,IR-BPP-Kitchen-Stress,0,META_L3,planned,interpenetration,cup_0087|egg_poisson_008,,0.00264
+,IR-BPP-Kitchen-Stress,0,META_L3,planned,interpenetration,bowl_94_|progresso_new_england_clam_chowder,,0.00904
+,IR-BPP-Kitchen-Stress,0,META_L3,planned,interpenetration,bowl_83_|orange_poisson_001,,0.00139
+,IR-BPP-Kitchen-Stress,0,META_L3,planned,interpenetration,cup_0087|lemon_poisson_001,,0.00176
+,IR-BPP-Kitchen-Stress,0,META_L4,planned,interpenetration,board_0|v8_fusion_strawberry_banana,,0.00441
+,IR-BPP-Kitchen-Stress,0,META_L4,planned,interpenetration,063-a_marbles|mushroom_poisson_003,,0.00573
+,IR-BPP-Kitchen-Stress,0,META_L4,planned,interpenetration,063-a_marbles|bowl_2_,,0.00263
+,IR-BPP-Kitchen-Stress,0,META_L4,planned,interpenetration,egg_poisson_008|tennis_ball_poisson_000,,0.00112
+,IR-BPP-Kitchen-Stress,0,META_L4,planned,interpenetration,bowl_94_|orange_poisson_001,,0.00191
+,IR-BPP-Kitchen-Stress,0,META_L4,planned,interpenetration,bowl_67_|tennis_ball_poisson_000,,0.00173
+,IR-BPP-Kitchen-Stress,0,META_L4,planned,interpenetration,bowl_94_|cup_0087,,0.01004
+,IR-BPP-Kitchen-Stress,0,META_L4,planned,interpenetration,063-a_marbles|board_0,,0.0018
+,IR-BPP-Kitchen-Stress,0,META_L4,planned,interpenetration,bowl_0037|ycb_Knife,,0.00194
+,IR-BPP-Kitchen-Stress,0,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,bowl_10_,z>0.2,0.00477
+,IR-BPP-Kitchen-Stress,0,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,005_tomato_soup_can|bowl_83_,,0.00116
+,IR-BPP-Kitchen-Stress,0,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_94_|orange_poisson_001,,0.0057
+,IR-BPP-Kitchen-Stress,0,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_94_|cup_0087,,0.01006
+,IR-BPP-Kitchen-Stress,0,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_83_|egg_poisson_008,,0.0011
+,IR-BPP-Kitchen-Stress,0,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_44_|tennis_ball_poisson_000,,0.00328
+,IR-BPP-Kitchen-Stress,1,DBLF_L0,planned,interpenetration,bowl_59_|ycb_Knife,,0.00215
+,IR-BPP-Kitchen-Stress,1,DBLF_L0,planned,interpenetration,cup_0018|ycb_Fork,,0.00273
+,IR-BPP-Kitchen-Stress,1,DBLF_L0,planned,interpenetration,orange_poisson_001|ycb_Knife,,0.00112
+,IR-BPP-Kitchen-Stress,1,DBLF_L0,planned,interpenetration,bowl_0046|bowl_10_,,0.00322
+,IR-BPP-Kitchen-Stress,1,DBLF_L0,planned,interpenetration,cup_0018|mushroom_poisson_003,,0.00998
+,IR-BPP-Kitchen-Stress,1,DBLF_L0,planned,interpenetration,bowl_0037|cup_0018,,0.00279
+,IR-BPP-Kitchen-Stress,1,DBLF_L0,planned,interpenetration,cup_0018|ycb_Scissors,,0.0011
+,IR-BPP-Kitchen-Stress,1,DBLF_L0,planned,interpenetration,egg_poisson_008|mushroom_poisson_004,,0.0037
+,IR-BPP-Kitchen-Stress,1,DBLF_L0,planned,interpenetration,055_baseball|bowl_65_,,0.00121
+,IR-BPP-Kitchen-Stress,1,DBLF_L0,planned,interpenetration,bowl_0037|ycb_Knife,,0.00124
+,IR-BPP-Kitchen-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,cup_0018|ycb_Fork,,0.00341
+,IR-BPP-Kitchen-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,054_softball|bowl_103_,,0.00412
+,IR-BPP-Kitchen-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,bowl_0062|bowl_65_,,0.00314
+,IR-BPP-Kitchen-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,bowl_0_|bowl_103_,,0.00151
+,IR-BPP-Kitchen-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,bowl_0062|bowl_0_,,0.00308
+,IR-BPP-Kitchen-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,cup_0018|mushroom_poisson_013,,0.02365
+,IR-BPP-Kitchen-Stress,1,DBLF_L1,planned,interpenetration,cup_0018|ycb_Knife,,0.0027
+,IR-BPP-Kitchen-Stress,1,META_L3_DET,planned,interpenetration,bowl_0046|haagen_dazs_cookie_dough,,0.00374
+,IR-BPP-Kitchen-Stress,1,META_L3_DET,planned,interpenetration,bowl_0_|ycb_Scissors,,0.00155
+,IR-BPP-Kitchen-Stress,1,META_L3_DET,planned,interpenetration,mushroom_poisson_004|ycb_Knife,,0.00169
+,IR-BPP-Kitchen-Stress,1,META_L3_DET,planned,interpenetration,bowl_0037|ycb_Knife,,0.00203
+,IR-BPP-Kitchen-Stress,1,META_L4_DET,planned,interpenetration,bowl_0046|bowl_0062,,0.00209
+,IR-BPP-Kitchen-Stress,1,META_L4_DET,planned,interpenetration,board_8|ycb_Scissors,,0.00102
+,IR-BPP-Kitchen-Stress,1,META_L4_DET,planned,interpenetration,bowl_0062|haagen_dazs_cookie_dough,,0.01271
+,IR-BPP-Kitchen-Stress,1,META_L4_DET,planned,interpenetration,ycb_Fork|ycb_Knife,,
+,IR-BPP-Kitchen-Stress,1,META_L4_DET,planned,interpenetration,bowl_0037|mushroom_poisson_003,,0.00287
+,IR-BPP-Kitchen-Stress,1,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,board_8,x>0.32,0.00112
+,IR-BPP-Kitchen-Stress,1,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_0054|bowl_0062,,0.00114
+,IR-BPP-Kitchen-Stress,1,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_0037|orange_poisson_001,,0.00238
+,IR-BPP-Kitchen-Stress,1,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,board_8|orange_poisson_001,,0.00137
+,IR-BPP-Kitchen-Stress,1,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_103_|haagen_dazs_cookie_dough,,0.01827
+,IR-BPP-Kitchen-Stress,1,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,cup_0018|mushroom_poisson_013,,0.01443
+,IR-BPP-Kitchen-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_0037|orange_poisson_001,,0.00137
+,IR-BPP-Kitchen-Stress,1,META_L3,planned,interpenetration,cup_0080|ycb_Knife,,0.01314
+,IR-BPP-Kitchen-Stress,1,META_L3,planned,interpenetration,055_baseball|mushroom_poisson_013,,0.00338
+,IR-BPP-Kitchen-Stress,1,META_L3,planned,interpenetration,055_baseball|bowl_0_,,0.00277
+,IR-BPP-Kitchen-Stress,1,META_L3,planned,interpenetration,cup_0018|orange_poisson_001,,0.00319
+,IR-BPP-Kitchen-Stress,1,META_L3,planned,interpenetration,cup_0018|egg_poisson_008,,0.00113
+,IR-BPP-Kitchen-Stress,1,META_L3,planned,interpenetration,bowl_65_|cup_0080,,0.00513
+,IR-BPP-Kitchen-Stress,1,META_L3,planned,interpenetration,bowl_0054|ycb_Scissors,,0.0016
+,IR-BPP-Kitchen-Stress,1,META_L3,planned,interpenetration,bowl_0054|bowl_103_,,0.00178
+,IR-BPP-Kitchen-Stress,1,META_L3,planned,interpenetration,mushroom_poisson_004|ycb_Knife,,0.00185
+,IR-BPP-Kitchen-Stress,1,META_L3,planned,interpenetration,bowl_0_|mushroom_poisson_003,,0.00376
+,IR-BPP-Kitchen-Stress,1,META_L4,planned,interpenetration,bowl_65_|haagen_dazs_cookie_dough,,0.00263
+,IR-BPP-Kitchen-Stress,1,META_L4,planned,interpenetration,bowl_65_|cup_0018,,0.00502
+,IR-BPP-Kitchen-Stress,1,META_L4,planned,interpenetration,bowl_0054|ycb_Scissors,,0.00151
+,IR-BPP-Kitchen-Stress,1,META_L4,planned,interpenetration,mushroom_poisson_003|ycb_Scissors,,0.00104
+,IR-BPP-Kitchen-Stress,1,META_L4,planned,interpenetration,cup_0018|mushroom_poisson_013,,0.00148
+,IR-BPP-Kitchen-Stress,1,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,board_4,z>0.2,0.00835
+,IR-BPP-Kitchen-Stress,1,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_0054|bowl_103_,,0.00107
+,IR-BPP-Kitchen-Stress,1,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_0062|bowl_0_,,0.01064
+,IR-BPP-Kitchen-Stress,1,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_103_|haagen_dazs_cookie_dough,,0.00304
+,IR-BPP-Kitchen-Stress,2,DBLF_L0,planned,interpenetration,056_tennis_ball|v8_fusion_peach_mango,,0.00528
+,IR-BPP-Kitchen-Stress,2,DBLF_L0,planned,interpenetration,017_orange|bowl_147_,,0.00135
+,IR-BPP-Kitchen-Stress,2,DBLF_L0,planned,interpenetration,054_softball|ycb_Fork,,0.00106
+,IR-BPP-Kitchen-Stress,2,DBLF_L0,planned,interpenetration,bowl_147_|egg_poisson_008,,0.00176
+,IR-BPP-Kitchen-Stress,2,DBLF_L0,planned,interpenetration,mushroom_poisson_013|v8_fusion_strawberry_banana,,0.0019
+,IR-BPP-Kitchen-Stress,2,DBLF_L0,planned,interpenetration,board_8|ycb_Knife,,0.00802
+,IR-BPP-Kitchen-Stress,2,DBLF_L0_ORIENT,planned,interpenetration,bowl_0076|egg_poisson_008,,0.00118
+,IR-BPP-Kitchen-Stress,2,DBLF_L0_ORIENT,planned,interpenetration,bowl_0002|bowl_15_,,0.00163
+,IR-BPP-Kitchen-Stress,2,DBLF_L0_ORIENT,planned,interpenetration,056_tennis_ball|v8_fusion_peach_mango,,0.00528
+,IR-BPP-Kitchen-Stress,2,DBLF_L0_ORIENT,planned,interpenetration,ycb_Fork|ycb_Knife,,
+,IR-BPP-Kitchen-Stress,2,DBLF_L0_ORIENT,planned,interpenetration,egg_poisson_008|v8_fusion_strawberry_banana,,0.00492
+,IR-BPP-Kitchen-Stress,2,DBLF_L0_ORIENT,planned,interpenetration,bowl_0002|bowl_0076,,0.00164
+,IR-BPP-Kitchen-Stress,2,DBLF_L0_ORIENT,planned,interpenetration,board_8|ycb_Knife,,0.00802
+,IR-BPP-Kitchen-Stress,2,DBLF_L1,planned,interpenetration,bowl_147_|v8_fusion_peach_mango,,0.00251
+,IR-BPP-Kitchen-Stress,2,DBLF_L1,planned,interpenetration,017_orange|bowl_2_,,0.00122
+,IR-BPP-Kitchen-Stress,2,DBLF_L1,planned,interpenetration,054_softball|bowl_0076,,0.00114
+,IR-BPP-Kitchen-Stress,2,DBLF_L1,planned,interpenetration,056_tennis_ball|mushroom_poisson_013,,0.00217
+,IR-BPP-Kitchen-Stress,2,DBLF_L1,planned,interpenetration,ycb_Fork|ycb_Knife,,
+,IR-BPP-Kitchen-Stress,2,DBLF_L1,planned,interpenetration,013_apple|tennis_ball_poisson_000,,0.00101
+,IR-BPP-Kitchen-Stress,2,DBLF_L1,planned,interpenetration,bowl_44_|mushroom_poisson_010,,0.00235
+,IR-BPP-Kitchen-Stress,2,DBLF_L1,planned,interpenetration,bowl_44_|tennis_ball_poisson_000,,0.00217
+,IR-BPP-Kitchen-Stress,2,DBLF_L1,planned,interpenetration,board_8|ycb_Knife,,0.00802
+,IR-BPP-Kitchen-Stress,2,DBLF_L1,planned,interpenetration,017_orange|bowl_44_,,0.00132
+,IR-BPP-Kitchen-Stress,2,META_L3_DET,planned,interpenetration,054_softball|bowl_0076,,0.00114
+,IR-BPP-Kitchen-Stress,2,META_L3_DET,planned,interpenetration,056_tennis_ball|v8_fusion_peach_mango,,0.00528
+,IR-BPP-Kitchen-Stress,2,META_L3_DET,planned,interpenetration,013_apple|017_orange,,0.00181
+,IR-BPP-Kitchen-Stress,2,META_L3_DET,planned,interpenetration,017_orange|v8_fusion_strawberry_banana,,0.00554
+,IR-BPP-Kitchen-Stress,2,META_L3_DET,planned,interpenetration,bowl_0002|bowl_147_,,0.00126
+,IR-BPP-Kitchen-Stress,2,META_L3_DET,planned,interpenetration,016_pear|v8_fusion_strawberry_banana,,0.00109
+,IR-BPP-Kitchen-Stress,2,META_L3_DET,planned,interpenetration,013_apple|v8_fusion_strawberry_banana,,0.00504
+,IR-BPP-Kitchen-Stress,2,META_L3_DET,planned,interpenetration,bowl_0002|ycb_Scissors,,0.00215
+,IR-BPP-Kitchen-Stress,2,META_L3_DET,planned,interpenetration,bowl_0076|tennis_ball_poisson_000,,0.00224
+,IR-BPP-Kitchen-Stress,2,META_L3_DET,planned,interpenetration,board_8|ycb_Knife,,0.00802
+,IR-BPP-Kitchen-Stress,2,META_L3_DET,planned,interpenetration,bowl_147_|v8_fusion_peach_mango,,0.00251
+,IR-BPP-Kitchen-Stress,2,META_L4_DET,planned,interpenetration,bowl_147_|v8_fusion_peach_mango,,0.00251
+,IR-BPP-Kitchen-Stress,2,META_L4_DET,planned,interpenetration,054_softball|bowl_0076,,0.00114
+,IR-BPP-Kitchen-Stress,2,META_L4_DET,planned,interpenetration,056_tennis_ball|v8_fusion_peach_mango,,0.00528
+,IR-BPP-Kitchen-Stress,2,META_L4_DET,planned,interpenetration,017_orange|bowl_44_,,0.00248
+,IR-BPP-Kitchen-Stress,2,META_L4_DET,planned,interpenetration,hunts_paste|ycb_Fork,,0.00144
+,IR-BPP-Kitchen-Stress,2,META_L4_DET,planned,interpenetration,016_pear|tennis_ball_poisson_000,,0.00284
+,IR-BPP-Kitchen-Stress,2,META_L4_DET,planned,interpenetration,bowl_0002|bowl_147_,,0.00126
+,IR-BPP-Kitchen-Stress,2,META_L4_DET,planned,interpenetration,board_8|ycb_Knife,,0.00802
+,IR-BPP-Kitchen-Stress,2,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_0046|tennis_ball_poisson_000,,0.00128
+,IR-BPP-Kitchen-Stress,2,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_0076|bowl_15_,,0.01303
+,IR-BPP-Kitchen-Stress,2,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,056_tennis_ball|bowl_0046,,0.00131
+,IR-BPP-Kitchen-Stress,2,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,016_pear|bowl_0046,,0.0057
+,IR-BPP-Kitchen-Stress,2,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,bowl_15_|lemon_poisson_003,,0.00123
+,IR-BPP-Kitchen-Stress,2,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,board_13|tennis_ball_poisson_000,,0.00136
+,IR-BPP-Kitchen-Stress,2,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,017_orange,y>0.32,0.00161
+,IR-BPP-Kitchen-Stress,2,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,mushroom_poisson_010|v8_fusion_peach_mango,,0.00165
+,IR-BPP-Kitchen-Stress,2,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,board_8|v8_fusion_peach_mango,,0.00147
+,IR-BPP-Kitchen-Stress,2,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,017_orange|mushroom_poisson_010,,0.00145
+,IR-BPP-Kitchen-Stress,2,META_L3,planned,interpenetration,054_softball|bowl_0076,,0.00114
+,IR-BPP-Kitchen-Stress,2,META_L3,planned,interpenetration,056_tennis_ball|v8_fusion_peach_mango,,0.00528
+,IR-BPP-Kitchen-Stress,2,META_L3,planned,interpenetration,ycb_Fork|ycb_Knife,,
+,IR-BPP-Kitchen-Stress,2,META_L3,planned,interpenetration,013_apple|017_orange,,0.00181
+,IR-BPP-Kitchen-Stress,2,META_L3,planned,interpenetration,017_orange|v8_fusion_strawberry_banana,,0.00554
+,IR-BPP-Kitchen-Stress,2,META_L3,planned,interpenetration,bowl_0002|bowl_147_,,0.00126
+,IR-BPP-Kitchen-Stress,2,META_L3,planned,interpenetration,016_pear|v8_fusion_strawberry_banana,,0.00109
+,IR-BPP-Kitchen-Stress,2,META_L3,planned,interpenetration,013_apple|v8_fusion_strawberry_banana,,0.00504
+,IR-BPP-Kitchen-Stress,2,META_L3,planned,interpenetration,bowl_0002|ycb_Scissors,,0.00215
+,IR-BPP-Kitchen-Stress,2,META_L3,planned,interpenetration,bowl_0076|tennis_ball_poisson_000,,0.00224
+,IR-BPP-Kitchen-Stress,2,META_L3,planned,interpenetration,board_8|ycb_Knife,,0.00802
+,IR-BPP-Kitchen-Stress,2,META_L3,planned,interpenetration,bowl_147_|v8_fusion_peach_mango,,0.00251
+,IR-BPP-Kitchen-Stress,2,META_L4,planned,interpenetration,bowl_147_|v8_fusion_peach_mango,,0.00251
+,IR-BPP-Kitchen-Stress,2,META_L4,planned,interpenetration,hunts_paste|mushroom_poisson_013,,0.00298
+,IR-BPP-Kitchen-Stress,2,META_L4,planned,interpenetration,egg_poisson_008|mushroom_poisson_010,,0.00118
+,IR-BPP-Kitchen-Stress,2,META_L4,planned,interpenetration,054_softball|bowl_0076,,0.00114
+,IR-BPP-Kitchen-Stress,2,META_L4,planned,interpenetration,v8_fusion_strawberry_banana|ycb_Fork,,0.00222
+,IR-BPP-Kitchen-Stress,2,META_L4,planned,interpenetration,ycb_Fork|ycb_Knife,,
+,IR-BPP-Kitchen-Stress,2,META_L4,planned,interpenetration,bowl_0046|bowl_0076,,0.00204
+,IR-BPP-Kitchen-Stress,2,META_L4,planned,interpenetration,board_8|ycb_Knife,,0.00802
+,IR-BPP-Kitchen-Stress,2,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,017_orange,y>0.32,0.00161
+,IR-BPP-Kitchen-Stress,2,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,mushroom_poisson_010|v8_fusion_peach_mango,,0.00165
+,IR-BPP-Kitchen-Stress,2,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,board_8|v8_fusion_peach_mango,,0.00147
+,IR-BPP-Kitchen-Stress,2,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,017_orange|mushroom_poisson_010,,0.00145
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Fig_fde4ceab|Mug_56e92fcf,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Book_30dddada|Paint_Brush_87952732,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Mug_56e92fcf|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Tomato_017e5dfc|Watch_af31e837,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Screwdriver_5cef5d36|Spray_Bottle_ce1f5cfa,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Book_30dddada|Saw_a1274c87,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Cup_8a74ad02|Paint_Brush_87952732,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Banana_ff9fb3fc|Mug_56e92fcf,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Fork_39dd6225|Paint_Brush_87952732,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Soccer_Ball_00ad7478|Spray_Bottle_ce1f5cfa,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Paint_Brush_87952732|Spoon_02c0dd0a,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Fork_39dd6225|Spray_Bottle_ce1f5cfa,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Cup_8a74ad02|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Screwdriver_5cef5d36|Soccer_Ball_00ad7478,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Mug_56e92fcf|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Spoon_02c0dd0a|Watch_af31e837,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Banana_ff9fb3fc|Orange_035c9c52,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Saw_a1274c87|Spray_Bottle_ce1f5cfa,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Shampoo_58a02d15|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Bread_c2f9b76e|Lemon_b2e5732d,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Hammer_93ac3e24|Pencil_04f0887d,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Headphones_bb0a6552|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Headphones_bb0a6552|Shampoo_58a02d15,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Lighter_a14fe35b|Pitcher_f6680a5a,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Lemon_b2e5732d|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Bread_c2f9b76e|Cup_8a74ad02,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Cup_8a74ad02|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Pencil_04f0887d|Strawberry_549897d7,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Cup_8a74ad02|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Sunglasses_f8e2ff2b|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Lighter_a14fe35b|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Headphones_bb0a6552|Soap_b53852c2,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Hammer_93ac3e24|Pitcher_f6680a5a,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Cup_8a74ad02|Headphones_bb0a6552,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Pitcher_f6680a5a|Strawberry_549897d7,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Banana_0238adfc|Pitcher_f6680a5a,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Bread_c2f9b76e|Wine_Glass_6a035d21,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Apple_5fcf38f9|Tomato_017e5dfc,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Paint_Brush_87952732|Perfume_c5d40270,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Bottle_0c101570|Perfume_c5d40270,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Cigarettes_7a890511|Fork_047d421f,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Perfume_c5d40270|Wrench_04ac24f0,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Perfume_c5d40270|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Bottle_0c101570|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Cigarettes_7a890511|Toothpaste_b9b93c83,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Scissors_0d26e1fd|Wrench_04ac24f0,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Lemon_b2e5732d|Perfume_c5d40270,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Mug_56e92fcf|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Cigarettes_7a890511|Pen_392270b6,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Cookie_c2a7c16b|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Lemon_b2e5732d|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Bottle_0c101570|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Umbrella_c3788fd6|Wine_Glass_851aaf35,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Tomato_0419bd83|Wine_Glass_851aaf35,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Fig_fde4ceab|Mug_56e92fcf,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Banana_ff9fb3fc|Soccer_Ball_00ad7478,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Orange_035c9c52|Screwdriver_5cef5d36,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Mug_56e92fcf|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Fork_39dd6225|Watch_af31e837,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Apple_4e05c41f|Screwdriver_5cef5d36,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Tomato_017e5dfc|Watch_af31e837,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Controller_78f6b344|Pliers_e3757fce,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Banana_ff9fb3fc|Pliers_e3757fce,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Tomato_017e5dfc|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Lemon_558bab97|Mug_56e92fcf,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Controller_78f6b344|Paint_Brush_87952732,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Book_30dddada|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Book_30dddada|Spoon_02c0dd0a,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Banana_ff9fb3fc|Paint_Brush_87952732,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Book_30dddada|Vase_057589dc,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Cup_8a74ad02|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Banana_ff9fb3fc|Controller_78f6b344,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Mug_56e92fcf|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Spoon_02c0dd0a|Watch_af31e837,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Cup_8a74ad02|Vase_057589dc,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Fork_39dd6225|Spoon_02c0dd0a,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Banana_ff9fb3fc|Orange_035c9c52,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Book_30dddada|Watch_af31e837,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Soccer_Ball_00ad7478|Vase_057589dc,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Pliers_e3757fce|Screwdriver_5cef5d36,,
+,OPA-Full-Stress,0,DBLF_L0,planned,interpenetration,Paint_Brush_87952732|Pliers_e3757fce,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Fig_fde4ceab|Mug_56e92fcf,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Apple_4e05c41f|Saw_a1274c87,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Lemon_558bab97|Soccer_Ball_00ad7478,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Banana_ff9fb3fc|Soccer_Ball_00ad7478,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Pliers_e3757fce|Soccer_Ball_00ad7478,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Orange_035c9c52|Screwdriver_5cef5d36,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Mug_56e92fcf|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Fork_39dd6225|Watch_af31e837,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Tomato_017e5dfc|Watch_af31e837,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Screwdriver_5cef5d36|Spray_Bottle_ce1f5cfa,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Saw_a1274c87|Soccer_Ball_00ad7478,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Tomato_017e5dfc|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Spray_Bottle_ce1f5cfa|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Banana_ff9fb3fc|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Book_30dddada|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Book_30dddada|Spoon_02c0dd0a,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Banana_ff9fb3fc|Lemon_558bab97,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Doughnut_f454bca8|Pliers_e3757fce,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Apple_4e05c41f|Book_30dddada,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Cup_8a74ad02|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Mug_56e92fcf|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Spoon_02c0dd0a|Watch_af31e837,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Lemon_558bab97|Saw_a1274c87,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Fork_39dd6225|Spoon_02c0dd0a,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Apple_4e05c41f|Banana_ff9fb3fc,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Doughnut_f454bca8|Spray_Bottle_ce1f5cfa,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Book_30dddada|Watch_af31e837,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Doughnut_f454bca8|Saw_a1274c87,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Apple_4e05c41f|Cup_8a74ad02,,
+,OPA-Full-Stress,0,DBLF_L0_ORIENT,planned,interpenetration,Spray_Bottle_ce1f5cfa|Vase_057589dc,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Fig_fde4ceab|Mug_56e92fcf,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Mug_56e92fcf|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Tomato_017e5dfc|Watch_af31e837,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Saw_a1274c87|Soccer_Ball_00ad7478,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Banana_ff9fb3fc|Fork_39dd6225,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Tomato_017e5dfc|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Apple_4e05c41f|Vase_057589dc,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Paint_Brush_87952732|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Lemon_558bab97|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Book_30dddada|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Book_30dddada|Spoon_02c0dd0a,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Apple_4e05c41f|Strawberry_1e81e965,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Cup_8a74ad02|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Mug_56e92fcf|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Spoon_02c0dd0a|Watch_af31e837,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Pliers_e3757fce|Saw_a1274c87,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Mug_56e92fcf|Paint_Brush_87952732,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Banana_ff9fb3fc|Fig_fde4ceab,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Book_30dddada|Watch_af31e837,,
+,OPA-Full-Stress,0,DBLF_L1,planned,interpenetration,Pill_Bottle_c9223261|Vase_057589dc,,0.00283
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Fork_39dd6225|Pill_Bottle_c9223261,,0.00335
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Fig_fde4ceab|Mug_56e92fcf,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Book_30dddada|Paint_Brush_87952732,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Mug_56e92fcf|Orange_035c9c52,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Orange_035c9c52|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Lemon_558bab97|Pill_Bottle_c9223261,,0.00147
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Mug_56e92fcf|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Cup_8a74ad02|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Tomato_017e5dfc|Watch_af31e837,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Saw_a1274c87|Soccer_Ball_00ad7478,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Fork_39dd6225|Mug_56e92fcf,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Banana_ff9fb3fc|Mug_56e92fcf,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Fork_39dd6225|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Book_30dddada|Fig_fde4ceab,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Banana_ff9fb3fc|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Banana_ff9fb3fc|Lemon_558bab97,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Banana_ff9fb3fc|Cup_8a74ad02,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Banana_ff9fb3fc|Paint_Brush_87952732,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Apple_4e05c41f|Watch_af31e837,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Paint_Brush_87952732|Soccer_Ball_00ad7478,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Mug_56e92fcf|Paint_Brush_87952732,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Book_30dddada|Mug_56e92fcf,,
+,OPA-Full-Stress,0,META_L3_DET,planned,interpenetration,Lemon_558bab97|Spoon_02c0dd0a,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Cup_8a74ad02|Fork_39dd6225,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Lemon_558bab97|Soccer_Ball_00ad7478,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Fig_fde4ceab|Paint_Brush_87952732,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Tomato_017e5dfc|Watch_af31e837,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Banana_ff9fb3fc|Strawberry_1e81e965,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Controller_78f6b344|Pliers_e3757fce,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Banana_ff9fb3fc|Pliers_e3757fce,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Fork_39dd6225|Paint_Brush_87952732,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Lemon_558bab97|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Banana_ff9fb3fc|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Fig_fde4ceab|Orange_035c9c52,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Banana_ff9fb3fc|Cup_8a74ad02,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Banana_ff9fb3fc|Paint_Brush_87952732,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Screwdriver_5cef5d36|Vase_057589dc,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Doughnut_f454bca8|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Cup_8a74ad02|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Doughnut_f454bca8|Lemon_558bab97,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Apple_4e05c41f|Mug_56e92fcf,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Book_30dddada|Pill_Bottle_c9223261,,0.002
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Spoon_02c0dd0a|Watch_af31e837,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Fork_39dd6225|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Book_30dddada|Strawberry_1e81e965,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Doughnut_f454bca8|Saw_a1274c87,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Banana_ff9fb3fc|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Fig_fde4ceab|Watch_af31e837,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Book_30dddada|Pliers_e3757fce,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Controller_78f6b344|Soccer_Ball_00ad7478,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Cup_8a74ad02|Strawberry_1e81e965,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Fig_fde4ceab|Fork_39dd6225,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Toothbrush_f3e2ea0d|Watch_af31e837,,
+,OPA-Full-Stress,0,META_L4_DET,planned,interpenetration,Saw_a1274c87|Screwdriver_5cef5d36,,
+,OPA-Full-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Soccer_Ball_00ad7478,x>0.32,0.00726
+,OPA-Full-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Soccer_Ball_00ad7478,y<0,0.00244
+,OPA-Full-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Plate_d2219bd6,z>0.2,0.05714
+,OPA-Full-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Fork_39dd6225,z>0.2,0.01479
+,OPA-Full-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Pill_Bottle_c9223261,z>0.2,0.00249
+,OPA-Full-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Screwdriver_5cef5d36,z>0.2,0.02383
+,OPA-Full-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Pliers_e3757fce,z>0.2,0.03032
+,OPA-Full-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Vase_057589dc,y<0,0.00304
+,OPA-Full-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Vase_057589dc,z>0.2,0.0254
+,OPA-Full-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Controller_78f6b344,z>0.2,0.05839
+,OPA-Full-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,Apple_4e05c41f|Book_30dddada,,
+,OPA-Full-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,Paint_Brush_87952732|Screwdriver_5cef5d36,,
+,OPA-Full-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,Book_30dddada|Soccer_Ball_00ad7478,,
+,OPA-Full-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,Fig_fde4ceab|Paint_Brush_87952732,,
+,OPA-Full-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,Fork_39dd6225|Soccer_Ball_00ad7478,,
+,OPA-Full-Stress,0,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,Apple_4e05c41f|Soccer_Ball_00ad7478,,
+,OPA-Full-Stress,0,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Tomato_017e5dfc,y>0.32,0.00221
+,OPA-Full-Stress,0,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Soccer_Ball_00ad7478,y<0,0.0055
+,OPA-Full-Stress,0,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Plate_d2219bd6,z>0.2,0.07738
+,OPA-Full-Stress,0,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Screwdriver_5cef5d36,z>0.2,0.08037
+,OPA-Full-Stress,0,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Pliers_e3757fce,x<0,0.00173
+,OPA-Full-Stress,0,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Pliers_e3757fce,z>0.2,0.01303
+,OPA-Full-Stress,0,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Vase_057589dc,x<0,0.00279
+,OPA-Full-Stress,0,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Vase_057589dc,z>0.2,0.02157
+,OPA-Full-Stress,0,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Lemon_558bab97,z>0.2,0.00916
+,OPA-Full-Stress,0,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Soccer_Ball_00ad7478|Watch_af31e837,,
+,OPA-Full-Stress,0,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Paint_Brush_87952732|Soccer_Ball_00ad7478,,
+,OPA-Full-Stress,0,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Pliers_e3757fce|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Pliers_e3757fce|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Doughnut_f454bca8|Orange_035c9c52,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Fig_fde4ceab|Mug_56e92fcf,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Mug_56e92fcf|Orange_035c9c52,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Orange_035c9c52|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Mug_56e92fcf|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Cup_8a74ad02|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Tomato_017e5dfc|Watch_af31e837,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Saw_a1274c87|Soccer_Ball_00ad7478,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Banana_ff9fb3fc|Mug_56e92fcf,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Paint_Brush_87952732|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Banana_ff9fb3fc|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Banana_ff9fb3fc|Cup_8a74ad02,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Lemon_558bab97|Paint_Brush_87952732,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Apple_4e05c41f|Watch_af31e837,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Doughnut_f454bca8|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Doughnut_f454bca8|Lemon_558bab97,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Paint_Brush_87952732|Pill_Bottle_c9223261,,0.00186
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Mug_56e92fcf|Paint_Brush_87952732,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Book_30dddada|Strawberry_1e81e965,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Lemon_558bab97|Spoon_02c0dd0a,,
+,OPA-Full-Stress,0,META_L3,planned,interpenetration,Banana_ff9fb3fc|Doughnut_f454bca8,,
+,OPA-Full-Stress,0,META_L4,planned,interpenetration,Pliers_e3757fce|Soccer_Ball_00ad7478,,
+,OPA-Full-Stress,0,META_L4,planned,interpenetration,Doughnut_f454bca8|Vase_057589dc,,
+,OPA-Full-Stress,0,META_L4,planned,interpenetration,Apple_4e05c41f|Screwdriver_5cef5d36,,
+,OPA-Full-Stress,0,META_L4,planned,interpenetration,Tomato_017e5dfc|Watch_af31e837,,
+,OPA-Full-Stress,0,META_L4,planned,interpenetration,Fork_39dd6225|Mug_56e92fcf,,
+,OPA-Full-Stress,0,META_L4,planned,interpenetration,Controller_78f6b344|Lemon_558bab97,,
+,OPA-Full-Stress,0,META_L4,planned,interpenetration,Book_30dddada|Doughnut_f454bca8,,
+,OPA-Full-Stress,0,META_L4,planned,interpenetration,Fig_fde4ceab|Orange_035c9c52,,
+,OPA-Full-Stress,0,META_L4,planned,interpenetration,Lemon_558bab97|Paint_Brush_87952732,,
+,OPA-Full-Stress,0,META_L4,planned,interpenetration,Saw_a1274c87|Toothbrush_f3e2ea0d,,
+,OPA-Full-Stress,0,META_L4,planned,interpenetration,Cup_8a74ad02|Tomato_017e5dfc,,
+,OPA-Full-Stress,0,META_L4,planned,interpenetration,Spoon_02c0dd0a|Watch_af31e837,,
+,OPA-Full-Stress,0,META_L4,planned,interpenetration,Mug_56e92fcf|Paint_Brush_87952732,,
+,OPA-Full-Stress,0,META_L4,planned,interpenetration,Book_30dddada|Strawberry_1e81e965,,
+,OPA-Full-Stress,0,META_L4,planned,interpenetration,Book_30dddada|Mug_56e92fcf,,
+,OPA-Full-Stress,0,META_L4,planned,interpenetration,Apple_4e05c41f|Cup_8a74ad02,,
+,OPA-Full-Stress,0,META_L4,planned,interpenetration,Fig_fde4ceab|Watch_af31e837,,
+,OPA-Full-Stress,0,META_L4,planned,interpenetration,Banana_ff9fb3fc|Doughnut_f454bca8,,
+,OPA-Full-Stress,0,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,Soccer_Ball_00ad7478,x<0,0.00538
+,OPA-Full-Stress,0,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,Soccer_Ball_00ad7478,y<0,0.00498
+,OPA-Full-Stress,0,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,Plate_d2219bd6,z>0.2,0.05543
+,OPA-Full-Stress,0,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,Pill_Bottle_c9223261,x>0.32,0.00458
+,OPA-Full-Stress,0,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,Pill_Bottle_c9223261,z>0.2,0.01329
+,OPA-Full-Stress,0,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,Screwdriver_5cef5d36,z>0.2,0.036
+,OPA-Full-Stress,0,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,Pliers_e3757fce,z>0.2,0.02937
+,OPA-Full-Stress,0,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,Vase_057589dc,z>0.2,0.02296
+,OPA-Full-Stress,0,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,Controller_78f6b344,z>0.2,0.06582
+,OPA-Full-Stress,0,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,Controller_78f6b344|Soccer_Ball_00ad7478,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Scissors_83649af2|Shampoo_58a02d15,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Shampoo_58a02d15|Vase_04bef8e5,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Pitcher_f6680a5a|Scissors_83649af2,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Hammer_93ac3e24|Pencil_04f0887d,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Banana_0238adfc|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Lighter_a14fe35b|Pitcher_f6680a5a,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Fork_c18cd11d|Scissors_83649af2,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Scissors_83649af2|Soap_b53852c2,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Banana_0238adfc|Bread_c2f9b76e,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Strawberry_549897d7|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Headphones_bb0a6552|Scissors_83649af2,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Scissors_83649af2|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Fork_c18cd11d|Pitcher_f6680a5a,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Fork_c18cd11d|Hammer_93ac3e24,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Bread_c2f9b76e|Vase_04bef8e5,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Lighter_a14fe35b|Pencil_04f0887d,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Bread_c2f9b76e|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Pitcher_f6680a5a|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Headphones_bb0a6552|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Bread_c2f9b76e|Shampoo_58a02d15,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Headphones_bb0a6552|Pitcher_f6680a5a,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Apple_5fcf38f9|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Soap_b53852c2|Vase_04bef8e5,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Scissors_83649af2|Vase_04bef8e5,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Pencil_04f0887d|Scissors_83649af2,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Knife_24ade829|Scissors_83649af2,,
+,OPA-Full-Stress,1,DBLF_L0,planned,interpenetration,Drill_032b4472|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,Headphones_bb0a6552|Shampoo_58a02d15,,
+,OPA-Full-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,Lighter_a14fe35b|Pitcher_f6680a5a,,
+,OPA-Full-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,Pitcher_f6680a5a|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,Shampoo_58a02d15|Vase_04bef8e5,,
+,OPA-Full-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,Bread_c2f9b76e|Shampoo_58a02d15,,
+,OPA-Full-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,Fork_c18cd11d|Pitcher_f6680a5a,,
+,OPA-Full-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,Banana_0238adfc|Cup_8a74ad02,,
+,OPA-Full-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,Apple_5fcf38f9|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,Lighter_a14fe35b|Soap_b53852c2,,
+,OPA-Full-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,Sunglasses_f8e2ff2b|Vase_04bef8e5,,
+,OPA-Full-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,Hammer_93ac3e24|Pencil_04f0887d,,
+,OPA-Full-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,Shampoo_58a02d15|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,Fork_c18cd11d|Hammer_93ac3e24,,
+,OPA-Full-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,Hammer_93ac3e24|Headphones_bb0a6552,,
+,OPA-Full-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,Drill_032b4472|Headphones_bb0a6552,,
+,OPA-Full-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,Bread_c2f9b76e|Vase_04bef8e5,,
+,OPA-Full-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,Strawberry_549897d7|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,DBLF_L0_ORIENT,planned,interpenetration,Bread_c2f9b76e|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,DBLF_L1,planned,interpenetration,Lighter_a14fe35b|Pitcher_f6680a5a,,
+,OPA-Full-Stress,1,DBLF_L1,planned,interpenetration,Pitcher_f6680a5a|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,DBLF_L1,planned,interpenetration,Banana_0238adfc|Cup_8a74ad02,,
+,OPA-Full-Stress,1,DBLF_L1,planned,interpenetration,Fork_c18cd11d|Headphones_bb0a6552,,
+,OPA-Full-Stress,1,DBLF_L1,planned,interpenetration,Apple_5fcf38f9|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,DBLF_L1,planned,interpenetration,Soap_b53852c2|Vase_04bef8e5,,
+,OPA-Full-Stress,1,DBLF_L1,planned,interpenetration,Sunglasses_f8e2ff2b|Vase_04bef8e5,,
+,OPA-Full-Stress,1,DBLF_L1,planned,interpenetration,Hammer_93ac3e24|Pencil_04f0887d,,
+,OPA-Full-Stress,1,DBLF_L1,planned,interpenetration,Headphones_bb0a6552|Soap_b53852c2,,
+,OPA-Full-Stress,1,DBLF_L1,planned,interpenetration,Hammer_93ac3e24|Headphones_bb0a6552,,
+,OPA-Full-Stress,1,DBLF_L1,planned,interpenetration,Bread_c2f9b76e|Vase_04bef8e5,,
+,OPA-Full-Stress,1,DBLF_L1,planned,interpenetration,Strawberry_549897d7|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,DBLF_L1,planned,interpenetration,Bread_c2f9b76e|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,META_L3_DET,planned,interpenetration,Pitcher_f6680a5a|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L3_DET,planned,interpenetration,Bread_c2f9b76e|Fork_c18cd11d,,
+,OPA-Full-Stress,1,META_L3_DET,planned,interpenetration,Hammer_93ac3e24|Strawberry_549897d7,,
+,OPA-Full-Stress,1,META_L3_DET,planned,interpenetration,Cup_8a74ad02|Soap_b53852c2,,
+,OPA-Full-Stress,1,META_L3_DET,planned,interpenetration,Lemon_b2e5732d|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L3_DET,planned,interpenetration,Pencil_04f0887d|Strawberry_549897d7,,
+,OPA-Full-Stress,1,META_L3_DET,planned,interpenetration,Apple_5fcf38f9|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,META_L3_DET,planned,interpenetration,Knife_24ade829|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L3_DET,planned,interpenetration,Banana_0238adfc|Soap_b53852c2,,
+,OPA-Full-Stress,1,META_L3_DET,planned,interpenetration,Sunglasses_f8e2ff2b|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L3_DET,planned,interpenetration,Hammer_93ac3e24|Pencil_04f0887d,,
+,OPA-Full-Stress,1,META_L3_DET,planned,interpenetration,Lighter_a14fe35b|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L3_DET,planned,interpenetration,Bottle_c3de7f8b|Bread_c2f9b76e,,
+,OPA-Full-Stress,1,META_L3_DET,planned,interpenetration,Bottle_c3de7f8b|Lemon_b2e5732d,,
+,OPA-Full-Stress,1,META_L3_DET,planned,interpenetration,Banana_0238adfc|Fork_c18cd11d,,
+,OPA-Full-Stress,1,META_L3_DET,planned,interpenetration,Fork_c18cd11d|Soap_b53852c2,,
+,OPA-Full-Stress,1,META_L3_DET,planned,interpenetration,Cup_8a74ad02|Pitcher_f6680a5a,,
+,OPA-Full-Stress,1,META_L3_DET,planned,interpenetration,Tomato_017e5dfc|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L4_DET,planned,interpenetration,Shampoo_58a02d15|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L4_DET,planned,interpenetration,Cup_8a74ad02|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L4_DET,planned,interpenetration,Bread_c2f9b76e|Fork_c18cd11d,,
+,OPA-Full-Stress,1,META_L4_DET,planned,interpenetration,Knife_24ade829|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L4_DET,planned,interpenetration,Soap_b53852c2|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L4_DET,planned,interpenetration,Lighter_a14fe35b|Soap_b53852c2,,
+,OPA-Full-Stress,1,META_L4_DET,planned,interpenetration,Bottle_c3de7f8b|Bread_c2f9b76e,,
+,OPA-Full-Stress,1,META_L4_DET,planned,interpenetration,Hammer_93ac3e24|Pencil_04f0887d,,
+,OPA-Full-Stress,1,META_L4_DET,planned,interpenetration,Bottle_c3de7f8b|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,1,META_L4_DET,planned,interpenetration,Fork_c18cd11d|Hammer_93ac3e24,,
+,OPA-Full-Stress,1,META_L4_DET,planned,interpenetration,Banana_0238adfc|Fork_c18cd11d,,
+,OPA-Full-Stress,1,META_L4_DET,planned,interpenetration,Bread_c2f9b76e|Soap_b53852c2,,
+,OPA-Full-Stress,1,META_L4_DET,planned,interpenetration,Apple_5fcf38f9|Pitcher_f6680a5a,,
+,OPA-Full-Stress,1,META_L4_DET,planned,interpenetration,Tomato_017e5dfc|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L4_DET,planned,interpenetration,Strawberry_549897d7|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,META_L4_DET,planned,interpenetration,Pitcher_f6680a5a|Soap_b53852c2,,
+,OPA-Full-Stress,1,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Bottle_c3de7f8b,x<0,0.00209
+,OPA-Full-Stress,1,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Plate_d2219bd6,x>0.32,0.01008
+,OPA-Full-Stress,1,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Plate_d2219bd6,z>0.2,0.07952
+,OPA-Full-Stress,1,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Fork_c18cd11d,y>0.32,0.01333
+,OPA-Full-Stress,1,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,Lighter_a14fe35b|Pitcher_f6680a5a,,
+,OPA-Full-Stress,1,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,Lemon_b2e5732d|Soap_b53852c2,,
+,OPA-Full-Stress,1,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,Pitcher_f6680a5a|Shampoo_58a02d15,,
+,OPA-Full-Stress,1,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,Bottle_c3de7f8b|Vial_3d8de612,,
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Tomato_017e5dfc,y>0.32,0.00412
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Bread_c2f9b76e,y<0,0.01271
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Bottle_c3de7f8b,x>0.32,0.00472
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Bottle_c3de7f8b,y<0,0.014
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Bottle_c3de7f8b,z<0,0.00143
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Lighter_a14fe35b,x>0.32,0.00168
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Wine_Glass_6a035d21,x<0,0.00208
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Fork_c18cd11d,y>0.32,0.00118
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Pencil_04f0887d,y<0,0.01001
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Scissors_83649af2,z>0.2,0.0966
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Vial_3d8de612,x<0,0.00148
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Sunglasses_f8e2ff2b,z>0.2,0.00207
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Scissors_83649af2|Shampoo_58a02d15,,
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Fork_c18cd11d|Lighter_a14fe35b,,
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Banana_0238adfc|Lemon_b2e5732d,,
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Shampoo_58a02d15|Soap_b53852c2,,
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Hammer_93ac3e24|Lemon_b2e5732d,,
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Bottle_c3de7f8b|Wine_Glass_6a035d21,,
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Pitcher_f6680a5a|Shampoo_58a02d15,,
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Bottle_c3de7f8b|Scissors_83649af2,,
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Bottle_c3de7f8b|Bread_c2f9b76e,,
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Sunglasses_f8e2ff2b|Wine_Glass_6a035d21,,
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Knife_24ade829|Wine_Glass_6a035d21,,
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Lighter_a14fe35b|Scissors_83649af2,,
+,OPA-Full-Stress,1,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Knife_24ade829|Shampoo_58a02d15,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Banana_0238adfc|Lemon_b2e5732d,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Shampoo_58a02d15|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Apple_5fcf38f9|Hammer_93ac3e24,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Bread_c2f9b76e|Lighter_a14fe35b,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Bottle_c3de7f8b|Fork_c18cd11d,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Vase_04bef8e5|Wine_Glass_6a035d21,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Sunglasses_f8e2ff2b|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Lemon_b2e5732d|Pencil_04f0887d,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Bottle_c3de7f8b|Pitcher_f6680a5a,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Knife_24ade829|Wine_Glass_6a035d21,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Fork_c18cd11d|Hammer_93ac3e24,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Banana_0238adfc|Lighter_a14fe35b,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Bread_c2f9b76e|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L3,planned,interpenetration,Banana_0238adfc|Bread_c2f9b76e,,
+,OPA-Full-Stress,1,META_L4,planned,interpenetration,Banana_0238adfc|Pitcher_f6680a5a,,
+,OPA-Full-Stress,1,META_L4,planned,interpenetration,Banana_0238adfc|Lemon_b2e5732d,,
+,OPA-Full-Stress,1,META_L4,planned,interpenetration,Apple_5fcf38f9|Hammer_93ac3e24,,
+,OPA-Full-Stress,1,META_L4,planned,interpenetration,Lemon_b2e5732d|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L4,planned,interpenetration,Bread_c2f9b76e|Shampoo_58a02d15,,
+,OPA-Full-Stress,1,META_L4,planned,interpenetration,Pitcher_f6680a5a|Wine_Glass_6a035d21,,
+,OPA-Full-Stress,1,META_L4,planned,interpenetration,Soap_b53852c2|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,1,META_L4,planned,interpenetration,Apple_5fcf38f9|Strawberry_549897d7,,
+,OPA-Full-Stress,1,META_L4,planned,interpenetration,Pencil_04f0887d|Strawberry_549897d7,,
+,OPA-Full-Stress,1,META_L4,planned,interpenetration,Pencil_04f0887d|Soap_b53852c2,,
+,OPA-Full-Stress,1,META_L4,planned,interpenetration,Soap_b53852c2|Strawberry_549897d7,,
+,OPA-Full-Stress,1,META_L4,planned,interpenetration,Sunglasses_f8e2ff2b|Vase_04bef8e5,,
+,OPA-Full-Stress,1,META_L4,planned,interpenetration,Sunglasses_f8e2ff2b|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,META_L4,planned,interpenetration,Cup_8a74ad02|Knife_24ade829,,
+,OPA-Full-Stress,1,META_L4,planned,interpenetration,Lemon_b2e5732d|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,1,META_L4,planned,interpenetration,Bread_c2f9b76e|Tomato_017e5dfc,,
+,OPA-Full-Stress,1,META_L4,planned,interpenetration,Pitcher_f6680a5a|Soap_b53852c2,,
+,OPA-Full-Stress,1,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,Bottle_c3de7f8b,y<0,0.00356
+,OPA-Full-Stress,1,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,Fork_c18cd11d,y>0.32,0.00165
+,OPA-Full-Stress,1,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,Vial_3d8de612,x>0.32,0.00232
+,OPA-Full-Stress,1,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,Knife_24ade829|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,1,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,Bottle_c3de7f8b|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,2,DBLF_L0,planned,interpenetration,Cigarettes_7a890511|Tomato_0419bd83,,
+,OPA-Full-Stress,2,DBLF_L0,planned,interpenetration,Mug_56e92fcf|Toothpaste_b9b93c83,,
+,OPA-Full-Stress,2,DBLF_L0,planned,interpenetration,Mug_56e92fcf|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,DBLF_L0,planned,interpenetration,Bowl_31cfa404|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,DBLF_L0,planned,interpenetration,Calculator_85e43288|Pen_392270b6,,
+,OPA-Full-Stress,2,DBLF_L0,planned,interpenetration,Book_0283a4e6|Bowl_31cfa404,,
+,OPA-Full-Stress,2,DBLF_L0,planned,interpenetration,Apple_7b8302b8|Mug_56e92fcf,,0.00296
+,OPA-Full-Stress,2,DBLF_L0,planned,interpenetration,Umbrella_c3788fd6|Wine_Glass_851aaf35,,
+,OPA-Full-Stress,2,DBLF_L0,planned,interpenetration,Bowl_31cfa404|Wrench_04ac24f0,,
+,OPA-Full-Stress,2,DBLF_L0_ORIENT,planned,interpenetration,Mug_56e92fcf|Paint_Brush_87952732,,
+,OPA-Full-Stress,2,DBLF_L0_ORIENT,planned,interpenetration,Mug_56e92fcf|Tomato_0419bd83,,
+,OPA-Full-Stress,2,DBLF_L0_ORIENT,planned,interpenetration,Cigarettes_7a890511|Tomato_0419bd83,,
+,OPA-Full-Stress,2,DBLF_L0_ORIENT,planned,interpenetration,Mug_56e92fcf|Toothpaste_b9b93c83,,
+,OPA-Full-Stress,2,DBLF_L0_ORIENT,planned,interpenetration,Paint_Brush_87952732|Toothpaste_b9b93c83,,
+,OPA-Full-Stress,2,DBLF_L0_ORIENT,planned,interpenetration,Bowl_31cfa404|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,DBLF_L0_ORIENT,planned,interpenetration,Calculator_85e43288|Pen_392270b6,,
+,OPA-Full-Stress,2,DBLF_L0_ORIENT,planned,interpenetration,Book_0283a4e6|Bowl_31cfa404,,
+,OPA-Full-Stress,2,DBLF_L0_ORIENT,planned,interpenetration,Apple_7b8302b8|Mug_56e92fcf,,0.00221
+,OPA-Full-Stress,2,DBLF_L0_ORIENT,planned,interpenetration,Umbrella_c3788fd6|Wine_Glass_851aaf35,,
+,OPA-Full-Stress,2,DBLF_L0_ORIENT,planned,interpenetration,Bowl_31cfa404|Wrench_04ac24f0,,
+,OPA-Full-Stress,2,DBLF_L1,planned,interpenetration,Bowl_31cfa404|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,2,DBLF_L1,planned,interpenetration,Cigarettes_7a890511|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,2,DBLF_L1,planned,interpenetration,Bleach_c9511b43|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,DBLF_L1,planned,interpenetration,Bleach_c9511b43|Bowl_31cfa404,,
+,OPA-Full-Stress,2,DBLF_L1,planned,interpenetration,Cookie_c2a7c16b|Lemon_b2e5732d,,
+,OPA-Full-Stress,2,DBLF_L1,planned,interpenetration,Bleach_c9511b43|Fork_047d421f,,
+,OPA-Full-Stress,2,DBLF_L1,planned,interpenetration,Cigarettes_7a890511|Wine_Glass_851aaf35,,
+,OPA-Full-Stress,2,DBLF_L1,planned,interpenetration,Paint_Brush_87952732|Wrench_04ac24f0,,
+,OPA-Full-Stress,2,DBLF_L1,planned,interpenetration,Bottle_0c101570|Lemon_b2e5732d,,
+,OPA-Full-Stress,2,DBLF_L1,planned,interpenetration,Cigarettes_7a890511|Pen_392270b6,,
+,OPA-Full-Stress,2,DBLF_L1,planned,interpenetration,Bowl_31cfa404|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,DBLF_L1,planned,interpenetration,Scissors_0d26e1fd|Wine_Glass_851aaf35,,
+,OPA-Full-Stress,2,DBLF_L1,planned,interpenetration,Cigarettes_7a890511|Scissors_0d26e1fd,,
+,OPA-Full-Stress,2,DBLF_L1,planned,interpenetration,Apple_7b8302b8|Mug_56e92fcf,,0.00221
+,OPA-Full-Stress,2,DBLF_L1,planned,interpenetration,Bottle_0c101570|Mug_56e92fcf,,
+,OPA-Full-Stress,2,DBLF_L1,planned,interpenetration,Umbrella_c3788fd6|Wine_Glass_851aaf35,,
+,OPA-Full-Stress,2,DBLF_L1,planned,interpenetration,Tomato_0419bd83|Wine_Glass_851aaf35,,
+,OPA-Full-Stress,2,META_L3_DET,planned,interpenetration,Toothpaste_b9b93c83|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,META_L3_DET,planned,interpenetration,Bowl_31cfa404|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,2,META_L3_DET,planned,interpenetration,Scissors_0d26e1fd|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,META_L3_DET,planned,interpenetration,Cookie_c2a7c16b|Fork_047d421f,,
+,OPA-Full-Stress,2,META_L3_DET,planned,interpenetration,Bottle_0c101570|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,2,META_L3_DET,planned,interpenetration,Bottle_0c101570|Wine_Glass_851aaf35,,
+,OPA-Full-Stress,2,META_L3_DET,planned,interpenetration,Apple_7b8302b8|Pen_392270b6,,0.0014
+,OPA-Full-Stress,2,META_L3_DET,planned,interpenetration,Bowl_31cfa404|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,META_L3_DET,planned,interpenetration,Cookie_c2a7c16b|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,META_L3_DET,planned,interpenetration,Bowl_31cfa404|Lemon_b2e5732d,,
+,OPA-Full-Stress,2,META_L3_DET,planned,interpenetration,Bleach_c9511b43|Bowl_31cfa404,,
+,OPA-Full-Stress,2,META_L3_DET,planned,interpenetration,Tomato_0419bd83|Wine_Glass_851aaf35,,
+,OPA-Full-Stress,2,META_L4_DET,planned,interpenetration,Scissors_0d26e1fd|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,META_L4_DET,planned,interpenetration,Bowl_31cfa404|Paint_Brush_87952732,,
+,OPA-Full-Stress,2,META_L4_DET,planned,interpenetration,Cookie_c2a7c16b|Fork_047d421f,,
+,OPA-Full-Stress,2,META_L4_DET,planned,interpenetration,Paint_Brush_87952732|Tomato_0419bd83,,
+,OPA-Full-Stress,2,META_L4_DET,planned,interpenetration,Apple_7b8302b8|Tomato_0419bd83,,0.00191
+,OPA-Full-Stress,2,META_L4_DET,planned,interpenetration,Cigarettes_7a890511|Toothpaste_b9b93c83,,
+,OPA-Full-Stress,2,META_L4_DET,planned,interpenetration,Apple_7b8302b8|Paint_Brush_87952732,,0.00277
+,OPA-Full-Stress,2,META_L4_DET,planned,interpenetration,Cookie_c2a7c16b|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,META_L4_DET,planned,interpenetration,Cigarettes_7a890511|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,META_L4_DET,planned,interpenetration,Fork_047d421f|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,2,META_L4_DET,planned,interpenetration,Mug_56e92fcf|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,2,META_L4_DET,planned,interpenetration,Tomato_0419bd83|Wine_Glass_851aaf35,,
+,OPA-Full-Stress,2,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Bowl_31cfa404,z>0.2,0.00878
+,OPA-Full-Stress,2,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Wrench_04ac24f0,x>0.32,0.02034
+,OPA-Full-Stress,2,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Wrench_04ac24f0,z>0.2,0.10275
+,OPA-Full-Stress,2,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Sunglasses_f8e2ff2b,y<0,0.01121
+,OPA-Full-Stress,2,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Stapler_36c8998a,y>0.32,0.00222
+,OPA-Full-Stress,2,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Stapler_36c8998a,z>0.2,0.06355
+,OPA-Full-Stress,2,REF5_L1,settled_end_of_episode(IR-BPP sim),out_of_bounds,Hammer_3812462c,x<0,0.00296
+,OPA-Full-Stress,2,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,Cookie_c2a7c16b|Mug_56e92fcf,,
+,OPA-Full-Stress,2,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,Bowl_31cfa404|Scissors_0d26e1fd,,
+,OPA-Full-Stress,2,REF5_L1,settled_end_of_episode(IR-BPP sim),interpenetration,Cigarettes_7a890511|Scissors_0d26e1fd,,
+,OPA-Full-Stress,2,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Cookie_c2a7c16b,x>0.32,0.00411
+,OPA-Full-Stress,2,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Perfume_c5d40270,y<0,0.00397
+,OPA-Full-Stress,2,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Book_0283a4e6,x<0,0.01523
+,OPA-Full-Stress,2,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Book_0283a4e6,y>0.32,0.03782
+,OPA-Full-Stress,2,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Book_0283a4e6,z>0.2,0.15077
+,OPA-Full-Stress,2,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),out_of_bounds,Stapler_36c8998a,z>0.2,0.10885
+,OPA-Full-Stress,2,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Bottle_0c101570|Perfume_c5d40270,,
+,OPA-Full-Stress,2,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Perfume_c5d40270|Stapler_36c8998a,,
+,OPA-Full-Stress,2,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Cigarettes_7a890511|Cookie_c2a7c16b,,
+,OPA-Full-Stress,2,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Mug_56e92fcf|Perfume_c5d40270,,
+,OPA-Full-Stress,2,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Book_0283a4e6|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,REF5_DET_MATCHED,settled_end_of_episode(IR-BPP sim),interpenetration,Book_0283a4e6|Perfume_c5d40270,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Fork_047d421f|Mug_56e92fcf,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Bowl_31cfa404|Pen_392270b6,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Pen_392270b6|Toothpaste_b9b93c83,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Cigarettes_7a890511|Wrench_04ac24f0,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Bottle_0c101570|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Cookie_c2a7c16b|Paint_Brush_87952732,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Bottle_0c101570|Tomato_0419bd83,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Bowl_31cfa404|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Bottle_0c101570|Cookie_c2a7c16b,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Umbrella_c3788fd6|Wine_Glass_851aaf35,,
+,OPA-Full-Stress,2,META_L3,planned,interpenetration,Sunglasses_f8e2ff2b|Wrench_04ac24f0,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Cigarettes_7a890511|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Bottle_0c101570|Tomato_0419bd83,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Fork_047d421f|Wrench_04ac24f0,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Bowl_31cfa404|Pen_392270b6,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Lemon_b2e5732d|Paint_Brush_87952732,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Bottle_0c101570|Cookie_c2a7c16b,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Apple_7b8302b8|Cookie_c2a7c16b,,0.00229
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Sunglasses_f8e2ff2b|Tomato_0419bd83,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Bowl_31cfa404|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Paint_Brush_87952732|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Cigarettes_7a890511|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Bleach_c9511b43|Bowl_31cfa404,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Umbrella_c3788fd6|Wine_Glass_851aaf35,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Mug_56e92fcf|Paint_Brush_87952732,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Cigarettes_7a890511|Lemon_b2e5732d,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Bottle_0c101570|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Scissors_0d26e1fd|Wrench_04ac24f0,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Cigarettes_7a890511|Mug_56e92fcf,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Scissors_0d26e1fd|Toothpaste_b9b93c83,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Lemon_b2e5732d|Sunglasses_f8e2ff2b,,
+,OPA-Full-Stress,2,META_L4,planned,interpenetration,Calculator_85e43288|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,Cookie_c2a7c16b,x>0.32,0.00426
+,OPA-Full-Stress,2,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,Perfume_c5d40270,y<0,0.00529
+,OPA-Full-Stress,2,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,Book_0283a4e6,x<0,0.01506
+,OPA-Full-Stress,2,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,Book_0283a4e6,y>0.32,0.03767
+,OPA-Full-Stress,2,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,Book_0283a4e6,z>0.2,0.1506
+,OPA-Full-Stress,2,REF5_LLM,settled_end_of_episode(IR-BPP sim),out_of_bounds,Stapler_36c8998a,z>0.2,0.10752
+,OPA-Full-Stress,2,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,Bottle_0c101570|Perfume_c5d40270,,
+,OPA-Full-Stress,2,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,Perfume_c5d40270|Stapler_36c8998a,,
+,OPA-Full-Stress,2,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,Cigarettes_7a890511|Cookie_c2a7c16b,,
+,OPA-Full-Stress,2,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,Mug_56e92fcf|Perfume_c5d40270,,
+,OPA-Full-Stress,2,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,Book_0283a4e6|Umbrella_c3788fd6,,
+,OPA-Full-Stress,2,REF5_LLM,settled_end_of_episode(IR-BPP sim),interpenetration,Book_0283a4e6|Perfume_c5d40270,,

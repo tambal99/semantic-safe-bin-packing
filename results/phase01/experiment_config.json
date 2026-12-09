@@ -1,0 +1,349 @@
+{
+ "protocol": "v2.1 (pilot) = v2 data (gemini-4-neon class labels + corrections, rescale/shrink, mass clipping) + all-side-neighbour gate fix + planner floor clamp; archived Test 1/2 = v2",
+ "git": {
+  "branch": "relabel-gemini-4-neon",
+  "head": "2657a23df97d5624347c9bd919f9b988febb0a87",
+  "uncommitted_diff_sha256": "0088fdedb4e905e412bfec049bce2d04bfee88ce40900299febcfdfb11b0c7a2",
+  "note": "phase-0/1 code is uncommitted in the worktree; the diff hash identifies it"
+ },
+ "environment": {
+  "python": "3.11.18",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+ },
+ "env_flags_pilot": {
+  "SEMPACK_PROTOCOL": "v2",
+  "SEMPACK_GATE_ALL_NEIGHBOURS": "1",
+  "SEMPACK_FLOOR_CLAMP": "1",
+  "SEMPACK_DIAG": "1",
+  "kitchen_hard_ycb": {
+   "SEMPACK_STRESS": "hard",
+   "SEMPACK_KITCHEN_SHARP": "ycb"
+  },
+  "opa_standard": {
+   "SEMPACK_STRESS": "standard"
+  }
+ },
+ "data_hashes_sha256": {
+  "data/annotations_v2/class_labels.json": "23e3cfdf7cc61491fa2ebfbc1f730fc107bc5540d9da0d99d6440771c8f72ea5",
+  "data/annotations_v2/label_corrections.json": "af6dcd57020eb898f6468e11f8371f8640819a11b1beda163796b4f0c9f49447",
+  "prompts/relabel_classes.txt": "0f7eff662a77ea96da9b0f596b3c9b34b3175c85b4306d92dcbf982d73ea373f",
+  "prompts/selection_prompt_template.txt": "ffbfe28e52db20674949fd480189dbbae9397142eb7100310fc2ac1e139c09ea",
+  "results/phase01/preprocessing_manifest.csv": "86c4d0e6a2cb5ad580a93a02703498036f69df59d59027427fcde2d87a45bee1",
+  "per-object final mesh hashes": "preprocessing_manifest.csv column final_mesh_sha256_16"
+ },
+ "container_m": [
+  0.32,
+  0.32,
+  0.2
+ ],
+ "container_volume_m3": 0.02048,
+ "items_per_episode": 30,
+ "pilot": {
+  "scenarios": {
+   "kitchen_hard_ycb": "IR-BPP-Kitchen-Hard+YCB (hard sampler, 120 IR-BPP kitchen objects + YCB knife, fork, scissors)",
+   "opa_standard": "OPA-Full-Stress standard sampler (342 OPA meshes, one variant per class sampled)"
+  },
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "configs": [
+   "DBLF_L0",
+   "DBLF_L0_ORIENT",
+   "DBLF_L1",
+   "META_L3",
+   "META_L3_DET",
+   "META_L4",
+   "META_L4_DET",
+   "REF5_L1",
+   "REF5_LLM",
+   "REF5_DET_MATCHED",
+   "META_L3@gemini-2.5-flash-lite"
+  ],
+  "batch_ids": {
+   "kitchen_hard_ycb|seed0": {
+    "ids": [
+     "cup_0087",
+     "bowl_0037",
+     "mushroom_poisson_013",
+     "005_tomato_soup_can",
+     "board_10",
+     "bowl_94_",
+     "board_7",
+     "ycb_Knife",
+     "bowl_2_",
+     "017_orange",
+     "mushroom_poisson_003",
+     "bowl_83_",
+     "ycb_Scissors",
+     "063-a_marbles",
+     "bowl_67_",
+     "board_0",
+     "bowl_44_",
+     "cup_0097",
+     "progresso_new_england_clam_chowder",
+     "v8_fusion_strawberry_banana",
+     "tennis_ball_poisson_000",
+     "bowl_10_",
+     "orange_poisson_001",
+     "lemon_poisson_001",
+     "board_2",
+     "bowl_73_",
+     "054_softball",
+     "ycb_Fork",
+     "egg_poisson_008",
+     "board_5"
+    ],
+    "sha256": "a46438b12e18a9beaf193c84e908b4e0efc3a1649248f52388b9c5a6fe9be61c"
+   },
+   "kitchen_hard_ycb|seed1": {
+    "ids": [
+     "cup_0018",
+     "bowl_0037",
+     "ycb_Scissors",
+     "orange_poisson_001",
+     "bowl_65_",
+     "bowl_0054",
+     "bowl_0062",
+     "board_8",
+     "bowl_0_",
+     "ycb_Fork",
+     "bowl_103_",
+     "cup_0080",
+     "cup_0039",
+     "bowl_0046",
+     "egg_poisson_008",
+     "mushroom_poisson_003",
+     "board_0",
+     "ycb_Knife",
+     "mushroom_poisson_013",
+     "haagen_dazs_cookie_dough",
+     "bowl_0012",
+     "bowl_0067",
+     "bowl_59_",
+     "mushroom_poisson_004",
+     "054_softball",
+     "board_4",
+     "bowl_10_",
+     "055_baseball",
+     "board_9",
+     "board_19"
+    ],
+    "sha256": "df03f555b773f9b591bf1fbe86310337d2a4710fd23f04b6d2de206e9f950193"
+   },
+   "kitchen_hard_ycb|seed2": {
+    "ids": [
+     "board_8",
+     "054_softball",
+     "mushroom_poisson_013",
+     "ycb_Knife",
+     "056_tennis_ball",
+     "v8_fusion_peach_mango",
+     "bowl_44_",
+     "hunts_paste",
+     "bowl_147_",
+     "bowl_0076",
+     "v8_fusion_strawberry_banana",
+     "bowl_0002",
+     "mushroom_poisson_010",
+     "bowl_15_",
+     "bowl_0046",
+     "ycb_Fork",
+     "tennis_ball_poisson_000",
+     "017_orange",
+     "bowl_2_",
+     "board_13",
+     "013_apple",
+     "016_pear",
+     "lemon_poisson_003",
+     "progresso_new_england_clam_chowder",
+     "bowl_103_",
+     "cup_0008",
+     "egg_poisson_008",
+     "cup_0083",
+     "ycb_Scissors",
+     "bowl_0012"
+    ],
+    "sha256": "d838dc3de7b8cd6ab5e0ac24bd7ede34808d18e0f91b9165ae0738be8a7dfb46"
+   },
+   "opa_standard|seed0": {
+    "ids": [
+     "Tomato_017e5dfc",
+     "Mug_56e92fcf",
+     "Cup_8a74ad02",
+     "Fig_fde4ceab",
+     "Spoon_02c0dd0a",
+     "Watch_af31e837",
+     "Soccer_Ball_00ad7478",
+     "Toothbrush_f3e2ea0d",
+     "Umbrella_123096fa",
+     "Strawberry_1e81e965",
+     "Plate_d2219bd6",
+     "Spray_Bottle_ce1f5cfa",
+     "Apple_4e05c41f",
+     "Fork_39dd6225",
+     "Paint_Brush_87952732",
+     "Orange_035c9c52",
+     "Pill_Bottle_c9223261",
+     "Saw_a1274c87",
+     "Pot_16ebf152",
+     "Book_30dddada",
+     "Banana_ff9fb3fc",
+     "Level_6b38d70f",
+     "Screwdriver_5cef5d36",
+     "Doughnut_f454bca8",
+     "Pliers_e3757fce",
+     "Vase_057589dc",
+     "Lemon_558bab97",
+     "Colander_477068da",
+     "Controller_78f6b344",
+     "Wallet_53ab0dbb"
+    ],
+    "sha256": "11b9c469f3febbf200e1a42b0e26ac1cbe47a71c2528db19d2bcaec66698a46a"
+   },
+   "opa_standard|seed1": {
+    "ids": [
+     "Hammer_93ac3e24",
+     "Pitcher_f6680a5a",
+     "Tomato_017e5dfc",
+     "Bread_c2f9b76e",
+     "Apple_5fcf38f9",
+     "Vase_04bef8e5",
+     "Bottle_c3de7f8b",
+     "Headphones_bb0a6552",
+     "Lighter_a14fe35b",
+     "Strawberry_549897d7",
+     "Wine_Glass_6a035d21",
+     "Plate_d2219bd6",
+     "Fork_c18cd11d",
+     "Knife_24ade829",
+     "Pot_16ebf152",
+     "Bowl_0d82cbd4",
+     "Banana_0238adfc",
+     "Cup_8a74ad02",
+     "Drill_032b4472",
+     "Shampoo_58a02d15",
+     "Lemon_b2e5732d",
+     "Pencil_04f0887d",
+     "Cutting_Board_8c8e0a8d",
+     "Scissors_83649af2",
+     "Vial_3d8de612",
+     "Soccer_Ball_607bca1f",
+     "Teapot_15141904",
+     "Tape_c5c52334",
+     "Soap_b53852c2",
+     "Sunglasses_f8e2ff2b"
+    ],
+    "sha256": "45d6c68f6ec0a32eee465e590425281352b720556f52c86337b955dc483fcbd3"
+   },
+   "opa_standard|seed2": {
+    "ids": [
+     "Wine_Glass_851aaf35",
+     "Umbrella_c3788fd6",
+     "Apple_7b8302b8",
+     "Saw_4d987792",
+     "Cookie_c2a7c16b",
+     "Mug_56e92fcf",
+     "Bowl_31cfa404",
+     "Perfume_c5d40270",
+     "Detergent_68a23aa7",
+     "Fork_047d421f",
+     "Book_0283a4e6",
+     "Wrench_04ac24f0",
+     "Soccer_Ball_607bca1f",
+     "Teapot_917ca243",
+     "Scissors_0d26e1fd",
+     "Pen_392270b6",
+     "Tomato_0419bd83",
+     "Sunglasses_f8e2ff2b",
+     "Paint_Brush_87952732",
+     "Bottle_0c101570",
+     "Wallet_dbb07d13",
+     "Cake_03e84c43",
+     "Cigarettes_7a890511",
+     "Lemon_b2e5732d",
+     "Calculator_85e43288",
+     "Toothpaste_b9b93c83",
+     "Cup_89938b8e",
+     "Stapler_36c8998a",
+     "Hammer_3812462c",
+     "Bleach_c9511b43"
+    ],
+    "sha256": "d6ba83ca2fed3618d61e3908a3a980f9387911dd47551bb15cd8ff7fbd2b243e"
+   }
+  }
+ },
+ "models": {
+  "gemini-4-neon": {
+   "role": "selection (L3, L4, REF5_LLM)",
+   "temperature": "API default (not set)",
+   "thinking": "API default (not set)",
+   "max_output_tokens": "API default",
+   "retries": "5 attempts per call (quota: 30 s + 15 s x attempt; other errors: 2 s x attempt)",
+   "fallback": "candidate A",
+   "observed_model_version": [
+    "gemini-4-neon"
+   ]
+  },
+  "gemini-2.5-flash-lite": {
+   "role": "model comparison on META_L3 (same shortlist policy)",
+   "temperature": "API default",
+   "thinking": "API default",
+   "observed_model_version": [
+    "gemini-2.5-flash-lite"
+   ]
+  },
+  "price_assumption_usd_per_1M_tokens": {
+   "gemini-4-neon": [
+    3.0,
+    15.0
+   ],
+   "gemini-2.5-flash-lite": [
+    0.1,
+    0.4
+   ],
+   "note": "list prices from third-party summaries; output includes thinking tokens"
+  }
+ },
+ "rule_thresholds": {
+  "L1_support_tolerance_m": 0.02,
+  "L1_lateral_proximity_m": 0.02,
+  "L1_wall_m": 0.005,
+  "fragile_fragility_gt": 0.7,
+  "fragile_support_mass_gt_kg": 0.2,
+  "load": "mass > support max_load_kg (individual)",
+  "prompt_fragile_label_gt": 0.5,
+  "SCS_proximity_m": 0.03,
+  "SCS_heavy_gt_kg": 1.0,
+  "Viol_support_tolerance_m": 0.01,
+  "Viol_fixed_max_load_kg": {
+   "fragile_tag": 0.3,
+   "other": 10.0
+  }
+ },
+ "shortlist_policy": {
+  "L2": "top-2 rule-passing (same heuristic); trigger |s1-s2|<=0.05 AND dist>=0.05 m",
+  "L3": "best rule-passing per DBLF/FIRSTFIT/HM; 2 cm dedup (first kept); selector if >1",
+  "L4": "top-3 rule-passing per heuristic; 2 cm dedup (lower raw score replaces); selector if max pairwise spread >= 5 cm else lowest raw score",
+  "REF5_LLM / REF5_DET_MATCHED / REF5_L1": "IR-BPP Q order; first <=3 rule-passing; 2 cm dedup; selector if >1 (REF5_L1 = candidate A)",
+  "DET selector": "packer.deterministic_choice (exclusion >1 kg on base fragility >0.5; max lateral; base max_load ok; lower height; order)"
+ },
+ "metrics": {
+  "SCS_legacy": "metrics.evaluate_6side_semantic_score",
+  "SCS_all": "evaluation/scs_all.py (planned AABB and settled hull bounds)",
+  "uti_mesh": "sum of object mesh volumes / 0.02048 m3 (main compactness metric)",
+  "uti_aabb_unclipped": "sum of placed AABB volumes / 0.02048 m3 (not clipped; can exceed 100 % for nested/tilted objects)",
+  "stab": "PyBullet 10 s, displacement < 2 cm",
+  "fragile_fell": "fragile object with z drop > 2 cm in the stability simulation"
+ },
+ "commands": {
+  "tests": "PYTHONPATH=<extra_pkgs>:<pytest> python -m pytest -q tests/",
+  "rule cases": "python audit/rule_cases.py",
+  "manifest": "SEMPACK_DATA=... SEMPACK_CACHE=... python audit/preprocessing_manifest.py",
+  "containment": "python audit/containment_audit.py results/v2_all_results.jsonl results/phase01/mesh_map.json results/phase01/containment_audit 6",
+  "SCS_all archived": "python audit/recompute_scs_all.py",
+  "pilot (one process)": "SEMPACK_PROTOCOL=v2 SEMPACK_DIAG=1 SEMPACK_GATE_ALL_NEIGHBOURS=1 SEMPACK_FLOOR_CLAMP=1 SEMPACK_STRESS=hard SEMPACK_KITCHEN_SHARP=ycb GEMINI_API_KEY=... python experiments/run_benchmark.py --dataset ir_bpp_kitchen --configs DBLF_L0,DBLF_L0_ORIENT,DBLF_L1,META_L3_DET,META_L4_DET,REF5_L1,REF5_DET_MATCHED,META_L3,META_L4,REF5_LLM --seeds 0 --llm live --llm-model gemini-4-neon --out results/phase01/pilot/kitchen_hard_ycb/neon_s0",
+  "analysis": "python audit/pilot_analysis.py && python audit/experiment_config.py"
+ }
+}

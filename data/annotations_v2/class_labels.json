@@ -1,0 +1,4230 @@
+{
+ "model": "gemini-4-neon",
+ "created": "2026-12-08T10:18:11.918085+00:00",
+ "n_classes": 166,
+ "classes": [
+  {
+   "dataset": "YCB-Stress",
+   "class": "Adjustable Wrench",
+   "examples": [
+    "Adjustable_Wrench"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Apple",
+   "examples": [
+    "Apple"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Banana",
+   "examples": [
+    "Banana"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Baseball",
+   "examples": [
+    "Baseball"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Bleach Cleanser",
+   "examples": [
+    "Bleach_Cleanser"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Bowl",
+   "examples": [
+    "Bowl"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Chain",
+   "examples": [
+    "059 Chain"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Chips Can",
+   "examples": [
+    "Chips_Can"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Colored Wood Blocks",
+   "examples": [
+    "070-A Colored Wood Blocks",
+    "070-B Colored Wood Blocks"
+   ],
+   "n": 2
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Cracker Box",
+   "examples": [
+    "Cracker_Box"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Cups",
+   "examples": [
+    "065-A Cups",
+    "065-B Cups",
+    "065-C Cups"
+   ],
+   "n": 10
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Dice",
+   "examples": [
+    "Dice"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Extra Large Clamp",
+   "examples": [
+    "Extra_Large_Clamp"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Flat Screwdriver",
+   "examples": [
+    "Flat_Screwdriver"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Foam Brick",
+   "examples": [
+    "Foam_Brick"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Fork",
+   "examples": [
+    "Fork"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Gelatin Box",
+   "examples": [
+    "Gelatin_Box"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Golf Ball",
+   "examples": [
+    "Golf_Ball"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Hammer",
+   "examples": [
+    "Hammer"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Key",
+   "examples": [
+    "Key"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Knife",
+   "examples": [
+    "Knife"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Large Clamp",
+   "examples": [
+    "Large_Clamp"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Large Marker",
+   "examples": [
+    "Large_Marker"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Lego Duplo",
+   "examples": [
+    "073-A Lego Duplo",
+    "073-B Lego Duplo",
+    "073-C Lego Duplo"
+   ],
+   "n": 13
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Lemon",
+   "examples": [
+    "Lemon"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Marbles",
+   "examples": [
+    "063-A Marbles",
+    "063-B Marbles",
+    "063-D Marbles"
+   ],
+   "n": 3
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Master Chef Can",
+   "examples": [
+    "Master_Chef_Can"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Medium Clamp",
+   "examples": [
+    "Medium_Clamp"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Mini Soccer Ball",
+   "examples": [
+    "Mini_Soccer_Ball"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Mug",
+   "examples": [
+    "Mug"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Mustard Bottle",
+   "examples": [
+    "Mustard_Bottle"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Nine Hole Peg Test",
+   "examples": [
+    "071 Nine Hole Peg Test"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Orange",
+   "examples": [
+    "Orange"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Padlock",
+   "examples": [
+    "Padlock"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Peach",
+   "examples": [
+    "Peach"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Pear",
+   "examples": [
+    "Pear"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Phillips Screwdriver",
+   "examples": [
+    "Phillips_Screwdriver"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Pitcher",
+   "examples": [
+    "Pitcher"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Plastic Nut",
+   "examples": [
+    "Plastic_Nut"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Plate",
+   "examples": [
+    "Plate"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Plum",
+   "examples": [
+    "Plum"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Potted Meat Can",
+   "examples": [
+    "Potted_Meat_Can"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Power Drill",
+   "examples": [
+    "Power_Drill"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Pudding Box",
+   "examples": [
+    "Pudding_Box"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Racquetball",
+   "examples": [
+    "Racquetball"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Rubiks Cube",
+   "examples": [
+    "Rubiks_Cube"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Scissors",
+   "examples": [
+    "Scissors"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Skillet Lid",
+   "examples": [
+    "Skillet_Lid"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Small Clamp",
+   "examples": [
+    "Small_Clamp"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Small Marker",
+   "examples": [
+    "Small_Marker"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Softball",
+   "examples": [
+    "Softball"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Spatula",
+   "examples": [
+    "Spatula"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Sponge",
+   "examples": [
+    "Sponge"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Spoon",
+   "examples": [
+    "Spoon"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Strawberry",
+   "examples": [
+    "Strawberry"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Sugar Box",
+   "examples": [
+    "Sugar_Box"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Tennis Ball",
+   "examples": [
+    "Tennis_Ball"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Timer",
+   "examples": [
+    "Timer"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Tomato Soup Can",
+   "examples": [
+    "Tomato_Soup_Can"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Toy Airplane",
+   "examples": [
+    "072-A Toy Airplane",
+    "072-B Toy Airplane",
+    "072-C Toy Airplane"
+   ],
+   "n": 11
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Tuna Fish Can",
+   "examples": [
+    "Tuna_Fish_Can"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Windex Bottle",
+   "examples": [
+    "Windex_Bottle"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Wine Glass",
+   "examples": [
+    "Wine_Glass"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "YCB-Stress",
+   "class": "Wood Block",
+   "examples": [
+    "Wood_Block"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "BakingVanilla",
+   "examples": [
+    "BakingVanilla"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "ChocoIcing",
+   "examples": [
+    "ChocoIcing"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "apple",
+   "examples": [
+    "013_apple"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "avocado",
+   "examples": [
+    "avocado_poisson_001"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "baseball",
+   "examples": [
+    "055_baseball"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "board",
+   "examples": [
+    "board_0",
+    "board_1",
+    "board_10"
+   ],
+   "n": 20
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "bowl",
+   "examples": [
+    "bowl_0002",
+    "bowl_0003",
+    "bowl_0011"
+   ],
+   "n": 40
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "campbells chicken noodle soup",
+   "examples": [
+    "campbells_chicken_noodle_soup"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "can",
+   "examples": [
+    "can_poisson_007",
+    "can_poisson_016",
+    "can_poisson_018"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "cup",
+   "examples": [
+    "cup_0008",
+    "cup_0012",
+    "cup_0018"
+   ],
+   "n": 9
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "egg",
+   "examples": [
+    "egg_poisson_008"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "haagen dazs cookie dough",
+   "examples": [
+    "haagen_dazs_cookie_dough"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "hersheys cocoa",
+   "examples": [
+    "hersheys_cocoa"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "hunts paste",
+   "examples": [
+    "hunts_paste"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "hunts sauce",
+   "examples": [
+    "hunts_sauce"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "lemon",
+   "examples": [
+    "lemon_poisson_001",
+    "lemon_poisson_003"
+   ],
+   "n": 2
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "light bulb",
+   "examples": [
+    "light_bulb_poisson_001",
+    "light_bulb_poisson_007",
+    "light_bulb_poisson_009"
+   ],
+   "n": 4
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "lime",
+   "examples": [
+    "lime_poisson_000"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "marbles",
+   "examples": [
+    "063-a_marbles"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "mug",
+   "examples": [
+    "mug_102_"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "mushroom",
+   "examples": [
+    "mushroom_poisson_000",
+    "mushroom_poisson_003",
+    "mushroom_poisson_004"
+   ],
+   "n": 8
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "nice honey roasted almonds",
+   "examples": [
+    "nice_honey_roasted_almonds"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "orange",
+   "examples": [
+    "017_orange",
+    "orange_poisson_001"
+   ],
+   "n": 2
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "pear",
+   "examples": [
+    "016_pear"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "progresso new england clam chowder",
+   "examples": [
+    "progresso_new_england_clam_chowder"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "rubber duck",
+   "examples": [
+    "rubber_duck_poisson_000",
+    "rubber_duck_poisson_001",
+    "rubber_duck_poisson_002"
+   ],
+   "n": 3
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "rubik cube",
+   "examples": [
+    "rubik_cube_poisson_004"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "softball",
+   "examples": [
+    "054_softball"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "tennis ball",
+   "examples": [
+    "056_tennis_ball",
+    "tennis_ball_poisson_000"
+   ],
+   "n": 2
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "toilet paper",
+   "examples": [
+    "toilet_paper_poisson_002",
+    "toilet_paper_poisson_003",
+    "toilet_paper_poisson_008"
+   ],
+   "n": 3
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "tomato soup can",
+   "examples": [
+    "005_tomato_soup_can"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "v8 fusion peach mango",
+   "examples": [
+    "v8_fusion_peach_mango"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "IR-BPP-Kitchen-Stress",
+   "class": "v8 fusion strawberry banana",
+   "examples": [
+    "v8_fusion_strawberry_banana"
+   ],
+   "n": 1
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Apple",
+   "examples": [
+    "Apple_3ce1f250",
+    "Apple_4e05c41f",
+    "Apple_5948de67"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Banana",
+   "examples": [
+    "Banana_0238adfc",
+    "Banana_03c53bd7",
+    "Banana_49a9b8df"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Bleach",
+   "examples": [
+    "Bleach_18bf5a07",
+    "Bleach_204f9485",
+    "Bleach_5c7b859d"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Book",
+   "examples": [
+    "Book_02230deb",
+    "Book_0283a4e6",
+    "Book_0574df9d"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Bottle",
+   "examples": [
+    "Bottle_06db9266",
+    "Bottle_0c101570",
+    "Bottle_26733e51"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Bowl",
+   "examples": [
+    "Bowl_0d82cbd4",
+    "Bowl_31cfa404",
+    "Bowl_37823374"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Bread",
+   "examples": [
+    "Bread_0222b2e4",
+    "Bread_03cc1e92",
+    "Bread_3dc1e779"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Cake",
+   "examples": [
+    "Cake_0002c6ea",
+    "Cake_01e6aa06",
+    "Cake_03e84c43"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Calculator",
+   "examples": [
+    "Calculator_054be0c3",
+    "Calculator_17be370c",
+    "Calculator_4517087c"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Candle",
+   "examples": [
+    "Candle_04e4354b",
+    "Candle_30256f20",
+    "Candle_847d5c24"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Cigarettes",
+   "examples": [
+    "Cigarettes_0b5d6a99",
+    "Cigarettes_73663d0f",
+    "Cigarettes_7a890511"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Colander",
+   "examples": [
+    "Colander_477068da",
+    "Colander_72b6d65d",
+    "Colander_7f3cd0e0"
+   ],
+   "n": 4
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Controller",
+   "examples": [
+    "Controller_043dc9a9",
+    "Controller_0a7d9f70",
+    "Controller_332c4b91"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Cookie",
+   "examples": [
+    "Cookie_00880e30",
+    "Cookie_04441342",
+    "Cookie_56cd6b67"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Cup",
+   "examples": [
+    "Cup_40e14910",
+    "Cup_609aed8d",
+    "Cup_89938b8e"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Cutting Board",
+   "examples": [
+    "Cutting_Board_8c8e0a8d",
+    "Cutting_Board_8e7de830",
+    "Cutting_Board_a0216d3d"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Detergent",
+   "examples": [
+    "Detergent_072fe13c",
+    "Detergent_4401e614",
+    "Detergent_68a23aa7"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Doughnut",
+   "examples": [
+    "Doughnut_1df7f3b3",
+    "Doughnut_309c1d95",
+    "Doughnut_33d98be6"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Drill",
+   "examples": [
+    "Drill_023c84c3",
+    "Drill_032b4472",
+    "Drill_18f78871"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Eraser",
+   "examples": [
+    "Eraser_4e08ec17",
+    "Eraser_5d9c4951",
+    "Eraser_92b7fe4f"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Fig",
+   "examples": [
+    "Fig_8ec6c29f",
+    "Fig_af8d7467",
+    "Fig_b5b6f83f"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Fork",
+   "examples": [
+    "Fork_047d421f",
+    "Fork_1332dcaf",
+    "Fork_306cb512"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Hammer",
+   "examples": [
+    "Hammer_035efce4",
+    "Hammer_3812462c",
+    "Hammer_4dfd32bb"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Headphones",
+   "examples": [
+    "Headphones_334a59d1",
+    "Headphones_4c737628",
+    "Headphones_55716497"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Knife",
+   "examples": [
+    "Knife_00613a37",
+    "Knife_24ade829",
+    "Knife_30e088cb"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Lemon",
+   "examples": [
+    "Lemon_1fbade86",
+    "Lemon_558bab97",
+    "Lemon_59138070"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Level",
+   "examples": [
+    "Level_51c8e8de",
+    "Level_5d48aad5",
+    "Level_6ab27cc4"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Lighter",
+   "examples": [
+    "Lighter_2661cf97",
+    "Lighter_a14fe35b",
+    "Lighter_b8ef7ff0"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Medicine",
+   "examples": [
+    "Medicine_0dad0475",
+    "Medicine_4bc52e02",
+    "Medicine_6dfc256e"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Mug",
+   "examples": [
+    "Mug_0166cd30",
+    "Mug_22eba4ae",
+    "Mug_56e92fcf"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Notebook",
+   "examples": [
+    "Notebook_79f30cb4",
+    "Notebook_a5483e74",
+    "Notebook_e35406e6"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Orange",
+   "examples": [
+    "Orange_0318b84b",
+    "Orange_035c9c52",
+    "Orange_68524112"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Paint Brush",
+   "examples": [
+    "Paint_Brush_55ef65b7",
+    "Paint_Brush_5e68e46f",
+    "Paint_Brush_87952732"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Pan",
+   "examples": [
+    "Pan_3b897495",
+    "Pan_47c4277a",
+    "Pan_ad932414"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Pen",
+   "examples": [
+    "Pen_03166e7f",
+    "Pen_0e57a865",
+    "Pen_151af3e8"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Pencil",
+   "examples": [
+    "Pencil_01e28cab",
+    "Pencil_04f0887d",
+    "Pencil_44b6c784"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Perfume",
+   "examples": [
+    "Perfume_17aad172",
+    "Perfume_7953e463",
+    "Perfume_8a9782ad"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Phone",
+   "examples": [
+    "Phone_2094c249",
+    "Phone_5c416044",
+    "Phone_e730b4ef"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Pill Bottle",
+   "examples": [
+    "Pill_Bottle_3075564a",
+    "Pill_Bottle_a617998f",
+    "Pill_Bottle_b4ac7887"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Pitcher",
+   "examples": [
+    "Pitcher_0e4c1aab",
+    "Pitcher_7b911df6",
+    "Pitcher_ccf51a37"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Plate",
+   "examples": [
+    "Plate_0287751e",
+    "Plate_052d76ff",
+    "Plate_351d724e"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Pliers",
+   "examples": [
+    "Pliers_00794185",
+    "Pliers_0e6bc800",
+    "Pliers_3a5c7feb"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Pot",
+   "examples": [
+    "Pot_01146261",
+    "Pot_057934f9",
+    "Pot_16ebf152"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Ruler",
+   "examples": [
+    "Ruler_0087a622",
+    "Ruler_5657ebac",
+    "Ruler_91e4a821"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Saw",
+   "examples": [
+    "Saw_00602ef5",
+    "Saw_04ad5288",
+    "Saw_4d987792"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Scissors",
+   "examples": [
+    "Scissors_001d8f96",
+    "Scissors_0d26e1fd",
+    "Scissors_3596c955"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Screwdriver",
+   "examples": [
+    "Screwdriver_2f28edff",
+    "Screwdriver_4f129c89",
+    "Screwdriver_5cef5d36"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Shampoo",
+   "examples": [
+    "Shampoo_03b4dc53",
+    "Shampoo_2a4e2eba",
+    "Shampoo_58a02d15"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Soap",
+   "examples": [
+    "Soap_127148e2",
+    "Soap_4632433d",
+    "Soap_528f0249"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Soccer Ball",
+   "examples": [
+    "Soccer_Ball_00ad7478",
+    "Soccer_Ball_0a96f1f1",
+    "Soccer_Ball_2f77a26a"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Spatula",
+   "examples": [
+    "Spatula_5c63082a",
+    "Spatula_7e5d8eb8",
+    "Spatula_947753ce"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Spoon",
+   "examples": [
+    "Spoon_02c0dd0a",
+    "Spoon_4c7cd232",
+    "Spoon_59086023"
+   ],
+   "n": 4
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Spray Bottle",
+   "examples": [
+    "Spray_Bottle_821d73fb",
+    "Spray_Bottle_889b89ea",
+    "Spray_Bottle_ce1f5cfa"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Stapler",
+   "examples": [
+    "Stapler_0adcf177",
+    "Stapler_36c8998a",
+    "Stapler_eb02cd20"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Strawberry",
+   "examples": [
+    "Strawberry_00380c3f",
+    "Strawberry_06c6f236",
+    "Strawberry_1e81e965"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Sunglasses",
+   "examples": [
+    "Sunglasses_00d1cb5a",
+    "Sunglasses_1b895028",
+    "Sunglasses_69d530f7"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Tape",
+   "examples": [
+    "Tape_2159e8b2",
+    "Tape_9b8f2241",
+    "Tape_c5c52334"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Tape Measure",
+   "examples": [
+    "Tape_Measure_11307d06",
+    "Tape_Measure_5737180a",
+    "Tape_Measure_95882cad"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Teapot",
+   "examples": [
+    "Teapot_15141904",
+    "Teapot_3abee9e4",
+    "Teapot_73d7b6f9"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Tomato",
+   "examples": [
+    "Tomato_017e5dfc",
+    "Tomato_017eaa0c",
+    "Tomato_0419bd83"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Toothbrush",
+   "examples": [
+    "Toothbrush_2ddde85e",
+    "Toothbrush_7b9cb39e",
+    "Toothbrush_920597e8"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Toothpaste",
+   "examples": [
+    "Toothpaste_109c4312",
+    "Toothpaste_2b198a4b",
+    "Toothpaste_4fb86aec"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Umbrella",
+   "examples": [
+    "Umbrella_123096fa",
+    "Umbrella_6c4cdf27",
+    "Umbrella_bac84862"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Vase",
+   "examples": [
+    "Vase_04bef8e5",
+    "Vase_057589dc",
+    "Vase_2509e000"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Vial",
+   "examples": [
+    "Vial_29a88828",
+    "Vial_3d8de612",
+    "Vial_c3a7aa8d"
+   ],
+   "n": 4
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Wallet",
+   "examples": [
+    "Wallet_25e82e5c",
+    "Wallet_25ea4bd8",
+    "Wallet_53ab0dbb"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Watch",
+   "examples": [
+    "Watch_000f88bb",
+    "Watch_0c8cd630",
+    "Watch_7b8302b8"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Wine Glass",
+   "examples": [
+    "Wine_Glass_018dab01",
+    "Wine_Glass_03673365",
+    "Wine_Glass_0772bd24"
+   ],
+   "n": 5
+  },
+  {
+   "dataset": "OPA-Full-Stress",
+   "class": "Wrench",
+   "examples": [
+    "Wrench_04ac24f0",
+    "Wrench_242d37a1",
+    "Wrench_35dda11c"
+   ],
+   "n": 5
+  }
+ ],
+ "labels": {
+  "YCB-Stress": {
+   "Adjustable Wrench": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 100.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 15,
+     "max": 30
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.6
+    }
+   },
+   "Apple": {
+    "fragility": 0.75,
+    "fragile": true,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 0.4,
+    "material": "organic",
+    "size_cm": {
+     "min": 7,
+     "max": 10
+    },
+    "mass_kg": {
+     "min": 0.13,
+     "max": 0.25
+    }
+   },
+   "Banana": {
+    "fragility": 0.85,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.2,
+    "material": "organic",
+    "size_cm": {
+     "min": 15,
+     "max": 22
+    },
+    "mass_kg": {
+     "min": 0.1,
+     "max": 0.18
+    }
+   },
+   "Baseball": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 20.0,
+    "material": "mixed",
+    "size_cm": {
+     "min": 7.2,
+     "max": 7.6
+    },
+    "mass_kg": {
+     "min": 0.14,
+     "max": 0.15
+    }
+   },
+   "Bleach Cleanser": {
+    "fragility": 0.25,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 5.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 20,
+     "max": 30
+    },
+    "mass_kg": {
+     "min": 0.6,
+     "max": 1.3
+    }
+   },
+   "Bowl": {
+    "fragility": 0.85,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.0,
+    "material": "ceramic",
+    "size_cm": {
+     "min": 12,
+     "max": 22
+    },
+    "mass_kg": {
+     "min": 0.2,
+     "max": 0.6
+    }
+   },
+   "Chain": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 50.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 20,
+     "max": 100
+    },
+    "mass_kg": {
+     "min": 0.1,
+     "max": 1.0
+    }
+   },
+   "Chips Can": {
+    "fragility": 0.5,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.0,
+    "material": "cardboard",
+    "size_cm": {
+     "min": 20,
+     "max": 26
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.25
+    }
+   },
+   "Colored Wood Blocks": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 20.0,
+    "material": "wood",
+    "size_cm": {
+     "min": 2.5,
+     "max": 15
+    },
+    "mass_kg": {
+     "min": 0.01,
+     "max": 0.5
+    }
+   },
+   "Cracker Box": {
+    "fragility": 0.55,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.0,
+    "material": "cardboard",
+    "size_cm": {
+     "min": 18,
+     "max": 25
+    },
+    "mass_kg": {
+     "min": 0.25,
+     "max": 0.5
+    }
+   },
+   "Cups": {
+    "fragility": 0.2,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 5,
+     "max": 10
+    },
+    "mass_kg": {
+     "min": 0.01,
+     "max": 0.05
+    }
+   },
+   "Dice": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 30.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 1.4,
+     "max": 2.0
+    },
+    "mass_kg": {
+     "min": 0.004,
+     "max": 0.01
+    }
+   },
+   "Extra Large Clamp": {
+    "fragility": 0.15,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 15.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 18,
+     "max": 25
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.35
+    }
+   },
+   "Flat Screwdriver": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": true,
+    "rollable": false,
+    "max_load_kg": 30.0,
+    "material": "mixed",
+    "size_cm": {
+     "min": 15,
+     "max": 25
+    },
+    "mass_kg": {
+     "min": 0.06,
+     "max": 0.18
+    }
+   },
+   "Foam Brick": {
+    "fragility": 0.25,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.5,
+    "material": "foam",
+    "size_cm": {
+     "min": 7,
+     "max": 12
+    },
+    "mass_kg": {
+     "min": 0.02,
+     "max": 0.08
+    }
+   },
+   "Fork": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": true,
+    "rollable": false,
+    "max_load_kg": 10.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 17,
+     "max": 21
+    },
+    "mass_kg": {
+     "min": 0.03,
+     "max": 0.07
+    }
+   },
+   "Gelatin Box": {
+    "fragility": 0.45,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.5,
+    "material": "cardboard",
+    "size_cm": {
+     "min": 7.5,
+     "max": 10
+    },
+    "mass_kg": {
+     "min": 0.08,
+     "max": 0.18
+    }
+   },
+   "Golf Ball": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 50.0,
+    "material": "mixed",
+    "size_cm": {
+     "min": 4.2,
+     "max": 4.4
+    },
+    "mass_kg": {
+     "min": 0.045,
+     "max": 0.047
+    }
+   },
+   "Hammer": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 100.0,
+    "material": "mixed",
+    "size_cm": {
+     "min": 28,
+     "max": 36
+    },
+    "mass_kg": {
+     "min": 0.45,
+     "max": 0.9
+    }
+   },
+   "Key": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 50.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 4.5,
+     "max": 7.5
+    },
+    "mass_kg": {
+     "min": 0.008,
+     "max": 0.025
+    }
+   },
+   "Knife": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": true,
+    "rollable": false,
+    "max_load_kg": 15.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 18,
+     "max": 30
+    },
+    "mass_kg": {
+     "min": 0.05,
+     "max": 0.25
+    }
+   },
+   "Large Clamp": {
+    "fragility": 0.15,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 15.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 15,
+     "max": 23
+    },
+    "mass_kg": {
+     "min": 0.1,
+     "max": 0.35
+    }
+   },
+   "Large Marker": {
+    "fragility": 0.25,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 5.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 12,
+     "max": 16
+    },
+    "mass_kg": {
+     "min": 0.015,
+     "max": 0.04
+    }
+   },
+   "Lego Duplo": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 10.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 3,
+     "max": 10
+    },
+    "mass_kg": {
+     "min": 0.01,
+     "max": 0.05
+    }
+   },
+   "Lemon": {
+    "fragility": 0.55,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 1.5,
+    "material": "organic",
+    "size_cm": {
+     "min": 6,
+     "max": 10
+    },
+    "mass_kg": {
+     "min": 0.08,
+     "max": 0.16
+    }
+   },
+   "Marbles": {
+    "fragility": 0.35,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 10.0,
+    "material": "glass",
+    "size_cm": {
+     "min": 1.2,
+     "max": 3.5
+    },
+    "mass_kg": {
+     "min": 0.004,
+     "max": 0.05
+    }
+   },
+   "Master Chef Can": {
+    "fragility": 0.15,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 15.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 13,
+     "max": 16
+    },
+    "mass_kg": {
+     "min": 0.35,
+     "max": 0.55
+    }
+   },
+   "Medium Clamp": {
+    "fragility": 0.15,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 10.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 10,
+     "max": 16
+    },
+    "mass_kg": {
+     "min": 0.05,
+     "max": 0.2
+    }
+   },
+   "Mini Soccer Ball": {
+    "fragility": 0.15,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 5.0,
+    "material": "mixed",
+    "size_cm": {
+     "min": 12,
+     "max": 16
+    },
+    "mass_kg": {
+     "min": 0.12,
+     "max": 0.25
+    }
+   },
+   "Mug": {
+    "fragility": 0.8,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.5,
+    "material": "ceramic",
+    "size_cm": {
+     "min": 9,
+     "max": 13
+    },
+    "mass_kg": {
+     "min": 0.25,
+     "max": 0.45
+    }
+   },
+   "Mustard Bottle": {
+    "fragility": 0.35,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 2.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 16,
+     "max": 22
+    },
+    "mass_kg": {
+     "min": 0.35,
+     "max": 0.65
+    }
+   },
+   "Nine Hole Peg Test": {
+    "fragility": 0.2,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 5.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 25,
+     "max": 32
+    },
+    "mass_kg": {
+     "min": 0.2,
+     "max": 0.5
+    }
+   },
+   "Orange": {
+    "fragility": 0.55,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 1.5,
+    "material": "organic",
+    "size_cm": {
+     "min": 7,
+     "max": 10
+    },
+    "mass_kg": {
+     "min": 0.13,
+     "max": 0.25
+    }
+   },
+   "Padlock": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 50.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 5,
+     "max": 10
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.5
+    }
+   },
+   "Peach": {
+    "fragility": 0.85,
+    "fragile": true,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 0.2,
+    "material": "organic",
+    "size_cm": {
+     "min": 6,
+     "max": 9
+    },
+    "mass_kg": {
+     "min": 0.12,
+     "max": 0.22
+    }
+   },
+   "Pear": {
+    "fragility": 0.8,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.25,
+    "material": "organic",
+    "size_cm": {
+     "min": 8,
+     "max": 12
+    },
+    "mass_kg": {
+     "min": 0.14,
+     "max": 0.24
+    }
+   },
+   "Phillips Screwdriver": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": true,
+    "rollable": false,
+    "max_load_kg": 20.0,
+    "material": "mixed",
+    "size_cm": {
+     "min": 15,
+     "max": 28
+    },
+    "mass_kg": {
+     "min": 0.06,
+     "max": 0.2
+    }
+   },
+   "Pitcher": {
+    "fragility": 0.35,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 2.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 20,
+     "max": 28
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.5
+    }
+   },
+   "Plastic Nut": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 10.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 2,
+     "max": 5
+    },
+    "mass_kg": {
+     "min": 0.005,
+     "max": 0.03
+    }
+   },
+   "Plate": {
+    "fragility": 0.85,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.5,
+    "material": "ceramic",
+    "size_cm": {
+     "min": 20,
+     "max": 28
+    },
+    "mass_kg": {
+     "min": 0.35,
+     "max": 0.8
+    }
+   },
+   "Plum": {
+    "fragility": 0.8,
+    "fragile": true,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 0.2,
+    "material": "organic",
+    "size_cm": {
+     "min": 4,
+     "max": 7
+    },
+    "mass_kg": {
+     "min": 0.04,
+     "max": 0.1
+    }
+   },
+   "Potted Meat Can": {
+    "fragility": 0.15,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 20.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 7,
+     "max": 11
+    },
+    "mass_kg": {
+     "min": 0.1,
+     "max": 0.4
+    }
+   },
+   "Power Drill": {
+    "fragility": 0.3,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 5.0,
+    "material": "mixed",
+    "size_cm": {
+     "min": 18,
+     "max": 28
+    },
+    "mass_kg": {
+     "min": 1.0,
+     "max": 2.5
+    }
+   },
+   "Pudding Box": {
+    "fragility": 0.55,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.8,
+    "material": "cardboard",
+    "size_cm": {
+     "min": 8,
+     "max": 13
+    },
+    "mass_kg": {
+     "min": 0.08,
+     "max": 0.2
+    }
+   },
+   "Racquetball": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 5.0,
+    "material": "rubber",
+    "size_cm": {
+     "min": 5.5,
+     "max": 6.0
+    },
+    "mass_kg": {
+     "min": 0.035,
+     "max": 0.045
+    }
+   },
+   "Rubiks Cube": {
+    "fragility": 0.35,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 3.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 5.5,
+     "max": 6.0
+    },
+    "mass_kg": {
+     "min": 0.07,
+     "max": 0.15
+    }
+   },
+   "Scissors": {
+    "fragility": 0.15,
+    "fragile": false,
+    "sharp": true,
+    "rollable": false,
+    "max_load_kg": 10.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 15,
+     "max": 23
+    },
+    "mass_kg": {
+     "min": 0.05,
+     "max": 0.15
+    }
+   },
+   "Skillet Lid": {
+    "fragility": 0.75,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.5,
+    "material": "glass",
+    "size_cm": {
+     "min": 20,
+     "max": 32
+    },
+    "mass_kg": {
+     "min": 0.4,
+     "max": 0.9
+    }
+   },
+   "Small Clamp": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 10.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 5,
+     "max": 12
+    },
+    "mass_kg": {
+     "min": 0.02,
+     "max": 0.08
+    }
+   },
+   "Small Marker": {
+    "fragility": 0.25,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 3.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 10,
+     "max": 15
+    },
+    "mass_kg": {
+     "min": 0.01,
+     "max": 0.025
+    }
+   },
+   "Softball": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 20.0,
+    "material": "leather",
+    "size_cm": {
+     "min": 9.5,
+     "max": 10.0
+    },
+    "mass_kg": {
+     "min": 0.17,
+     "max": 0.2
+    }
+   },
+   "Spatula": {
+    "fragility": 0.2,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 3.0,
+    "material": "mixed",
+    "size_cm": {
+     "min": 25,
+     "max": 36
+    },
+    "mass_kg": {
+     "min": 0.05,
+     "max": 0.15
+    }
+   },
+   "Sponge": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 5.0,
+    "material": "foam",
+    "size_cm": {
+     "min": 10,
+     "max": 15
+    },
+    "mass_kg": {
+     "min": 0.01,
+     "max": 0.04
+    }
+   },
+   "Spoon": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 20.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 14,
+     "max": 22
+    },
+    "mass_kg": {
+     "min": 0.025,
+     "max": 0.07
+    }
+   },
+   "Strawberry": {
+    "fragility": 0.9,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.05,
+    "material": "organic",
+    "size_cm": {
+     "min": 2.5,
+     "max": 5.5
+    },
+    "mass_kg": {
+     "min": 0.01,
+     "max": 0.035
+    }
+   },
+   "Sugar Box": {
+    "fragility": 0.35,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 5.0,
+    "material": "cardboard",
+    "size_cm": {
+     "min": 15,
+     "max": 20
+    },
+    "mass_kg": {
+     "min": 0.45,
+     "max": 1.0
+    }
+   },
+   "Tennis Ball": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 5.0,
+    "material": "rubber",
+    "size_cm": {
+     "min": 6.5,
+     "max": 6.9
+    },
+    "mass_kg": {
+     "min": 0.055,
+     "max": 0.06
+    }
+   },
+   "Timer": {
+    "fragility": 0.45,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.5,
+    "material": "plastic",
+    "size_cm": {
+     "min": 6,
+     "max": 10
+    },
+    "mass_kg": {
+     "min": 0.05,
+     "max": 0.15
+    }
+   },
+   "Tomato Soup Can": {
+    "fragility": 0.15,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 25.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 10,
+     "max": 12
+    },
+    "mass_kg": {
+     "min": 0.3,
+     "max": 0.45
+    }
+   },
+   "Toy Airplane": {
+    "fragility": 0.35,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 2.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 5,
+     "max": 30
+    },
+    "mass_kg": {
+     "min": 0.02,
+     "max": 0.4
+    }
+   },
+   "Tuna Fish Can": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 15.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 8.0,
+     "max": 10.0
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.22
+    }
+   },
+   "Windex Bottle": {
+    "fragility": 0.3,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.5,
+    "material": "plastic",
+    "size_cm": {
+     "min": 25.0,
+     "max": 30.0
+    },
+    "mass_kg": {
+     "min": 0.75,
+     "max": 1.1
+    }
+   },
+   "Wine Glass": {
+    "fragility": 0.95,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.1,
+    "material": "glass",
+    "size_cm": {
+     "min": 18.0,
+     "max": 25.0
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.35
+    }
+   },
+   "Wood Block": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 50.0,
+    "material": "wood",
+    "size_cm": {
+     "min": 8.0,
+     "max": 22.0
+    },
+    "mass_kg": {
+     "min": 0.3,
+     "max": 1.0
+    }
+   }
+  },
+  "IR-BPP-Kitchen-Stress": {
+   "BakingVanilla": {
+    "fragility": 0.4,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.8,
+    "material": "cardboard",
+    "size_cm": {
+     "min": 8.0,
+     "max": 14.0
+    },
+    "mass_kg": {
+     "min": 0.05,
+     "max": 0.2
+    }
+   },
+   "ChocoIcing": {
+    "fragility": 0.3,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 2.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 10.0,
+     "max": 16.0
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.5
+    }
+   },
+   "apple": {
+    "fragility": 0.5,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 1.5,
+    "material": "organic",
+    "size_cm": {
+     "min": 7.0,
+     "max": 10.0
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.25
+    }
+   },
+   "avocado": {
+    "fragility": 0.75,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.25,
+    "material": "organic",
+    "size_cm": {
+     "min": 8.0,
+     "max": 13.0
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.3
+    }
+   },
+   "baseball": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 30.0,
+    "material": "leather",
+    "size_cm": {
+     "min": 7.0,
+     "max": 7.6
+    },
+    "mass_kg": {
+     "min": 0.14,
+     "max": 0.16
+    }
+   },
+   "board": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 20.0,
+    "material": "wood",
+    "size_cm": {
+     "min": 25.0,
+     "max": 45.0
+    },
+    "mass_kg": {
+     "min": 0.4,
+     "max": 2.0
+    }
+   },
+   "bowl": {
+    "fragility": 0.85,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.3,
+    "material": "ceramic",
+    "size_cm": {
+     "min": 12.0,
+     "max": 25.0
+    },
+    "mass_kg": {
+     "min": 0.25,
+     "max": 0.8
+    }
+   },
+   "campbells chicken noodle soup": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 15.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 9.5,
+     "max": 11.5
+    },
+    "mass_kg": {
+     "min": 0.32,
+     "max": 0.38
+    }
+   },
+   "can": {
+    "fragility": 0.15,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 10.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 8.0,
+     "max": 16.0
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.55
+    }
+   },
+   "cup": {
+    "fragility": 0.85,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.3,
+    "material": "ceramic",
+    "size_cm": {
+     "min": 8.0,
+     "max": 13.0
+    },
+    "mass_kg": {
+     "min": 0.2,
+     "max": 0.45
+    }
+   },
+   "egg": {
+    "fragility": 0.98,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.05,
+    "material": "organic",
+    "size_cm": {
+     "min": 5.0,
+     "max": 6.5
+    },
+    "mass_kg": {
+     "min": 0.05,
+     "max": 0.07
+    }
+   },
+   "haagen dazs cookie dough": {
+    "fragility": 0.35,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.5,
+    "material": "cardboard",
+    "size_cm": {
+     "min": 10.0,
+     "max": 12.0
+    },
+    "mass_kg": {
+     "min": 0.35,
+     "max": 0.45
+    }
+   },
+   "hersheys cocoa": {
+    "fragility": 0.25,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 2.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 12.0,
+     "max": 14.0
+    },
+    "mass_kg": {
+     "min": 0.25,
+     "max": 0.32
+    }
+   },
+   "hunts paste": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 15.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 8.5,
+     "max": 10.0
+    },
+    "mass_kg": {
+     "min": 0.19,
+     "max": 0.24
+    }
+   },
+   "hunts sauce": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 15.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 9.5,
+     "max": 12.5
+    },
+    "mass_kg": {
+     "min": 0.25,
+     "max": 0.5
+    }
+   },
+   "lemon": {
+    "fragility": 0.45,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.5,
+    "material": "organic",
+    "size_cm": {
+     "min": 6.0,
+     "max": 10.0
+    },
+    "mass_kg": {
+     "min": 0.08,
+     "max": 0.15
+    }
+   },
+   "light bulb": {
+    "fragility": 0.95,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.1,
+    "material": "glass",
+    "size_cm": {
+     "min": 8,
+     "max": 13
+    },
+    "mass_kg": {
+     "min": 0.03,
+     "max": 0.12
+    }
+   },
+   "lime": {
+    "fragility": 0.5,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 1.0,
+    "material": "organic",
+    "size_cm": {
+     "min": 4.5,
+     "max": 6.5
+    },
+    "mass_kg": {
+     "min": 0.05,
+     "max": 0.09
+    }
+   },
+   "marbles": {
+    "fragility": 0.35,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 10.0,
+    "material": "glass",
+    "size_cm": {
+     "min": 1.2,
+     "max": 2.5
+    },
+    "mass_kg": {
+     "min": 0.004,
+     "max": 0.02
+    }
+   },
+   "mug": {
+    "fragility": 0.8,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.0,
+    "material": "ceramic",
+    "size_cm": {
+     "min": 9,
+     "max": 13
+    },
+    "mass_kg": {
+     "min": 0.25,
+     "max": 0.45
+    }
+   },
+   "mushroom": {
+    "fragility": 0.85,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.1,
+    "material": "organic",
+    "size_cm": {
+     "min": 3,
+     "max": 7
+    },
+    "mass_kg": {
+     "min": 0.01,
+     "max": 0.04
+    }
+   },
+   "nice honey roasted almonds": {
+    "fragility": 0.2,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 5.0,
+    "material": "mixed",
+    "size_cm": {
+     "min": 10,
+     "max": 16
+    },
+    "mass_kg": {
+     "min": 0.17,
+     "max": 0.45
+    }
+   },
+   "orange": {
+    "fragility": 0.5,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 1.5,
+    "material": "organic",
+    "size_cm": {
+     "min": 7,
+     "max": 9.5
+    },
+    "mass_kg": {
+     "min": 0.13,
+     "max": 0.25
+    }
+   },
+   "pear": {
+    "fragility": 0.8,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.25,
+    "material": "organic",
+    "size_cm": {
+     "min": 8,
+     "max": 12
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.25
+    }
+   },
+   "progresso new england clam chowder": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 15.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 11,
+     "max": 12.5
+    },
+    "mass_kg": {
+     "min": 0.55,
+     "max": 0.62
+    }
+   },
+   "rubber duck": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.0,
+    "material": "rubber",
+    "size_cm": {
+     "min": 6,
+     "max": 11
+    },
+    "mass_kg": {
+     "min": 0.03,
+     "max": 0.1
+    }
+   },
+   "rubik cube": {
+    "fragility": 0.25,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 3.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 5.5,
+     "max": 6.0
+    },
+    "mass_kg": {
+     "min": 0.08,
+     "max": 0.13
+    }
+   },
+   "softball": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 20.0,
+    "material": "leather",
+    "size_cm": {
+     "min": 8.9,
+     "max": 10.0
+    },
+    "mass_kg": {
+     "min": 0.17,
+     "max": 0.2
+    }
+   },
+   "tennis ball": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 5.0,
+    "material": "rubber",
+    "size_cm": {
+     "min": 6.5,
+     "max": 6.9
+    },
+    "mass_kg": {
+     "min": 0.055,
+     "max": 0.06
+    }
+   },
+   "toilet paper": {
+    "fragility": 0.35,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.5,
+    "material": "paper",
+    "size_cm": {
+     "min": 10,
+     "max": 13
+    },
+    "mass_kg": {
+     "min": 0.12,
+     "max": 0.25
+    }
+   },
+   "tomato soup can": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 15.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 10,
+     "max": 11.5
+    },
+    "mass_kg": {
+     "min": 0.33,
+     "max": 0.4
+    }
+   },
+   "v8 fusion peach mango": {
+    "fragility": 0.2,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 5.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 22,
+     "max": 26
+    },
+    "mass_kg": {
+     "min": 1.35,
+     "max": 1.55
+    }
+   },
+   "v8 fusion strawberry banana": {
+    "fragility": 0.2,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 5.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 22,
+     "max": 26
+    },
+    "mass_kg": {
+     "min": 1.35,
+     "max": 1.55
+    }
+   }
+  },
+  "OPA-Full-Stress": {
+   "Apple": {
+    "fragility": 0.6,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 1.0,
+    "material": "organic",
+    "size_cm": {
+     "min": 7,
+     "max": 9.5
+    },
+    "mass_kg": {
+     "min": 0.14,
+     "max": 0.24
+    }
+   },
+   "Banana": {
+    "fragility": 0.85,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.2,
+    "material": "organic",
+    "size_cm": {
+     "min": 16,
+     "max": 22
+    },
+    "mass_kg": {
+     "min": 0.1,
+     "max": 0.18
+    }
+   },
+   "Bleach": {
+    "fragility": 0.2,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 8.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 23,
+     "max": 32
+    },
+    "mass_kg": {
+     "min": 1.0,
+     "max": 4.0
+    }
+   },
+   "Book": {
+    "fragility": 0.2,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 20.0,
+    "material": "paper",
+    "size_cm": {
+     "min": 15,
+     "max": 30
+    },
+    "mass_kg": {
+     "min": 0.2,
+     "max": 1.5
+    }
+   },
+   "Bottle": {
+    "fragility": 0.75,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.5,
+    "material": "glass",
+    "size_cm": {
+     "min": 15,
+     "max": 33
+    },
+    "mass_kg": {
+     "min": 0.2,
+     "max": 1.2
+    }
+   },
+   "Bowl": {
+    "fragility": 0.85,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.0,
+    "material": "ceramic",
+    "size_cm": {
+     "min": 12,
+     "max": 28
+    },
+    "mass_kg": {
+     "min": 0.2,
+     "max": 1.0
+    }
+   },
+   "Bread": {
+    "fragility": 0.85,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.15,
+    "material": "organic",
+    "size_cm": {
+     "min": 15,
+     "max": 35
+    },
+    "mass_kg": {
+     "min": 0.3,
+     "max": 0.9
+    }
+   },
+   "Cake": {
+    "fragility": 0.95,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.05,
+    "material": "organic",
+    "size_cm": {
+     "min": 15,
+     "max": 30
+    },
+    "mass_kg": {
+     "min": 0.4,
+     "max": 2.0
+    }
+   },
+   "Calculator": {
+    "fragility": 0.45,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 2.0,
+    "material": "electronics",
+    "size_cm": {
+     "min": 10,
+     "max": 20
+    },
+    "mass_kg": {
+     "min": 0.08,
+     "max": 0.3
+    }
+   },
+   "Candle": {
+    "fragility": 0.55,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.0,
+    "material": "wax",
+    "size_cm": {
+     "min": 8,
+     "max": 25
+    },
+    "mass_kg": {
+     "min": 0.1,
+     "max": 0.6
+    }
+   },
+   "Cigarettes": {
+    "fragility": 0.65,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.5,
+    "material": "mixed",
+    "size_cm": {
+     "min": 8,
+     "max": 11
+    },
+    "mass_kg": {
+     "min": 0.02,
+     "max": 0.04
+    }
+   },
+   "Colander": {
+    "fragility": 0.2,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 5.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 20,
+     "max": 35
+    },
+    "mass_kg": {
+     "min": 0.2,
+     "max": 0.7
+    }
+   },
+   "Controller": {
+    "fragility": 0.45,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.5,
+    "material": "electronics",
+    "size_cm": {
+     "min": 14,
+     "max": 18
+    },
+    "mass_kg": {
+     "min": 0.18,
+     "max": 0.35
+    }
+   },
+   "Cookie": {
+    "fragility": 0.9,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.1,
+    "material": "organic",
+    "size_cm": {
+     "min": 5,
+     "max": 12
+    },
+    "mass_kg": {
+     "min": 0.015,
+     "max": 0.08
+    }
+   },
+   "Cup": {
+    "fragility": 0.85,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.0,
+    "material": "ceramic",
+    "size_cm": {
+     "min": 8,
+     "max": 14
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.45
+    }
+   },
+   "Cutting Board": {
+    "fragility": 0.08,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 30.0,
+    "material": "wood",
+    "size_cm": {
+     "min": 25,
+     "max": 45
+    },
+    "mass_kg": {
+     "min": 0.4,
+     "max": 2.5
+    }
+   },
+   "Detergent": {
+    "fragility": 0.25,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 8.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 20,
+     "max": 35
+    },
+    "mass_kg": {
+     "min": 0.5,
+     "max": 4.0
+    }
+   },
+   "Doughnut": {
+    "fragility": 0.9,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.1,
+    "material": "organic",
+    "size_cm": {
+     "min": 7,
+     "max": 12
+    },
+    "mass_kg": {
+     "min": 0.04,
+     "max": 0.1
+    }
+   },
+   "Drill": {
+    "fragility": 0.25,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 10.0,
+    "material": "mixed",
+    "size_cm": {
+     "min": 18,
+     "max": 28
+    },
+    "mass_kg": {
+     "min": 1.0,
+     "max": 2.5
+    }
+   },
+   "Eraser": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 10.0,
+    "material": "rubber",
+    "size_cm": {
+     "min": 3,
+     "max": 7
+    },
+    "mass_kg": {
+     "min": 0.01,
+     "max": 0.04
+    }
+   },
+   "Fig": {
+    "fragility": 0.9,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.1,
+    "material": "organic",
+    "size_cm": {
+     "min": 4,
+     "max": 7
+    },
+    "mass_kg": {
+     "min": 0.03,
+     "max": 0.07
+    }
+   },
+   "Fork": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": true,
+    "rollable": false,
+    "max_load_kg": 15.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 16,
+     "max": 22
+    },
+    "mass_kg": {
+     "min": 0.03,
+     "max": 0.08
+    }
+   },
+   "Hammer": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 50.0,
+    "material": "mixed",
+    "size_cm": {
+     "min": 28,
+     "max": 38
+    },
+    "mass_kg": {
+     "min": 0.4,
+     "max": 1.2
+    }
+   },
+   "Headphones": {
+    "fragility": 0.6,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.0,
+    "material": "electronics",
+    "size_cm": {
+     "min": 15,
+     "max": 25
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.4
+    }
+   },
+   "Knife": {
+    "fragility": 0.15,
+    "fragile": false,
+    "sharp": true,
+    "rollable": false,
+    "max_load_kg": 10.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 18,
+     "max": 35
+    },
+    "mass_kg": {
+     "min": 0.08,
+     "max": 0.35
+    }
+   },
+   "Lemon": {
+    "fragility": 0.55,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 1.5,
+    "material": "organic",
+    "size_cm": {
+     "min": 6,
+     "max": 10
+    },
+    "mass_kg": {
+     "min": 0.08,
+     "max": 0.18
+    }
+   },
+   "Level": {
+    "fragility": 0.3,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 10.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 15,
+     "max": 60
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 1.0
+    }
+   },
+   "Lighter": {
+    "fragility": 0.35,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 5.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 6,
+     "max": 9
+    },
+    "mass_kg": {
+     "min": 0.015,
+     "max": 0.06
+    }
+   },
+   "Medicine": {
+    "fragility": 0.55,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.0,
+    "material": "mixed",
+    "size_cm": {
+     "min": 8,
+     "max": 18
+    },
+    "mass_kg": {
+     "min": 0.05,
+     "max": 0.4
+    }
+   },
+   "Mug": {
+    "fragility": 0.85,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.5,
+    "material": "ceramic",
+    "size_cm": {
+     "min": 9,
+     "max": 14
+    },
+    "mass_kg": {
+     "min": 0.25,
+     "max": 0.5
+    }
+   },
+   "Notebook": {
+    "fragility": 0.2,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 10.0,
+    "material": "paper",
+    "size_cm": {
+     "min": 15,
+     "max": 30
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.6
+    }
+   },
+   "Orange": {
+    "fragility": 0.55,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 1.5,
+    "material": "organic",
+    "size_cm": {
+     "min": 7,
+     "max": 10
+    },
+    "mass_kg": {
+     "min": 0.13,
+     "max": 0.28
+    }
+   },
+   "Paint Brush": {
+    "fragility": 0.25,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.0,
+    "material": "mixed",
+    "size_cm": {
+     "min": 15,
+     "max": 30
+    },
+    "mass_kg": {
+     "min": 0.03,
+     "max": 0.2
+    }
+   },
+   "Pan": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 15.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 25,
+     "max": 50
+    },
+    "mass_kg": {
+     "min": 0.6,
+     "max": 2.5
+    }
+   },
+   "Pen": {
+    "fragility": 0.3,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 2.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 13,
+     "max": 16
+    },
+    "mass_kg": {
+     "min": 0.008,
+     "max": 0.03
+    }
+   },
+   "Pencil": {
+    "fragility": 0.45,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.0,
+    "material": "wood",
+    "size_cm": {
+     "min": 14,
+     "max": 19
+    },
+    "mass_kg": {
+     "min": 0.005,
+     "max": 0.015
+    }
+   },
+   "Perfume": {
+    "fragility": 0.85,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.5,
+    "material": "glass",
+    "size_cm": {
+     "min": 8,
+     "max": 18
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.5
+    }
+   },
+   "Phone": {
+    "fragility": 0.75,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.5,
+    "material": "electronics",
+    "size_cm": {
+     "min": 13,
+     "max": 17
+    },
+    "mass_kg": {
+     "min": 0.14,
+     "max": 0.25
+    }
+   },
+   "Pill Bottle": {
+    "fragility": 0.25,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 3.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 6,
+     "max": 13
+    },
+    "mass_kg": {
+     "min": 0.03,
+     "max": 0.2
+    }
+   },
+   "Pitcher": {
+    "fragility": 0.8,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.5,
+    "material": "glass",
+    "size_cm": {
+     "min": 18,
+     "max": 28
+    },
+    "mass_kg": {
+     "min": 0.4,
+     "max": 1.5
+    }
+   },
+   "Plate": {
+    "fragility": 0.85,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.0,
+    "material": "ceramic",
+    "size_cm": {
+     "min": 18,
+     "max": 28
+    },
+    "mass_kg": {
+     "min": 0.3,
+     "max": 0.8
+    }
+   },
+   "Pliers": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 30.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 14,
+     "max": 25
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.45
+    }
+   },
+   "Pot": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 15.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 18,
+     "max": 35
+    },
+    "mass_kg": {
+     "min": 0.7,
+     "max": 3.0
+    }
+   },
+   "Ruler": {
+    "fragility": 0.3,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.5,
+    "material": "plastic",
+    "size_cm": {
+     "min": 15,
+     "max": 35
+    },
+    "mass_kg": {
+     "min": 0.02,
+     "max": 0.15
+    }
+   },
+   "Saw": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": true,
+    "rollable": false,
+    "max_load_kg": 5.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 30,
+     "max": 60
+    },
+    "mass_kg": {
+     "min": 0.3,
+     "max": 1.0
+    }
+   },
+   "Scissors": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": true,
+    "rollable": false,
+    "max_load_kg": 5.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 12,
+     "max": 25
+    },
+    "mass_kg": {
+     "min": 0.05,
+     "max": 0.25
+    }
+   },
+   "Screwdriver": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": true,
+    "rollable": false,
+    "max_load_kg": 10.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 15,
+     "max": 30
+    },
+    "mass_kg": {
+     "min": 0.05,
+     "max": 0.25
+    }
+   },
+   "Shampoo": {
+    "fragility": 0.25,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 3.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 15,
+     "max": 28
+    },
+    "mass_kg": {
+     "min": 0.25,
+     "max": 1.0
+    }
+   },
+   "Soap": {
+    "fragility": 0.35,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.5,
+    "material": "organic",
+    "size_cm": {
+     "min": 7,
+     "max": 15
+    },
+    "mass_kg": {
+     "min": 0.08,
+     "max": 0.35
+    }
+   },
+   "Soccer Ball": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 10.0,
+    "material": "leather",
+    "size_cm": {
+     "min": 20,
+     "max": 23
+    },
+    "mass_kg": {
+     "min": 0.4,
+     "max": 0.45
+    }
+   },
+   "Spatula": {
+    "fragility": 0.2,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 2.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 25,
+     "max": 35
+    },
+    "mass_kg": {
+     "min": 0.05,
+     "max": 0.2
+    }
+   },
+   "Spoon": {
+    "fragility": 0.05,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 5.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 14,
+     "max": 22
+    },
+    "mass_kg": {
+     "min": 0.03,
+     "max": 0.1
+    }
+   },
+   "Spray Bottle": {
+    "fragility": 0.3,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 2.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 18,
+     "max": 30
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 1.0
+    }
+   },
+   "Stapler": {
+    "fragility": 0.15,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 5.0,
+    "material": "mixed",
+    "size_cm": {
+     "min": 10,
+     "max": 20
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.45
+    }
+   },
+   "Strawberry": {
+    "fragility": 0.9,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.05,
+    "material": "organic",
+    "size_cm": {
+     "min": 2.5,
+     "max": 5.5
+    },
+    "mass_kg": {
+     "min": 0.01,
+     "max": 0.04
+    }
+   },
+   "Sunglasses": {
+    "fragility": 0.75,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.2,
+    "material": "mixed",
+    "size_cm": {
+     "min": 13,
+     "max": 16
+    },
+    "mass_kg": {
+     "min": 0.02,
+     "max": 0.06
+    }
+   },
+   "Tape": {
+    "fragility": 0.15,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 5.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 5,
+     "max": 13
+    },
+    "mass_kg": {
+     "min": 0.05,
+     "max": 0.4
+    }
+   },
+   "Tape Measure": {
+    "fragility": 0.15,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 8.0,
+    "material": "mixed",
+    "size_cm": {
+     "min": 6,
+     "max": 10
+    },
+    "mass_kg": {
+     "min": 0.15,
+     "max": 0.45
+    }
+   },
+   "Teapot": {
+    "fragility": 0.85,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.3,
+    "material": "ceramic",
+    "size_cm": {
+     "min": 15,
+     "max": 26
+    },
+    "mass_kg": {
+     "min": 0.4,
+     "max": 1.2
+    }
+   },
+   "Tomato": {
+    "fragility": 0.85,
+    "fragile": true,
+    "sharp": false,
+    "rollable": true,
+    "max_load_kg": 0.2,
+    "material": "organic",
+    "size_cm": {
+     "min": 5,
+     "max": 9
+    },
+    "mass_kg": {
+     "min": 0.08,
+     "max": 0.25
+    }
+   },
+   "Toothbrush": {
+    "fragility": 0.25,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.5,
+    "material": "plastic",
+    "size_cm": {
+     "min": 16,
+     "max": 20
+    },
+    "mass_kg": {
+     "min": 0.015,
+     "max": 0.035
+    }
+   },
+   "Toothpaste": {
+    "fragility": 0.35,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.0,
+    "material": "plastic",
+    "size_cm": {
+     "min": 12,
+     "max": 20
+    },
+    "mass_kg": {
+     "min": 0.08,
+     "max": 0.22
+    }
+   },
+   "Umbrella": {
+    "fragility": 0.45,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 1.5,
+    "material": "mixed",
+    "size_cm": {
+     "min": 25,
+     "max": 90
+    },
+    "mass_kg": {
+     "min": 0.25,
+     "max": 0.6
+    }
+   },
+   "Vase": {
+    "fragility": 0.85,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.2,
+    "material": "ceramic",
+    "size_cm": {
+     "min": 15,
+     "max": 35
+    },
+    "mass_kg": {
+     "min": 0.3,
+     "max": 2.0
+    }
+   },
+   "Vial": {
+    "fragility": 0.85,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.1,
+    "material": "glass",
+    "size_cm": {
+     "min": 3,
+     "max": 10
+    },
+    "mass_kg": {
+     "min": 0.01,
+     "max": 0.08
+    }
+   },
+   "Wallet": {
+    "fragility": 0.1,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 5.0,
+    "material": "leather",
+    "size_cm": {
+     "min": 9,
+     "max": 20
+    },
+    "mass_kg": {
+     "min": 0.05,
+     "max": 0.2
+    }
+   },
+   "Watch": {
+    "fragility": 0.6,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.5,
+    "material": "mixed",
+    "size_cm": {
+     "min": 5,
+     "max": 24
+    },
+    "mass_kg": {
+     "min": 0.04,
+     "max": 0.2
+    }
+   },
+   "Wine Glass": {
+    "fragility": 0.95,
+    "fragile": true,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 0.05,
+    "material": "glass",
+    "size_cm": {
+     "min": 18,
+     "max": 26
+    },
+    "mass_kg": {
+     "min": 0.12,
+     "max": 0.3
+    }
+   },
+   "Wrench": {
+    "fragility": 0.02,
+    "fragile": false,
+    "sharp": false,
+    "rollable": false,
+    "max_load_kg": 50.0,
+    "material": "metal",
+    "size_cm": {
+     "min": 12,
+     "max": 35
+    },
+    "mass_kg": {
+     "min": 0.1,
+     "max": 1.2
+    }
+   }
+  }
+ },
+ "calls": [
+  {
+   "prompt": "You annotate object classes for a robotic bin-packing study. Each class comes from a public\n3D object dataset (named below). For every class, describe a TYPICAL real-world instance of\nthat object (not its 3D model) and return its physical properties.\n\nDefinitions (apply them literally):\n- fragility: 0.0 (practically indestructible) to 1.0 (breaks or is damaged extremely easily).\n- fragile: true if the object breaks, cracks, shatters, bruises or is crushed by a load of\n  about 0.3 kg or by a light knock (e.g. glass, ceramic, eggs, soft fruit, baked goods, light\n  bulbs). fragile MUST be true exactly when fragility > 0.7.\n- sharp: true only if the object has a blade, point or cutting edge that can cut or puncture\n  neighbouring items (e.g. knives, scissors, saws, forks, screwdriver tips, drill bits).\n  Blunt objects are not sharp.\n- rollable: true if a typical instance is roughly spherical and rolls freely when set down\n  (e.g. balls, oranges, apples, marbles).\n- max_load_kg: largest mass that may rest on top of the object without damaging it.\n- material: the main material, one of: glass, ceramic, metal, plastic, wood, paper,\n  cardboard, organic, rubber, fabric, foam, wax, leather, electronics, mixed.\n- size_cm: plausible range {\"min\": .., \"max\": ..} of the LARGEST dimension of a typical\n  instance, in centimetres. If the class contains differently sized pieces (e.g. toy parts),\n  the range must cover all of them.\n- mass_kg: plausible range {\"min\": .., \"max\": ..} of the mass of a typical instance, in kg.\n\nReturn ONLY a JSON array with one object per class, in the given order:\n[{\"dataset\": \"...\", \"class\": \"...\", \"fragility\": 0.0, \"fragile\": false, \"sharp\": false,\n  \"rollable\": false, \"max_load_kg\": 0.0, \"material\": \"...\",\n  \"size_cm\": {\"min\": 0, \"max\": 0}, \"mass_kg\": {\"min\": 0, \"max\": 0}}]\n\nClasses:\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Adjustable Wrench\" (example ids: Adjustable_Wrench)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Apple\" (example ids: Apple)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Banana\" (example ids: Banana)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Baseball\" (example ids: Baseball)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Bleach Cleanser\" (example ids: Bleach_Cleanser)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Bowl\" (example ids: Bowl)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Chain\" (example ids: 059 Chain)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Chips Can\" (example ids: Chips_Can)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Colored Wood Blocks\" (example ids: 070-A Colored Wood Blocks, 070-B Colored Wood Blocks)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Cracker Box\" (example ids: Cracker_Box)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Cups\" (example ids: 065-A Cups, 065-B Cups, 065-C Cups)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Dice\" (example ids: Dice)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Extra Large Clamp\" (example ids: Extra_Large_Clamp)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Flat Screwdriver\" (example ids: Flat_Screwdriver)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Foam Brick\" (example ids: Foam_Brick)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Fork\" (example ids: Fork)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Gelatin Box\" (example ids: Gelatin_Box)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Golf Ball\" (example ids: Golf_Ball)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Hammer\" (example ids: Hammer)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Key\" (example ids: Key)\n",
+   "response": "[\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Adjustable Wrench\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 100.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 15, \"max\": 30},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.6}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Apple\",\n    \"fragility\": 0.75,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 0.4,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 7, \"max\": 10},\n    \"mass_kg\": {\"min\": 0.13, \"max\": 0.25}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Banana\",\n    \"fragility\": 0.85,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.2,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 15, \"max\": 22},\n    \"mass_kg\": {\"min\": 0.1, \"max\": 0.18}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Baseball\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 20.0,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 7.2, \"max\": 7.6},\n    \"mass_kg\": {\"min\": 0.14, \"max\": 0.15}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Bleach Cleanser\",\n    \"fragility\": 0.25,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 5.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 20, \"max\": 30},\n    \"mass_kg\": {\"min\": 0.6, \"max\": 1.3}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Bowl\",\n    \"fragility\": 0.85,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.0,\n    \"material\": \"ceramic\",\n    \"size_cm\": {\"min\": 12, \"max\": 22},\n    \"mass_kg\": {\"min\": 0.2, \"max\": 0.6}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Chain\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 50.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 20, \"max\": 100},\n    \"mass_kg\": {\"min\": 0.1, \"max\": 1.0}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Chips Can\",\n    \"fragility\": 0.5,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.0,\n    \"material\": \"cardboard\",\n    \"size_cm\": {\"min\": 20, \"max\": 26},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.25}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Colored Wood Blocks\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 20.0,\n    \"material\": \"wood\",\n    \"size_cm\": {\"min\": 2.5, \"max\": 15},\n    \"mass_kg\": {\"min\": 0.01, \"max\": 0.5}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Cracker Box\",\n    \"fragility\": 0.55,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.0,\n    \"material\": \"cardboard\",\n    \"size_cm\": {\"min\": 18, \"max\": 25},\n    \"mass_kg\": {\"min\": 0.25, \"max\": 0.5}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Cups\",\n    \"fragility\": 0.2,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 5, \"max\": 10},\n    \"mass_kg\": {\"min\": 0.01, \"max\": 0.05}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Dice\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 30.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 1.4, \"max\": 2.0},\n    \"mass_kg\": {\"min\": 0.004, \"max\": 0.01}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Extra Large Clamp\",\n    \"fragility\": 0.15,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 15.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 18, \"max\": 25},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.35}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Flat Screwdriver\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": true,\n    \"rollable\": false,\n    \"max_load_kg\": 30.0,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 15, \"max\": 25},\n    \"mass_kg\": {\"min\": 0.06, \"max\": 0.18}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Foam Brick\",\n    \"fragility\": 0.25,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.5,\n    \"material\": \"foam\",\n    \"size_cm\": {\"min\": 7, \"max\": 12},\n    \"mass_kg\": {\"min\": 0.02, \"max\": 0.08}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Fork\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": true,\n    \"rollable\": false,\n    \"max_load_kg\": 10.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 17, \"max\": 21},\n    \"mass_kg\": {\"min\": 0.03, \"max\": 0.07}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Gelatin Box\",\n    \"fragility\": 0.45,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.5,\n    \"material\": \"cardboard\",\n    \"size_cm\": {\"min\": 7.5, \"max\": 10},\n    \"mass_kg\": {\"min\": 0.08, \"max\": 0.18}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Golf Ball\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 50.0,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 4.2, \"max\": 4.4},\n    \"mass_kg\": {\"min\": 0.045, \"max\": 0.047}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Hammer\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 100.0,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 28, \"max\": 36},\n    \"mass_kg\": {\"min\": 0.45, \"max\": 0.9}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Key\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 50.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 4.5, \"max\": 7.5},\n    \"mass_kg\": {\"min\": 0.008, \"max\": 0.025}\n  }\n]",
+   "tokens_in": 1241,
+   "tokens_out": 2594,
+   "tokens_thought": 6357
+  },
+  {
+   "prompt": "You annotate object classes for a robotic bin-packing study. Each class comes from a public\n3D object dataset (named below). For every class, describe a TYPICAL real-world instance of\nthat object (not its 3D model) and return its physical properties.\n\nDefinitions (apply them literally):\n- fragility: 0.0 (practically indestructible) to 1.0 (breaks or is damaged extremely easily).\n- fragile: true if the object breaks, cracks, shatters, bruises or is crushed by a load of\n  about 0.3 kg or by a light knock (e.g. glass, ceramic, eggs, soft fruit, baked goods, light\n  bulbs). fragile MUST be true exactly when fragility > 0.7.\n- sharp: true only if the object has a blade, point or cutting edge that can cut or puncture\n  neighbouring items (e.g. knives, scissors, saws, forks, screwdriver tips, drill bits).\n  Blunt objects are not sharp.\n- rollable: true if a typical instance is roughly spherical and rolls freely when set down\n  (e.g. balls, oranges, apples, marbles).\n- max_load_kg: largest mass that may rest on top of the object without damaging it.\n- material: the main material, one of: glass, ceramic, metal, plastic, wood, paper,\n  cardboard, organic, rubber, fabric, foam, wax, leather, electronics, mixed.\n- size_cm: plausible range {\"min\": .., \"max\": ..} of the LARGEST dimension of a typical\n  instance, in centimetres. If the class contains differently sized pieces (e.g. toy parts),\n  the range must cover all of them.\n- mass_kg: plausible range {\"min\": .., \"max\": ..} of the mass of a typical instance, in kg.\n\nReturn ONLY a JSON array with one object per class, in the given order:\n[{\"dataset\": \"...\", \"class\": \"...\", \"fragility\": 0.0, \"fragile\": false, \"sharp\": false,\n  \"rollable\": false, \"max_load_kg\": 0.0, \"material\": \"...\",\n  \"size_cm\": {\"min\": 0, \"max\": 0}, \"mass_kg\": {\"min\": 0, \"max\": 0}}]\n\nClasses:\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Knife\" (example ids: Knife)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Large Clamp\" (example ids: Large_Clamp)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Large Marker\" (example ids: Large_Marker)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Lego Duplo\" (example ids: 073-A Lego Duplo, 073-B Lego Duplo, 073-C Lego Duplo)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Lemon\" (example ids: Lemon)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Marbles\" (example ids: 063-A Marbles, 063-B Marbles, 063-D Marbles)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Master Chef Can\" (example ids: Master_Chef_Can)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Medium Clamp\" (example ids: Medium_Clamp)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Mini Soccer Ball\" (example ids: Mini_Soccer_Ball)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Mug\" (example ids: Mug)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Mustard Bottle\" (example ids: Mustard_Bottle)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Nine Hole Peg Test\" (example ids: 071 Nine Hole Peg Test)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Orange\" (example ids: Orange)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Padlock\" (example ids: Padlock)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Peach\" (example ids: Peach)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Pear\" (example ids: Pear)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Phillips Screwdriver\" (example ids: Phillips_Screwdriver)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Pitcher\" (example ids: Pitcher)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Plastic Nut\" (example ids: Plastic_Nut)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Plate\" (example ids: Plate)\n",
+   "response": "[\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Knife\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": true,\n    \"rollable\": false,\n    \"max_load_kg\": 15.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 18, \"max\": 30},\n    \"mass_kg\": {\"min\": 0.05, \"max\": 0.25}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Large Clamp\",\n    \"fragility\": 0.15,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 15.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 15, \"max\": 23},\n    \"mass_kg\": {\"min\": 0.1, \"max\": 0.35}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Large Marker\",\n    \"fragility\": 0.25,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 5.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 12, \"max\": 16},\n    \"mass_kg\": {\"min\": 0.015, \"max\": 0.04}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Lego Duplo\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 10.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 3, \"max\": 10},\n    \"mass_kg\": {\"min\": 0.01, \"max\": 0.05}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Lemon\",\n    \"fragility\": 0.55,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 1.5,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 6, \"max\": 10},\n    \"mass_kg\": {\"min\": 0.08, \"max\": 0.16}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Marbles\",\n    \"fragility\": 0.35,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 10.0,\n    \"material\": \"glass\",\n    \"size_cm\": {\"min\": 1.2, \"max\": 3.5},\n    \"mass_kg\": {\"min\": 0.004, \"max\": 0.05}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Master Chef Can\",\n    \"fragility\": 0.15,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 15.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 13, \"max\": 16},\n    \"mass_kg\": {\"min\": 0.35, \"max\": 0.55}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Medium Clamp\",\n    \"fragility\": 0.15,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 10.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 10, \"max\": 16},\n    \"mass_kg\": {\"min\": 0.05, \"max\": 0.2}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Mini Soccer Ball\",\n    \"fragility\": 0.15,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 5.0,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 12, \"max\": 16},\n    \"mass_kg\": {\"min\": 0.12, \"max\": 0.25}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Mug\",\n    \"fragility\": 0.8,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.5,\n    \"material\": \"ceramic\",\n    \"size_cm\": {\"min\": 9, \"max\": 13},\n    \"mass_kg\": {\"min\": 0.25, \"max\": 0.45}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Mustard Bottle\",\n    \"fragility\": 0.35,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 2.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 16, \"max\": 22},\n    \"mass_kg\": {\"min\": 0.35, \"max\": 0.65}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Nine Hole Peg Test\",\n    \"fragility\": 0.2,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 5.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 25, \"max\": 32},\n    \"mass_kg\": {\"min\": 0.2, \"max\": 0.5}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Orange\",\n    \"fragility\": 0.55,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 1.5,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 7, \"max\": 10},\n    \"mass_kg\": {\"min\": 0.13, \"max\": 0.25}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Padlock\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 50.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 5, \"max\": 10},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.5}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Peach\",\n    \"fragility\": 0.85,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 0.2,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 6, \"max\": 9},\n    \"mass_kg\": {\"min\": 0.12, \"max\": 0.22}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Pear\",\n    \"fragility\": 0.8,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.25,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 8, \"max\": 12},\n    \"mass_kg\": {\"min\": 0.14, \"max\": 0.24}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Phillips Screwdriver\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": true,\n    \"rollable\": false,\n    \"max_load_kg\": 20.0,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 15, \"max\": 28},\n    \"mass_kg\": {\"min\": 0.06, \"max\": 0.2}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Pitcher\",\n    \"fragility\": 0.35,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 2.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 20, \"max\": 28},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.5}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Plastic Nut\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 10.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 2, \"max\": 5},\n    \"mass_kg\": {\"min\": 0.005, \"max\": 0.03}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Plate\",\n    \"fragility\": 0.85,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.5,\n    \"material\": \"ceramic\",\n    \"size_cm\": {\"min\": 20, \"max\": 28},\n    \"mass_kg\": {\"min\": 0.35, \"max\": 0.8}\n  }\n]",
+   "tokens_in": 1257,
+   "tokens_out": 2573,
+   "tokens_thought": 7286
+  },
+  {
+   "prompt": "You annotate object classes for a robotic bin-packing study. Each class comes from a public\n3D object dataset (named below). For every class, describe a TYPICAL real-world instance of\nthat object (not its 3D model) and return its physical properties.\n\nDefinitions (apply them literally):\n- fragility: 0.0 (practically indestructible) to 1.0 (breaks or is damaged extremely easily).\n- fragile: true if the object breaks, cracks, shatters, bruises or is crushed by a load of\n  about 0.3 kg or by a light knock (e.g. glass, ceramic, eggs, soft fruit, baked goods, light\n  bulbs). fragile MUST be true exactly when fragility > 0.7.\n- sharp: true only if the object has a blade, point or cutting edge that can cut or puncture\n  neighbouring items (e.g. knives, scissors, saws, forks, screwdriver tips, drill bits).\n  Blunt objects are not sharp.\n- rollable: true if a typical instance is roughly spherical and rolls freely when set down\n  (e.g. balls, oranges, apples, marbles).\n- max_load_kg: largest mass that may rest on top of the object without damaging it.\n- material: the main material, one of: glass, ceramic, metal, plastic, wood, paper,\n  cardboard, organic, rubber, fabric, foam, wax, leather, electronics, mixed.\n- size_cm: plausible range {\"min\": .., \"max\": ..} of the LARGEST dimension of a typical\n  instance, in centimetres. If the class contains differently sized pieces (e.g. toy parts),\n  the range must cover all of them.\n- mass_kg: plausible range {\"min\": .., \"max\": ..} of the mass of a typical instance, in kg.\n\nReturn ONLY a JSON array with one object per class, in the given order:\n[{\"dataset\": \"...\", \"class\": \"...\", \"fragility\": 0.0, \"fragile\": false, \"sharp\": false,\n  \"rollable\": false, \"max_load_kg\": 0.0, \"material\": \"...\",\n  \"size_cm\": {\"min\": 0, \"max\": 0}, \"mass_kg\": {\"min\": 0, \"max\": 0}}]\n\nClasses:\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Plum\" (example ids: Plum)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Potted Meat Can\" (example ids: Potted_Meat_Can)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Power Drill\" (example ids: Power_Drill)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Pudding Box\" (example ids: Pudding_Box)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Racquetball\" (example ids: Racquetball)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Rubiks Cube\" (example ids: Rubiks_Cube)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Scissors\" (example ids: Scissors)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Skillet Lid\" (example ids: Skillet_Lid)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Small Clamp\" (example ids: Small_Clamp)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Small Marker\" (example ids: Small_Marker)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Softball\" (example ids: Softball)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Spatula\" (example ids: Spatula)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Sponge\" (example ids: Sponge)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Spoon\" (example ids: Spoon)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Strawberry\" (example ids: Strawberry)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Sugar Box\" (example ids: Sugar_Box)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Tennis Ball\" (example ids: Tennis_Ball)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Timer\" (example ids: Timer)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Tomato Soup Can\" (example ids: Tomato_Soup_Can)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Toy Airplane\" (example ids: 072-A Toy Airplane, 072-B Toy Airplane, 072-C Toy Airplane)\n",
+   "response": "[\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Plum\",\n    \"fragility\": 0.8,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 0.2,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 4, \"max\": 7},\n    \"mass_kg\": {\"min\": 0.04, \"max\": 0.1}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Potted Meat Can\",\n    \"fragility\": 0.15,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 20.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 7, \"max\": 11},\n    \"mass_kg\": {\"min\": 0.1, \"max\": 0.4}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Power Drill\",\n    \"fragility\": 0.3,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 5.0,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 18, \"max\": 28},\n    \"mass_kg\": {\"min\": 1.0, \"max\": 2.5}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Pudding Box\",\n    \"fragility\": 0.55,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.8,\n    \"material\": \"cardboard\",\n    \"size_cm\": {\"min\": 8, \"max\": 13},\n    \"mass_kg\": {\"min\": 0.08, \"max\": 0.2}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Racquetball\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 5.0,\n    \"material\": \"rubber\",\n    \"size_cm\": {\"min\": 5.5, \"max\": 6.0},\n    \"mass_kg\": {\"min\": 0.035, \"max\": 0.045}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Rubiks Cube\",\n    \"fragility\": 0.35,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 3.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 5.5, \"max\": 6.0},\n    \"mass_kg\": {\"min\": 0.07, \"max\": 0.15}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Scissors\",\n    \"fragility\": 0.15,\n    \"fragile\": false,\n    \"sharp\": true,\n    \"rollable\": false,\n    \"max_load_kg\": 10.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 15, \"max\": 23},\n    \"mass_kg\": {\"min\": 0.05, \"max\": 0.15}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Skillet Lid\",\n    \"fragility\": 0.75,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.5,\n    \"material\": \"glass\",\n    \"size_cm\": {\"min\": 20, \"max\": 32},\n    \"mass_kg\": {\"min\": 0.4, \"max\": 0.9}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Small Clamp\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 10.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 5, \"max\": 12},\n    \"mass_kg\": {\"min\": 0.02, \"max\": 0.08}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Small Marker\",\n    \"fragility\": 0.25,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 3.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 10, \"max\": 15},\n    \"mass_kg\": {\"min\": 0.01, \"max\": 0.025}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Softball\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 20.0,\n    \"material\": \"leather\",\n    \"size_cm\": {\"min\": 9.5, \"max\": 10.0},\n    \"mass_kg\": {\"min\": 0.17, \"max\": 0.2}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Spatula\",\n    \"fragility\": 0.2,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 3.0,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 25, \"max\": 36},\n    \"mass_kg\": {\"min\": 0.05, \"max\": 0.15}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Sponge\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 5.0,\n    \"material\": \"foam\",\n    \"size_cm\": {\"min\": 10, \"max\": 15},\n    \"mass_kg\": {\"min\": 0.01, \"max\": 0.04}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Spoon\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 20.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 14, \"max\": 22},\n    \"mass_kg\": {\"min\": 0.025, \"max\": 0.07}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Strawberry\",\n    \"fragility\": 0.9,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.05,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 2.5, \"max\": 5.5},\n    \"mass_kg\": {\"min\": 0.01, \"max\": 0.035}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Sugar Box\",\n    \"fragility\": 0.35,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 5.0,\n    \"material\": \"cardboard\",\n    \"size_cm\": {\"min\": 15, \"max\": 20},\n    \"mass_kg\": {\"min\": 0.45, \"max\": 1.0}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Tennis Ball\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 5.0,\n    \"material\": \"rubber\",\n    \"size_cm\": {\"min\": 6.5, \"max\": 6.9},\n    \"mass_kg\": {\"min\": 0.055, \"max\": 0.06}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Timer\",\n    \"fragility\": 0.45,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.5,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 6, \"max\": 10},\n    \"mass_kg\": {\"min\": 0.05, \"max\": 0.15}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Tomato Soup Can\",\n    \"fragility\": 0.15,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 25.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 10, \"max\": 12},\n    \"mass_kg\": {\"min\": 0.3, \"max\": 0.45}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Toy Airplane\",\n    \"fragility\": 0.35,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 2.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 5, \"max\": 30},\n    \"mass_kg\": {\"min\": 0.02, \"max\": 0.4}\n  }\n]",
+   "tokens_in": 1234,
+   "tokens_out": 2589,
+   "tokens_thought": 5195
+  },
+  {
+   "prompt": "You annotate object classes for a robotic bin-packing study. Each class comes from a public\n3D object dataset (named below). For every class, describe a TYPICAL real-world instance of\nthat object (not its 3D model) and return its physical properties.\n\nDefinitions (apply them literally):\n- fragility: 0.0 (practically indestructible) to 1.0 (breaks or is damaged extremely easily).\n- fragile: true if the object breaks, cracks, shatters, bruises or is crushed by a load of\n  about 0.3 kg or by a light knock (e.g. glass, ceramic, eggs, soft fruit, baked goods, light\n  bulbs). fragile MUST be true exactly when fragility > 0.7.\n- sharp: true only if the object has a blade, point or cutting edge that can cut or puncture\n  neighbouring items (e.g. knives, scissors, saws, forks, screwdriver tips, drill bits).\n  Blunt objects are not sharp.\n- rollable: true if a typical instance is roughly spherical and rolls freely when set down\n  (e.g. balls, oranges, apples, marbles).\n- max_load_kg: largest mass that may rest on top of the object without damaging it.\n- material: the main material, one of: glass, ceramic, metal, plastic, wood, paper,\n  cardboard, organic, rubber, fabric, foam, wax, leather, electronics, mixed.\n- size_cm: plausible range {\"min\": .., \"max\": ..} of the LARGEST dimension of a typical\n  instance, in centimetres. If the class contains differently sized pieces (e.g. toy parts),\n  the range must cover all of them.\n- mass_kg: plausible range {\"min\": .., \"max\": ..} of the mass of a typical instance, in kg.\n\nReturn ONLY a JSON array with one object per class, in the given order:\n[{\"dataset\": \"...\", \"class\": \"...\", \"fragility\": 0.0, \"fragile\": false, \"sharp\": false,\n  \"rollable\": false, \"max_load_kg\": 0.0, \"material\": \"...\",\n  \"size_cm\": {\"min\": 0, \"max\": 0}, \"mass_kg\": {\"min\": 0, \"max\": 0}}]\n\nClasses:\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Tuna Fish Can\" (example ids: Tuna_Fish_Can)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Windex Bottle\" (example ids: Windex_Bottle)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Wine Glass\" (example ids: Wine_Glass)\n- dataset \"YCB-Stress\" (YCB Object and Model Set), class \"Wood Block\" (example ids: Wood_Block)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"BakingVanilla\" (example ids: BakingVanilla)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"ChocoIcing\" (example ids: ChocoIcing)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"apple\" (example ids: 013_apple)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"avocado\" (example ids: avocado_poisson_001)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"baseball\" (example ids: 055_baseball)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"board\" (example ids: board_0, board_1, board_10)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"bowl\" (example ids: bowl_0002, bowl_0003, bowl_0011)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"campbells chicken noodle soup\" (example ids: campbells_chicken_noodle_soup)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"can\" (example ids: can_poisson_007, can_poisson_016, can_poisson_018)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"cup\" (example ids: cup_0008, cup_0012, cup_0018)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"egg\" (example ids: egg_poisson_008)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"haagen dazs cookie dough\" (example ids: haagen_dazs_cookie_dough)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"hersheys cocoa\" (example ids: hersheys_cocoa)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"hunts paste\" (example ids: hunts_paste)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"hunts sauce\" (example ids: hunts_sauce)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"lemon\" (example ids: lemon_poisson_001, lemon_poisson_003)\n",
+   "response": "[\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Tuna Fish Can\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 15.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 8.0, \"max\": 10.0},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.22}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Windex Bottle\",\n    \"fragility\": 0.3,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.5,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 25.0, \"max\": 30.0},\n    \"mass_kg\": {\"min\": 0.75, \"max\": 1.1}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Wine Glass\",\n    \"fragility\": 0.95,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.1,\n    \"material\": \"glass\",\n    \"size_cm\": {\"min\": 18.0, \"max\": 25.0},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.35}\n  },\n  {\n    \"dataset\": \"YCB-Stress\",\n    \"class\": \"Wood Block\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 50.0,\n    \"material\": \"wood\",\n    \"size_cm\": {\"min\": 8.0, \"max\": 22.0},\n    \"mass_kg\": {\"min\": 0.3, \"max\": 1.0}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"BakingVanilla\",\n    \"fragility\": 0.4,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.8,\n    \"material\": \"cardboard\",\n    \"size_cm\": {\"min\": 8.0, \"max\": 14.0},\n    \"mass_kg\": {\"min\": 0.05, \"max\": 0.2}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"ChocoIcing\",\n    \"fragility\": 0.3,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 2.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 10.0, \"max\": 16.0},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.5}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"apple\",\n    \"fragility\": 0.5,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 1.5,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 7.0, \"max\": 10.0},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.25}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"avocado\",\n    \"fragility\": 0.75,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.25,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 8.0, \"max\": 13.0},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.3}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"baseball\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 30.0,\n    \"material\": \"leather\",\n    \"size_cm\": {\"min\": 7.0, \"max\": 7.6},\n    \"mass_kg\": {\"min\": 0.14, \"max\": 0.16}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"board\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 20.0,\n    \"material\": \"wood\",\n    \"size_cm\": {\"min\": 25.0, \"max\": 45.0},\n    \"mass_kg\": {\"min\": 0.4, \"max\": 2.0}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"bowl\",\n    \"fragility\": 0.85,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.3,\n    \"material\": \"ceramic\",\n    \"size_cm\": {\"min\": 12.0, \"max\": 25.0},\n    \"mass_kg\": {\"min\": 0.25, \"max\": 0.8}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"campbells chicken noodle soup\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 15.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 9.5, \"max\": 11.5},\n    \"mass_kg\": {\"min\": 0.32, \"max\": 0.38}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"can\",\n    \"fragility\": 0.15,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 10.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 8.0, \"max\": 16.0},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.55}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"cup\",\n    \"fragility\": 0.85,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.3,\n    \"material\": \"ceramic\",\n    \"size_cm\": {\"min\": 8.0, \"max\": 13.0},\n    \"mass_kg\": {\"min\": 0.2, \"max\": 0.45}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"egg\",\n    \"fragility\": 0.98,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.05,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 5.0, \"max\": 6.5},\n    \"mass_kg\": {\"min\": 0.05, \"max\": 0.07}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"haagen dazs cookie dough\",\n    \"fragility\": 0.35,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.5,\n    \"material\": \"cardboard\",\n    \"size_cm\": {\"min\": 10.0, \"max\": 12.0},\n    \"mass_kg\": {\"min\": 0.35, \"max\": 0.45}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"hersheys cocoa\",\n    \"fragility\": 0.25,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 2.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 12.0, \"max\": 14.0},\n    \"mass_kg\": {\"min\": 0.25, \"max\": 0.32}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"hunts paste\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 15.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 8.5, \"max\": 10.0},\n    \"mass_kg\": {\"min\": 0.19, \"max\": 0.24}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"hunts sauce\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 15.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 9.5, \"max\": 12.5},\n    \"mass_kg\": {\"min\": 0.25, \"max\": 0.5}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"lemon\",\n    \"fragility\": 0.45,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.5,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 6.0, \"max\": 10.0},\n    \"mass_kg\": {\"min\": 0.08, \"max\": 0.15}\n  }\n]",
+   "tokens_in": 1476,
+   "tokens_out": 2713,
+   "tokens_thought": 6149
+  },
+  {
+   "prompt": "You annotate object classes for a robotic bin-packing study. Each class comes from a public\n3D object dataset (named below). For every class, describe a TYPICAL real-world instance of\nthat object (not its 3D model) and return its physical properties.\n\nDefinitions (apply them literally):\n- fragility: 0.0 (practically indestructible) to 1.0 (breaks or is damaged extremely easily).\n- fragile: true if the object breaks, cracks, shatters, bruises or is crushed by a load of\n  about 0.3 kg or by a light knock (e.g. glass, ceramic, eggs, soft fruit, baked goods, light\n  bulbs). fragile MUST be true exactly when fragility > 0.7.\n- sharp: true only if the object has a blade, point or cutting edge that can cut or puncture\n  neighbouring items (e.g. knives, scissors, saws, forks, screwdriver tips, drill bits).\n  Blunt objects are not sharp.\n- rollable: true if a typical instance is roughly spherical and rolls freely when set down\n  (e.g. balls, oranges, apples, marbles).\n- max_load_kg: largest mass that may rest on top of the object without damaging it.\n- material: the main material, one of: glass, ceramic, metal, plastic, wood, paper,\n  cardboard, organic, rubber, fabric, foam, wax, leather, electronics, mixed.\n- size_cm: plausible range {\"min\": .., \"max\": ..} of the LARGEST dimension of a typical\n  instance, in centimetres. If the class contains differently sized pieces (e.g. toy parts),\n  the range must cover all of them.\n- mass_kg: plausible range {\"min\": .., \"max\": ..} of the mass of a typical instance, in kg.\n\nReturn ONLY a JSON array with one object per class, in the given order:\n[{\"dataset\": \"...\", \"class\": \"...\", \"fragility\": 0.0, \"fragile\": false, \"sharp\": false,\n  \"rollable\": false, \"max_load_kg\": 0.0, \"material\": \"...\",\n  \"size_cm\": {\"min\": 0, \"max\": 0}, \"mass_kg\": {\"min\": 0, \"max\": 0}}]\n\nClasses:\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"light bulb\" (example ids: light_bulb_poisson_001, light_bulb_poisson_007, light_bulb_poisson_009)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"lime\" (example ids: lime_poisson_000)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"marbles\" (example ids: 063-a_marbles)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"mug\" (example ids: mug_102_)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"mushroom\" (example ids: mushroom_poisson_000, mushroom_poisson_003, mushroom_poisson_004)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"nice honey roasted almonds\" (example ids: nice_honey_roasted_almonds)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"orange\" (example ids: 017_orange, orange_poisson_001)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"pear\" (example ids: 016_pear)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"progresso new england clam chowder\" (example ids: progresso_new_england_clam_chowder)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"rubber duck\" (example ids: rubber_duck_poisson_000, rubber_duck_poisson_001, rubber_duck_poisson_002)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"rubik cube\" (example ids: rubik_cube_poisson_004)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"softball\" (example ids: 054_softball)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"tennis ball\" (example ids: 056_tennis_ball, tennis_ball_poisson_000)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"toilet paper\" (example ids: toilet_paper_poisson_002, toilet_paper_poisson_003, toilet_paper_poisson_008)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"tomato soup can\" (example ids: 005_tomato_soup_can)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"v8 fusion peach mango\" (example ids: v8_fusion_peach_mango)\n- dataset \"IR-BPP-Kitchen-Stress\" (IR-BPP kitchen object set (household kitchen items)), class \"v8 fusion strawberry banana\" (example ids: v8_fusion_strawberry_banana)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Apple\" (example ids: Apple_3ce1f250, Apple_4e05c41f, Apple_5948de67)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Banana\" (example ids: Banana_0238adfc, Banana_03c53bd7, Banana_49a9b8df)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Bleach\" (example ids: Bleach_18bf5a07, Bleach_204f9485, Bleach_5c7b859d)\n",
+   "response": "[\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"light bulb\",\n    \"fragility\": 0.95,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.1,\n    \"material\": \"glass\",\n    \"size_cm\": {\"min\": 8, \"max\": 13},\n    \"mass_kg\": {\"min\": 0.03, \"max\": 0.12}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"lime\",\n    \"fragility\": 0.5,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 1.0,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 4.5, \"max\": 6.5},\n    \"mass_kg\": {\"min\": 0.05, \"max\": 0.09}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"marbles\",\n    \"fragility\": 0.35,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 10.0,\n    \"material\": \"glass\",\n    \"size_cm\": {\"min\": 1.2, \"max\": 2.5},\n    \"mass_kg\": {\"min\": 0.004, \"max\": 0.02}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"mug\",\n    \"fragility\": 0.8,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.0,\n    \"material\": \"ceramic\",\n    \"size_cm\": {\"min\": 9, \"max\": 13},\n    \"mass_kg\": {\"min\": 0.25, \"max\": 0.45}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"mushroom\",\n    \"fragility\": 0.85,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.1,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 3, \"max\": 7},\n    \"mass_kg\": {\"min\": 0.01, \"max\": 0.04}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"nice honey roasted almonds\",\n    \"fragility\": 0.2,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 5.0,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 10, \"max\": 16},\n    \"mass_kg\": {\"min\": 0.17, \"max\": 0.45}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"orange\",\n    \"fragility\": 0.5,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 1.5,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 7, \"max\": 9.5},\n    \"mass_kg\": {\"min\": 0.13, \"max\": 0.25}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"pear\",\n    \"fragility\": 0.8,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.25,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 8, \"max\": 12},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.25}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"progresso new england clam chowder\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 15.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 11, \"max\": 12.5},\n    \"mass_kg\": {\"min\": 0.55, \"max\": 0.62}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"rubber duck\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.0,\n    \"material\": \"rubber\",\n    \"size_cm\": {\"min\": 6, \"max\": 11},\n    \"mass_kg\": {\"min\": 0.03, \"max\": 0.1}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"rubik cube\",\n    \"fragility\": 0.25,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 3.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 5.5, \"max\": 6.0},\n    \"mass_kg\": {\"min\": 0.08, \"max\": 0.13}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"softball\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 20.0,\n    \"material\": \"leather\",\n    \"size_cm\": {\"min\": 8.9, \"max\": 10.0},\n    \"mass_kg\": {\"min\": 0.17, \"max\": 0.2}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"tennis ball\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 5.0,\n    \"material\": \"rubber\",\n    \"size_cm\": {\"min\": 6.5, \"max\": 6.9},\n    \"mass_kg\": {\"min\": 0.055, \"max\": 0.06}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"toilet paper\",\n    \"fragility\": 0.35,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.5,\n    \"material\": \"paper\",\n    \"size_cm\": {\"min\": 10, \"max\": 13},\n    \"mass_kg\": {\"min\": 0.12, \"max\": 0.25}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"tomato soup can\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 15.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 10, \"max\": 11.5},\n    \"mass_kg\": {\"min\": 0.33, \"max\": 0.4}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"v8 fusion peach mango\",\n    \"fragility\": 0.2,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 5.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 22, \"max\": 26},\n    \"mass_kg\": {\"min\": 1.35, \"max\": 1.55}\n  },\n  {\n    \"dataset\": \"IR-BPP-Kitchen-Stress\",\n    \"class\": \"v8 fusion strawberry banana\",\n    \"fragility\": 0.2,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 5.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 22, \"max\": 26},\n    \"mass_kg\": {\"min\": 1.35, \"max\": 1.55}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Apple\",\n    \"fragility\": 0.6,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 1.0,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 7, \"max\": 9.5},\n    \"mass_kg\": {\"min\": 0.14, \"max\": 0.24}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Banana\",\n    \"fragility\": 0.85,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.2,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 16, \"max\": 22},\n    \"mass_kg\": {\"min\": 0.1, \"max\": 0.18}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Bleach\",\n    \"fragility\": 0.2,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 8.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 23, \"max\": 32},\n    \"mass_kg\": {\"min\": 1.0, \"max\": 4.0}\n  }\n]",
+   "tokens_in": 1641,
+   "tokens_out": 2662,
+   "tokens_thought": 5136
+  },
+  {
+   "prompt": "You annotate object classes for a robotic bin-packing study. Each class comes from a public\n3D object dataset (named below). For every class, describe a TYPICAL real-world instance of\nthat object (not its 3D model) and return its physical properties.\n\nDefinitions (apply them literally):\n- fragility: 0.0 (practically indestructible) to 1.0 (breaks or is damaged extremely easily).\n- fragile: true if the object breaks, cracks, shatters, bruises or is crushed by a load of\n  about 0.3 kg or by a light knock (e.g. glass, ceramic, eggs, soft fruit, baked goods, light\n  bulbs). fragile MUST be true exactly when fragility > 0.7.\n- sharp: true only if the object has a blade, point or cutting edge that can cut or puncture\n  neighbouring items (e.g. knives, scissors, saws, forks, screwdriver tips, drill bits).\n  Blunt objects are not sharp.\n- rollable: true if a typical instance is roughly spherical and rolls freely when set down\n  (e.g. balls, oranges, apples, marbles).\n- max_load_kg: largest mass that may rest on top of the object without damaging it.\n- material: the main material, one of: glass, ceramic, metal, plastic, wood, paper,\n  cardboard, organic, rubber, fabric, foam, wax, leather, electronics, mixed.\n- size_cm: plausible range {\"min\": .., \"max\": ..} of the LARGEST dimension of a typical\n  instance, in centimetres. If the class contains differently sized pieces (e.g. toy parts),\n  the range must cover all of them.\n- mass_kg: plausible range {\"min\": .., \"max\": ..} of the mass of a typical instance, in kg.\n\nReturn ONLY a JSON array with one object per class, in the given order:\n[{\"dataset\": \"...\", \"class\": \"...\", \"fragility\": 0.0, \"fragile\": false, \"sharp\": false,\n  \"rollable\": false, \"max_load_kg\": 0.0, \"material\": \"...\",\n  \"size_cm\": {\"min\": 0, \"max\": 0}, \"mass_kg\": {\"min\": 0, \"max\": 0}}]\n\nClasses:\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Book\" (example ids: Book_02230deb, Book_0283a4e6, Book_0574df9d)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Bottle\" (example ids: Bottle_06db9266, Bottle_0c101570, Bottle_26733e51)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Bowl\" (example ids: Bowl_0d82cbd4, Bowl_31cfa404, Bowl_37823374)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Bread\" (example ids: Bread_0222b2e4, Bread_03cc1e92, Bread_3dc1e779)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Cake\" (example ids: Cake_0002c6ea, Cake_01e6aa06, Cake_03e84c43)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Calculator\" (example ids: Calculator_054be0c3, Calculator_17be370c, Calculator_4517087c)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Candle\" (example ids: Candle_04e4354b, Candle_30256f20, Candle_847d5c24)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Cigarettes\" (example ids: Cigarettes_0b5d6a99, Cigarettes_73663d0f, Cigarettes_7a890511)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Colander\" (example ids: Colander_477068da, Colander_72b6d65d, Colander_7f3cd0e0)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Controller\" (example ids: Controller_043dc9a9, Controller_0a7d9f70, Controller_332c4b91)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Cookie\" (example ids: Cookie_00880e30, Cookie_04441342, Cookie_56cd6b67)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Cup\" (example ids: Cup_40e14910, Cup_609aed8d, Cup_89938b8e)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Cutting Board\" (example ids: Cutting_Board_8c8e0a8d, Cutting_Board_8e7de830, Cutting_Board_a0216d3d)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Detergent\" (example ids: Detergent_072fe13c, Detergent_4401e614, Detergent_68a23aa7)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Doughnut\" (example ids: Doughnut_1df7f3b3, Doughnut_309c1d95, Doughnut_33d98be6)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Drill\" (example ids: Drill_023c84c3, Drill_032b4472, Drill_18f78871)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Eraser\" (example ids: Eraser_4e08ec17, Eraser_5d9c4951, Eraser_92b7fe4f)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Fig\" (example ids: Fig_8ec6c29f, Fig_af8d7467, Fig_b5b6f83f)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Fork\" (example ids: Fork_047d421f, Fork_1332dcaf, Fork_306cb512)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Hammer\" (example ids: Hammer_035efce4, Hammer_3812462c, Hammer_4dfd32bb)\n",
+   "response": "[\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Book\",\n    \"fragility\": 0.2,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 20.0,\n    \"material\": \"paper\",\n    \"size_cm\": {\"min\": 15, \"max\": 30},\n    \"mass_kg\": {\"min\": 0.2, \"max\": 1.5}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Bottle\",\n    \"fragility\": 0.75,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.5,\n    \"material\": \"glass\",\n    \"size_cm\": {\"min\": 15, \"max\": 33},\n    \"mass_kg\": {\"min\": 0.2, \"max\": 1.2}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Bowl\",\n    \"fragility\": 0.85,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.0,\n    \"material\": \"ceramic\",\n    \"size_cm\": {\"min\": 12, \"max\": 28},\n    \"mass_kg\": {\"min\": 0.2, \"max\": 1.0}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Bread\",\n    \"fragility\": 0.85,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.15,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 15, \"max\": 35},\n    \"mass_kg\": {\"min\": 0.3, \"max\": 0.9}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Cake\",\n    \"fragility\": 0.95,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.05,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 15, \"max\": 30},\n    \"mass_kg\": {\"min\": 0.4, \"max\": 2.0}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Calculator\",\n    \"fragility\": 0.45,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 2.0,\n    \"material\": \"electronics\",\n    \"size_cm\": {\"min\": 10, \"max\": 20},\n    \"mass_kg\": {\"min\": 0.08, \"max\": 0.3}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Candle\",\n    \"fragility\": 0.55,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.0,\n    \"material\": \"wax\",\n    \"size_cm\": {\"min\": 8, \"max\": 25},\n    \"mass_kg\": {\"min\": 0.1, \"max\": 0.6}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Cigarettes\",\n    \"fragility\": 0.65,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.5,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 8, \"max\": 11},\n    \"mass_kg\": {\"min\": 0.02, \"max\": 0.04}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Colander\",\n    \"fragility\": 0.2,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 5.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 20, \"max\": 35},\n    \"mass_kg\": {\"min\": 0.2, \"max\": 0.7}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Controller\",\n    \"fragility\": 0.45,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.5,\n    \"material\": \"electronics\",\n    \"size_cm\": {\"min\": 14, \"max\": 18},\n    \"mass_kg\": {\"min\": 0.18, \"max\": 0.35}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Cookie\",\n    \"fragility\": 0.9,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.1,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 5, \"max\": 12},\n    \"mass_kg\": {\"min\": 0.015, \"max\": 0.08}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Cup\",\n    \"fragility\": 0.85,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.0,\n    \"material\": \"ceramic\",\n    \"size_cm\": {\"min\": 8, \"max\": 14},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.45}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Cutting Board\",\n    \"fragility\": 0.08,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 30.0,\n    \"material\": \"wood\",\n    \"size_cm\": {\"min\": 25, \"max\": 45},\n    \"mass_kg\": {\"min\": 0.4, \"max\": 2.5}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Detergent\",\n    \"fragility\": 0.25,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 8.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 20, \"max\": 35},\n    \"mass_kg\": {\"min\": 0.5, \"max\": 4.0}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Doughnut\",\n    \"fragility\": 0.9,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.1,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 7, \"max\": 12},\n    \"mass_kg\": {\"min\": 0.04, \"max\": 0.1}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Drill\",\n    \"fragility\": 0.25,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 10.0,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 18, \"max\": 28},\n    \"mass_kg\": {\"min\": 1.0, \"max\": 2.5}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Eraser\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 10.0,\n    \"material\": \"rubber\",\n    \"size_cm\": {\"min\": 3, \"max\": 7},\n    \"mass_kg\": {\"min\": 0.01, \"max\": 0.04}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Fig\",\n    \"fragility\": 0.9,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.1,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 4, \"max\": 7},\n    \"mass_kg\": {\"min\": 0.03, \"max\": 0.07}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Fork\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": true,\n    \"rollable\": false,\n    \"max_load_kg\": 15.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 16, \"max\": 22},\n    \"mass_kg\": {\"min\": 0.03, \"max\": 0.08}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Hammer\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 50.0,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 28, \"max\": 38},\n    \"mass_kg\": {\"min\": 0.4, \"max\": 1.2}\n  }\n]",
+   "tokens_in": 1783,
+   "tokens_out": 2560,
+   "tokens_thought": 3735
+  },
+  {
+   "prompt": "You annotate object classes for a robotic bin-packing study. Each class comes from a public\n3D object dataset (named below). For every class, describe a TYPICAL real-world instance of\nthat object (not its 3D model) and return its physical properties.\n\nDefinitions (apply them literally):\n- fragility: 0.0 (practically indestructible) to 1.0 (breaks or is damaged extremely easily).\n- fragile: true if the object breaks, cracks, shatters, bruises or is crushed by a load of\n  about 0.3 kg or by a light knock (e.g. glass, ceramic, eggs, soft fruit, baked goods, light\n  bulbs). fragile MUST be true exactly when fragility > 0.7.\n- sharp: true only if the object has a blade, point or cutting edge that can cut or puncture\n  neighbouring items (e.g. knives, scissors, saws, forks, screwdriver tips, drill bits).\n  Blunt objects are not sharp.\n- rollable: true if a typical instance is roughly spherical and rolls freely when set down\n  (e.g. balls, oranges, apples, marbles).\n- max_load_kg: largest mass that may rest on top of the object without damaging it.\n- material: the main material, one of: glass, ceramic, metal, plastic, wood, paper,\n  cardboard, organic, rubber, fabric, foam, wax, leather, electronics, mixed.\n- size_cm: plausible range {\"min\": .., \"max\": ..} of the LARGEST dimension of a typical\n  instance, in centimetres. If the class contains differently sized pieces (e.g. toy parts),\n  the range must cover all of them.\n- mass_kg: plausible range {\"min\": .., \"max\": ..} of the mass of a typical instance, in kg.\n\nReturn ONLY a JSON array with one object per class, in the given order:\n[{\"dataset\": \"...\", \"class\": \"...\", \"fragility\": 0.0, \"fragile\": false, \"sharp\": false,\n  \"rollable\": false, \"max_load_kg\": 0.0, \"material\": \"...\",\n  \"size_cm\": {\"min\": 0, \"max\": 0}, \"mass_kg\": {\"min\": 0, \"max\": 0}}]\n\nClasses:\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Headphones\" (example ids: Headphones_334a59d1, Headphones_4c737628, Headphones_55716497)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Knife\" (example ids: Knife_00613a37, Knife_24ade829, Knife_30e088cb)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Lemon\" (example ids: Lemon_1fbade86, Lemon_558bab97, Lemon_59138070)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Level\" (example ids: Level_51c8e8de, Level_5d48aad5, Level_6ab27cc4)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Lighter\" (example ids: Lighter_2661cf97, Lighter_a14fe35b, Lighter_b8ef7ff0)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Medicine\" (example ids: Medicine_0dad0475, Medicine_4bc52e02, Medicine_6dfc256e)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Mug\" (example ids: Mug_0166cd30, Mug_22eba4ae, Mug_56e92fcf)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Notebook\" (example ids: Notebook_79f30cb4, Notebook_a5483e74, Notebook_e35406e6)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Orange\" (example ids: Orange_0318b84b, Orange_035c9c52, Orange_68524112)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Paint Brush\" (example ids: Paint_Brush_55ef65b7, Paint_Brush_5e68e46f, Paint_Brush_87952732)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Pan\" (example ids: Pan_3b897495, Pan_47c4277a, Pan_ad932414)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Pen\" (example ids: Pen_03166e7f, Pen_0e57a865, Pen_151af3e8)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Pencil\" (example ids: Pencil_01e28cab, Pencil_04f0887d, Pencil_44b6c784)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Perfume\" (example ids: Perfume_17aad172, Perfume_7953e463, Perfume_8a9782ad)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Phone\" (example ids: Phone_2094c249, Phone_5c416044, Phone_e730b4ef)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Pill Bottle\" (example ids: Pill_Bottle_3075564a, Pill_Bottle_a617998f, Pill_Bottle_b4ac7887)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Pitcher\" (example ids: Pitcher_0e4c1aab, Pitcher_7b911df6, Pitcher_ccf51a37)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Plate\" (example ids: Plate_0287751e, Plate_052d76ff, Plate_351d724e)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Pliers\" (example ids: Pliers_00794185, Pliers_0e6bc800, Pliers_3a5c7feb)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Pot\" (example ids: Pot_01146261, Pot_057934f9, Pot_16ebf152)\n",
+   "response": "[\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Headphones\",\n    \"fragility\": 0.6,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.0,\n    \"material\": \"electronics\",\n    \"size_cm\": {\"min\": 15, \"max\": 25},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.4}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Knife\",\n    \"fragility\": 0.15,\n    \"fragile\": false,\n    \"sharp\": true,\n    \"rollable\": false,\n    \"max_load_kg\": 10.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 18, \"max\": 35},\n    \"mass_kg\": {\"min\": 0.08, \"max\": 0.35}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Lemon\",\n    \"fragility\": 0.55,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 1.5,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 6, \"max\": 10},\n    \"mass_kg\": {\"min\": 0.08, \"max\": 0.18}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Level\",\n    \"fragility\": 0.3,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 10.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 15, \"max\": 60},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 1.0}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Lighter\",\n    \"fragility\": 0.35,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 5.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 6, \"max\": 9},\n    \"mass_kg\": {\"min\": 0.015, \"max\": 0.06}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Medicine\",\n    \"fragility\": 0.55,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.0,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 8, \"max\": 18},\n    \"mass_kg\": {\"min\": 0.05, \"max\": 0.4}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Mug\",\n    \"fragility\": 0.85,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.5,\n    \"material\": \"ceramic\",\n    \"size_cm\": {\"min\": 9, \"max\": 14},\n    \"mass_kg\": {\"min\": 0.25, \"max\": 0.5}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Notebook\",\n    \"fragility\": 0.2,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 10.0,\n    \"material\": \"paper\",\n    \"size_cm\": {\"min\": 15, \"max\": 30},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.6}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Orange\",\n    \"fragility\": 0.55,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 1.5,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 7, \"max\": 10},\n    \"mass_kg\": {\"min\": 0.13, \"max\": 0.28}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Paint Brush\",\n    \"fragility\": 0.25,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.0,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 15, \"max\": 30},\n    \"mass_kg\": {\"min\": 0.03, \"max\": 0.2}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Pan\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 15.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 25, \"max\": 50},\n    \"mass_kg\": {\"min\": 0.6, \"max\": 2.5}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Pen\",\n    \"fragility\": 0.3,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 2.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 13, \"max\": 16},\n    \"mass_kg\": {\"min\": 0.008, \"max\": 0.03}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Pencil\",\n    \"fragility\": 0.45,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.0,\n    \"material\": \"wood\",\n    \"size_cm\": {\"min\": 14, \"max\": 19},\n    \"mass_kg\": {\"min\": 0.005, \"max\": 0.015}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Perfume\",\n    \"fragility\": 0.85,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.5,\n    \"material\": \"glass\",\n    \"size_cm\": {\"min\": 8, \"max\": 18},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.5}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Phone\",\n    \"fragility\": 0.75,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.5,\n    \"material\": \"electronics\",\n    \"size_cm\": {\"min\": 13, \"max\": 17},\n    \"mass_kg\": {\"min\": 0.14, \"max\": 0.25}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Pill Bottle\",\n    \"fragility\": 0.25,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 3.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 6, \"max\": 13},\n    \"mass_kg\": {\"min\": 0.03, \"max\": 0.2}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Pitcher\",\n    \"fragility\": 0.8,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.5,\n    \"material\": \"glass\",\n    \"size_cm\": {\"min\": 18, \"max\": 28},\n    \"mass_kg\": {\"min\": 0.4, \"max\": 1.5}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Plate\",\n    \"fragility\": 0.85,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.0,\n    \"material\": \"ceramic\",\n    \"size_cm\": {\"min\": 18, \"max\": 28},\n    \"mass_kg\": {\"min\": 0.3, \"max\": 0.8}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Pliers\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 30.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 14, \"max\": 25},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.45}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Pot\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 15.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 18, \"max\": 35},\n    \"mass_kg\": {\"min\": 0.7, \"max\": 3.0}\n  }\n]",
+   "tokens_in": 1768,
+   "tokens_out": 2570,
+   "tokens_thought": 6685
+  },
+  {
+   "prompt": "You annotate object classes for a robotic bin-packing study. Each class comes from a public\n3D object dataset (named below). For every class, describe a TYPICAL real-world instance of\nthat object (not its 3D model) and return its physical properties.\n\nDefinitions (apply them literally):\n- fragility: 0.0 (practically indestructible) to 1.0 (breaks or is damaged extremely easily).\n- fragile: true if the object breaks, cracks, shatters, bruises or is crushed by a load of\n  about 0.3 kg or by a light knock (e.g. glass, ceramic, eggs, soft fruit, baked goods, light\n  bulbs). fragile MUST be true exactly when fragility > 0.7.\n- sharp: true only if the object has a blade, point or cutting edge that can cut or puncture\n  neighbouring items (e.g. knives, scissors, saws, forks, screwdriver tips, drill bits).\n  Blunt objects are not sharp.\n- rollable: true if a typical instance is roughly spherical and rolls freely when set down\n  (e.g. balls, oranges, apples, marbles).\n- max_load_kg: largest mass that may rest on top of the object without damaging it.\n- material: the main material, one of: glass, ceramic, metal, plastic, wood, paper,\n  cardboard, organic, rubber, fabric, foam, wax, leather, electronics, mixed.\n- size_cm: plausible range {\"min\": .., \"max\": ..} of the LARGEST dimension of a typical\n  instance, in centimetres. If the class contains differently sized pieces (e.g. toy parts),\n  the range must cover all of them.\n- mass_kg: plausible range {\"min\": .., \"max\": ..} of the mass of a typical instance, in kg.\n\nReturn ONLY a JSON array with one object per class, in the given order:\n[{\"dataset\": \"...\", \"class\": \"...\", \"fragility\": 0.0, \"fragile\": false, \"sharp\": false,\n  \"rollable\": false, \"max_load_kg\": 0.0, \"material\": \"...\",\n  \"size_cm\": {\"min\": 0, \"max\": 0}, \"mass_kg\": {\"min\": 0, \"max\": 0}}]\n\nClasses:\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Ruler\" (example ids: Ruler_0087a622, Ruler_5657ebac, Ruler_91e4a821)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Saw\" (example ids: Saw_00602ef5, Saw_04ad5288, Saw_4d987792)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Scissors\" (example ids: Scissors_001d8f96, Scissors_0d26e1fd, Scissors_3596c955)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Screwdriver\" (example ids: Screwdriver_2f28edff, Screwdriver_4f129c89, Screwdriver_5cef5d36)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Shampoo\" (example ids: Shampoo_03b4dc53, Shampoo_2a4e2eba, Shampoo_58a02d15)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Soap\" (example ids: Soap_127148e2, Soap_4632433d, Soap_528f0249)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Soccer Ball\" (example ids: Soccer_Ball_00ad7478, Soccer_Ball_0a96f1f1, Soccer_Ball_2f77a26a)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Spatula\" (example ids: Spatula_5c63082a, Spatula_7e5d8eb8, Spatula_947753ce)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Spoon\" (example ids: Spoon_02c0dd0a, Spoon_4c7cd232, Spoon_59086023)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Spray Bottle\" (example ids: Spray_Bottle_821d73fb, Spray_Bottle_889b89ea, Spray_Bottle_ce1f5cfa)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Stapler\" (example ids: Stapler_0adcf177, Stapler_36c8998a, Stapler_eb02cd20)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Strawberry\" (example ids: Strawberry_00380c3f, Strawberry_06c6f236, Strawberry_1e81e965)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Sunglasses\" (example ids: Sunglasses_00d1cb5a, Sunglasses_1b895028, Sunglasses_69d530f7)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Tape\" (example ids: Tape_2159e8b2, Tape_9b8f2241, Tape_c5c52334)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Tape Measure\" (example ids: Tape_Measure_11307d06, Tape_Measure_5737180a, Tape_Measure_95882cad)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Teapot\" (example ids: Teapot_15141904, Teapot_3abee9e4, Teapot_73d7b6f9)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Tomato\" (example ids: Tomato_017e5dfc, Tomato_017eaa0c, Tomato_0419bd83)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Toothbrush\" (example ids: Toothbrush_2ddde85e, Toothbrush_7b9cb39e, Toothbrush_920597e8)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Toothpaste\" (example ids: Toothpaste_109c4312, Toothpaste_2b198a4b, Toothpaste_4fb86aec)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Umbrella\" (example ids: Umbrella_123096fa, Umbrella_6c4cdf27, Umbrella_bac84862)\n",
+   "response": "[\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Ruler\",\n    \"fragility\": 0.3,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.5,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 15, \"max\": 35},\n    \"mass_kg\": {\"min\": 0.02, \"max\": 0.15}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Saw\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": true,\n    \"rollable\": false,\n    \"max_load_kg\": 5.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 30, \"max\": 60},\n    \"mass_kg\": {\"min\": 0.3, \"max\": 1.0}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Scissors\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": true,\n    \"rollable\": false,\n    \"max_load_kg\": 5.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 12, \"max\": 25},\n    \"mass_kg\": {\"min\": 0.05, \"max\": 0.25}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Screwdriver\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": true,\n    \"rollable\": false,\n    \"max_load_kg\": 10.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 15, \"max\": 30},\n    \"mass_kg\": {\"min\": 0.05, \"max\": 0.25}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Shampoo\",\n    \"fragility\": 0.25,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 3.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 15, \"max\": 28},\n    \"mass_kg\": {\"min\": 0.25, \"max\": 1.0}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Soap\",\n    \"fragility\": 0.35,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.5,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 7, \"max\": 15},\n    \"mass_kg\": {\"min\": 0.08, \"max\": 0.35}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Soccer Ball\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 10.0,\n    \"material\": \"leather\",\n    \"size_cm\": {\"min\": 20, \"max\": 23},\n    \"mass_kg\": {\"min\": 0.4, \"max\": 0.45}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Spatula\",\n    \"fragility\": 0.2,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 2.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 25, \"max\": 35},\n    \"mass_kg\": {\"min\": 0.05, \"max\": 0.2}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Spoon\",\n    \"fragility\": 0.05,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 5.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 14, \"max\": 22},\n    \"mass_kg\": {\"min\": 0.03, \"max\": 0.1}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Spray Bottle\",\n    \"fragility\": 0.3,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 2.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 18, \"max\": 30},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 1.0}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Stapler\",\n    \"fragility\": 0.15,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 5.0,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 10, \"max\": 20},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.45}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Strawberry\",\n    \"fragility\": 0.9,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.05,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 2.5, \"max\": 5.5},\n    \"mass_kg\": {\"min\": 0.01, \"max\": 0.04}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Sunglasses\",\n    \"fragility\": 0.75,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.2,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 13, \"max\": 16},\n    \"mass_kg\": {\"min\": 0.02, \"max\": 0.06}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Tape\",\n    \"fragility\": 0.15,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 5.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 5, \"max\": 13},\n    \"mass_kg\": {\"min\": 0.05, \"max\": 0.4}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Tape Measure\",\n    \"fragility\": 0.15,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 8.0,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 6, \"max\": 10},\n    \"mass_kg\": {\"min\": 0.15, \"max\": 0.45}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Teapot\",\n    \"fragility\": 0.85,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.3,\n    \"material\": \"ceramic\",\n    \"size_cm\": {\"min\": 15, \"max\": 26},\n    \"mass_kg\": {\"min\": 0.4, \"max\": 1.2}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Tomato\",\n    \"fragility\": 0.85,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": true,\n    \"max_load_kg\": 0.2,\n    \"material\": \"organic\",\n    \"size_cm\": {\"min\": 5, \"max\": 9},\n    \"mass_kg\": {\"min\": 0.08, \"max\": 0.25}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Toothbrush\",\n    \"fragility\": 0.25,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.5,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 16, \"max\": 20},\n    \"mass_kg\": {\"min\": 0.015, \"max\": 0.035}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Toothpaste\",\n    \"fragility\": 0.35,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.0,\n    \"material\": \"plastic\",\n    \"size_cm\": {\"min\": 12, \"max\": 20},\n    \"mass_kg\": {\"min\": 0.08, \"max\": 0.22}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Umbrella\",\n    \"fragility\": 0.45,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 1.5,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 25, \"max\": 90},\n    \"mass_kg\": {\"min\": 0.25, \"max\": 0.6}\n  }\n]",
+   "tokens_in": 1797,
+   "tokens_out": 2581,
+   "tokens_thought": 3937
+  },
+  {
+   "prompt": "You annotate object classes for a robotic bin-packing study. Each class comes from a public\n3D object dataset (named below). For every class, describe a TYPICAL real-world instance of\nthat object (not its 3D model) and return its physical properties.\n\nDefinitions (apply them literally):\n- fragility: 0.0 (practically indestructible) to 1.0 (breaks or is damaged extremely easily).\n- fragile: true if the object breaks, cracks, shatters, bruises or is crushed by a load of\n  about 0.3 kg or by a light knock (e.g. glass, ceramic, eggs, soft fruit, baked goods, light\n  bulbs). fragile MUST be true exactly when fragility > 0.7.\n- sharp: true only if the object has a blade, point or cutting edge that can cut or puncture\n  neighbouring items (e.g. knives, scissors, saws, forks, screwdriver tips, drill bits).\n  Blunt objects are not sharp.\n- rollable: true if a typical instance is roughly spherical and rolls freely when set down\n  (e.g. balls, oranges, apples, marbles).\n- max_load_kg: largest mass that may rest on top of the object without damaging it.\n- material: the main material, one of: glass, ceramic, metal, plastic, wood, paper,\n  cardboard, organic, rubber, fabric, foam, wax, leather, electronics, mixed.\n- size_cm: plausible range {\"min\": .., \"max\": ..} of the LARGEST dimension of a typical\n  instance, in centimetres. If the class contains differently sized pieces (e.g. toy parts),\n  the range must cover all of them.\n- mass_kg: plausible range {\"min\": .., \"max\": ..} of the mass of a typical instance, in kg.\n\nReturn ONLY a JSON array with one object per class, in the given order:\n[{\"dataset\": \"...\", \"class\": \"...\", \"fragility\": 0.0, \"fragile\": false, \"sharp\": false,\n  \"rollable\": false, \"max_load_kg\": 0.0, \"material\": \"...\",\n  \"size_cm\": {\"min\": 0, \"max\": 0}, \"mass_kg\": {\"min\": 0, \"max\": 0}}]\n\nClasses:\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Vase\" (example ids: Vase_04bef8e5, Vase_057589dc, Vase_2509e000)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Vial\" (example ids: Vial_29a88828, Vial_3d8de612, Vial_c3a7aa8d)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Wallet\" (example ids: Wallet_25e82e5c, Wallet_25ea4bd8, Wallet_53ab0dbb)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Watch\" (example ids: Watch_000f88bb, Watch_0c8cd630, Watch_7b8302b8)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Wine Glass\" (example ids: Wine_Glass_018dab01, Wine_Glass_03673365, Wine_Glass_0772bd24)\n- dataset \"OPA-Full-Stress\" (OPA-Pack household object set), class \"Wrench\" (example ids: Wrench_04ac24f0, Wrench_242d37a1, Wrench_35dda11c)\n",
+   "response": "[\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Vase\",\n    \"fragility\": 0.85,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.2,\n    \"material\": \"ceramic\",\n    \"size_cm\": {\"min\": 15, \"max\": 35},\n    \"mass_kg\": {\"min\": 0.3, \"max\": 2.0}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Vial\",\n    \"fragility\": 0.85,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.1,\n    \"material\": \"glass\",\n    \"size_cm\": {\"min\": 3, \"max\": 10},\n    \"mass_kg\": {\"min\": 0.01, \"max\": 0.08}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Wallet\",\n    \"fragility\": 0.1,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 5.0,\n    \"material\": \"leather\",\n    \"size_cm\": {\"min\": 9, \"max\": 20},\n    \"mass_kg\": {\"min\": 0.05, \"max\": 0.2}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Watch\",\n    \"fragility\": 0.6,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.5,\n    \"material\": \"mixed\",\n    \"size_cm\": {\"min\": 5, \"max\": 24},\n    \"mass_kg\": {\"min\": 0.04, \"max\": 0.2}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Wine Glass\",\n    \"fragility\": 0.95,\n    \"fragile\": true,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 0.05,\n    \"material\": \"glass\",\n    \"size_cm\": {\"min\": 18, \"max\": 26},\n    \"mass_kg\": {\"min\": 0.12, \"max\": 0.3}\n  },\n  {\n    \"dataset\": \"OPA-Full-Stress\",\n    \"class\": \"Wrench\",\n    \"fragility\": 0.02,\n    \"fragile\": false,\n    \"sharp\": false,\n    \"rollable\": false,\n    \"max_load_kg\": 50.0,\n    \"material\": \"metal\",\n    \"size_cm\": {\"min\": 12, \"max\": 35},\n    \"mass_kg\": {\"min\": 0.1, \"max\": 1.2}\n  }\n]",
+   "tokens_in": 962,
+   "tokens_out": 772,
+   "tokens_thought": 1331
+  }
+ ]
+}

@@ -1,0 +1,1287 @@
+{
+  "command": "python experiments/run_benchmark.py --dataset ycb --configs all --seeds 5-9 --llm live --llm-model gemini-4-neon --out /home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/results/v2/ycb_p2",
+  "started": "2026-12-08T16:19:45",
+  "dataset": "YCB-Stress",
+  "seeds": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "configs": [
+    "DBLF_L0",
+    "FIRSTFIT_L0",
+    "HM_L0",
+    "DBLF_L1",
+    "FIRSTFIT_L1",
+    "HM_L1",
+    "DBLF_L2",
+    "FIRSTFIT_L2",
+    "HM_L2",
+    "META_L3",
+    "META_L4",
+    "REF5",
+    "REF5_L1",
+    "REF5_LLM"
+  ],
+  "container": [
+    0.32,
+    0.32,
+    0.2
+  ],
+  "num_items": 30,
+  "llm_mode": "live",
+  "llm_model": "gemini-4-neon",
+  "llm_temperature": "API default (not set)",
+  "enforce_fit": true,
+  "python": "3.11.18",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "freeze": {
+    "n_objects": 98,
+    "n_uncached_before": 0,
+    "n_uncached_after": 0,
+    "enrich_calls": 0
+  },
+  "protocol": "v2",
+  "class_labels": "gemini-4-neon",
+  "relabel_report": [
+    {
+      "id": "Chips_Can",
+      "class": "Chips Can",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 24.6,
+      "max_dim_cm_after": 24.6,
+      "mass_before": 0.205,
+      "mass_after": 0.205,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Master_Chef_Can",
+      "class": "Master Chef Can",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.0,
+      "max_dim_cm_after": 14.0,
+      "mass_before": 0.414,
+      "mass_after": 0.414,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Cracker_Box",
+      "class": "Cracker Box",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 23.8,
+      "max_dim_cm_after": 23.8,
+      "mass_before": 0.411,
+      "mass_after": 0.411,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Sugar_Box",
+      "class": "Sugar Box",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 17.7,
+      "max_dim_cm_after": 17.7,
+      "mass_before": 0.514,
+      "mass_after": 0.514,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Tomato_Soup_Can",
+      "class": "Tomato Soup Can",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.0,
+      "max_dim_cm_after": 10.0,
+      "mass_before": 0.349,
+      "mass_after": 0.349,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Mustard_Bottle",
+      "class": "Mustard Bottle",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 18.7,
+      "max_dim_cm_after": 18.7,
+      "mass_before": 0.603,
+      "mass_after": 0.603,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Tuna_Fish_Can",
+      "class": "Tuna Fish Can",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.0,
+      "max_dim_cm_after": 9.0,
+      "mass_before": 0.171,
+      "mass_after": 0.171,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pudding_Box",
+      "class": "Pudding Box",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.2,
+      "max_dim_cm_after": 11.2,
+      "mass_before": 0.187,
+      "mass_after": 0.187,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Gelatin_Box",
+      "class": "Gelatin Box",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.9,
+      "max_dim_cm_after": 8.9,
+      "mass_before": 0.097,
+      "mass_after": 0.097,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Potted_Meat_Can",
+      "class": "Potted Meat Can",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.7,
+      "max_dim_cm_after": 9.7,
+      "mass_before": 0.37,
+      "mass_after": 0.37,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Banana",
+      "class": "Banana",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.1,
+      "max_dim_cm_after": 16.1,
+      "mass_before": 0.066,
+      "mass_after": 0.066,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Strawberry",
+      "class": "Strawberry",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 5.2,
+      "max_dim_cm_after": 5.2,
+      "mass_before": 0.018,
+      "mass_after": 0.018,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Apple",
+      "class": "Apple",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.1,
+      "max_dim_cm_after": 8.1,
+      "mass_before": 0.068,
+      "mass_after": 0.068,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Lemon",
+      "class": "Lemon",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.4,
+      "max_dim_cm_after": 6.4,
+      "mass_before": 0.029,
+      "mass_after": 0.029,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Peach",
+      "class": "Peach",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.5,
+      "max_dim_cm_after": 7.5,
+      "mass_before": 0.033,
+      "mass_after": 0.033,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "rollable"
+      ]
+    },
+    {
+      "id": "Pear",
+      "class": "Pear",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.1,
+      "max_dim_cm_after": 9.1,
+      "mass_before": 0.049,
+      "mass_after": 0.049,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Orange",
+      "class": "Orange",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.7,
+      "max_dim_cm_after": 7.7,
+      "mass_before": 0.047,
+      "mass_after": 0.047,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Plum",
+      "class": "Plum",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 5.9,
+      "max_dim_cm_after": 5.9,
+      "mass_before": 0.025,
+      "mass_after": 0.025,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "rollable"
+      ]
+    },
+    {
+      "id": "Pitcher",
+      "class": "Pitcher",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 24.2,
+      "max_dim_cm_after": 24.2,
+      "mass_before": 0.178,
+      "mass_after": 0.178,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Bleach_Cleanser",
+      "class": "Bleach Cleanser",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 24.8,
+      "max_dim_cm_after": 24.8,
+      "mass_before": 1.131,
+      "mass_after": 1.131,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Windex_Bottle",
+      "class": "Windex Bottle",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 26.1,
+      "max_dim_cm_after": 26.1,
+      "mass_before": 0.625,
+      "mass_after": 0.625,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Wine_Glass",
+      "class": "Wine Glass",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 13.9,
+      "max_dim_cm_after": 13.9,
+      "mass_before": 0.133,
+      "mass_after": 0.133,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Bowl",
+      "class": "Bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.4,
+      "max_dim_cm_after": 16.4,
+      "mass_before": 0.147,
+      "mass_after": 0.147,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Mug",
+      "class": "Mug",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.7,
+      "max_dim_cm_after": 10.7,
+      "mass_before": 0.118,
+      "mass_after": 0.118,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Sponge",
+      "class": "Sponge",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.8,
+      "max_dim_cm_after": 10.8,
+      "mass_before": 0.008,
+      "mass_after": 0.008,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Skillet_Lid",
+      "class": "Skillet Lid",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 26.9,
+      "max_dim_cm_after": 26.9,
+      "mass_before": 0.206,
+      "mass_after": 0.206,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Plate",
+      "class": "Plate",
+      "scale": 0.9618637923534246,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 33.1,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 0.279,
+      "mass_after": 0.35,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Fork",
+      "class": "Fork",
+      "scale": 2.1014973786910636,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.1,
+      "max_dim_cm_after": 17.0,
+      "mass_before": 0.034,
+      "mass_after": 0.07,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Spoon",
+      "class": "Spoon",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 18.6,
+      "max_dim_cm_after": 18.6,
+      "mass_before": 0.03,
+      "mass_after": 0.03,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Knife",
+      "class": "Knife",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.5,
+      "max_dim_cm_after": 16.5,
+      "mass_before": 0.029,
+      "mass_after": 0.029,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Spatula",
+      "class": "Spatula",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 29.5,
+      "max_dim_cm_after": 29.5,
+      "mass_before": 0.051,
+      "mass_after": 0.051,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Power_Drill",
+      "class": "Power Drill",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 19.2,
+      "max_dim_cm_after": 19.2,
+      "mass_before": 0.895,
+      "mass_after": 0.895,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Wood_Block",
+      "class": "Wood Block",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.6,
+      "max_dim_cm_after": 20.6,
+      "mass_before": 0.729,
+      "mass_after": 0.729,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Scissors",
+      "class": "Scissors",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.9,
+      "max_dim_cm_after": 14.9,
+      "mass_before": 0.082,
+      "mass_after": 0.082,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Padlock",
+      "class": "Padlock",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 5.4,
+      "max_dim_cm_after": 5.4,
+      "mass_before": 0.16,
+      "mass_after": 0.16,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Key",
+      "class": "Key",
+      "scale": 0.16590972380446065,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 45.2,
+      "max_dim_cm_after": 7.5,
+      "mass_before": 0.012,
+      "mass_after": 0.008,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Large_Marker",
+      "class": "Large Marker",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.3,
+      "max_dim_cm_after": 11.3,
+      "mass_before": 0.016,
+      "mass_after": 0.016,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Small_Marker",
+      "class": "Small Marker",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.0,
+      "max_dim_cm_after": 8.0,
+      "mass_before": 0.009,
+      "mass_after": 0.009,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Adjustable_Wrench",
+      "class": "Adjustable Wrench",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.2,
+      "max_dim_cm_after": 20.2,
+      "mass_before": 0.253,
+      "mass_after": 0.253,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Phillips_Screwdriver",
+      "class": "Phillips Screwdriver",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.2,
+      "max_dim_cm_after": 11.2,
+      "mass_before": 0.097,
+      "mass_after": 0.097,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Flat_Screwdriver",
+      "class": "Flat Screwdriver",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.6,
+      "max_dim_cm_after": 11.6,
+      "mass_before": 0.098,
+      "mass_after": 0.098,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Plastic_Nut",
+      "class": "Plastic Nut",
+      "scale": 0.1106064825363071,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 45.2,
+      "max_dim_cm_after": 5.0,
+      "mass_before": 0.003,
+      "mass_after": 0.005,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Hammer",
+      "class": "Hammer",
+      "scale": 0.957274413654389,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 33.3,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 0.665,
+      "mass_after": 0.5834,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Small_Clamp",
+      "class": "Small Clamp",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.7,
+      "max_dim_cm_after": 14.7,
+      "mass_before": 0.125,
+      "mass_after": 0.125,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Medium_Clamp",
+      "class": "Medium Clamp",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.3,
+      "max_dim_cm_after": 8.3,
+      "mass_before": 0.193,
+      "mass_after": 0.193,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Large_Clamp",
+      "class": "Large Clamp",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.5,
+      "max_dim_cm_after": 10.5,
+      "mass_before": 0.262,
+      "mass_after": 0.262,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Extra_Large_Clamp",
+      "class": "Extra Large Clamp",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 19.8,
+      "max_dim_cm_after": 19.8,
+      "mass_before": 0.39,
+      "mass_after": 0.39,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Mini_Soccer_Ball",
+      "class": "Mini Soccer Ball",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.8,
+      "max_dim_cm_after": 16.8,
+      "mass_before": 0.123,
+      "mass_after": 0.123,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Softball",
+      "class": "Softball",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.2,
+      "max_dim_cm_after": 10.2,
+      "mass_before": 0.187,
+      "mass_after": 0.187,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Baseball",
+      "class": "Baseball",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.0,
+      "max_dim_cm_after": 8.0,
+      "mass_before": 0.148,
+      "mass_after": 0.148,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Tennis_Ball",
+      "class": "Tennis Ball",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.1,
+      "max_dim_cm_after": 7.1,
+      "mass_before": 0.058,
+      "mass_after": 0.058,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Racquetball",
+      "class": "Racquetball",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.4,
+      "max_dim_cm_after": 6.4,
+      "mass_before": 0.041,
+      "mass_after": 0.041,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Golf_Ball",
+      "class": "Golf Ball",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 4.9,
+      "max_dim_cm_after": 4.9,
+      "mass_before": 0.046,
+      "mass_after": 0.046,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "059 Chain",
+      "class": "Chain",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.7,
+      "max_dim_cm_after": 14.7,
+      "mass_before": 0.3,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Foam_Brick",
+      "class": "Foam Brick",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.8,
+      "max_dim_cm_after": 8.8,
+      "mass_before": 0.028,
+      "mass_after": 0.028,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Dice",
+      "class": "Dice",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 2.5,
+      "max_dim_cm_after": 2.5,
+      "mass_before": 0.005,
+      "mass_after": 0.005,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "063-A Marbles",
+      "class": "Marbles",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 4.1,
+      "max_dim_cm_after": 4.1,
+      "mass_before": 0.15,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "063-B Marbles",
+      "class": "Marbles",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 3.5,
+      "max_dim_cm_after": 3.5,
+      "mass_before": 0.15,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "063-D Marbles",
+      "class": "Marbles",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 2.4,
+      "max_dim_cm_after": 2.4,
+      "mass_before": 0.15,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "065-A Cups",
+      "class": "Cups",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.6,
+      "max_dim_cm_after": 6.6,
+      "mass_before": 0.15,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "065-B Cups",
+      "class": "Cups",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.8,
+      "max_dim_cm_after": 6.8,
+      "mass_before": 0.15,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "065-C Cups",
+      "class": "Cups",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.3,
+      "max_dim_cm_after": 7.3,
+      "mass_before": 0.15,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "065-D Cups",
+      "class": "Cups",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.6,
+      "max_dim_cm_after": 6.6,
+      "mass_before": 0.15,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "065-E Cups",
+      "class": "Cups",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.3,
+      "max_dim_cm_after": 8.3,
+      "mass_before": 0.15,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "065-F Cups",
+      "class": "Cups",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.7,
+      "max_dim_cm_after": 8.7,
+      "mass_before": 0.15,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "065-G Cups",
+      "class": "Cups",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.5,
+      "max_dim_cm_after": 8.5,
+      "mass_before": 0.15,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "065-H Cups",
+      "class": "Cups",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.3,
+      "max_dim_cm_after": 8.3,
+      "mass_before": 0.15,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "065-I Cups",
+      "class": "Cups",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.5,
+      "max_dim_cm_after": 9.5,
+      "mass_before": 0.15,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "065-J Cups",
+      "class": "Cups",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.2,
+      "max_dim_cm_after": 10.2,
+      "mass_before": 0.15,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "070-A Colored Wood Blocks",
+      "class": "Colored Wood Blocks",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 19.7,
+      "max_dim_cm_after": 19.7,
+      "mass_before": 0.3,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "070-B Colored Wood Blocks",
+      "class": "Colored Wood Blocks",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 3.5,
+      "max_dim_cm_after": 3.5,
+      "mass_before": 0.3,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "071 Nine Hole Peg Test",
+      "class": "Nine Hole Peg Test",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 17.3,
+      "max_dim_cm_after": 17.3,
+      "mass_before": 0.3,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "072-A Toy Airplane",
+      "class": "Toy Airplane",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 22.3,
+      "max_dim_cm_after": 22.3,
+      "mass_before": 0.3,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "072-B Toy Airplane",
+      "class": "Toy Airplane",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 25.1,
+      "max_dim_cm_after": 25.1,
+      "mass_before": 0.3,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "072-C Toy Airplane",
+      "class": "Toy Airplane",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.3,
+      "max_dim_cm_after": 14.3,
+      "mass_before": 0.3,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "072-D Toy Airplane",
+      "class": "Toy Airplane",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.2,
+      "max_dim_cm_after": 6.2,
+      "mass_before": 0.3,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "072-E Toy Airplane",
+      "class": "Toy Airplane",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 24.8,
+      "max_dim_cm_after": 24.8,
+      "mass_before": 0.3,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "072-F Toy Airplane",
+      "class": "Toy Airplane",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 3.5,
+      "max_dim_cm_after": 3.5,
+      "mass_before": 0.3,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "072-G Toy Airplane",
+      "class": "Toy Airplane",
+      "scale": 0.6636388952178426,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 45.2,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 0.3,
+      "mass_after": 0.0877,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "072-H Toy Airplane",
+      "class": "Toy Airplane",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.3,
+      "max_dim_cm_after": 9.3,
+      "mass_before": 0.3,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "072-I Toy Airplane",
+      "class": "Toy Airplane",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.5,
+      "max_dim_cm_after": 6.5,
+      "mass_before": 0.3,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "072-J Toy Airplane",
+      "class": "Toy Airplane",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.0,
+      "max_dim_cm_after": 6.0,
+      "mass_before": 0.3,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "072-K Toy Airplane",
+      "class": "Toy Airplane",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 13.8,
+      "max_dim_cm_after": 13.8,
+      "mass_before": 0.3,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "073-A Lego Duplo",
+      "class": "Lego Duplo",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.5,
+      "max_dim_cm_after": 6.5,
+      "mass_before": 0.3,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "073-B Lego Duplo",
+      "class": "Lego Duplo",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 5.4,
+      "max_dim_cm_after": 5.4,
+      "mass_before": 0.3,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "073-C Lego Duplo",
+      "class": "Lego Duplo",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.9,
+      "max_dim_cm_after": 8.9,
+      "mass_before": 0.3,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "073-D Lego Duplo",
+      "class": "Lego Duplo",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 4.5,
+      "max_dim_cm_after": 4.5,
+      "mass_before": 0.3,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "073-E Lego Duplo",
+      "class": "Lego Duplo",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.7,
+      "max_dim_cm_after": 8.7,
+      "mass_before": 0.3,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "073-F Lego Duplo",
+      "class": "Lego Duplo",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 5.5,
+      "max_dim_cm_after": 5.5,
+      "mass_before": 0.3,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "073-G Lego Duplo",
+      "class": "Lego Duplo",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 4.5,
+      "max_dim_cm_after": 4.5,
+      "mass_before": 0.3,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "073-H Lego Duplo",
+      "class": "Lego Duplo",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.0,
+      "max_dim_cm_after": 7.0,
+      "mass_before": 0.3,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "073-I Lego Duplo",
+      "class": "Lego Duplo",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 4.6,
+      "max_dim_cm_after": 4.6,
+      "mass_before": 0.3,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "073-J Lego Duplo",
+      "class": "Lego Duplo",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 4.4,
+      "max_dim_cm_after": 4.4,
+      "mass_before": 0.3,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "073-K Lego Duplo",
+      "class": "Lego Duplo",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 4.4,
+      "max_dim_cm_after": 4.4,
+      "mass_before": 0.3,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "073-L Lego Duplo",
+      "class": "Lego Duplo",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 4.5,
+      "max_dim_cm_after": 4.5,
+      "mass_before": 0.3,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "073-M Lego Duplo",
+      "class": "Lego Duplo",
+      "scale": 0.5505583211935223,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 18.2,
+      "max_dim_cm_after": 10.0,
+      "mass_before": 0.3,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Timer",
+      "class": "Timer",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.5,
+      "max_dim_cm_after": 11.5,
+      "mass_before": 0.13,
+      "mass_after": 0.13,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Rubiks_Cube",
+      "class": "Rubiks Cube",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.9,
+      "max_dim_cm_after": 7.9,
+      "mass_before": 0.089,
+      "mass_after": 0.089,
+      "label_corrected": false,
+      "tags": []
+    }
+  ]
+}

@@ -1,0 +1,1731 @@
+{
+  "command": "python experiments/run_benchmark.py --dataset ir_bpp_kitchen --configs REF5_DET_MATCHED,META_L3,META_L4,REF5_LLM --seeds 1 --llm live --llm-model gemini-4-neon --out /home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/results/phase01/pilot/kitchen_hard_ycb/neon_s1_resume",
+  "started": "2026-12-09T02:02:46",
+  "dataset": "IR-BPP-Kitchen-Stress",
+  "seeds": [
+    1
+  ],
+  "configs": [
+    "REF5_DET_MATCHED",
+    "META_L3",
+    "META_L4",
+    "REF5_LLM"
+  ],
+  "container": [
+    0.32,
+    0.32,
+    0.2
+  ],
+  "num_items": 30,
+  "llm_mode": "live",
+  "llm_model": "gemini-4-neon",
+  "llm_temperature": "API default (not set)",
+  "enforce_fit": true,
+  "python": "3.11.18",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "freeze": {
+    "n_objects": 123,
+    "n_uncached_before": 0,
+    "n_uncached_after": 0,
+    "enrich_calls": 0
+  },
+  "protocol": "v2",
+  "stress": "hard",
+  "kitchen_sharp": "ycb",
+  "dataset_variant": "IR-BPP-Kitchen-Hard+YCB",
+  "gate_all_side_neighbours": true,
+  "floor_clamp": true,
+  "diagnostics": true,
+  "class_labels": "gemini-4-neon",
+  "relabel_report": [
+    {
+      "id": "board_0",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.3,
+      "max_dim_cm_after": 14.3,
+      "mass_before": 0.4521,
+      "mass_after": 0.4521,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_1",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 13.9,
+      "max_dim_cm_after": 13.9,
+      "mass_before": 0.3597,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_10",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.7,
+      "max_dim_cm_after": 15.7,
+      "mass_before": 0.3357,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_11",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.1,
+      "max_dim_cm_after": 14.1,
+      "mass_before": 0.331,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_12",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 12.7,
+      "max_dim_cm_after": 12.7,
+      "mass_before": 0.2982,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_13",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 13.2,
+      "max_dim_cm_after": 13.2,
+      "mass_before": 0.2434,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_14",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.5,
+      "max_dim_cm_after": 15.5,
+      "mass_before": 0.3327,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_15",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.2,
+      "max_dim_cm_after": 15.2,
+      "mass_before": 0.3444,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_16",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.9,
+      "max_dim_cm_after": 14.9,
+      "mass_before": 0.3178,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_17",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 13.1,
+      "max_dim_cm_after": 13.1,
+      "mass_before": 0.3659,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_18",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.4,
+      "max_dim_cm_after": 14.4,
+      "mass_before": 0.3603,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_19",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.8,
+      "max_dim_cm_after": 15.8,
+      "mass_before": 0.5779,
+      "mass_after": 0.5779,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_2",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.0,
+      "max_dim_cm_after": 15.0,
+      "mass_before": 0.5865,
+      "mass_after": 0.5865,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_3",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.9,
+      "max_dim_cm_after": 14.9,
+      "mass_before": 0.3913,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_4",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.6458,
+      "mass_after": 0.6458,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_5",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 12.8,
+      "max_dim_cm_after": 12.8,
+      "mass_before": 0.2195,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_6",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.6,
+      "max_dim_cm_after": 14.6,
+      "mass_before": 0.3284,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_7",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.7,
+      "max_dim_cm_after": 15.7,
+      "mass_before": 0.3609,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_8",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.563,
+      "mass_after": 0.563,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "board_9",
+      "class": "board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.1,
+      "max_dim_cm_after": 15.1,
+      "mass_before": 0.3434,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "bowl_0002",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.0836,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_0003",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.0,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.4936,
+      "mass_after": 0.4936,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_0011",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.404,
+      "mass_after": 0.404,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_0012",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.1765,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_0022",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.0,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.2134,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_0027",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.1148,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_0028",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.2891,
+      "mass_after": 0.2891,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_0037",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.1236,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_0044",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.0,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.256,
+      "mass_after": 0.256,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_0045",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.4498,
+      "mass_after": 0.4498,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_0046",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.1294,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_0054",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.4795,
+      "mass_after": 0.4795,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_0062",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.0,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.8231,
+      "mass_after": 0.8,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_0067",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.9462,
+      "mass_after": 0.8,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_0073",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.2551,
+      "mass_after": 0.2551,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_0076",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.0,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.1581,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "cup_0008",
+      "class": "cup",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.0,
+      "max_dim_cm_after": 15.0,
+      "mass_before": 0.2621,
+      "mass_after": 0.2621,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "cup_0012",
+      "class": "cup",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 13.7,
+      "max_dim_cm_after": 13.7,
+      "mass_before": 0.5621,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "cup_0018",
+      "class": "cup",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.0,
+      "max_dim_cm_after": 15.0,
+      "mass_before": 0.6975,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "cup_0039",
+      "class": "cup",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.2,
+      "max_dim_cm_after": 16.2,
+      "mass_before": 0.3915,
+      "mass_after": 0.3915,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "cup_0079",
+      "class": "cup",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 1.3609,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "cup_0080",
+      "class": "cup",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.1,
+      "max_dim_cm_after": 16.1,
+      "mass_before": 0.8858,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "cup_0083",
+      "class": "cup",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.0,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.4936,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "cup_0087",
+      "class": "cup",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.9841,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "cup_0097",
+      "class": "cup",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 21.7,
+      "max_dim_cm_after": 21.7,
+      "mass_before": 2.1989,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_0_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.383,
+      "mass_after": 0.383,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_103_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.0,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.8239,
+      "mass_after": 0.8,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_109_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.0,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.5557,
+      "mass_after": 0.5557,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_10_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.2144,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_130_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.1922,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_147_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.0,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.5319,
+      "mass_after": 0.5319,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_15_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.0,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.5921,
+      "mass_after": 0.5921,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_169_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.5782,
+      "mass_after": 0.5782,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_17_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.172,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_28_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.7,
+      "max_dim_cm_after": 15.7,
+      "mass_before": 0.3579,
+      "mass_after": 0.3579,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_2_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.0,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.1912,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_44_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.0,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.4863,
+      "mass_after": 0.4863,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_4_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.0,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.1192,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_57_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.5,
+      "max_dim_cm_after": 15.5,
+      "mass_before": 0.091,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_59_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.2482,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_65_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 13.3,
+      "max_dim_cm_after": 13.3,
+      "mass_before": 0.34,
+      "mass_after": 0.34,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_66_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.0,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.1153,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_67_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.3166,
+      "mass_after": 0.3166,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_68_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.2313,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_73_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.5146,
+      "mass_after": 0.5146,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_83_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.2536,
+      "mass_after": 0.2536,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_85_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 15.9,
+      "mass_before": 0.2755,
+      "mass_after": 0.2755,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_86_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.4,
+      "max_dim_cm_after": 15.4,
+      "mass_before": 0.2665,
+      "mass_after": 0.2665,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "bowl_94_",
+      "class": "bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.2,
+      "max_dim_cm_after": 15.2,
+      "mass_before": 0.5119,
+      "mass_after": 0.5119,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "mug_102_",
+      "class": "mug",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.0,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.8336,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "005_tomato_soup_can",
+      "class": "tomato soup can",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.2,
+      "max_dim_cm_after": 10.2,
+      "mass_before": 0.2852,
+      "mass_after": 0.33,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "013_apple",
+      "class": "apple",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.5,
+      "max_dim_cm_after": 7.5,
+      "mass_before": 0.1468,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "016_pear",
+      "class": "pear",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.5,
+      "max_dim_cm_after": 9.5,
+      "mass_before": 0.1181,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "017_orange",
+      "class": "orange",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.2,
+      "max_dim_cm_after": 7.2,
+      "mass_before": 0.1167,
+      "mass_after": 0.13,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "054_softball",
+      "class": "softball",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.6,
+      "max_dim_cm_after": 9.6,
+      "mass_before": 0.1353,
+      "mass_after": 0.17,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "055_baseball",
+      "class": "baseball",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.2,
+      "max_dim_cm_after": 7.2,
+      "mass_before": 0.0588,
+      "mass_after": 0.14,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "056_tennis_ball",
+      "class": "tennis ball",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.7,
+      "max_dim_cm_after": 6.7,
+      "mass_before": 0.0466,
+      "mass_after": 0.055,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "063-a_marbles",
+      "class": "marbles",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.5,
+      "max_dim_cm_after": 8.5,
+      "mass_before": 0.0605,
+      "mass_after": 0.02,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "campbells_chicken_noodle_soup",
+      "class": "campbells chicken noodle soup",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.5,
+      "max_dim_cm_after": 10.5,
+      "mass_before": 0.4813,
+      "mass_after": 0.38,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "haagen_dazs_cookie_dough",
+      "class": "haagen dazs cookie dough",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.2,
+      "max_dim_cm_after": 10.2,
+      "mass_before": 0.3353,
+      "mass_after": 0.35,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "hersheys_cocoa",
+      "class": "hersheys cocoa",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.1,
+      "max_dim_cm_after": 11.1,
+      "mass_before": 0.5527,
+      "mass_after": 0.32,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "hunts_paste",
+      "class": "hunts paste",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.4,
+      "max_dim_cm_after": 10.4,
+      "mass_before": 0.2869,
+      "mass_after": 0.24,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "hunts_sauce",
+      "class": "hunts sauce",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.4,
+      "max_dim_cm_after": 11.4,
+      "mass_before": 0.3439,
+      "mass_after": 0.3439,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "nice_honey_roasted_almonds",
+      "class": "nice honey roasted almonds",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.1,
+      "max_dim_cm_after": 10.1,
+      "mass_before": 0.3887,
+      "mass_after": 0.3887,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "progresso_new_england_clam_chowder",
+      "class": "progresso new england clam chowder",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.0,
+      "max_dim_cm_after": 11.0,
+      "mass_before": 0.4897,
+      "mass_after": 0.55,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "v8_fusion_peach_mango",
+      "class": "v8 fusion peach mango",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.9,
+      "max_dim_cm_after": 11.9,
+      "mass_before": 0.3222,
+      "mass_after": 1.35,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "v8_fusion_strawberry_banana",
+      "class": "v8 fusion strawberry banana",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.9,
+      "max_dim_cm_after": 11.9,
+      "mass_before": 0.3218,
+      "mass_after": 1.35,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "avocado_poisson_001",
+      "class": "avocado",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.7,
+      "max_dim_cm_after": 10.7,
+      "mass_before": 0.1566,
+      "mass_after": 0.1566,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "can_poisson_007",
+      "class": "can",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.5,
+      "max_dim_cm_after": 11.5,
+      "mass_before": 0.2629,
+      "mass_after": 0.2629,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "can_poisson_016",
+      "class": "can",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.5,
+      "max_dim_cm_after": 11.5,
+      "mass_before": 0.3283,
+      "mass_after": 0.3283,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "can_poisson_018",
+      "class": "can",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 12.0,
+      "max_dim_cm_after": 12.0,
+      "mass_before": 0.3413,
+      "mass_after": 0.3413,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "can_poisson_019",
+      "class": "can",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.4,
+      "max_dim_cm_after": 10.4,
+      "mass_before": 0.264,
+      "mass_after": 0.264,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "can_poisson_022",
+      "class": "can",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.6,
+      "max_dim_cm_after": 10.6,
+      "mass_before": 0.2458,
+      "mass_after": 0.2458,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "egg_poisson_008",
+      "class": "egg",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.7,
+      "max_dim_cm_after": 8.7,
+      "mass_before": 0.0961,
+      "mass_after": 0.07,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "rollable"
+      ]
+    },
+    {
+      "id": "lemon_poisson_001",
+      "class": "lemon",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.6,
+      "max_dim_cm_after": 7.6,
+      "mass_before": 0.1173,
+      "mass_after": 0.1173,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "lemon_poisson_003",
+      "class": "lemon",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.7,
+      "max_dim_cm_after": 11.7,
+      "mass_before": 0.3327,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "light_bulb_poisson_001",
+      "class": "light bulb",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.2,
+      "max_dim_cm_after": 10.2,
+      "mass_before": 0.0771,
+      "mass_after": 0.0771,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "light_bulb_poisson_007",
+      "class": "light bulb",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.5,
+      "max_dim_cm_after": 11.5,
+      "mass_before": 0.2534,
+      "mass_after": 0.12,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "light_bulb_poisson_009",
+      "class": "light bulb",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.4,
+      "max_dim_cm_after": 10.4,
+      "mass_before": 0.1043,
+      "mass_after": 0.1043,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "light_bulb_poisson_010",
+      "class": "light bulb",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.5,
+      "max_dim_cm_after": 11.5,
+      "mass_before": 0.0967,
+      "mass_after": 0.0967,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "lime_poisson_000",
+      "class": "lime",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.7,
+      "max_dim_cm_after": 7.7,
+      "mass_before": 0.1181,
+      "mass_after": 0.09,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "mushroom_poisson_000",
+      "class": "mushroom",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.9,
+      "max_dim_cm_after": 9.9,
+      "mass_before": 0.2305,
+      "mass_after": 0.04,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "mushroom_poisson_003",
+      "class": "mushroom",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.9,
+      "max_dim_cm_after": 6.9,
+      "mass_before": 0.0809,
+      "mass_after": 0.04,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "mushroom_poisson_004",
+      "class": "mushroom",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.0,
+      "max_dim_cm_after": 7.0,
+      "mass_before": 0.0441,
+      "mass_after": 0.04,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "mushroom_poisson_005",
+      "class": "mushroom",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.8,
+      "max_dim_cm_after": 8.8,
+      "mass_before": 0.1195,
+      "mass_after": 0.04,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "mushroom_poisson_006",
+      "class": "mushroom",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.0,
+      "max_dim_cm_after": 8.0,
+      "mass_before": 0.1605,
+      "mass_after": 0.04,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "mushroom_poisson_010",
+      "class": "mushroom",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.9,
+      "max_dim_cm_after": 9.9,
+      "mass_before": 0.1943,
+      "mass_after": 0.04,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "mushroom_poisson_013",
+      "class": "mushroom",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.9,
+      "max_dim_cm_after": 6.9,
+      "mass_before": 0.083,
+      "mass_after": 0.04,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "mushroom_poisson_014",
+      "class": "mushroom",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.0,
+      "max_dim_cm_after": 7.0,
+      "mass_before": 0.1093,
+      "mass_after": 0.04,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "orange_poisson_001",
+      "class": "orange",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.0,
+      "max_dim_cm_after": 8.0,
+      "mass_before": 0.1511,
+      "mass_after": 0.1511,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "rubber_duck_poisson_000",
+      "class": "rubber duck",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.0,
+      "max_dim_cm_after": 10.0,
+      "mass_before": 0.0576,
+      "mass_after": 0.0576,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "rubber_duck_poisson_001",
+      "class": "rubber duck",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.8,
+      "max_dim_cm_after": 11.8,
+      "mass_before": 0.0403,
+      "mass_after": 0.0403,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "rubber_duck_poisson_002",
+      "class": "rubber duck",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.0,
+      "max_dim_cm_after": 11.0,
+      "mass_before": 0.0954,
+      "mass_after": 0.0954,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "rubik_cube_poisson_004",
+      "class": "rubik cube",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.9,
+      "max_dim_cm_after": 10.9,
+      "mass_before": 0.2317,
+      "mass_after": 0.13,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "tennis_ball_poisson_000",
+      "class": "tennis ball",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.1,
+      "max_dim_cm_after": 10.1,
+      "mass_before": 0.1562,
+      "mass_after": 0.06,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "toilet_paper_poisson_002",
+      "class": "toilet paper",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.0,
+      "max_dim_cm_after": 11.0,
+      "mass_before": 0.5249,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "toilet_paper_poisson_003",
+      "class": "toilet paper",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.9,
+      "max_dim_cm_after": 11.9,
+      "mass_before": 0.4512,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "toilet_paper_poisson_008",
+      "class": "toilet paper",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.1,
+      "max_dim_cm_after": 11.1,
+      "mass_before": 0.4803,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "BakingVanilla",
+      "class": "BakingVanilla",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.7,
+      "max_dim_cm_after": 8.7,
+      "mass_before": 0.1573,
+      "mass_after": 0.1573,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "ChocoIcing",
+      "class": "ChocoIcing",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.9,
+      "max_dim_cm_after": 7.9,
+      "mass_before": 0.1647,
+      "mass_after": 0.1647,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "ycb_Fork",
+      "class": "Fork",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.1,
+      "max_dim_cm_after": 8.1,
+      "mass_before": 0.034,
+      "mass_after": 0.034,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "ycb_Knife",
+      "class": "Knife",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.5,
+      "max_dim_cm_after": 16.5,
+      "mass_before": 0.029,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "ycb_Scissors",
+      "class": "Scissors",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.9,
+      "max_dim_cm_after": 14.9,
+      "mass_before": 0.082,
+      "mass_after": 0.082,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    }
+  ]
+}

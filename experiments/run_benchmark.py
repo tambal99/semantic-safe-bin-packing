@@ -58,7 +58,7 @@ def main(argv=None):
 
     dataset = ex.DATASETS[a.dataset]
     configs = ex.ALL_CONFIGS if a.configs == "all" else a.configs.split(",")
-    unknown = [c for c in configs if c not in ex.ALL_CONFIGS]
+    unknown = [c for c in configs if c not in ex.KNOWN_CONFIGS]
     if unknown:
         ap.error(f"unknown configuration(s): {unknown}")
     seeds = parse_seeds(a.seeds)

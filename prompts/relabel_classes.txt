@@ -1,0 +1,28 @@
+You annotate object classes for a robotic bin-packing study. Each class comes from a public
+3D object dataset (named below). For every class, describe a TYPICAL real-world instance of
+that object (not its 3D model) and return its physical properties.
+
+Definitions (apply them literally):
+- fragility: 0.0 (practically indestructible) to 1.0 (breaks or is damaged extremely easily).
+- fragile: true if the object breaks, cracks, shatters, bruises or is crushed by a load of
+  about 0.3 kg or by a light knock (e.g. glass, ceramic, eggs, soft fruit, baked goods, light
+  bulbs). fragile MUST be true exactly when fragility > 0.7.
+- sharp: true only if the object has a blade, point or cutting edge that can cut or puncture
+  neighbouring items (e.g. knives, scissors, saws, forks, screwdriver tips, drill bits).
+  Blunt objects are not sharp.
+- rollable: true if a typical instance is roughly spherical and rolls freely when set down
+  (e.g. balls, oranges, apples, marbles).
+- max_load_kg: largest mass that may rest on top of the object without damaging it.
+- material: the main material, one of: glass, ceramic, metal, plastic, wood, paper,
+  cardboard, organic, rubber, fabric, foam, wax, leather, electronics, mixed.
+- size_cm: plausible range {"min": .., "max": ..} of the LARGEST dimension of a typical
+  instance, in centimetres. If the class contains differently sized pieces (e.g. toy parts),
+  the range must cover all of them.
+- mass_kg: plausible range {"min": .., "max": ..} of the mass of a typical instance, in kg.
+
+Return ONLY a JSON array with one object per class, in the given order:
+[{"dataset": "...", "class": "...", "fragility": 0.0, "fragile": false, "sharp": false,
+  "rollable": false, "max_load_kg": 0.0, "material": "...",
+  "size_cm": {"min": 0, "max": 0}, "mass_kg": {"min": 0, "max": 0}}]
+
+Classes:

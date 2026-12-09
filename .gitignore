@@ -24,3 +24,7 @@ results/generated/
 .DS_Store
 .idea/
 .vscode/
+
+# Packaged copies and derived concatenations (regenerable)
+results/*.zip
+results/v2_all_results.jsonl

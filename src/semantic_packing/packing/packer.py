@@ -21,6 +21,7 @@ has no valid position (ENFORCE_CONTAINER_FIT, enabled in all reported experiment
 """
 
 import json
+import os
 import time
 import numpy as np
 from typing import List, Dict, Optional, Tuple
@@ -28,10 +29,29 @@ from dataclasses import dataclass
 
 from ..schemas import Item, Container, Placement, Pose6D, PackingResult, PackingMetrics
 from ..geometry.rotations import Rotations24
+from ..evaluation.diagnostics import DIAG, ENABLED as DIAG_ENABLED, summarise_rule_scan
 
 # Reject rotations whose X or Y extent exceeds the container (manuscript Eq. 9).
 # All experiments reported in the revised manuscript use True.
 ENFORCE_CONTAINER_FIT = True
+
+# Gate fix of protocol v2.1 (phase-0 rule audit): get_5side_context keeps ONE neighbour per side
+# (the last placed); with ALL_SIDE_NEIGHBOURS the hard rules check EVERY neighbour within 2 cm on
+# each side (context["<side>_all"]). The LLM prompt is unchanged (it shows one neighbour per side).
+# Default off = the archived v1/v2 results.
+ALL_SIDE_NEIGHBOURS = os.getenv("SEMPACK_GATE_ALL_NEIGHBOURS", "0") == "1"
+
+# Planner fix of protocol v2.1 (phase-0 containment audit): the bottom height map is sampled by
+# rays on a 1 cm grid; when every ray hits the object's underside above its lowest point,
+# posZ = max((region - hmB) * mB) becomes negative and the object is planned below the floor
+# (archived OPA/YCB placements down to -2.75 cm). With FLOOR_CLAMP, posZ >= 0.
+FLOOR_CLAMP = os.getenv("SEMPACK_FLOOR_CLAMP", "0") == "1"
+
+
+def _side_neighbours(context: dict, side: str) -> list:
+    if ALL_SIDE_NEIGHBOURS and f"{side}_all" in context:
+        return context[f"{side}_all"]
+    return [context[side]]
 
 
 # ═══════════════════════════════════════════════════════════════
@@ -244,6 +264,8 @@ class HeightmapSpace:
                     if region.shape != hmB.shape:
                         continue
                     posZ = float(np.max((region - hmB) * mB))
+                    if FLOOR_CLAMP and posZ < 0.0:
+                        posZ = 0.0
                     pz[X, Y] = posZ
                     if np.round(posZ + bsize[2] - self.bin_dim[2], 6) <= 0:
                         vm[X, Y] = 1
@@ -376,16 +398,21 @@ def get_5side_context(position, aabb_rotated, placements: List[Placement],
                 "max_load_kg": props.max_load_kg,
             })
 
+        def _set(side, dist):
+            nb = {"type": "item", "item_id": placed.item_id, "distance": dist}
+            context[side] = nb                                   # last placed (legacy)
+            context.setdefault(f"{side}_all", []).append(nb)     # every neighbour (v2.1 gate)
+
         if overlap_y and abs(pz - z) < max(dz, pdz):
             if abs((px + pdx) - x) < proximity:
-                context["neg_x"] = {"type": "item", "item_id": placed.item_id, "distance": abs((px + pdx) - x)}
+                _set("neg_x", abs((px + pdx) - x))
             if abs((x + dx) - px) < proximity:
-                context["pos_x"] = {"type": "item", "item_id": placed.item_id, "distance": abs((x + dx) - px)}
+                _set("pos_x", abs((x + dx) - px))
         if overlap_x and abs(pz - z) < max(dz, pdz):
             if abs((py + pdy) - y) < proximity:
-                context["neg_y"] = {"type": "item", "item_id": placed.item_id, "distance": abs((py + pdy) - y)}
+                _set("neg_y", abs((py + pdy) - y))
             if abs((y + dy) - py) < proximity:
-                context["pos_y"] = {"type": "item", "item_id": placed.item_id, "distance": abs((y + dy) - py)}
+                _set("pos_y", abs((y + dy) - py))
 
     if bottom_supports:
         worst = max(bottom_supports, key=lambda s: s["fragility"])
@@ -448,7 +475,7 @@ def check_hard_rules(item: Item, item_props: ItemProperties,
     # Rule 3: sharp item must not be adjacent to rollable or fragile neighbors
     if "sharp" in tags_str:
         for side in ["neg_x", "pos_x", "neg_y", "pos_y"]:
-            neighbor = context[side]
+          for neighbor in _side_neighbours(context, side):
             if neighbor["type"] != "item":
                 continue
             nid = neighbor["item_id"]
@@ -462,7 +489,7 @@ def check_hard_rules(item: Item, item_props: ItemProperties,
     # evaluate_violations checks both directions — we must too, or L3 gets post-hoc violations.
     if item_props.fragility > 0.7 or item_props.is_rollable:
         for side in ["neg_x", "pos_x", "neg_y", "pos_y"]:
-            neighbor = context[side]
+          for neighbor in _side_neighbours(context, side):
             if neighbor["type"] != "item":
                 continue
             nid = neighbor["item_id"]
@@ -471,6 +498,50 @@ def check_hard_rules(item: Item, item_props: ItemProperties,
                 return False, f"SHARP_ADJ: {nid} (sharp) adjacent to {item.id} (fragile/rollable)"
 
     return True, "OK"
+
+
+def all_rule_violations(item: Item, item_props: ItemProperties,
+                        context: dict, item_properties: dict) -> List[str]:
+    """Every hard rule a candidate triggers (diagnostics; same predicates as check_hard_rules,
+    which stops at the first). Rule codes: HEAVY, FRAGILE, ROLL, SHARP_ROLL, SHARP_FRAGILE,
+    SHARP_ADJ. check_hard_rules passes  <=>  this list is empty."""
+    out = []
+    tags_str = " ".join(t.lower() for t in item.tags)
+    bottom_list = context.get("bottom_all", [])
+    if not bottom_list and context["bottom"]["type"] == "item":
+        bottom_list = [context["bottom"]]
+    for bottom in bottom_list:
+        if bottom.get("type") != "item":
+            continue
+        sup = item_properties.get(bottom["item_id"], ItemProperties(bottom["item_id"]))
+        if item.mass_kg > sup.max_load_kg:
+            out.append("HEAVY")
+        if sup.fragility > 0.7 and item.mass_kg > 0.2:
+            out.append("FRAGILE")
+    if item_props.is_rollable:
+        sides = sum(1 for s in ["neg_x", "pos_x", "neg_y", "pos_y"]
+                    if context[s]["type"] in ("wall", "item"))
+        if context["bottom"]["type"] == "item" and sides < 1:
+            out.append("ROLL")
+    if "sharp" in tags_str:
+        for side in ["neg_x", "pos_x", "neg_y", "pos_y"]:
+          for nb in _side_neighbours(context, side):
+            if nb["type"] != "item":
+                continue
+            npr = item_properties.get(nb["item_id"], ItemProperties(nb["item_id"]))
+            if npr.is_rollable:
+                out.append("SHARP_ROLL")
+            if npr.fragility > 0.7:
+                out.append("SHARP_FRAGILE")
+    if item_props.fragility > 0.7 or item_props.is_rollable:
+        for side in ["neg_x", "pos_x", "neg_y", "pos_y"]:
+          for nb in _side_neighbours(context, side):
+            if nb["type"] != "item":
+                continue
+            npr = item_properties.get(nb["item_id"], ItemProperties(nb["item_id"]))
+            if npr.is_sharp:
+                out.append("SHARP_ADJ")
+    return sorted(set(out))
 
 
 # ═══════════════════════════════════════════════════════════════
@@ -692,6 +763,7 @@ Reply ONLY JSON: {{"choice": "A", "reason": "one sentence explaining the decidin
             try:
                 self._rl.wait()
                 resp = self.client.models.generate_content(model=self.model, contents=prompt)
+                model_version = getattr(resp, "model_version", None)
                 text = resp.text.strip()
                 if "```" in text:
                     text = (text.split("```json")[-1].split("```")[0]
@@ -702,12 +774,19 @@ Reply ONLY JSON: {{"choice": "A", "reason": "one sentence explaining the decidin
                 idx = ord(choice) - ord('A')
                 if 0 <= idx < len(candidates_to_eval):
                     print(f"    LLM ({log_prefix}) -> {choice}: {reason}")
+                    det = deterministic_choice(candidates_to_eval, item, item_properties)
                     self.decision_log.append({
                         "item_id": item.id,
                         "prompt": prompt,
                         "choice": choice,
                         "reason": reason,
                         "n_candidates": len(candidates_to_eval),
+                        # shadow deterministic selector on the SAME shortlist (Task B/C);
+                        # does not influence the decision
+                        "det_choice": chr(65 + det["index"]), "det_step": det["deciding_step"],
+                        "det_tied_all": det["tied_under_all_priorities"],
+                        "model_version": model_version if isinstance(model_version, str) else None,
+                        "attempt": attempt + 1,
                     })
                     return candidates_to_eval[idx][0]
                 break
@@ -725,6 +804,114 @@ Reply ONLY JSON: {{"choice": "A", "reason": "one sentence explaining the decidin
                         break
 
         return candidates_to_eval[0][0]
+
+
+# ═══════════════════════════════════════════════════════════════
+#  DETERMINISTIC SELECTOR  (Task C: matched control for the LLM selector)
+# ═══════════════════════════════════════════════════════════════
+
+# Operationalisation of the LLM selection prompt (LLMSelector.choose), using ONLY the candidate
+# information the prompt gives the LLM (lateral_supports, base fragility / max_load, height,
+# side neighbours labelled fragile/solid, item mass):
+#   1. semantic exclusion: "heavy item (mass > 1 kg) directly on top of a fragile item".
+#      The prompt does not define "fragile" numerically; it labels neighbours fragile when
+#      fragility > 0.5, so a base with fragility > 0.5 counts as fragile here.
+#      The sharp-adjacency exclusion cannot be evaluated from the prompt features: the prompt
+#      states neither the item's nor the neighbours' sharpness (only names). It is therefore
+#      not used; the shared L1 gate has already removed sharp-fragile / sharp-rollable lateral
+#      contacts within 2 cm for every shortlisted candidate.
+#   2. stability: maximise lateral_supports (walls + touching items on 4 sides);
+#   3. base safety: if the base is an item, prefer item.mass_kg <= base max_load_kg;
+#   4. height: prefer the lower placement height (z);
+#   5. remaining ties: the shortlist order (candidate A first; the same order the LLM sees).
+# If rule 1 excludes every candidate, the common fallback is candidate A (the LLM path also
+# falls back to candidate A). Unknown support properties are NOT treated as safe: a base item
+# missing from item_properties raises an error.
+DET_FRAGILE_LABEL = 0.5
+DET_HEAVY_KG = 1.0
+
+
+def candidate_features(cand_tuple, item: Item, item_properties: dict) -> dict:
+    pl, ctx = cand_tuple[0], cand_tuple[2]
+    lateral = sum(1 for s in ["neg_x", "pos_x", "neg_y", "pos_y"] if ctx[s]["type"] in ("wall", "item"))
+    b = ctx["bottom"]
+    if b["type"] == "item":
+        if b["item_id"] not in item_properties:
+            raise KeyError(f"unknown support properties for {b['item_id']}")
+        bp = item_properties[b["item_id"]]
+        base = {"on_item": True, "base_id": b["item_id"], "base_fragility": bp.fragility,
+                "base_max_load": bp.max_load_kg}
+    else:
+        base = {"on_item": False, "base_id": None, "base_fragility": None, "base_max_load": None}
+    excluded = bool(base["on_item"] and item.mass_kg > DET_HEAVY_KG
+                    and base["base_fragility"] > DET_FRAGILE_LABEL)
+    base_ok = (not base["on_item"]) or item.mass_kg <= base["base_max_load"]
+    return {"lateral": lateral, **base, "excluded": excluded, "base_ok": base_ok,
+            "height": round(float(pl.pose.z), 6),
+            "xyz": [round(float(pl.pose.x), 4), round(float(pl.pose.y), 4), round(float(pl.pose.z), 4)],
+            "method": cand_tuple[3] if len(cand_tuple) > 3 else None}
+
+
+def deterministic_choice(candidates_to_eval, item: Item, item_properties: dict) -> dict:
+    """Index of the candidate chosen by the prompt priorities + which priority decided."""
+    feats = [candidate_features(c, item, item_properties) for c in candidates_to_eval]
+    pool = [i for i, f in enumerate(feats) if not f["excluded"]]
+    if not pool:
+        return {"index": 0, "deciding_step": "fallback_all_excluded", "tied_under_all_priorities": False,
+                "features": feats}
+    step = "exclusion" if len(pool) == 1 else None
+    for name, key in (("lateral", lambda i: -feats[i]["lateral"]),
+                      ("base_ok", lambda i: 0 if feats[i]["base_ok"] else 1),
+                      ("height", lambda i: feats[i]["height"])):
+        if len(pool) == 1:
+            break
+        best = min(key(i) for i in pool)
+        new = [i for i in pool if key(i) == best]
+        if len(new) < len(pool) and step is None and len(new) == 1:
+            step = name
+        pool = new
+    tied = len(pool) > 1
+    return {"index": pool[0], "deciding_step": step or ("order_tiebreak" if tied else "exclusion"),
+            "tied_under_all_priorities": tied, "features": feats}
+
+
+class DeterministicSelector(LLMSelector):
+    """Drop-in replacement for LLMSelector.choose (same shortlist, same trigger, same fallback);
+    property enrichment reads the frozen property cache only (never calls an API)."""
+
+    def __init__(self, llm_config=None):
+        super().__init__(None)
+        self.model = "deterministic-prompt-priorities"
+
+    def __bool__(self):
+        return True
+
+    def enrich_properties(self, items, properties):
+        missing = [it.id for it in items if it.id not in self._props_cache]
+        if missing:
+            raise KeyError(f"frozen properties missing for {missing[:5]} (no defaults are assumed)")
+        for it in items:
+            c = self._props_cache[it.id]
+            if it.id in properties:
+                properties[it.id].fragility = c.get('fragility', properties[it.id].fragility)
+                properties[it.id].max_load_kg = c.get('max_load_kg', properties[it.id].max_load_kg)
+                properties[it.id].material = c.get('material', properties[it.id].material)
+        return properties
+
+    def choose(self, candidates_to_eval, item, item_properties, log_prefix="DET"):
+        if not candidates_to_eval:
+            return None
+        if len(candidates_to_eval) == 1:
+            return candidates_to_eval[0][0]
+        self.stats['calls'] += 1
+        d = deterministic_choice(candidates_to_eval, item, item_properties)
+        self.decision_log.append({"item_id": item.id, "choice": chr(65 + d["index"]),
+                                  "reason": f"deterministic: decided by {d['deciding_step']}",
+                                  "n_candidates": len(candidates_to_eval),
+                                  "det_choice": chr(65 + d["index"]), "det_step": d["deciding_step"],
+                                  "det_tied_all": d["tied_under_all_priorities"],
+                                  "features": d["features"]})
+        return candidates_to_eval[d["index"]][0]
 
 
 # ═══════════════════════════════════════════════════════════════
@@ -748,10 +935,21 @@ class UnifiedPacker:
 
     def __init__(self, scoring_method: str = "DBLF",
                  experiment_level: int = 0,
-                 llm_config: Dict = None):
+                 llm_config: Dict = None,
+                 selector: str = "llm",
+                 orient_only: bool = False):
+        """selector='det': DeterministicSelector instead of the LLM (Task C, *_DET configs).
+        orient_only (level 0 only): use the object's admissible (L1) rotations, no hard rules,
+        no LLM (DBLF_L0_ORIENT control)."""
         self.scoring_method = scoring_method
         self.experiment_level = experiment_level
-        self.llm = LLMSelector(llm_config) if experiment_level > 0 else None
+        self.orient_only = orient_only
+        if experiment_level == 0:
+            self.llm = None
+        elif selector == "det":
+            self.llm = DeterministicSelector()
+        else:
+            self.llm = LLMSelector(llm_config)
         self.stats = {'hard_blocks': 0, 'llm_calls': 0, 'llm_fallbacks': 0,
                       'llm_diverged': 0, 'llm_contested': 0}
 
@@ -794,9 +992,16 @@ class UnifiedPacker:
                 continue
             geometries = {item.id: geom}  # single-item dict for API compat
 
+            DIAG.begin(item_id=item.id, mass_kg=item.mass_kg, fragility=item_props.fragility,
+                       max_load_kg=item_props.max_load_kg, tags=sorted(item.tags),
+                       n_placed_before=len(placements))
+            _t0 = time.perf_counter()
             placement, shots_used = self._pack_single(
                 item, item_props, container, space, placements, geometries, item_properties
             )
+            DIAG.set(placed=placement is not None, step_s=round(time.perf_counter() - _t0, 3),
+                     final_xyz=([round(placement.pose.x, 4), round(placement.pose.y, 4),
+                                 round(placement.pose.z, 4)] if placement else None))
 
             if placement:
                 placements.append(placement)
@@ -849,7 +1054,7 @@ class UnifiedPacker:
 
         # Build list of (rot_id, rotated_mesh) for allowed rotations
         geom = geometries[item.id]
-        if self.experiment_level == 0:
+        if self.experiment_level == 0 and not self.orient_only:
             allowed = list(range(24))
         else:
             allowed = list(item.allowed_rot_ids)
@@ -867,6 +1072,12 @@ class UnifiedPacker:
             rotated_meshes.append((rot_id, rm))
             mesh_by_rot[rot_id] = rm
 
+        if DIAG_ENABLED:
+            B = np.array(container.size)
+            DIAG.set(n_allowed_rot=len(allowed), n_rot_unique_extents=len(rotated_meshes),
+                     fits_empty_container=any(bool(np.all(np.round(m.extents, 6) <= B + 1e-6))
+                                              for _, m in rotated_meshes))
+
         if not rotated_meshes:
             return None, None
 
@@ -883,6 +1094,8 @@ class UnifiedPacker:
 
         # Compute valid positions for all rotations (IR-BPP heightmap)
         pos_z, valid, shots = space.get_valid_positions(rotated_meshes)
+        self._diag_scan(item, item_props, space, pos_z, valid, shots, placements,
+                        item_properties, container)
 
         if not any(v.any() for v in valid.values()):
             return None, None
@@ -898,6 +1111,7 @@ class UnifiedPacker:
             sc, rot_id, lx, ly = candidates[0]
             posZ = pos_z[rot_id][lx, ly]
             aabb = tuple(shots[rot_id][4])  # bsize from shots
+            DIAG.set(shortlist_n=1, trigger="none (level 0: best geometric candidate)")
             return self._make_placement(item, rot_id, lx, ly, posZ, aabb, space), shots
 
         # Level 1+: iterate candidates, apply hard rules, keep first passing
@@ -922,6 +1136,7 @@ class UnifiedPacker:
 
         if self.experiment_level == 1:
             sc, rot_id, lx, ly, posZ, aabb, ctx = passing[0]
+            DIAG.set(shortlist_n=1, trigger="none (level 1: first passing candidate)")
             return self._make_placement(item, rot_id, lx, ly, posZ, aabb, space), shots
 
         # Level 2: LLM tie-break when top-2 ambiguous
@@ -957,6 +1172,8 @@ class UnifiedPacker:
         LLM picks the strategy.
         """
         pos_z, valid, shots = space.get_valid_positions(rotated_meshes)
+        self._diag_scan(item, item_props, space, pos_z, valid, shots, placements,
+                        item_properties, container)
 
         if not any(v.any() for v in valid.values()):
             return None, None
@@ -987,10 +1204,16 @@ class UnifiedPacker:
                 unique.append(cand)
                 seen_pos.append(pos)
 
+        self._diag_shortlist(method_candidates, unique, item, item_properties,
+                             invoked=bool(self.llm and len(unique) > 1),
+                             reason=("selector: >1 distinct best-per-heuristic candidates"
+                                     if len(unique) > 1 else "single distinct candidate"))
         if self.llm and len(unique) > 1:
             self.stats['llm_contested'] += 1
             dblf_pos = np.array([unique[0][0].pose.x, unique[0][0].pose.y, unique[0][0].pose.z])
+            n_log = len(self.llm.decision_log)
             chosen = self.llm.choose(unique, item, item_properties, "Strategy")
+            self._diag_selection(unique, chosen, n_log)
             chosen_pos = np.array([chosen.pose.x, chosen.pose.y, chosen.pose.z])
             if np.linalg.norm(chosen_pos - dblf_pos) > 0.02:
                 self.stats['llm_diverged'] += 1
@@ -1020,6 +1243,8 @@ class UnifiedPacker:
         MIN_SPREAD_M      = 0.05  # 5 cm — below this spread no LLM is needed
 
         pos_z, valid, shots = space.get_valid_positions(rotated_meshes)
+        self._diag_scan(item, item_props, space, pos_z, valid, shots, placements,
+                        item_properties, container)
 
         if not any(v.any() for v in valid.values()):
             return None, None
@@ -1067,6 +1292,8 @@ class UnifiedPacker:
                     seen_pos[dup_idx] = pos
 
         if len(unique) == 1:
+            self._diag_shortlist(all_candidates, unique, item, item_properties, invoked=False,
+                                 reason="single distinct candidate after 2 cm de-duplication")
             return unique[0][0], shots
 
         # ── Step 3: spread check (no clustering is performed) ───────────────
@@ -1081,15 +1308,22 @@ class UnifiedPacker:
         if max_pairwise < MIN_SPREAD_M:
             # All candidates in the same region → best score wins, skip LLM
             best = min(unique, key=lambda c: c[1])
+            self._diag_shortlist(all_candidates, unique, item, item_properties, invoked=False,
+                                 reason=f"spread {max_pairwise*100:.1f} cm < 5 cm: lowest raw score",
+                                 spread_m=max_pairwise)
             return best[0], shots
 
         # ── Step 4: spread-out candidates → LLM decides ─────────────────────
+        self._diag_shortlist(all_candidates, unique, item, item_properties, invoked=bool(self.llm),
+                             reason=f"spread {max_pairwise*100:.1f} cm >= 5 cm", spread_m=max_pairwise)
         if self.llm:
             self.stats['llm_contested'] += 1
             best_pos = np.array([unique[0][0].pose.x,
                                  unique[0][0].pose.y,
                                  unique[0][0].pose.z])
+            n_log = len(self.llm.decision_log)
             chosen = self.llm.choose(unique, item, item_properties, "Strategy")
+            self._diag_selection(unique, chosen, n_log)
             chosen_pos = np.array([chosen.pose.x, chosen.pose.y, chosen.pose.z])
             if np.linalg.norm(chosen_pos - best_pos) > 0.02:
                 self.stats['llm_diverged'] += 1
@@ -1098,6 +1332,48 @@ class UnifiedPacker:
         # No LLM available → best score
         best = min(unique, key=lambda c: c[1])
         return best[0], shots
+
+    # ── diagnostics helpers (no effect on decisions) ──────────────────────
+    def _diag_scan(self, item, item_props, space, pos_z, valid, shots, placements,
+                   item_properties, container):
+        if not DIAG_ENABLED:
+            return
+        res, per_rot, uniq = [], {}, set()
+        for rot_id, vm in valid.items():
+            xs, ys = np.nonzero(vm)
+            per_rot[int(rot_id)] = int(len(xs))
+            aabb = tuple(shots[rot_id][4])
+            for lx, ly in zip(xs, ys):
+                posZ = float(pos_z[rot_id][lx, ly])
+                x, y, z = space.to_xyz(int(lx), int(ly), posZ)
+                uniq.add((int(lx), int(ly), round(z, 3)))
+                ctx = get_5side_context((x, y, z), aabb, placements, item_properties, container)
+                res.append(((int(rot_id), int(lx), int(ly)),
+                            all_rule_violations(item, item_props, ctx, item_properties)))
+        DIAG.set(geom_per_rotation=per_rot, n_geom_unique_positions=len(uniq),
+                 **summarise_rule_scan(res))
+
+    def _diag_shortlist(self, raw, unique, item, item_properties, invoked, reason, spread_m=None):
+        if not DIAG_ENABLED:
+            return
+        det = deterministic_choice(unique, item, item_properties) if len(unique) > 1 else None
+        DIAG.set(shortlist_before_dedup=len(raw), shortlist_n=len(unique),
+                 shortlist=[{**candidate_features(c, item, item_properties), "score": float(c[1])}
+                            for c in unique],
+                 spread_m=spread_m, trigger=reason, selector_invoked=invoked,
+                 det_index=(det["index"] if det else 0),
+                 det_step=(det["deciding_step"] if det else "single"),
+                 det_tied_all=(det["tied_under_all_priorities"] if det else False),
+                 chosen_index=0)
+
+    def _diag_selection(self, unique, chosen, n_log_before):
+        if not DIAG_ENABLED:
+            return
+        idx = next((i for i, c in enumerate(unique) if c[0] is chosen), None)
+        new_log = self.llm.decision_log[n_log_before:] if self.llm else []
+        DIAG.set(chosen_index=idx, selector_logged=bool(new_log),
+                 selector_reason=(new_log[-1].get("reason") if new_log else "fallback to candidate A"),
+                 selector_fallback=not new_log)
 
     def _make_placement(self, item: Item, rot_id: int,
                         lx: int, ly: int, posZ: float,

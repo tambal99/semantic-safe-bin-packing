@@ -1,0 +1,19 @@
+{
+ "description": "Manual corrections applied on top of the gemini-4-neon class labels (class_labels.json is kept unchanged). Each entry overrides the listed fields.",
+ "corrections": [
+  {"dataset": "YCB-Stress", "class": "Apple", "set": {"fragile": false, "fragility": 0.6, "max_load_kg": 1.0},
+   "reason": "Cross-dataset consistency: the same class is labelled non-fragile (fragility 0.5-0.6) in IR-BPP-Kitchen and OPA; an apple carries 0.3 kg without damage."},
+  {"dataset": "IR-BPP-Kitchen-Stress", "class": "lemon", "set": {"rollable": true},
+   "reason": "Cross-dataset consistency: lemon is rollable in YCB and OPA."},
+  {"dataset": "IR-BPP-Kitchen-Stress", "class": "egg", "set": {"rollable": true},
+   "reason": "An egg rolls when set down; the label returned rollable=false only because the definition names spherical objects."},
+  {"dataset": "YCB-Stress", "class": "Power Drill", "set": {"mass_kg": {"min": 0.8, "max": 2.5}},
+   "reason": "The measured YCB mass (0.895 kg) lies below the returned range."},
+  {"dataset": "YCB-Stress", "class": "Windex Bottle", "set": {"mass_kg": {"min": 0.5, "max": 1.1}},
+   "reason": "The measured YCB mass (0.625 kg) lies below the returned range."}
+ ],
+ "uncertain_not_changed": [
+  {"dataset": "YCB-Stress", "class": "Bowl / Mug / Plate",
+   "note": "Red speckled dishware; the material (plastic, enamel or ceramic) cannot be determined from the scan textures. The LLM label (ceramic, fragile) is kept."}
+ ]
+}

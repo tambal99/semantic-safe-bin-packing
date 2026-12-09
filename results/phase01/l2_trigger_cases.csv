@@ -1,0 +1,12 @@
+heuristic,cand1,cand2,score1,score2,score_diff,dist_m,llm_called,description
+FIRSTFIT,"(0, 3, 0.0)","(3, 0, 0.0)",3.0,3.0,0.0,0.0849,True,"same X+Y, 8.5 cm apart -> exact tie"
+FIRSTFIT,"(0, 3, 0.0)","(0, 4, 0.0)",3.0,4.0,1.0,0.02,False,X+Y differs by 1 -> never
+DBLF,"(0, 3, 0.0)","(3, 0, 0.0)",0.06,0.06,0.0,0.0849,True,same X+Y and height
+DBLF,"(0, 0, 0.0)","(2, 1, 0.0)",0.0,0.06,0.06,0.0447,False,X+Y differs by 3 (0.06) -> no
+DBLF,"(0, 0, 0.0)","(2, 0, 0.0)",0.0,0.04,0.04,0.04,False,"X+Y differs by 2 (0.04), only 4 cm apart -> no"
+DBLF,"(0, 0, 0.0)","(1, 1, 0.0)",0.0,0.04,0.04,0.0283,False,"X+Y differs by 2 (0.04), 2.8 cm apart -> no"
+DBLF,"(0, 0, 0.0)","(0, 0, 0.06)",0.0,6.0,6.0,0.06,False,"same cell, 6 cm higher -> diff 6.0 -> no"
+DBLF,"(0, 0, 0.0005)","(2, 2, 0.0)",0.05,0.08,0.03,0.0566,True,"diff 0.03 (0.05 cm height vs 4 cells), 5.7 cm"
+HM,"(0, 3, 0.0, 1.0)","(3, 0, 0.0, 1.0)",100.06,100.06,0.0,0.0849,True,HM: equal heightmap sum -> tie
+HM,"(0, 3, 0.0, 1.0)","(3, 0, 0.0, 1.001)",100.06,100.16,0.1,0.0849,False,HM: heightmap sums differ by 0.001 m (=0.1 per unit) -> no
+DBLF,"(0, 3, 0.0)","(3, 0, 0.0)",0.06,0.06,0.0,0.0849,True,single candidate case handled before the trigger (no LLM)

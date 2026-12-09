@@ -73,6 +73,7 @@ from ..schemas import Placement, Pose6D, PackingResult, PackingMetrics  # noqa: 
 from ..geometry.mesh import TwoLevelGeometry  # noqa: E402
 from ..packing import packer as up                    # noqa: E402
 from ..evaluation.instrumentation import REC           # noqa: E402
+from ..evaluation.diagnostics import DIAG, ENABLED as DIAG_ENABLED, summarise_rule_scan  # noqa: E402
 
 RES_A, RES_H, ZROT, NSEL = 0.02, 0.01, 8, 500
 SCALE = [100, 100, 100]          # IR-BPP simulation scale (as in IR-BPP)
@@ -199,8 +200,10 @@ def _placement_from_body(shape, interface, body_id, rot_label=-1):
 
 
 def pack_ref5(items, container, dataset, weights_name, mesh_dir, kitchen_root=None,
-              semantic=None, llm_config=None, seed=0):
-    """semantic in {None, 'L1', 'LLM'}. Returns PackingResult (+ .ref5_info)."""
+              semantic=None, llm_config=None, seed=0, selector="llm"):
+    """semantic in {None, 'L1', 'LLM'}. selector='det' (with semantic='LLM'): the same
+    Q-ranked rule-passing shortlist and trigger, decided by packer.DeterministicSelector
+    (REF5_DET_MATCHED). Returns PackingResult (+ .ref5_info)."""
     t_start = time.time()
     np.random.seed(seed); torch.manual_seed(seed)
     bin_dim = np.round(np.array(container.size), 6)
@@ -212,7 +215,8 @@ def pack_ref5(items, container, dataset, weights_name, mesh_dir, kitchen_root=No
         up.sync_tags_from_properties(it, item_properties[it.id])
     llm = None
     if semantic is not None:
-        llm = up.LLMSelector(llm_config)      # same enrichment + same prompt as L1-L4
+        llm = (up.DeterministicSelector() if selector == "det"
+               else up.LLMSelector(llm_config))      # same enrichment + same prompt as L1-L4
         item_properties = llm.enrich_properties(items, item_properties)
         for it in items:
             up.sync_tags_from_properties(it, item_properties[it.id])
@@ -240,6 +244,12 @@ def pack_ref5(items, container, dataset, weights_name, mesh_dir, kitchen_root=No
     try:
         for k, shape in enumerate(shapes):
             with REC.obj(shape.item.id) as rec:
+                DIAG.begin(item_id=shape.item.id, mass_kg=shape.item.mass_kg,
+                           fragility=item_properties[shape.item.id].fragility,
+                           max_load_kg=item_properties[shape.item.id].max_load_kg,
+                           tags=sorted(shape.item.tags), n_placed_before=len(packed),
+                           n_allowed_rot=ZROT, placed=False)
+                _tstep = time.perf_counter()
                 t0 = time.perf_counter()
                 naive = space.get_possible_position(k, shape.meshes, NSEL)
                 cands = getConvexHullActions(space.posZValid, space.naiveMask, RES_H)
@@ -265,6 +275,20 @@ def pack_ref5(items, container, dataset, weights_name, mesh_dir, kitchen_root=No
 
                 chosen = order[0]
                 t_sem = time.perf_counter()
+                if DIAG_ENABLED:
+                    placed_d = [_placement_from_body(s, interface, b) for s, b in packed]
+                    scan = []
+                    for a in order:
+                        rot, lx, ly = cands[a][0:3].astype(int)
+                        posZ = float(space.posZmap[rot, lx, ly])
+                        aabb = tuple(float(v) for v in np.round(shape.meshes[rot].extents, 6))
+                        ctx = up.get_5side_context((lx * RES_A, ly * RES_A, posZ), aabb, placed_d,
+                                                   item_properties, container)
+                        scan.append(((int(rot), int(lx), int(ly)),
+                                     up.all_rule_violations(shape.item, item_properties[shape.item.id],
+                                                            ctx, item_properties)))
+                    DIAG.set(**summarise_rule_scan(scan),
+                             trigger="none (REF5: top-Q candidate)" if semantic is None else None)
                 if semantic is not None:
                     placed_pl = [_placement_from_body(s, interface, b) for s, b in packed]
                     passing = []
@@ -294,13 +318,32 @@ def pack_ref5(items, container, dataset, weights_name, mesh_dir, kitchen_root=No
                             pos = np.array([c[1].pose.x, c[1].pose.y, c[1].pose.z])
                             if not any(np.linalg.norm(pos - s) < 0.02 for s in seen):
                                 uniq.append(c); seen.append(pos)
+                        evals = [(c[1], c[2], c[3], "IR-BPP") for c in uniq]
+                        if DIAG_ENABLED:
+                            det = up.deterministic_choice(evals, shape.item, item_properties) if len(uniq) > 1 else None
+                            DIAG.set(shortlist_before_dedup=len(passing), shortlist_n=len(uniq),
+                                     shortlist=[{**up.candidate_features(e, shape.item, item_properties),
+                                                 "score": float(e[1])} for e in evals],
+                                     trigger=(">1 distinct rule-passing Q-ranked candidates" if len(uniq) > 1
+                                              else "single distinct candidate"),
+                                     selector_invoked=bool(len(uniq) > 1 and llm_for_choice is not None),
+                                     det_index=(det["index"] if det else 0),
+                                     det_step=(det["deciding_step"] if det else "single"),
+                                     det_tied_all=(det["tied_under_all_priorities"] if det else False),
+                                     chosen_index=0)
                         if len(uniq) > 1 and llm_for_choice is not None:
-                            evals = [(c[1], c[2], c[3], "IR-BPP") for c in uniq]
+                            n_log = len(llm_for_choice.decision_log)
                             pl_sel = llm_for_choice.choose(evals, shape.item, item_properties, "Strategy")
-                            for c in uniq:
+                            for i_c, c in enumerate(uniq):
                                 if c[1] is pl_sel:
                                     chosen = c[0]
+                                    DIAG.set(chosen_index=i_c)
+                            new_log = llm_for_choice.decision_log[n_log:]
+                            DIAG.set(selector_fallback=not new_log,
+                                     selector_reason=(new_log[-1].get("reason") if new_log else "fallback to candidate A"))
                             info["llm_choices"] += 1
+                    elif DIAG_ENABLED:
+                        DIAG.set(shortlist_n=1, trigger="none (REF5_L1: first rule-passing candidate)")
                     rec["sem_s"] += time.perf_counter() - t_sem   # rules + context + LLM (LLM also in llm_total_s)
 
                 # --- execute exactly like binPhy.step ---
@@ -323,11 +366,14 @@ def pack_ref5(items, container, dataset, weights_name, mesh_dir, kitchen_root=No
                 if sim_ok:
                     space.shot_whole()
                     packed.append((shape, bid))
+                    DIAG.set(placed=True)
                 else:
+                    DIAG.set(fell_out=True)
                     info["fell_out"] += 1
                     interface.objs.pop()
                     interface.removeBody(bid)
                 rec["physics_s"] += time.perf_counter() - t0
+                DIAG.set(step_s=round(time.perf_counter() - _tstep, 3))
 
         placements = [_placement_from_body(s, interface, b) for s, b in packed]
     finally:
