@@ -1,0 +1,71 @@
+{
+  "protocol": "v2.2 (Phase 2)",
+  "environment_flags": {
+    "SEMPACK_PROTOCOL": "v2",
+    "SEMPACK_GATE_ALL_NEIGHBOURS": "1",
+    "SEMPACK_FLOOR_CLAMP": "1",
+    "SEMPACK_COLLISION": "1",
+    "SEMPACK_COLLISION_TOL": "0.002 (default)",
+    "SEMPACK_COLLISION_GREY_LO": "0.0 (default)",
+    "SEMPACK_COLLISION_GREY_HI": "0.008 (default)",
+    "SEMPACK_SHORTLIST": "v2",
+    "SEMPACK_PROMPT_LABELS": "v2",
+    "SEMPACK_SIM_GEOM": "vhacd",
+    "SEMPACK_CONTAINER_H": "0.20 (default)"
+  },
+  "geometry_validation": {
+    "where": "packer._geom_ok, applied lazily to candidates in each heuristic's ranking order; on failure the next candidate is tried. Identical for LLM and DET configurations (it runs before the shortlist is built).",
+    "containment": "rotated mesh bounding box inside [0,W]x[0,D]x[0,H], tolerance 1e-6 m",
+    "narrow_phase": "stage 1: 2 mm voxel solid proxy (shell + interior), depth from EDT maps; depth <= GREY_LO accept, >= GREY_HI reject; otherwise stage 2: exact sample-based GWN depth, reject if > TOL",
+    "not_applied_to": "REF5* (IR-BPP's own generator and in-loop physics are kept; 45-degree Z rotations)"
+  },
+  "shortlist_policy_v2": {
+    "L3": {
+      "construction": "best rule- and geometry-passing candidate of each heuristic, merged in the fixed order DBLF, FIRSTFIT, HM",
+      "dedup": "first kept; duplicate if minimum corners < 2 cm apart AND orientations are equivalent (same rotation id, or identical rotated 2 mm occupancy grids)",
+      "trigger": ">= 2 distinct candidates",
+      "fallback": "contextual DET (ctx configurations); candidate A (legacy configurations)"
+    },
+    "L4": {
+      "construction": "top-3 passing candidates per heuristic; merged rank-major (rank 1 of DBLF, FIRSTFIT, HM, then rank 2, ...); raw DBLF/FF/HM scores are never compared across heuristics",
+      "dedup": "as L3, applied BEFORE any truncation",
+      "trigger": "maximum pairwise distance of the distinct candidates >= 5 cm",
+      "fallback_no_trigger": "first candidate of the merged order (replaces the v1 cross-heuristic raw-score minimum)"
+    },
+    "REF5_CTX": {
+      "construction": "first 3 rule-passing IR-BPP actions in Q order (IR-BPP Q values are only used as an ordinal rank)",
+      "dedup": "minimum corners < 2 cm apart AND same rotation (8 Z rotations; no symmetry information used)",
+      "trigger": ">= 2 distinct candidates"
+    },
+    "provenance_logged": "diagnostics.shortlist_raw / shortlist_kept: source, within-heuristic rank, raw score, rotation, grid cell; shortlist_policy; trigger reason"
+  },
+  "contextual_records": {
+    "module": "src/semantic_packing/packing/context.py",
+    "per_candidate": "source, rank, rotation, pose, bottom/top z, packing height after placement, ALL neighbours within 3 cm on 6 sides with their properties, lateral supports (objects within 2 cm, walls within 5 mm), direct supports (floor or objects within 1 cm) with load already carried, load added, capacity, remaining margin, support-area ratio, centre margin (convex hull of the contact polygon), declared approximations",
+    "object": "id, mass, material, fragility, max load, sharp, rollable, fragile flag (> 0.7)",
+    "unknown_properties": "reported as null and counted; never treated as safe",
+    "constants": {"NEIGH_M": 0.03, "LATERAL_OBJ_M": 0.02, "WALL_M": 0.005, "SUPPORT_TOL": 0.01, "FRAGILE_GT": 0.7, "HEAVY_KG": 1.0}
+  },
+  "contextual_det": {
+    "priorities_lexicographic": [
+      "hazard_events: minimise compatibility events created (sharp-fragile, sharp-rollable, > 1 kg on fragile, cumulative overload)",
+      "unknown_properties: minimise neighbours/supports with unknown properties",
+      "support_area: maximise support-area ratio (bins of 0.25)",
+      "lateral: maximise number of lateral supports",
+      "top_height: minimise top height (1 cm bins)",
+      "order: shortlist order"
+    ],
+    "logged": "deciding step, tie under all priorities, per-candidate keys",
+    "shadow": "computed at every selector call of every ctx configuration (DIAG ctx_det_index), so LLM-vs-DET agreement is measured on identical states"
+  },
+  "contextual_llm": {
+    "prompt_version": "contextual_v1",
+    "input": "the same object and candidate records the contextual DET uses (JSON)",
+    "output": "{\"choice\": <candidate letter>, \"reason\": <text>}",
+    "validation": "choice must be one of the offered letters; up to 5 attempts",
+    "fallback": "contextual DET choice (predeclared), logged as fallback=contextual_det",
+    "logged": "prompt sha256 (16), prompt version, model version, latency, input/output/thinking tokens, attempt, det shadow choice and deciding step",
+    "model": "gemini-4-neon (live)"
+  },
+  "prompt_labels_v2": "legacy prompt (L2/L3/L4 non-ctx) marks FRAGILE at fragility > 0.7 (was > 0.5) and shows the numeric fragility; the matched legacy DET follows the same threshold"
+}

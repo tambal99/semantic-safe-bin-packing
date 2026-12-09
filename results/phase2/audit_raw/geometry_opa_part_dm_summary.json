@@ -1,0 +1,73 @@
+{
+ "tolerance_m": 0.002,
+ "container_m": [
+  0.32,
+  0.32,
+  0.2
+ ],
+ "groups": {
+  "OPA-Full-Stress|DBLF_L0": {
+   "episodes": 3.0,
+   "objects": 54.0,
+   "box_overlapping_pairs": 92.0,
+   "contact": 77.0,
+   "within_tolerance": 14.0,
+   "confirmed_penetration": 1.0,
+   "max_confirmed_mm": 6.9405307649802825,
+   "episodes_with_confirmed": 1.0
+  },
+  "OPA-Full-Stress|DBLF_L0_ORIENT": {
+   "episodes": 3.0,
+   "objects": 53.0,
+   "box_overlapping_pairs": 123.0,
+   "within_tolerance": 16.0,
+   "contact": 105.0,
+   "episodes_with_confirmed": 0.0,
+   "ambiguous_penetration": 2.0
+  },
+  "OPA-Full-Stress|DBLF_L1": {
+   "episodes": 3.0,
+   "objects": 56.0,
+   "box_overlapping_pairs": 107.0,
+   "within_tolerance": 17.0,
+   "contact": 88.0,
+   "episodes_with_confirmed": 0.0,
+   "ambiguous_penetration": 2.0
+  },
+  "OPA-Full-Stress|META_L3_CTX_DET": {
+   "episodes": 3.0,
+   "objects": 55.0,
+   "box_overlapping_pairs": 86.0,
+   "contact": 76.0,
+   "within_tolerance": 10.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "OPA-Full-Stress|META_L3_CTX_LLM": {
+   "episodes": 3.0,
+   "objects": 62.0,
+   "box_overlapping_pairs": 106.0,
+   "within_tolerance": 13.0,
+   "contact": 92.0,
+   "episodes_with_confirmed": 0.0,
+   "ambiguous_penetration": 1.0
+  },
+  "OPA-Full-Stress|META_L4_CTX_DET": {
+   "episodes": 3.0,
+   "objects": 57.0,
+   "box_overlapping_pairs": 91.0,
+   "within_tolerance": 12.0,
+   "contact": 79.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "OPA-Full-Stress|META_L4_CTX_LLM": {
+   "episodes": 3.0,
+   "objects": 58.0,
+   "box_overlapping_pairs": 105.0,
+   "contact": 90.0,
+   "within_tolerance": 14.0,
+   "confirmed_penetration": 1.0,
+   "max_confirmed_mm": 2.0031407471714218,
+   "episodes_with_confirmed": 1.0
+  }
+ }
+}

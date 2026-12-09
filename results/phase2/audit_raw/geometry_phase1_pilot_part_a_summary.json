@@ -1,0 +1,148 @@
+{
+ "tolerance_m": 0.002,
+ "container_m": [
+  0.32,
+  0.32,
+  0.2
+ ],
+ "groups": {
+  "IR-BPP-Kitchen-Stress|DBLF_L0": {
+   "episodes": 3.0,
+   "objects": 65.0,
+   "box_overlapping_pairs": 101.0,
+   "contact": 77.0,
+   "within_tolerance": 13.0,
+   "confirmed_penetration": 11.0,
+   "max_confirmed_mm": 8.01999,
+   "episodes_with_confirmed": 3.0
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L0_ORIENT": {
+   "episodes": 3.0,
+   "objects": 69.0,
+   "box_overlapping_pairs": 101.0,
+   "contact": 79.0,
+   "confirmed_penetration": 15.0,
+   "max_confirmed_mm": 8.01999,
+   "within_tolerance": 7.0,
+   "episodes_with_confirmed": 3.0
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L1": {
+   "episodes": 3.0,
+   "objects": 57.0,
+   "box_overlapping_pairs": 62.0,
+   "contact": 39.0,
+   "within_tolerance": 13.0,
+   "confirmed_penetration": 10.0,
+   "max_confirmed_mm": 8.01999,
+   "episodes_with_confirmed": 3.0
+  },
+  "IR-BPP-Kitchen-Stress|REF5_L1": {
+   "episodes": 3.0,
+   "objects": 68.0,
+   "outside_container": 35.0,
+   "max_outside_m": 0.0021581551758368955,
+   "box_overlapping_pairs": 174.0,
+   "contact": 160.0,
+   "within_tolerance": 11.0,
+   "confirmed_penetration": 3.0,
+   "max_confirmed_mm": 7.943446516900385,
+   "episodes_with_confirmed": 2.0
+  },
+  "IR-BPP-Kitchen-Stress|REF5_DET_MATCHED": {
+   "episodes": 3.0,
+   "objects": 67.0,
+   "outside_container": 31.0,
+   "max_outside_m": 0.0016075081832934157,
+   "box_overlapping_pairs": 159.0,
+   "contact": 151.0,
+   "within_tolerance": 5.0,
+   "confirmed_penetration": 3.0,
+   "max_confirmed_mm": 4.5643253558866315,
+   "episodes_with_confirmed": 2.0
+  },
+  "IR-BPP-Kitchen-Stress|REF5_LLM": {
+   "episodes": 3.0,
+   "objects": 69.0,
+   "outside_container": 33.0,
+   "max_outside_m": 0.00835162092087327,
+   "box_overlapping_pairs": 159.0,
+   "contact": 154.0,
+   "within_tolerance": 4.0,
+   "episodes_with_confirmed": 1.0,
+   "confirmed_penetration": 1.0,
+   "max_confirmed_mm": 2.3079856901864333
+  },
+  "OPA-Full-Stress|DBLF_L0": {
+   "episodes": 3.0,
+   "objects": 56.0,
+   "box_overlapping_pairs": 137.0,
+   "ambiguous_penetration": 17.0,
+   "within_tolerance": 7.0,
+   "contact": 88.0,
+   "confirmed_penetration": 25.0,
+   "max_confirmed_mm": 47.68262823971174,
+   "episodes_with_confirmed": 3.0
+  },
+  "OPA-Full-Stress|DBLF_L0_ORIENT": {
+   "episodes": 3.0,
+   "objects": 57.0,
+   "box_overlapping_pairs": 147.0,
+   "ambiguous_penetration": 13.0,
+   "within_tolerance": 10.0,
+   "contact": 99.0,
+   "confirmed_penetration": 25.0,
+   "max_confirmed_mm": 15.395360592433773,
+   "episodes_with_confirmed": 3.0
+  },
+  "OPA-Full-Stress|DBLF_L1": {
+   "episodes": 3.0,
+   "objects": 59.0,
+   "box_overlapping_pairs": 130.0,
+   "ambiguous_penetration": 15.0,
+   "within_tolerance": 10.0,
+   "contact": 89.0,
+   "confirmed_penetration": 16.0,
+   "max_confirmed_mm": 14.567970395662522,
+   "episodes_with_confirmed": 3.0
+  },
+  "OPA-Full-Stress|REF5_L1": {
+   "episodes": 3.0,
+   "objects": 61.0,
+   "outside_container": 47.0,
+   "max_outside_m": 0.10274824803480032,
+   "box_overlapping_pairs": 190.0,
+   "contact": 183.0,
+   "ambiguous_penetration": 5.0,
+   "confirmed_penetration": 1.0,
+   "max_confirmed_mm": 2.5477278740781504,
+   "episodes_with_confirmed": 1.0,
+   "within_tolerance": 1.0
+  },
+  "OPA-Full-Stress|REF5_DET_MATCHED": {
+   "episodes": 3.0,
+   "objects": 60.0,
+   "outside_container": 46.0,
+   "max_outside_m": 0.15076682018857462,
+   "box_overlapping_pairs": 182.0,
+   "ambiguous_penetration": 7.0,
+   "contact": 169.0,
+   "episodes_with_confirmed": 1.0,
+   "confirmed_penetration": 3.0,
+   "max_confirmed_mm": 4.13248411718645,
+   "within_tolerance": 3.0
+  },
+  "OPA-Full-Stress|REF5_LLM": {
+   "episodes": 3.0,
+   "objects": 59.0,
+   "outside_container": 42.0,
+   "max_outside_m": 0.15059562090294237,
+   "box_overlapping_pairs": 173.0,
+   "contact": 164.0,
+   "ambiguous_penetration": 5.0,
+   "within_tolerance": 3.0,
+   "episodes_with_confirmed": 1.0,
+   "confirmed_penetration": 1.0,
+   "max_confirmed_mm": 3.648640666910406
+  }
+ }
+}

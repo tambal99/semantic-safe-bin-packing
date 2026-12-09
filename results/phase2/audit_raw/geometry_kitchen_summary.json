@@ -1,0 +1,116 @@
+{
+ "tolerance_m": 0.002,
+ "container_m": [
+  0.32,
+  0.32,
+  0.2
+ ],
+ "groups": {
+  "IR-BPP-Kitchen-Stress|DBLF_L0": {
+   "episodes": 3.0,
+   "objects": 65.0,
+   "box_overlapping_pairs": 104.0,
+   "contact": 89.0,
+   "within_tolerance": 15.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L0_ORIENT": {
+   "episodes": 3.0,
+   "objects": 66.0,
+   "box_overlapping_pairs": 90.0,
+   "contact": 77.0,
+   "within_tolerance": 13.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L1": {
+   "episodes": 3.0,
+   "objects": 57.0,
+   "box_overlapping_pairs": 69.0,
+   "contact": 59.0,
+   "within_tolerance": 10.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "IR-BPP-Kitchen-Stress|META_L3_CTX_DET": {
+   "episodes": 3.0,
+   "objects": 58.0,
+   "box_overlapping_pairs": 58.0,
+   "contact": 51.0,
+   "within_tolerance": 6.0,
+   "episodes_with_confirmed": 1.0,
+   "confirmed_penetration": 1.0,
+   "max_confirmed_mm": 10.18400573320937
+  },
+  "IR-BPP-Kitchen-Stress|META_L3_CTX_LLM": {
+   "episodes": 3.0,
+   "objects": 61.0,
+   "box_overlapping_pairs": 64.0,
+   "contact": 53.0,
+   "within_tolerance": 11.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "IR-BPP-Kitchen-Stress|META_L4_CTX_DET": {
+   "episodes": 3.0,
+   "objects": 57.0,
+   "box_overlapping_pairs": 52.0,
+   "contact": 39.0,
+   "within_tolerance": 13.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "IR-BPP-Kitchen-Stress|META_L4_CTX_LLM": {
+   "episodes": 3.0,
+   "objects": 56.0,
+   "box_overlapping_pairs": 48.0,
+   "contact": 34.0,
+   "within_tolerance": 14.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "IR-BPP-Kitchen-Stress|REF5": {
+   "episodes": 3.0,
+   "objects": 75.0,
+   "outside_container": 35.0,
+   "max_outside_m": 0.006133946819113334,
+   "box_overlapping_pairs": 216.0,
+   "contact": 196.0,
+   "within_tolerance": 12.0,
+   "confirmed_penetration": 8.0,
+   "max_confirmed_mm": 4.79378126002582,
+   "episodes_with_confirmed": 3.0
+  },
+  "IR-BPP-Kitchen-Stress|REF5_L1": {
+   "episodes": 3.0,
+   "objects": 68.0,
+   "outside_container": 35.0,
+   "max_outside_m": 0.0021581551758368955,
+   "box_overlapping_pairs": 174.0,
+   "contact": 160.0,
+   "within_tolerance": 11.0,
+   "confirmed_penetration": 3.0,
+   "max_confirmed_mm": 7.943446516900385,
+   "episodes_with_confirmed": 2.0
+  },
+  "IR-BPP-Kitchen-Stress|REF5_CTX_DET": {
+   "episodes": 3.0,
+   "objects": 66.0,
+   "outside_container": 30.0,
+   "max_outside_m": 0.01315296989948267,
+   "box_overlapping_pairs": 180.0,
+   "contact": 164.0,
+   "within_tolerance": 11.0,
+   "confirmed_penetration": 5.0,
+   "max_confirmed_mm": 4.426021972298082,
+   "episodes_with_confirmed": 3.0
+  },
+  "IR-BPP-Kitchen-Stress|REF5_CTX_LLM": {
+   "episodes": 3.0,
+   "objects": 65.0,
+   "outside_container": 25.0,
+   "max_outside_m": 0.011039898812030574,
+   "box_overlapping_pairs": 166.0,
+   "contact": 156.0,
+   "confirmed_penetration": 7.0,
+   "max_confirmed_mm": 6.103365147469834,
+   "within_tolerance": 3.0,
+   "episodes_with_confirmed": 2.0
+  }
+ }
+}

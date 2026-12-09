@@ -1,0 +1,744 @@
+LLM check: ok=True OK.
+   id2shape: 180 entries
+IRBPPLoader: kitchen (/tmp/claude-1000/s/884991057439/scratchpad/sempack_data/ir_bpp/kitchen)
+   Shape dirs: ['board', 'concave', 'objects']
+
+============================================================
+Loading IR-BPP kitchen
+============================================================
+
+Loaded: 120 objects from kitchen
+YCB Loader initialized: /tmp/claude-1000/s/884991057439/scratchpad/sempack_data/YCB_Dataset
+
+============================================================
+Loading YCB Dataset
+============================================================
+  Chips_Can
+  Master_Chef_Can
+  Cracker_Box
+  Sugar_Box
+  Tomato_Soup_Can
+  Mustard_Bottle
+  Tuna_Fish_Can
+  Pudding_Box
+  Gelatin_Box
+  Potted_Meat_Can
+  Banana
+  Strawberry
+  Apple
+  Lemon
+  Peach
+  Pear
+  Orange
+  Plum
+  Pitcher
+  Bleach_Cleanser
+  Windex_Bottle
+  Wine_Glass
+  Bowl
+  Mug
+  Sponge
+  Skillet_Lid
+  Plate
+  Fork
+  Spoon
+  Knife
+  Spatula
+  Power_Drill
+  Wood_Block
+  Scissors
+  Padlock
+  Key
+  Large_Marker
+  Small_Marker
+  Adjustable_Wrench
+  Phillips_Screwdriver
+  Flat_Screwdriver
+  046_plastic_bolt: mesh not found
+  Plastic_Nut
+  Hammer
+  Small_Clamp
+  Medium_Clamp
+  Large_Clamp
+  Extra_Large_Clamp
+  Mini_Soccer_Ball
+  Softball
+  Baseball
+  Tennis_Ball
+  Racquetball
+  Golf_Ball
+  059 Chain
+  Foam_Brick
+  Dice
+  063-A Marbles
+  063-B Marbles
+  063-c_marbles: mesh not found
+  063-D Marbles
+  063-f_marbles: mesh not found
+  065-A Cups
+  065-B Cups
+  065-C Cups
+  065-D Cups
+  065-E Cups
+  065-F Cups
+  065-G Cups
+  065-H Cups
+  065-I Cups
+  065-J Cups
+  070-A Colored Wood Blocks
+  070-B Colored Wood Blocks
+  071 Nine Hole Peg Test
+  072-A Toy Airplane
+  072-B Toy Airplane
+  072-C Toy Airplane
+  072-D Toy Airplane
+  072-E Toy Airplane
+  072-F Toy Airplane
+  072-G Toy Airplane
+  072-H Toy Airplane
+  072-I Toy Airplane
+  072-J Toy Airplane
+  072-K Toy Airplane
+  073-A Lego Duplo
+  073-B Lego Duplo
+  073-C Lego Duplo
+  073-D Lego Duplo
+  073-E Lego Duplo
+  073-F Lego Duplo
+  073-G Lego Duplo
+  073-H Lego Duplo
+  073-I Lego Duplo
+  073-J Lego Duplo
+  073-K Lego Duplo
+  073-L Lego Duplo
+  073-M Lego Duplo
+  Timer
+  Rubiks_Cube
+  processed_meshes_v3: mesh not found
+
+Loaded: 98 objects
+  LLM: gemini-4-neon
+  All 123 items from LLM cache
+  [biased_sample_hard] 30 items: 13 fragile, 3 sharp
+
+=== IR-BPP-Kitchen-Stress seed=0 DBLF_L0 (live) ===
+pybullet build time: Jan 29 2025 23:17:20
+
+  [DBLF (Level 0)] Packing 30 items...
+   Violations: 4
+      - board_0 (0.45kg) on cup_0087
+      - board_0 on fragile cup_0087
+      - progresso_new_england_clam_chowder (0.55kg) on mushroom_poisson_013
+      - progresso_new_england_clam_chowder on fragile mushroom_poisson_013
+   SCS: 45.8%  (11/24 items safe, 13 with bad neighbours)
+--> DBLF_L0: U=88.4 Num=24 Viol=4 SCS=45.8 Stab=91.7 wall=4.1s
+
+=== IR-BPP-Kitchen-Stress seed=0 DBLF_L0_ORIENT (live) ===
+
+  [DBLF (Level 0)] Packing 30 items...
+   Violations: 12
+      - bowl_83_ on fragile bowl_94_
+      - bowl_83_ on fragile mushroom_poisson_003
+      - bowl_67_ (0.32kg) on bowl_94_
+      - bowl_67_ on fragile bowl_94_
+      - bowl_67_ (0.32kg) on mushroom_poisson_003
+   SCS: 37.5%  (9/24 items safe, 15 with bad neighbours)
+--> DBLF_L0_ORIENT: U=88.3 Num=24 Viol=12 SCS=37.5 Stab=75.0 wall=3.1s
+
+=== IR-BPP-Kitchen-Stress seed=0 DBLF_L1 (live) ===
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+
+  [DBLF (Level 1)] Packing 30 items...
+   Violations: 0
+   SCS: 63.2%  (12/19 items safe, 7 with bad neighbours)
+--> DBLF_L1: U=67.7 Num=19 Viol=0 SCS=63.2 Stab=68.4 wall=4.4s
+
+=== IR-BPP-Kitchen-Stress seed=0 META_L3_CTX_DET (live) ===
+
+  [DBLF (Level 3)] Packing 30 items...
+   Violations: 0
+   SCS: 78.9%  (15/19 items safe, 4 with bad neighbours)
+--> META_L3_CTX_DET: U=69.4 Num=19 Viol=0 SCS=78.9 Stab=63.2 wall=6.7s
+
+=== IR-BPP-Kitchen-Stress seed=0 META_L3_CTX_LLM (live) ===
+LLM check: ok=True OK.
+   id2shape: 180 entries
+IRBPPLoader: kitchen (/tmp/claude-1000/s/884991057439/scratchpad/sempack_data/ir_bpp/kitchen)
+   Shape dirs: ['board', 'concave', 'objects']
+
+============================================================
+Loading IR-BPP kitchen
+============================================================
+
+Loaded: 120 objects from kitchen
+YCB Loader initialized: /tmp/claude-1000/s/884991057439/scratchpad/sempack_data/YCB_Dataset
+
+============================================================
+Loading YCB Dataset
+============================================================
+  Chips_Can
+  Master_Chef_Can
+  Cracker_Box
+  Sugar_Box
+  Tomato_Soup_Can
+  Mustard_Bottle
+  Tuna_Fish_Can
+  Pudding_Box
+  Gelatin_Box
+  Potted_Meat_Can
+  Banana
+  Strawberry
+  Apple
+  Lemon
+  Peach
+  Pear
+  Orange
+  Plum
+  Pitcher
+  Bleach_Cleanser
+  Windex_Bottle
+  Wine_Glass
+  Bowl
+  Mug
+  Sponge
+  Skillet_Lid
+  Plate
+  Fork
+  Spoon
+  Knife
+  Spatula
+  Power_Drill
+  Wood_Block
+  Scissors
+  Padlock
+  Key
+  Large_Marker
+  Small_Marker
+  Adjustable_Wrench
+  Phillips_Screwdriver
+  Flat_Screwdriver
+  046_plastic_bolt: mesh not found
+  Plastic_Nut
+  Hammer
+  Small_Clamp
+  Medium_Clamp
+  Large_Clamp
+  Extra_Large_Clamp
+  Mini_Soccer_Ball
+  Softball
+  Baseball
+  Tennis_Ball
+  Racquetball
+  Golf_Ball
+  059 Chain
+  Foam_Brick
+  Dice
+  063-A Marbles
+  063-B Marbles
+  063-c_marbles: mesh not found
+  063-D Marbles
+  063-f_marbles: mesh not found
+  065-A Cups
+  065-B Cups
+  065-C Cups
+  065-D Cups
+  065-E Cups
+  065-F Cups
+  065-G Cups
+  065-H Cups
+  065-I Cups
+  065-J Cups
+  070-A Colored Wood Blocks
+  070-B Colored Wood Blocks
+  071 Nine Hole Peg Test
+  072-A Toy Airplane
+  072-B Toy Airplane
+  072-C Toy Airplane
+  072-D Toy Airplane
+  072-E Toy Airplane
+  072-F Toy Airplane
+  072-G Toy Airplane
+  072-H Toy Airplane
+  072-I Toy Airplane
+  072-J Toy Airplane
+  072-K Toy Airplane
+  073-A Lego Duplo
+  073-B Lego Duplo
+  073-C Lego Duplo
+  073-D Lego Duplo
+  073-E Lego Duplo
+  073-F Lego Duplo
+  073-G Lego Duplo
+  073-H Lego Duplo
+  073-I Lego Duplo
+  073-J Lego Duplo
+  073-K Lego Duplo
+  073-L Lego Duplo
+  073-M Lego Duplo
+  Timer
+  Rubiks_Cube
+  processed_meshes_v3: mesh not found
+
+Loaded: 98 objects
+  LLM: gemini-4-neon
+  All 123 items from LLM cache
+  [biased_sample_hard] 30 items: 13 fragile, 3 sharp
+skip seed=0 DBLF_L0 (done)
+skip seed=0 DBLF_L0_ORIENT (done)
+skip seed=0 DBLF_L1 (done)
+skip seed=0 META_L3_CTX_DET (done)
+
+=== IR-BPP-Kitchen-Stress seed=0 META_L3_CTX_LLM (live) ===
+pybullet build time: Jan 29 2025 23:17:20
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+
+  [DBLF (Level 3)] Packing 30 items...
+    CTX-LLM (Strategy) -> A (DET A): Candidate A places the ceramic bowl directly on the floor with 3 lateral supports and a lower packing_max_height_after_m (0.143 m vs 0.161 m), avoiding loading the fragile cup_0087 which would leave only 0.05 kg remaining capacity margin in Candidate B.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A keeps the bin much more compact (packing_max_height_after_m 0.143 m vs 0.197 m), provides better stability directly on the floor with 2 lateral supports instead of 1, and avoids placing weight on the fragile cup_0087.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A rests stably on the floor (support_area_ratio 1.0, centre_margin_m 0.034, 2 lateral supports) with a much lower packing height (0.143 m vs 0.199 m) and no semantic safety issues since the non-sharp can does not rest on the fragile neighbours, whereas B has no detected support (support_area_ratio 0.0) and increases height to 0.199 m.
+    CTX-LLM (Strategy) -> C (DET C): C lies flat on the floor with the lowest top height (0.021 m vs 0.143 m for A and 0.123 m for B) and the best physical stability (support_area_ratio 1.0, centre_margin_m 0.071 m vs 0.011 m for A and -0.004 m for B, and 3 lateral supports), while incurring no semantic safety violations.
+    CTX-LLM (Strategy) -> C (DET A): C keeps the bin compact with a low bottom height (0.013 m) and minimal packing_max_height_after_m (0.143 m vs 0.187 m for B), avoids any safety violations, and provides firmer lateral stability than A by sitting flush against the bin wall (-x gap_m 0.0 m vs A's +x gap_m 0.011 m to board_10).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A is much more stable with full floor support (support_area_ratio 1.0, centre_margin_m 0.013 m, 3 lateral supports) and a lower top_z_m (0.122 m vs 0.129 m), whereas Candidate B has poor stability (support_area_ratio 0.24 and negative centre_margin_m of -0.002 m) right next to a fragile ceramic cup (gap 0.001 m).
+    CTX-LLM (Strategy) -> A (DET A): Candidates A and B are identical across all evaluated metrics—floor support with support_area_ratio 1.0, centre_margin_m 0.011, 2 lateral wall supports, top_z_m 0.165, and no neighbours—so A is chosen as an equivalent optimal placement.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A offers far superior physical stability (support_area_ratio 0.88 vs 0.16, centre_margin_m 0.063 vs -0.0, and 4 vs 3 lateral supports) and sits much lower (top_z_m 0.048 m vs 0.149 m) while remaining equally safe on a sturdy wooden board (remaining_margin_kg 19.75) with no sharp neighbours.
+    CTX-LLM (Strategy) -> B (DET B): Candidate B provides full verified support (support_area_ratio 1.0, centre_margin_m 0.036) and wall lateral support (count 1) for the rollable orange while safely meeting semantic limits on cup_0087 (0.13 kg <= 1 kg, remaining_margin_kg 0.17), whereas Candidate A has no detected support (support_area_ratio 0.0, centre_margin_m null) and zero lateral supports despite its lower packing height (0.165 m vs 0.199 m).
+    CTX-LLM (Strategy) -> C (DET B): Candidate C achieves a much lower top height than B (0.091 m vs 0.193 m) with full support (support_area_ratio 1.0, centre_margin_m 0.034 m) shared with non-fragile board_10 (remaining margin 19.73 kg) and bowl_2_ (0.28 kg vs 0.26 kg on cup_0087), while avoiding A's 0.021 m proximity to the fragile ceramic neighbour bowl_0037.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A provides detected supports (cup_0087 and board_7) with positive load margins (0.173 kg and 19.873 kg), a non-zero support_area_ratio (0.07 vs 0.0 with none_detected and null centre_margin_m in B), and a lower top_z_m (0.153 m vs 0.197 m).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A avoids placing the sharp scissors directly on the fragile ceramic bowl_94_ (fragility 0.85) as in B, while also achieving full floor support (support_area_ratio 1.0 vs 0.73), more lateral supports (2 vs 1), and a lower top_z_m (0.149 m vs 0.192 m).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A provides the highest support_area_ratio (0.71 vs 0.69 in C and 0.0 in B), lowest top_z_m (0.13 m vs 0.133 m in C and 0.185 m in B), and 3 lateral supports to stabilize the rollable object while keeping the light 0.02 kg load safely within mushroom_poisson_013's capacity (remaining_margin_kg 0.08).
+    CTX-LLM (Strategy) -> B (DET A): Candidate B provides full, centred physical support (support_area_ratio 1.0, centre_margin_m 0.043) with the same packing_max_height_after_m (0.199 m), whereas Candidate A has no detected support (support_area_ratio 0.0, centre_margin_m null) directly 0.025 m above bowl_0037, which is just as fragile (0.85) and has the same 0.3 kg max load as bowl_94_ (remaining_margin_kg -0.25).
+    CTX-LLM (Strategy) -> B (DET B): Candidate B provides much stronger physical stability with the highest support_area_ratio (0.83 vs 0.61 for A and 0.56 for C), the most lateral supports (3 vs 2), and tied-highest centre_margin_m (0.035 m), while keeping the same packing_max_height_after_m (0.199 m), large load capacity margins (>9.3 kg), and avoiding resting the 1.35 kg object directly on the sharp ycb_Scissors.
+    CTX-LLM (Strategy) -> A (DET A): Both candidates have identical stability (no detected support or lateral supports) and satisfy all semantic safety rules since the light, non-sharp orange poses no hazard to the fragile ceramic bowl, so A is preferred for its slightly lower top_z_m (0.16 m vs 0.161 m) improving compactness.
+    CTX-LLM (Strategy) -> B (DET B): B is the only candidate providing lateral support (count 1 via cup_0087 at 0.001 m gap) for the rollable lemon while matching A's best support area (55.7 cm2), centre margin (0.037 m), safe load margin (0.183 kg), and overall packing_max_height_after_m (0.199 m), at only a 3 mm higher top_z_m (0.195 m vs 0.192 m).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A places the sharp fork on the floor (support_area_ratio 1.0, top_z_m 0.081) with zero neighbours—avoiding Candidate B's semantic violations against fragile cup_0087 and rollable oranges—and provides tighter lateral stability with flush wall contacts (gap_m 0.0 on two sides) compared to Candidate C's 0.013 m gaps against neighbouring objects.
+    CTX-LLM (Strategy) -> B (DET B): Both candidates are semantically safe with support_area_ratio 1.0, centre_margin_m 0.03, and the same packing_max_height_after_m of 0.199 m, but B provides 3 lateral supports (-y, +y, +x) versus only 1 in A—crucial stability for a rollable, highly fragile (0.98) egg—along with higher support capacity margins (at least 0.277 kg vs 0.23 kg) for only a 0.005 m increase in top_z_m.
+   Violations: 0
+   SCS: 90.5%  (19/21 items safe, 2 with bad neighbours)
+--> META_L3_CTX_LLM: U=71.6 Num=21 Viol=0 SCS=90.5 Stab=47.6 wall=345.0s
+
+=== IR-BPP-Kitchen-Stress seed=0 META_L4_CTX_DET (live) ===
+
+  [DBLF (Level 4)] Packing 30 items...
+   Violations: 0
+   SCS: 78.9%  (15/19 items safe, 4 with bad neighbours)
+--> META_L4_CTX_DET: U=69.4 Num=19 Viol=0 SCS=78.9 Stab=52.6 wall=6.3s
+
+=== IR-BPP-Kitchen-Stress seed=0 META_L4_CTX_LLM (live) ===
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+
+  [DBLF (Level 4)] Packing 30 items...
+    CTX-LLM (Strategy) -> A (DET A): Candidate A places the fragile ceramic bowl directly on the floor (support_area_ratio 1.0, centre_margin_m 0.08) instead of stacking it on the fragile cup as in B, keeps packing_max_height_after_m at 0.143 m, and provides 3 lateral supports (two walls and cup_0087 with 71.9 cm2 contact area, slightly edging out C and exceeding D's 2 lateral supports).
+    CTX-LLM (Strategy) -> C (DET A): C places the fragile mushroom on the floor (avoiding stacking on fragile cup_0087 as in B, D, F) with full support_area_ratio (1.0), 0.032 m centre_margin_m, the lowest top_z_m (0.063 m) and packing_max_height_after_m (0.143 m), two lateral supports (more than E), and a slightly larger lateral contact area (43.2 cm² vs 39.9 cm² in A).
+    CTX-LLM (Strategy) -> E (DET A): Candidate E achieves full floor support (support_area_ratio 1.0, centre_margin_m 0.034) and minimal height (top_z_m 0.102, packing_max_height_after_m 0.143) with 2 lateral supports including flush contact against the bin wall (gap_m 0.0), while keeping a larger 0.017 m gap from its single fragile neighbour than A and G (0.001 m from fragile ceramics) and offering better lateral stability than C.
+    CTX-LLM (Strategy) -> C (DET C): Candidate C achieves the best compactness (top_z_m 0.021 m, packing_max_height_after_m 0.143 m) and highest physical stability with full floor support (support_area_ratio 1.0, centre_margin_m 0.071 m) and 3 lateral supports including the +x wall, while remaining semantically safe since the non-sharp board rests on the floor.
+    CTX-LLM (Strategy) -> F (DET F): Candidate F maximizes physical stability with the highest lateral support count of 3 (-x wall at 0.0 m, +x board_10 at 0.008 m, and -y cup_0087 at 0.001 m) while tying for the lowest packing_max_height_after_m (0.143 m, top_z_m 0.107 m) and avoiding any semantic safety issues since none of the involved objects are sharp or overloaded.
+    CTX-LLM (Strategy) -> A (DET A): A provides full floor support (support_area_ratio 1.0, positive centre_margin_m 0.013 m) with 2 lateral supports (outperforming C's 1), whereas the lower-height candidates B, D, and E all have poor support area ratios (0.11-0.24) and negative centre margins (-0.002 m to -0.03 m) that risk tipping near fragile cup_0087.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A places the sharp knife on the floor with no neighbours (avoiding fragile ceramic bowls and cups), achieves full floor support (support_area_ratio 1.0, centre_margin_m 0.011) with two flush wall lateral supports (gap 0.0 m), and keeps packing_max_height_after_m at the minimum 0.165 m.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A is strictly superior across all goals: it rests safely on non-fragile wood board_10 (remaining_margin_kg 19.75) with no sharp neighbours, provides the only positive centre_margin_m (0.063 m), highest support_area_ratio (0.88) and lateral support count (4), and achieves the lowest top_z_m (0.048 m).
+    CTX-LLM (Strategy) -> D (DET B): D is semantically safe for the 0.13 kg non-sharp orange on cup_0087 (remaining_margin_kg 0.17), provides full physical stability for a rollable object (support_area_ratio 1.0, centre_margin_m 0.036, and 1 wall lateral support) unlike A/C/E/F which have none_detected support and null centre_margin_m, and is more compact than B with a lower packing_max_height_after_m (0.197 m vs 0.199 m).
+    CTX-LLM (Strategy) -> C (DET G): C achieves the lowest top height (top_z_m 0.091 m, packing_max_height_after_m 0.197 m) with full support (support_area_ratio 1.0, centre_margin_m 0.034 m), shares the light 0.04 kg load onto sturdy wood board_10 (remaining_margin_kg 19.73 kg) and bowl_2_ (remaining_margin_kg 0.28 kg) rather than solely onto fragile cup_0087, and avoids proximity to the three additional fragile ceramic lateral neighbours present in A.
+    CTX-LLM (Strategy) -> C (DET A): Candidate C rests on sturdy non-fragile board_7 (remaining_margin_kg 19.746) with lateral wall support, the highest detected support area (23.4 cm2, ratio 0.09), and the lowest top height (0.183 m), whereas B and D have no detected support above fragile cup_0087.
+    CTX-LLM (Strategy) -> C (DET C): Candidate C is the only placement that keeps the sharp scissors away from fragile ceramic bowls (A is within 2.1-2.8 cm of bowl_0037 and bowl_94_, while B, D, and E rest directly on bowl_94_), while also achieving full floor support (support_area_ratio 1.0), lateral support from sturdy wood board_7, and the lowest top height (0.149 m).
+    CTX-LLM (Strategy) -> F (DET D): F provides the strongest lateral containment for this rollable object (3 lateral supports including the -y wall, cup_0087, and 005_tomato_soup_can) while maintaining a low top height (0.133 m vs 0.178 m for D/G), solid support (support_area_ratio 0.71, centre_margin_m 0.026 m), and safe load margin (0.08 kg remaining) with no sharp neighbours.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A places the sharp fork on the floor (support_area_ratio 1.0, top_z_m 0.081) with no nearby fragile or rollable neighbours, and provides the highest lateral stability with 2 wall supports (+x and -y at 0.0 m gap) compared to 1 wall support for F and H.
+    CTX-LLM (Strategy) -> C (DET C): Candidate C satisfies all semantic safety criteria with positive load margins and no sharp neighbours, matches the overall packing height (0.199 m), and provides the highest physical stability for a fragile, rollable egg with a 1.0 support_area_ratio, 0.03 m centre_margin_m, and 3 lateral supports compared to only 1 in A and B.
+   Violations: 0
+   SCS: 89.5%  (17/19 items safe, 2 with bad neighbours)
+--> META_L4_CTX_LLM: U=66.6 Num=19 Viol=0 SCS=89.5 Stab=52.6 wall=294.3s
+
+=== IR-BPP-Kitchen-Stress seed=0 REF5 (live) ===
+PyBullet: Constraint Solver: MLCP + PGS
+Loading pretrained model: /home/ulugbek/Documents/ulugbek/robot/third_party/ref5_weights/IR_BPP_Model/kitchen_online.pt
+   Violations: 10
+      - bowl_83_ on fragile bowl_0037
+      - bowl_67_ (0.32kg) on bowl_0037
+      - bowl_67_ on fragile bowl_0037
+      - bowl_44_ (0.49kg) on bowl_2_
+      - bowl_44_ on fragile bowl_2_
+   SCS: 38.5%  (10/26 items safe, 16 with bad neighbours)
+--> REF5: U=100.0 Num=26 Viol=10 SCS=38.5 Stab=42.3 wall=164.6s
+
+=== IR-BPP-Kitchen-Stress seed=0 REF5_L1 (live) ===
+switched solver
+PyBullet: Constraint Solver: MLCP + PGS
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+   Violations: 2
+      - bowl_94_ (0.51kg) on mushroom_poisson_003
+      - bowl_94_ on fragile mushroom_poisson_003
+   SCS: 64.0%  (16/25 items safe, 9 with bad neighbours)
+--> REF5_L1: U=100.0 Num=25 Viol=2 SCS=64.0 Stab=32.0 wall=162.1s
+
+=== IR-BPP-Kitchen-Stress seed=0 REF5_CTX_DET (live) ===
+switched solver
+PyBullet: Constraint Solver: MLCP + PGS
+   Violations: 12
+      - bowl_94_ (0.51kg) on bowl_0037
+      - bowl_94_ on fragile bowl_0037
+      - bowl_67_ (0.32kg) on bowl_0037
+      - bowl_67_ on fragile bowl_0037
+      - bowl_67_ (0.32kg) on bowl_2_
+   SCS: 50.0%  (12/24 items safe, 12 with bad neighbours)
+--> REF5_CTX_DET: U=100.0 Num=24 Viol=12 SCS=50.0 Stab=66.7 wall=126.2s
+
+=== IR-BPP-Kitchen-Stress seed=0 REF5_CTX_LLM (live) ===
+switched solver
+PyBullet: Constraint Solver: MLCP + PGS
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+    CTX-LLM (Strategy) -> A (DET A): All three candidates have identical metrics (floor support with 1.0 support_area_ratio, 0.079 m centre_margin_m, 2 wall lateral supports, 0.143 m top_z_m, and no neighbours), so A is selected as the top-ranked (rank 1) IR-BPP placement.
+    CTX-LLM (Strategy) -> A (DET A): All three candidates share identical floor stability (support_area_ratio 1.0, centre_margin_m 0.08), compactness (top_z_m 0.045, packing_max_height_after_m 0.143), and 3 lateral supports with no safety violations, and A is the top-ranked IR-BPP placement (rank 1) while maintaining a slight 0.001 m clearance from the adjacent fragile ceramic cup_0087 compared to flush contact (0.0 m) in B.
+    CTX-LLM (Strategy) -> B (DET B): All candidates share identical floor support (support_area_ratio 1.0, centre_margin_m 0.032) and height (top_z_m 0.063, packing_max_height_after_m 0.143) with no semantic safety violations, while B uniquely adds lateral support (count 1, 43.2 cm2 contact at 0.001 m gap against non-sharp, non-rollable cup_0087).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A is the top-ranked IR-BPP placement (rank 1) matching B and C in full floor support (support_area_ratio 1.0, centre_margin_m 0.034) and compactness (top_z_m 0.102 m, packing_max_height_after_m 0.143 m) with no safety violations, while offering slightly greater lateral contact area (42.4 cm² vs 42.0 cm²).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A (rank 1) ties for the best compactness (top_z_m 0.021 m) and floor support (support_area_ratio 1.0, centre_margin_m 0.071 m) while providing superior lateral stability with 3 lateral supports including two walls (-x and +y) and less lateral contact area (30.6 cm2 vs 33.5 cm2 in B) with the fragile ceramic bowl_0037.
+    CTX-LLM (Strategy) -> B (DET A): Candidate B achieves the lowest top_z_m and packing_max_height_after_m (0.187 m vs 0.193 m for A) while matching all candidates on safety and stability metrics (no neighbours, 1 wall lateral support, support_area_ratio 0.0) and outranking C (IR-BPP rank 2 vs rank 3).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A achieves the same height (0.048 m) and safe load margin (19.6 kg on board_10) as the other options while offering superior physical stability with full support (support_area_ratio 1.0 vs 0.91 for B and 0.35 for C), a positive centre_margin_m of 0.061 m (vs -0.018 m for C), and 3 lateral supports including two bin walls.
+    CTX-LLM (Strategy) -> A (DET A): All candidates have identical metrics (floor support, support_area_ratio 1.0, centre_margin_m 0.011, top_z_m 0.165, and no neighbours), so candidate A is chosen as the top-ranked IR-BPP placement (rank 1).
+    CTX-LLM (Strategy) -> A (DET A): All three candidates have identical safety, stability (support_area_ratio 0.75, centre_margin_m 0.042, 2 wall lateral supports, wood support remaining_margin_kg 19.75), and compactness (top_z_m 0.075), so candidate A is chosen as the top-ranked placement (rank 1).
+    CTX-LLM (Strategy) -> A (DET A): All three candidates share identical floor support (support_area_ratio 1.0, centre_margin_m 0.036), lateral support (board_7 at 0.018 m), compactness (top_z_m 0.071 m, packing_max_height_after_m 0.179 m), and semantic safety, so A is chosen as the top-ranked IR-BPP candidate (rank 1) with slightly smaller bounding-box contact areas against fragile neighbours mushroom_poisson_013 (29.9 vs 30.3 cm2) and bowl_2_ (10.2 vs 10.3 cm2).
+    CTX-LLM (Strategy) -> C (DET C): All candidates meet semantic safety with 0.06 kg remaining load margin on mushroom_poisson_013 and identical 0.178 m packing_max_height_after_m, but C achieves the highest stability (support_area_ratio 0.91, contact area 43.4 cm2, centre_margin_m 0.031 m) while having a slightly lower top_z_m (0.125 m) than A (0.126 m) and much better support than B (0.65 ratio, 0.014 m centre margin).
+    CTX-LLM (Strategy) -> A (DET A): All three candidates have identical height (0.182 m), support metrics (support_area_ratio 0.02, centre_margin_m -0.039), and semantic proximity to sharp ycb_Knife, so A is selected for having the highest IR-BPP rank (1) and marginally larger lateral contact area with bowl_94_ (35.8 cm2 vs 35.7 cm2).
+    CTX-LLM (Strategy) -> C (DET C): All candidates place the sharp scissors in contact with the fragile bowl_0037 (fragility 0.85, remaining_margin_kg 0.218), so C is best for providing full support (support_area_ratio 1.0 vs 0.45), a centered positive margin (centre_margin_m 0.014 m vs -0.004 m), and better compactness (top_z_m 0.166 m, packing_max_height_after_m 0.178 m vs 0.19–0.191 m).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A provides far superior physical stability with a 1.0 support_area_ratio and positive 0.043 m centre_margin_m while staying well within cup_0087's load capacity (0.28 kg remaining margin, 0.02 kg object mass), whereas B has an unstable negative centre_margin_m (-0.004 m) with only 0.35 support_area_ratio and C has no detected support, easily outweighing A's 0.02 m higher packing_max_height_after_m (0.198 m vs 0.178 m).
+    CTX-LLM (Strategy) -> A (DET A): All three candidates have identical height (top_z 0.106 m), positive load margins on all supports (0.194–19.644 kg), support_area_ratio 1.0, and centre_margin 0.079 m, while A is ranked first and offers slightly larger support contact area (9.0 vs 8.7 cm2 on 017_orange).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A matches B and C in height (top_z_m 0.182 m) and satisfies all semantic safety rules (board_0 is non-sharp, 0.452 kg < 1 kg, and remaining_margin_kg stays positive at 0.074 kg on bowl_83_ and 14.774 kg on ycb_Knife), while providing far superior physical stability with a 0.64 support_area_ratio and positive centre_margin_m (0.016 m) compared to B and C, which have only 0.17 support_area_ratio and negative centre_margin_m (-0.009 m and -0.003 m).
+    CTX-LLM (Strategy) -> A (DET A): All three candidates share the same support overload on bowl_67_ (remaining_margin_kg -1.05 kg), so A is best due to full base support (support_area_ratio 1.0 vs 0.86), lower top height (top_z_m 0.181 m vs 0.185 m), and avoiding proximity to sharp ycb_Scissors and lateral fragile ceramics.
+    CTX-LLM (Strategy) -> A (DET A): All candidates have identical semantic safety, lateral wall supports (2 sides), and detected support status, so candidate A is best because it achieves the lowest top_z_m (0.177 m vs 0.180 m for B and 0.185 m for C) and bottom_z_m (0.076 m), maximizing compactness.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A safely avoids placing the fragile ceramic bowl on sharp ycb_Scissors as in C, provides much higher physical stability (support_area_ratio 0.82, centre_margin_m 0.062 m vs. 0.22 and -0.016 m in C) with ample load capacity on wood and plastic supports, and holds the higher IR-BPP rank (1 vs. 2) over identical candidate B.
+    CTX-LLM (Strategy) -> B (DET B): Unlike A, which has no detected support (support_area_ratio 0.0, centre_margin_m null at bottom_z_m 0.082 m), B rests on non-fragile tennis_ball_poisson_000 with 0.3 support_area_ratio, 4.849 kg remaining capacity, 2 lateral supports, the same 0.192 m packing_max_height_after_m, and a higher IR-BPP rank (2 vs 3) with slightly less below-contact overlap (-0.006 m vs -0.007 m) than C.
+    CTX-LLM (Strategy) -> A (DET A): A avoids the semantic safety violation in B and C where the rollable lemon is within 3 cm of sharp ycb_Scissors (gap_m 0.024 m and 0.023 m), provides 3 lateral supports (including a wall) versus 0 in B and C, and achieves better compactness (top_z_m 0.126 m, packing_max_height_after_m 0.192 m vs 0.200 m and 0.199 m), despite no box-level support being detected over bowl_0037 (gap_m 0.013 m, 45.1 cm2 overlap).
+    CTX-LLM (Strategy) -> C (DET A): All three candidates tie on compactness (top_z_m 0.18 m, packing_max_height_after_m 0.192 m) and semantic safety (no sharp-fragile contact and remaining_margin_kg 0.914 kg), while C offers the best physical stability with a slightly larger support contact area (38.8 cm² vs 38.5 cm²) and a better centre_margin_m (-0.015 m vs -0.017 m).
+    CTX-LLM (Strategy) -> C (DET C): C avoids placing the sharp fork within 3 cm of the fragile mushroom (unlike A at 0.028 m gap), matches the same 0.183 m top height as B, and provides stronger stability with 2 lateral supports (wall at 0.001 m and board_0 at 0.017 m) versus B's single lateral support (ycb_Knife) despite a negligible 0.03 difference in support area ratio.
+    CTX-LLM (Strategy) -> C (DET B): C provides the best overall stability and safety for the fragile, rollable egg by resting solely on the non-fragile wood board_0 (support_area_ratio 0.81, centre_margin_m 0.024, remaining_margin_kg 19.805) with 2 lateral supports and the lowest top height (0.192 m), outperforming A's weaker support (0.6 ratio, 0.007 m margin, 1 lateral support) and avoiding B's taller placement (0.195 m), 0 lateral supports, and fragile/rollable supports (cup_0087, orange_poisson_001).
+    CTX-LLM (Strategy) -> A (DET C): Candidate A is rank 1 with full support on sturdy wood board_2 (support_area_ratio 1.0, centre_margin_m 0.06, remaining_margin_kg 19.6), flush wall lateral support (-y gap 0.0 m), and the same 0.199 m top height while avoiding proximity to the fragile ceramic bowl_10_ (fragility 0.85) present in C.
+   Violations: 4
+      - bowl_2_ on fragile bowl_0037
+      - v8_fusion_strawberry_banana (1.35kg) on bowl_2_
+      - v8_fusion_strawberry_banana on fragile bowl_2_
+      - bowl_10_ on fragile cup_0087
+   SCS: 60.0%  (15/25 items safe, 10 with bad neighbours)
+--> REF5_CTX_LLM: U=100.0 Num=25 Viol=4 SCS=60.0 Stab=44.0 wall=482.6s
+  [biased_sample_hard] 30 items: 18 fragile, 3 sharp
+
+=== IR-BPP-Kitchen-Stress seed=1 DBLF_L0 (live) ===
+
+  [DBLF (Level 0)] Packing 30 items...
+   Violations: 4
+      - bowl_0_ (0.38kg) on bowl_65_
+      - bowl_0_ on fragile bowl_65_
+      - bowl_59_ on fragile bowl_0062
+      - bowl_10_ on fragile bowl_0_
+   SCS: 47.4%  (9/19 items safe, 10 with bad neighbours)
+--> DBLF_L0: U=74.2 Num=19 Viol=4 SCS=47.4 Stab=89.5 wall=4.0s
+
+=== IR-BPP-Kitchen-Stress seed=1 DBLF_L0_ORIENT (live) ===
+
+  [DBLF (Level 0)] Packing 30 items...
+   Violations: 11
+      - bowl_0054 (0.48kg) on bowl_0037
+      - bowl_0054 on fragile bowl_0037
+      - bowl_0062 (0.80kg) on bowl_0037
+      - bowl_0062 on fragile bowl_0037
+      - bowl_0062 (0.80kg) on bowl_65_
+   SCS: 63.2%  (12/19 items safe, 7 with bad neighbours)
+--> DBLF_L0_ORIENT: U=73.3 Num=19 Viol=11 SCS=63.2 Stab=73.7 wall=3.1s
+
+=== IR-BPP-Kitchen-Stress seed=1 DBLF_L1 (live) ===
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+
+  [DBLF (Level 1)] Packing 30 items...
+   Violations: 0
+   SCS: 66.7%  (12/18 items safe, 6 with bad neighbours)
+--> DBLF_L1: U=68.8 Num=18 Viol=0 SCS=66.7 Stab=94.4 wall=2.4s
+
+=== IR-BPP-Kitchen-Stress seed=1 META_L3_CTX_DET (live) ===
+
+  [DBLF (Level 3)] Packing 30 items...
+   Violations: 0
+   SCS: 50.0%  (9/18 items safe, 9 with bad neighbours)
+--> META_L3_CTX_DET: U=72.5 Num=18 Viol=0 SCS=50.0 Stab=77.8 wall=3.5s
+
+=== IR-BPP-Kitchen-Stress seed=1 META_L3_CTX_LLM (live) ===
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+
+  [DBLF (Level 3)] Packing 30 items...
+    CTX-LLM (Strategy) -> A (DET A): Both candidates have identical optimal metrics (floor support with support_area_ratio 1.0, centre_margin_m 0.055, 2 wall lateral supports, no neighbours, and top_z_m 0.122), so A is chosen as an equally optimal rank-1 placement.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A is the only placement that keeps the sharp scissors clear of fragile ceramic objects (no neighbours, full floor support with support_area_ratio 1.0 and wall support), whereas B rests directly on fragile cup_0018 (fragility 0.85, gap -0.004 m) and C lies within 3 cm of fragile bowl_0037 (gap 0.021 m) and cup_0018 (gap 0.03 m).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A avoids placing the rollable orange in contact with the sharp ycb_Scissors as in B, provides full floor support (support_area_ratio 1.0, centre_margin_m 0.039) with two lateral supports, keeps packing_max_height_after_m at 0.149 m (vs 0.198 m for B), and achieves a slightly lower top_z_m than C (0.079 m vs 0.08 m).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A places the fragile ceramic bowl directly on the floor with full stability (support_area_ratio 1.0, centre_margin_m 0.066) and a much lower top_z_m (0.049 m vs 0.128 m), whereas B balances it on the rollable orange_poisson_001 with poor support (support_area_ratio 0.35, centre_margin_m 0.012).
+    CTX-LLM (Strategy) -> B (DET B): B provides much better physical stability than A with more than double the support area ratio (0.25 vs 0.12, 62.5 vs 30.6 cm²), a far better centre margin (-0.001 m vs -0.041 m), and more lateral supports (3 including two walls vs 2), while matching A on semantic safety and overall packing height (0.149 m) at a negligible 0.003 m top_z_m difference.
+    CTX-LLM (Strategy) -> B (DET A): Both candidates have identical safety margins (remaining_margin_kg -0.5 on bowl_0037), top height (0.128 m), support_area_ratio (0.99), and centre_margin_m (0.079 m), but B provides tighter lateral stability with flush 0.0 m contact on both the -y wall and +y neighbour (bowl_65_) versus a 0.001 m gap in A.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A is the only placement that keeps the sharp fork away from fragile ceramic objects within 3 cm (unlike B resting on cup_0018 and C within 0.020–0.027 m of three fragile bowls), while providing floor support, 2 lateral supports, and maintaining the lowest packing_max_height_after_m of 0.151 m.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A places the fragile, rollable egg directly on the floor (support_area_ratio 1.0, centre_margin_m 0.03, 2 lateral supports) with no sharp neighbours, avoiding stacking on the fragile ceramic cup_0018 (fragility 0.85) in B while achieving better compactness (packing_max_height_after_m 0.151 m vs 0.177 m).
+    CTX-LLM (Strategy) -> A (DET B): Candidate A keeps the bin much more compact (top_z_m 0.063 m and packing_max_height_after_m 0.151 m vs. 0.182 m for B) while providing full floor support (support_area_ratio 1.0, centre_margin_m 0.034 m) without stacking on fragile ceramic cup_0018.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A avoids placing the sharp metal knife in contact with the three fragile ceramic objects (fragility 0.85) beneath candidate B, while achieving a lower bottom height (0.006 m vs 0.014 m) and lower resulting packing height (0.171 m vs 0.178 m) than candidate C.
+    CTX-LLM (Strategy) -> A (DET B): Candidate A achieves much better compactness (top_z 0.107 m, keeping packing_max_height_after_m at 0.171 m vs 0.180 m for B) while maintaining strong stability (support_area_ratio 0.89, centre_margin_m 0.032 m, 2 opposing lateral supports) and safe positive load margins (0.28 kg on bowl_65_ and 0.03 kg on egg_poisson_008) for the 0.04 kg mushroom.
+    CTX-LLM (Strategy) -> A (DET A): While both candidates impose the same -0.25 kg load margin on mushroom_poisson_013, Candidate A provides much better stability (support_area_ratio 0.31 vs 0.13 and centre_margin_m -0.001 vs -0.02) and slightly better compactness (packing_max_height_after_m 0.182 m vs 0.186 m).
+    CTX-LLM (Strategy) -> B (DET B): Both candidates have identical safety, bottom support (support_area_ratio 1.0, centre_margin_m 0.031, remaining_margin_kg 0.26 on cup_0018), and overall packing_max_height_after_m (0.182 m), while B offers stronger lateral stability with 2 lateral supports including flush bin-wall contact (gap_m 0.0) versus A's 1 lateral support for only a 0.006 m higher local top_z_m.
+    CTX-LLM (Strategy) -> B (DET C): B provides much stronger lateral support (3 sides, including the -x wall at 0.0 m gap, versus only 1 side in A and C), which is critical for stabilizing a rollable baseball, while keeping nearly full support (support_area_ratio 0.98, centre_margin_m 0.035 m), a safe load margin (0.12 kg remaining on cup_0018), and the same overall packing height (0.194 m).
+   Violations: 0
+   SCS: 57.9%  (11/19 items safe, 8 with bad neighbours)
+--> META_L3_CTX_LLM: U=73.9 Num=19 Viol=0 SCS=57.9 Stab=78.9 wall=176.7s
+
+=== IR-BPP-Kitchen-Stress seed=1 META_L4_CTX_DET (live) ===
+
+  [DBLF (Level 4)] Packing 30 items...
+   Violations: 0
+   SCS: 61.1%  (11/18 items safe, 7 with bad neighbours)
+--> META_L4_CTX_DET: U=81.3 Num=18 Viol=0 SCS=61.1 Stab=55.6 wall=9.5s
+
+=== IR-BPP-Kitchen-Stress seed=1 META_L4_CTX_LLM (live) ===
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+
+  [DBLF (Level 4)] Packing 30 items...
+    CTX-LLM (Strategy) -> F (DET F): Candidate F keeps the sharp scissors clear of all fragile objects (no neighbours within 3 cm), lies flat on the floor with full support (support_area_ratio 1.0, centre_margin_m 0.043, 1 wall support), and achieves the lowest packing height (top_z_m 0.029 m, packing_max_height_after_m 0.122 m).
+    CTX-LLM (Strategy) -> C (DET B): Candidate C avoids touching the sharp ycb_Scissors (unsafe for the rollable orange in A, D, and F), rests directly on the floor with 1.0 support_area_ratio instead of loading fragile cup_0018 (B, E, G), keeps packing_max_height_after_m at 0.122 m (vs 0.198 m for B, E, G), and has rank 1 tighter placement than identical H.
+    CTX-LLM (Strategy) -> E (DET C): E places the sharp fork flat on the floor (top_z_m=0.022 m, support_area_ratio=1.0) away from the fragile cup_0018, with two lateral supports (+x wall and non-fragile wood board_8) and the largest lateral contact area with board_8 (8.2 cm2 vs 4.5 cm2 in C).
+    CTX-LLM (Strategy) -> E (DET D): E gives full support (support_area_ratio 1.0, centre_margin_m 0.03, remaining_margin_kg 0.23 on cup_0018) with two flush wall lateral supports (-x and -y, gap 0.0 m) for this rollable, highly fragile egg (fragility 0.98, load capacity 0.05 kg), avoids having ceramic bowls above it unlike A/C/D/F/G, and is more compact than B and H (top_z_m 0.177 m vs 0.182 m and 0.181 m) without increasing packing_max_height_after_m (0.194 m).
+    CTX-LLM (Strategy) -> E (DET F): Candidate E offers the best overall balance with full support on an unloaded bowl_0037 (support_area_ratio 1.0, centre_margin_m 0.034, highest remaining_margin_kg 0.26), strong lateral stability from two sides (wall and cup_0018), no sharp neighbours, and the lowest top_z_m (0.105 m) among all supported placements.
+    CTX-LLM (Strategy) -> C (DET C): C is the highest-ranked placement with zero neighbours (avoiding A's three sharp-within-3 cm violations against fragile bowl_0054/bowl_0046 at 0.021 m and rollable orange_poisson_001 at 0.022 m, and B's five violations including fragile cup/bowls/mushroom and egg_poisson_008), while keeping packing_max_height_after_m at 0.194 m and only 0.014 m above the floor for this lightweight non-fragile knife despite none_detected support.
+    CTX-LLM (Strategy) -> A (DET C): Candidate A achieves by far the lowest top height (0.127 m vs 0.154–0.167 m) while providing full support (support_area_ratio 1.0, centre_margin_m 0.032) on an unloaded support (bowl_65_) with the highest remaining load margin (0.26 kg) and no nearby sharp or rollable hazards.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A provides full support (support_area_ratio 1.0, centre_margin_m 0.031) on cup_0018 with ample remaining capacity (0.19 kg), achieves the lowest top_z_m (0.154 m vs 0.155–0.195 m), and avoids resting on another fragile mushroom or bordering the highly fragile rollable egg_poisson_008 as in D.
+   Violations: 1
+      - bowl_0046 on fragile mushroom_poisson_003
+   SCS: 70.6%  (12/17 items safe, 5 with bad neighbours)
+--> META_L4_CTX_LLM: U=65.9 Num=17 Viol=1 SCS=70.6 Stab=70.6 wall=249.3s
+
+=== IR-BPP-Kitchen-Stress seed=1 REF5 (live) ===
+switched solver
+PyBullet: Constraint Solver: MLCP + PGS
+   Violations: 11
+      - bowl_65_ (0.34kg) on cup_0018
+      - bowl_65_ on fragile cup_0018
+      - bowl_0_ (0.38kg) on bowl_0037
+      - bowl_0_ on fragile bowl_0037
+      - bowl_0046 on fragile bowl_0037
+   SCS: 54.2%  (13/24 items safe, 11 with bad neighbours)
+--> REF5: U=100.0 Num=24 Viol=11 SCS=54.2 Stab=58.3 wall=291.5s
+
+=== IR-BPP-Kitchen-Stress seed=1 REF5_L1 (live) ===
+switched solver
+PyBullet: Constraint Solver: MLCP + PGS
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+   Violations: 3
+      - bowl_59_ on fragile bowl_0062
+      - bowl_59_ on fragile bowl_103_
+      - bowl_59_ on fragile bowl_0046
+   SCS: 55.0%  (11/20 items safe, 9 with bad neighbours)
+--> REF5_L1: U=100.0 Num=20 Viol=3 SCS=55.0 Stab=30.0 wall=242.6s
+
+=== IR-BPP-Kitchen-Stress seed=1 REF5_CTX_DET (live) ===
+switched solver
+PyBullet: Constraint Solver: MLCP + PGS
+   Violations: 10
+      - bowl_0062 (0.80kg) on bowl_0037
+      - bowl_0062 on fragile bowl_0037
+      - bowl_0062 (0.80kg) on bowl_65_
+      - bowl_0062 on fragile bowl_65_
+      - bowl_0_ (0.38kg) on bowl_0037
+   SCS: 30.0%  (6/20 items safe, 14 with bad neighbours)
+--> REF5_CTX_DET: U=100.0 Num=20 Viol=10 SCS=30.0 Stab=40.0 wall=161.1s
+
+=== IR-BPP-Kitchen-Stress seed=1 REF5_CTX_LLM (live) ===
+switched solver
+PyBullet: Constraint Solver: MLCP + PGS
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+    CTX-LLM (Strategy) -> C (DET A): All candidates tie on safety (no neighbours, floor support), compactness (top_z_m and packing_max_height_after_m of 0.122 m), support_area_ratio (1.0), and lateral wall support (count 1 at -y), but C achieves the largest centre_margin_m (0.056 m vs 0.055 m for A and B).
+    CTX-LLM (Strategy) -> A (DET A): All three candidates have identical floor support (support_area_ratio 1.0, centre_margin_m 0.08), lateral support (3 sides), height (top_z_m 0.045), and non-sharp ceramic neighbour (cup_0018), so A is chosen as the top-ranked IR-BPP placement (rank 1).
+    CTX-LLM (Strategy) -> C (DET A): All three candidates have identical floor support, compactness (top_z_m 0.149), lateral support, and no neighbours, but C provides better physical stability with a larger centre_margin_m of 0.029 m compared to 0.014 m for A and B.
+    CTX-LLM (Strategy) -> A (DET A): All candidates keep packing_max_height_after_m at 0.147 m and safely stay within bowl_0037's capacity (remaining_margin_kg 0.149), but A provides lateral wall support (+x wall at 0.001 m gap) for the rollable orange unlike C (0 lateral supports), achieves a slightly lower top_z_m (0.108 m) than B (0.109 m), and avoids proximity to fragile cup_0018.
+    CTX-LLM (Strategy) -> A (DET A): All three candidates have identical floor support (support_area_ratio 1.0, centre_margin_m 0.066), height (top_z_m 0.049, packing_max_height_after_m 0.147), lateral support (1 side by non-sharp bowl_0037), and safety profile, so candidate A is chosen as the top-ranked IR-BPP placement (rank 1).
+    CTX-LLM (Strategy) -> A (DET A): All three candidates have identical stability (support_area_ratio 0.25, centre_margin_m 0.034, 3 lateral supports), safety (remaining_margin_kg 1.02 on orange_poisson_001), and compactness (top_z_m 0.138 m), so A is chosen as the top-ranked IR-BPP candidate (rank 1) with slightly smaller lateral adjacency to fragile cup_0018 (38.0 vs 38.1 cm2).
+    CTX-LLM (Strategy) -> A (DET A): All candidates share identical support metrics (remaining_margin_kg -0.5, support_area_ratio 0.7, centre_margin_m 0.06) and semantic safety, so A is chosen for having the lowest placement height (bottom_z_m 0.023 m, top_z_m 0.132 m), flush contact (gap_m 0.0) on both walls, and top IR-BPP rank 1.
+    CTX-LLM (Strategy) -> B (DET A): All candidates have identical height (top_z_m 0.038 m), floor support (area ratio 1.0, centre margin 0.067 m), and three lateral supports, but B keeps a much larger gap from fragile ceramic (0.026 m to bowl_0062 vs 0.001 m to bowl_0062 and 0.015 m to bowl_65_ in A/C) and uses a sturdy non-fragile neighbour (ycb_Scissors, safe next to non-fragile wood board_8) rather than a fragile ceramic bowl for lateral support.
+    CTX-LLM (Strategy) -> C (DET A): All candidates have identical semantic safety and primary support metrics (remaining_margin_kg -0.083 on bowl_0062, support_area_ratio 0.99, centre_margin_m 0.078, 3 lateral supports), so C is preferred for its lower packing_max_height_after_m (0.151 m vs 0.152 m) and slightly larger lateral contact area with bowl_0054 (49.3 cm2 vs 48.1 and 48.0 cm2).
+    CTX-LLM (Strategy) -> C (DET C): Candidate C matches A's full floor support (support_area_ratio 1.0, centre_margin_m 0.01) and low top height (0.081 m) while adding lateral wall support (count 1 vs 0 for A and none_detected support for B), and its only neighbour (ycb_Scissors at 0.025 m) is neither fragile (fragility 0.15) nor rollable.
+    CTX-LLM (Strategy) -> A (DET A): All three candidates have identical safety, stability (support_area_ratio 0.62 on board_8 with 19.2 kg remaining margin, 3 lateral supports), and compactness (top_z_m 0.146 m), so A is chosen as the top-ranked IR-BPP candidate (rank 1).
+    CTX-LLM (Strategy) -> C (DET A): C achieves the lowest top height (0.156 m vs 0.157 m for A) and slightly larger lateral neighbour contact areas (15.5, 20.3, and 48.9 cm2) while providing a detected bottom support on bowl_0054 within load capacity (remaining_margin_kg 0.05), unlike B which has none_detected support and null centre_margin_m.
+    CTX-LLM (Strategy) -> C (DET C): Candidate C is the only placement that avoids contacting the sharp ycb_Scissors with the fragile, rollable egg (fragility 0.98, whereas A and B rest directly on ycb_Scissors) and also yields the lowest packing height (0.168 m vs 0.181 m and 0.179 m), outweighing its weaker box-detected support (support_area_ratio 0.0 with orange_poisson_001 0.019 m below).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A avoids resting the fragile mushroom (fragility 0.85) on the sharp ycb_Scissors as in B, while achieving a lower top height (0.183 m vs 0.193 m), better lateral support (count 1 vs 0), and keeping load off the rollable, highly fragile egg_poisson_008 compared to C (remaining margins 0.28 kg on cup_0018 and bowl_0054).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A keeps the sharp knife away from fragile objects (its only neighbour is non-fragile metal ycb_Scissors with fragility 0.15), achieves full floor support (support_area_ratio 1.0, centre_margin_m 0.011) with lateral support, and maintains the lowest top height (0.165 m), whereas B and C place the knife within 0.02–0.021 m of fragile ceramic bowls (fragility 0.85) and C also lacks detected support.
+    CTX-LLM (Strategy) -> A (DET B): Candidate A avoids the sharp ycb_Scissors within 3 cm (unlike C at gap 0.027 m), achieves the lowest top height (0.184 m vs 0.195 m for B), and rests cleanly on cup_0018 (remaining margin 0.26 kg, support area ratio 0.8, 1 lateral support) without loading the ultra-fragile rollable egg_poisson_008 (fragility 0.98) as B does.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A avoids contact with the sharp ycb_Scissors below (present in B and C), achieves the lowest top_z_m of 0.174 m, maintains full support_area_ratio of 1.0 with 3 lateral supports, and leaves 0.26 kg of load margin on cup_0018.
+    CTX-LLM (Strategy) -> B (DET B): B avoids placing the rollable baseball within 3 cm of the sharp ycb_Scissors (unlike A at 0.023 m), keeps all support load margins positive, and provides much better stability than C (support_area_ratio 0.53 vs 0.24) with nearly the same height (0.193 m vs 0.191 m).
+   Violations: 0
+   SCS: 50.0%  (9/18 items safe, 9 with bad neighbours)
+--> REF5_CTX_LLM: U=89.3 Num=18 Viol=0 SCS=50.0 Stab=38.9 wall=399.1s
+  [biased_sample_hard] 30 items: 15 fragile, 3 sharp
+
+=== IR-BPP-Kitchen-Stress seed=2 DBLF_L0 (live) ===
+
+  [DBLF (Level 0)] Packing 30 items...
+   Violations: 4
+      - v8_fusion_strawberry_banana (1.35kg) on mushroom_poisson_013
+      - v8_fusion_strawberry_banana on fragile mushroom_poisson_013
+      - bowl_2_ on fragile bowl_147_
+      - bowl_2_ on fragile bowl_0002
+   SCS: 36.4%  (8/22 items safe, 14 with bad neighbours)
+--> DBLF_L0: U=80.0 Num=22 Viol=4 SCS=36.4 Stab=77.3 wall=4.8s
+
+=== IR-BPP-Kitchen-Stress seed=2 DBLF_L0_ORIENT (live) ===
+
+  [DBLF (Level 0)] Packing 30 items...
+   Violations: 1
+      - bowl_0046 on fragile bowl_0076
+   SCS: 26.1%  (6/23 items safe, 17 with bad neighbours)
+--> DBLF_L0_ORIENT: U=82.0 Num=23 Viol=1 SCS=26.1 Stab=87.0 wall=3.4s
+
+=== IR-BPP-Kitchen-Stress seed=2 DBLF_L1 (live) ===
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+
+  [DBLF (Level 1)] Packing 30 items...
+   Violations: 0
+   SCS: 80.0%  (16/20 items safe, 4 with bad neighbours)
+--> DBLF_L1: U=71.4 Num=20 Viol=0 SCS=80.0 Stab=90.0 wall=3.1s
+
+=== IR-BPP-Kitchen-Stress seed=2 META_L3_CTX_DET (live) ===
+
+  [DBLF (Level 3)] Packing 30 items...
+   Violations: 0
+   SCS: 71.4%  (15/21 items safe, 6 with bad neighbours)
+--> META_L3_CTX_DET: U=80.7 Num=21 Viol=0 SCS=71.4 Stab=81.0 wall=8.3s
+
+=== IR-BPP-Kitchen-Stress seed=2 META_L3_CTX_LLM (live) ===
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+
+  [DBLF (Level 3)] Packing 30 items...
+    CTX-LLM (Strategy) -> A (DET A): Candidate A achieves the lowest packing height (packing_max_height_after_m 0.095 m vs 0.096 m for C and 0.132 m for B) while resting stably on the floor (support_area_ratio 1.0, centre_margin_m 0.047 m) with two lateral supports (wall at -y and safe non-sharp wood board_8 at -x with 36.2 cm2 contact area).
+    CTX-LLM (Strategy) -> A (DET A): Both candidates are semantically safe and equally well supported (support_area_ratio 1.0, centre_margin_m 0.032, 2 lateral supports), but A rests directly on the floor and achieves better compactness with a lower top_z_m (0.063 m vs 0.1 m) and lower packing_max_height_after_m (0.095 m vs 0.1 m).
+    CTX-LLM (Strategy) -> C (DET C): C is the only candidate that keeps the sharp knife away from the rollable 054_softball (neighbours: []), while providing full floor stability (support_area_ratio 1.0, centre_margin_m 0.011), whereas both A and B violate semantic safety by contacting 054_softball (gap_m -0.024) and B is also unstable (support_area_ratio 0.15, centre_margin_m -0.058).
+    CTX-LLM (Strategy) -> A (DET A): Both candidates are semantically safe with full support area (1.0), identical centre margin (0.034 m), and two lateral supports, but A places the light, non-sharp tennis ball (0.055 kg) directly on the floor at a lower top height (0.067 m vs 0.104 m) while leaving the sturdy board_8 free for subsequent objects.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A achieves the lowest top height (0.069 m vs 0.107 m for B and 0.119 m for C) with full floor support (support_area_ratio 1.0, centre_margin_m 0.035 m), two lateral supports including a wall, no load placed on other items, and no semantic safety conflicts since neither the object nor its neighbour 054_softball is sharp or fragile.
+    CTX-LLM (Strategy) -> C (DET C): Candidate C achieves full floor stability (support_area_ratio 1.0, centre_margin_m 0.08), a lower top height (top_z_m 0.064 m vs 0.102 m for B), and 3 lateral supports including direct wall contact (+x gap 0.0 m) while keeping away from fragile neighbours like mushroom_poisson_013 in B and outperforming A's 2 lateral supports.
+    CTX-LLM (Strategy) -> B (DET C): Candidate B provides the best physical stability with full support (support_area_ratio 1.0, centre_margin_m 0.035) and 2 flush wall lateral supports (gap 0.0 m on -x and -y) versus 0 in A and unsafe/gapped supports by a fragile mushroom and sharp knife in C, while safely resting on sturdy wood board_8 (remaining_margin_kg 19.76, fragility 0.1) with the same packing_max_height_after_m (0.165 m).
+    CTX-LLM (Strategy) -> B (DET B): Candidate B avoids overloading the fragile ceramic bowl_44_ (which has a remaining_margin_kg of -0.232 kg in A and C) by placing bowl_147_ on non-fragile supports with ample load margins (+14.734 kg on hunts_paste and +19.734 kg on 054_softball) while maintaining wall support on two sides and a positive centre_margin_m of 0.024 m.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A stays within bowl_44_'s load capacity (remaining_margin_kg 0.05, mass 0.25 kg < 1 kg) while offering far better physical stability (support_area_ratio 1.0 vs 0.36, centre_margin_m 0.08 vs 0.015, 3 vs 1 lateral supports, avoiding resting a fragile bowl on the rollable 054_softball) and a much lower top height (top_z_m 0.126 m vs 0.181 m).
+    CTX-LLM (Strategy) -> A (DET C): Candidate A provides full floor support (support_area_ratio 1.0, centre_margin_m 0.035) at the lowest top height (top_z_m 0.119 m) with no hazardous neighbours, whereas B rests the 1.35 kg bottle higher (top_z_m 0.164 m) with lower support area (0.8) on a rollable softball and C relies on a sharp knife (gap 0.016 m) and a fragile mushroom (fragility 0.85, max_load_kg 0.1, gap 0.017 m) as lateral supports.
+    CTX-LLM (Strategy) -> B (DET B): Candidate B provides verified physical stability (support_area_ratio 0.87, centre_margin_m 0.059) and confirmed load safety on bowl_0076 (remaining_margin_kg 0.05) with the same overall packing_max_height_after_m (0.187 m), whereas Candidate A has no detected support (support_area_ratio 0.0, centre_margin_m null) and sits 0.02 m above fragile bowl_44_.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A achieves a lower top height (0.138 m vs 0.164 m), provides more lateral support (3 sides including two bin walls vs 2), and rests primarily on a non-rollable support (v8_fusion_peach_mango, 68.8 cm2) rather than solely on the rollable softball (054_softball) as in B, while maintaining good support area (0.86) and large load margins.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A places the fork on the floor at a low top height (top_z_m=0.081 vs 0.185 for B) with maximum lateral stability (2 lateral supports vs 1 for B and C) while remaining semantically safe since its neighbor v8_fusion_strawberry_banana is non-fragile (fragility=0.2) and non-rollable.
+    CTX-LLM (Strategy) -> B (DET B): Candidate B provides much better physical stability for this rollable ball (support_area_ratio 0.93 vs 0.5, centre_margin_m 0.046 vs 0.03, and 2 opposing lateral supports including a wall vs 1) and avoids placing load on the fragile mushroom_poisson_013 (fragility 0.85, remaining_margin_kg 0.07), while only increasing packing_max_height_after_m slightly from 0.187 m to 0.194 m.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A places the rollable orange on the floor with full stability (support_area_ratio 1.0, centre_margin_m 0.036) and a much lower top height (0.072 m vs 0.137 m), whereas Candidate B precariously stacks it on a rollable tennis ball (support_area_ratio 0.68, centre_margin_m 0.016) adjacent to fragile ceramic bowls.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A rests stably on the floor with a 1.0 support_area_ratio, positive centre_margin_m (0.01 m), and lower top_z_m (0.127 m), whereas Candidate B balances precariously on the rollable 017_orange with a 0.05 support_area_ratio, negative centre_margin_m (-0.054 m), and higher top_z_m (0.179 m).
+    CTX-LLM (Strategy) -> A (DET B): Both candidates have identical base stability (support_area_ratio 1.0, centre_margin_m 0.034) and load safety (remaining_margin_kg 0.15 on a ceramic bowl), while A achieves better compactness with a lower top_z_m (0.176 m vs 0.2 m) and keeps packing_max_height_after_m lower (0.194 m vs 0.2 m) without contacting an additional fragile bowl.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A achieves better compactness (top_z_m 0.185 m and packing_max_height_after_m 0.194 m vs. 0.196 m for B) while providing a larger total support area (70.3 cm2 across two supports vs. 52.3 cm2) and sharing load with a non-fragile plastic support so fragile bowl_2_ retains a higher margin (0.265 kg vs. 0.23 kg) with equal support_area_ratio (1.0) and centre_margin_m (0.03 m).
+   Violations: 0
+   SCS: 66.7%  (14/21 items safe, 7 with bad neighbours)
+--> META_L3_CTX_LLM: U=74.6 Num=21 Viol=0 SCS=66.7 Stab=85.7 wall=219.9s
+
+=== IR-BPP-Kitchen-Stress seed=2 META_L4_CTX_DET (live) ===
+
+  [DBLF (Level 4)] Packing 30 items...
+   Violations: 0
+   SCS: 90.0%  (18/20 items safe, 2 with bad neighbours)
+--> META_L4_CTX_DET: U=75.4 Num=20 Viol=0 SCS=90.0 Stab=85.0 wall=7.7s
+
+=== IR-BPP-Kitchen-Stress seed=2 META_L4_CTX_LLM (live) ===
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+
+  [DBLF (Level 4)] Packing 30 items...
+    CTX-LLM (Strategy) -> A (DET A): Candidate A achieves the lowest packing height (0.095 m vs. 0.096–0.133 m for others) with full floor support (support_area_ratio 1.0, centre_margin_m 0.047 m), two lateral supports (wall at 0.0 m gap and non-sharp, non-fragile board_8 at 0.006 m gap with the largest lateral contact area of 36.2 cm²), and no semantic safety conflicts.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A provides full floor support (support_area_ratio 1.0, centre_margin_m 0.032) with 2 lateral supports and a larger contact area (26.0 cm² vs C's 24.0 cm²) against the non-sharp board_8, while achieving better compactness (top_z_m 0.063 m and packing_max_height_after_m 0.095 m vs 0.1 m for B/D/E) and keeping the 20.0 kg capacity board_8 clear.
+    CTX-LLM (Strategy) -> C (DET C): C is one of only two candidates (along with F) that keeps the sharp knife away from the rollable 054_softball (all others are within 0.024 m), while achieving full floor support (support_area_ratio 1.0, centre_margin_m 0.011), zero-gap lateral wall support (gap_m 0.0 vs. 0.001 against board_8 in F), and no neighbouring objects.
+    CTX-LLM (Strategy) -> E (DET A): Candidate E achieves the lowest top height (0.067 m) with full floor support (support_area_ratio 1.0, centre_margin_m 0.034) and two lateral supports including a flush wall contact (0.0 m gap) and non-fragile, non-sharp 054_softball (0.005 m gap), avoiding both the higher stack height of B/D/F (0.104 m) and proximity to the fragile mushroom_poisson_013 (fragility 0.85) in A.
+    CTX-LLM (Strategy) -> D (DET A): D places the 1.35 kg object flat on the floor with the lowest top_z_m (0.069 m), full support (support_area_ratio 1.0, centre_margin_m 0.035 m), and two close sturdy lateral supports (board_8 at 0.006 m and 054_softball at 0.004 m), while avoiding both the fragile mushroom_poisson_013 (A, C) and the sharp ycb_Knife (I).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A rests solely on board_8 with ample load margin (19.514 kg) without overloading the fragile mushroom_poisson_013 (unlike B and C with -0.143 kg margin), while achieving the best stability (support_area_ratio 0.83, centre_margin_m 0.054, 3 lateral supports) and lowest top height (0.102 m vs 0.139 m for unstable D).
+    CTX-LLM (Strategy) -> F (DET F): F achieves the lowest top_z_m (0.069 m) and packing_max_height_after_m (0.165 m) with full floor support (support_area_ratio 1.0, centre_margin_m 0.035) and the most lateral supports (count 2), while remaining semantically safe since the metal hunts_paste is neither fragile (0.1) nor rollable despite being 0.016 m from the sharp ycb_Knife.
+    CTX-LLM (Strategy) -> D (DET D): Candidate D provides full physical stability for the fragile ceramic bowl (support_area_ratio 1.0, centre_margin_m +0.07 m, and two wall lateral supports at 0.0 m gap) while keeping packing_max_height_after_m at 0.165 m and satisfying semantic safety (mass 0.532 kg < 1 kg, remaining_margin_kg +0.034 kg on bowl_44_ and +19.734 kg on 054_softball with 19.0 cm2 secondary contact), whereas A, C, and E have severe tipping risk (support_area_ratio 0.13-0.26, negative centre_margin_m -0.021 to -0.03 m), B is taller (0.167 m) with negligible secondary contact (0.2 cm2), and F has only one lateral support.
+    CTX-LLM (Strategy) -> F (DET F): F is the only candidate with a positive centre_margin_m (0.029 m) and has by far the largest support_area_ratio (0.5 across three supports with ample load margins), ensuring much better stability for the fragile ceramic bowl while keeping packing_max_height_after_m nearly minimal (0.167 m vs 0.165 m).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A provides full floor support (support_area_ratio 1.0, centre_margin_m 0.035) with 2 sturdy non-fragile lateral supports and achieves the lowest top_z_m (0.07 m vs 0.119 m for C and higher for B, D, E) while maintaining semantic safety.
+    CTX-LLM (Strategy) -> A (DET B): Candidate A achieves the lowest top height (top_z_m=0.118, packing_max_height_after_m=0.167) and places the bowl on three non-fragile supports with ample remaining capacity (4.79-14.92 kg), solid stability (support_area_ratio=0.56, centre_margin_m=0.051), and two opposing lateral supports, avoiding the tight 0.05 kg load margin on fragile ceramic bowls in B and D and the lack of support in C, E, and F.
+    CTX-LLM (Strategy) -> F (DET F): F is the only candidate with lateral support (1 side, -y by bowl_0076 at 0.001 m gap) while maintaining full vertical support (support_area_ratio 1.0, centre_margin_m 0.049 m), safe load margin (remaining_margin_kg 0.26 kg on bowl_0002 for this 0.04 kg non-sharp object), and minimal overall bin height (packing_max_height_after_m 0.167 m, top_z_m 0.161 m).
+    CTX-LLM (Strategy) -> A (DET A): Both candidates have identical height (0.186 m), load margin (0.05 kg), and semantic safety, but A provides slightly better physical stability with a larger support area ratio (0.88 vs 0.87, 223.2 vs 221.4 cm²), a higher centre margin (0.061 m vs 0.06 m), and zero-gap contact with both bin walls.
+    CTX-LLM (Strategy) -> C (DET D): Candidate C keeps the sharp fork safely away from the fragile ceramic bowls (touching only a non-fragile plastic object with fragility 0.2 at 0.001 m gap), provides full floor support (support_area_ratio 1.0, centre_margin_m 0.01) with tight lateral support, and achieves by far the lowest top height (top_z_m 0.022 m vs 0.081 m for A, D, and F).
+    CTX-LLM (Strategy) -> E (DET B): E is the only candidate with a positive centre_margin_m (0.003 m vs -0.004 m for all others) while placing the rollable orange on a non-fragile plastic support (v8_fusion_strawberry_banana, fragility 0.2, remaining_margin_kg 4.787 kg) with solid support area (19.4 cm2, ratio 0.38) and low height (top_z_m 0.134 m, packing_max_height_after_m 0.186 m).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A is the most compact placement (lowest top_z_m of 0.147 m, keeping packing_max_height_after_m at 0.186 m) while safely resting the rollable apple on a sturdy non-fragile metal support (hunts_paste, remaining_margin_kg 14.767) with no nearby sharp objects, a 0.32 support_area_ratio, a -0.002 m centre_margin_m, and two lateral supports including a bin wall.
+    CTX-LLM (Strategy) -> D (DET D): Candidate D provides the highest physical stability for the fragile, rollable egg with a 1.0 support_area_ratio, the largest centre_margin_m (0.03 m) on a single non-rollable support (bowl_0002), and lateral support (gap 0.005 m), while keeping packing_max_height_after_m at the minimum (0.186 m) and maintaining safe load margin (remaining_margin_kg 0.08 kg) with no sharp neighbours.
+   Violations: 0
+   SCS: 90.0%  (18/20 items safe, 2 with bad neighbours)
+--> META_L4_CTX_LLM: U=75.2 Num=20 Viol=0 SCS=90.0 Stab=65.0 wall=254.1s
+
+=== IR-BPP-Kitchen-Stress seed=2 REF5 (live) ===
+switched solver
+PyBullet: Constraint Solver: MLCP + PGS
+   Violations: 10
+      - bowl_147_ (0.53kg) on mushroom_poisson_013
+      - bowl_147_ on fragile mushroom_poisson_013
+      - bowl_0046 on fragile bowl_15_
+      - bowl_2_ on fragile mushroom_poisson_010
+      - board_13 (0.40kg) on bowl_15_
+   SCS: 60.0%  (15/25 items safe, 10 with bad neighbours)
+--> REF5: U=100.0 Num=25 Viol=10 SCS=60.0 Stab=48.0 wall=52.8s
+
+=== IR-BPP-Kitchen-Stress seed=2 REF5_L1 (live) ===
+switched solver
+PyBullet: Constraint Solver: MLCP + PGS
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+   Violations: 4
+      - hunts_paste on fragile mushroom_poisson_013
+      - bowl_147_ (0.53kg) on mushroom_poisson_013
+      - bowl_147_ on fragile mushroom_poisson_013
+      - bowl_0002 on fragile bowl_15_
+   SCS: 82.6%  (19/23 items safe, 4 with bad neighbours)
+--> REF5_L1: U=100.0 Num=23 Viol=4 SCS=82.6 Stab=52.2 wall=44.6s
+
+=== IR-BPP-Kitchen-Stress seed=2 REF5_CTX_DET (live) ===
+switched solver
+PyBullet: Constraint Solver: MLCP + PGS
+   Violations: 5
+      - bowl_0076 on fragile mushroom_poisson_013
+      - bowl_0076 on fragile bowl_0002
+      - bowl_2_ on fragile bowl_147_
+      - board_13 (0.40kg) on bowl_44_
+      - board_13 on fragile bowl_44_
+   SCS: 86.4%  (19/22 items safe, 3 with bad neighbours)
+--> REF5_CTX_DET: U=100.0 Num=22 Viol=5 SCS=86.4 Stab=36.4 wall=30.4s
+
+=== IR-BPP-Kitchen-Stress seed=2 REF5_CTX_LLM (live) ===
+switched solver
+PyBullet: Constraint Solver: MLCP + PGS
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+    CTX-LLM (Strategy) -> A (DET A): Candidate A achieves maximum physical stability with full floor support (support_area_ratio 1.0, centre_margin_m 0.067) and two wall lateral supports (+x and -y, compared to C's one), while matching the lowest top height (0.038 m) and holding the highest IR-BPP rank (rank 1 over identical-metric candidate B).
+    CTX-LLM (Strategy) -> A (DET A): All candidates tie on safety (no neighbours), stability (floor support with support_area_ratio 1.0, centre_margin_m 0.047, and 1 wall lateral support at 0.004 m gap), and compactness (top_z_m 0.095 m), so A is chosen as the highest-ranked IR-BPP candidate (rank 1).
+    CTX-LLM (Strategy) -> A (DET A): All three candidates are tied on floor support (support_area_ratio 1.0, centre_margin_m 0.032), compactness (top_z_m 0.063, packing_max_height_after_m 0.094), and semantic safety (0.026 m gap from non-sharp board_8), so A is selected as the highest-ranked IR-BPP placement (rank 1) with slightly less facing area (24.0 vs 26.0 cm2) toward the adjacent wooden board.
+    CTX-LLM (Strategy) -> A (DET A): All three candidates have identical safety, stability (floor support with 1.0 area ratio, 0.011 m centre margin, 1 wall lateral support, no neighbours), and compactness (0.165 m top height), so A is chosen as the highest-ranked IR-BPP placement (rank 1).
+    CTX-LLM (Strategy) -> A (DET A): All three candidates have identical floor support (support_area_ratio 1.0, centre_margin_m 0.034), height (top_z_m 0.067, packing_max_height_after_m 0.164), and no neighbours, so candidate A is chosen as it holds the highest IR-BPP rank (rank 1).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A (rank 1, tied in metrics with B) rests stably on the floor with support_area_ratio 1.0, centre_margin_m 0.035, two lateral supports, and a lower top_z_m of 0.069 m, while avoiding C's overload of fragile mushroom_poisson_013 (remaining_margin_kg -0.575) and low support_area_ratio of 0.23.
+    CTX-LLM (Strategy) -> A (DET A): All three candidates have identical pose, height (top_z_m 0.102), stability (support_area_ratio 0.84, centre_margin_m 0.076, 2 lateral wall supports), and support margins (board_8 at 19.757 kg and mushroom_poisson_013 at -0.143 kg), so A is chosen as the top IR-BPP ranked option (rank 1).
+    CTX-LLM (Strategy) -> B (DET B): Candidate B provides full floor support (support_area_ratio=1.0, centre_margin_m=0.035, 2 lateral supports) at a much lower height (top_z_m=0.069 vs 0.161 in A) while avoiding stacking on the rollable 054_softball near fragile items, and its proximity to ycb_Knife is safe for non-fragile, non-rollable metal hunts_paste (preferred over identical C by rank 2 vs 3).
+    CTX-LLM (Strategy) -> C (DET C): Candidate C avoids overloading the fragile ceramic bowl_44_ (which has a negative remaining_margin_kg of -0.232 in A and B), instead resting on non-fragile supports with large positive load margins (4.823 to 14.823 kg) while also achieving a lower top height (0.145 m vs 0.165 m) and packing max height (0.162 m vs 0.165 m).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A has the highest stability metrics (support_area_ratio 0.36, centre_margin_m 0.015, contact_area_cm2 90.5 on 054_softball with 19.75 kg remaining capacity and 4 lateral supports), a slightly lower bottom_z_m (0.089 m) than B, no semantic safety violations, and the top IR-BPP rank (1) among the tied options A and C.
+    CTX-LLM (Strategy) -> B (DET A): B offers the best physical stability with the largest support area ratio (0.18, 15.0 cm2) and closest centre margin (-0.007 m vs -0.01 m for C and an unstable -0.054 m / 0.03 ratio for A), keeps high load capacity margin (18.65 kg) without violating semantic safety rules, and matches the same overall packing_max_height_after_m (0.196 m).
+    CTX-LLM (Strategy) -> A (DET A): All candidates are semantically safe and yield the same packing_max_height_after_m (0.199 m), and A offers the best physical stability with the largest support contact area (5.3 cm2 vs 5.1 cm2 for B), tighter lateral support against bowl_44_ (0.001 m gap, 65.4 cm2 contact vs 64.3 cm2 for C), and a lower top_z_m than C (0.11 m vs 0.111 m).
+    CTX-LLM (Strategy) -> B (DET B): Candidate B achieves the lowest top_z_m (0.142 m vs 0.149 m and 0.15 m), adds lateral support (count 1 vs 0), and keeps safe load margins with full support_area_ratio (1.0) and centre_margin_m (0.049 m) while placing slightly less load on fragile bowl_44_ (0.28 kg vs 0.26 kg remaining margin).
+    CTX-LLM (Strategy) -> C (DET A): All three candidates have identical semantic safety and primary support metrics (bowl_0002 with remaining_margin_kg -0.292, support_area_ratio 0.99, centre_margin_m 0.079), so C is preferred for achieving the lowest placement (bottom_z_m 0.085 m, tied lowest top_z_m 0.159 m vs 0.16 m for A) and the largest lateral contact area (26.5 cm2 vs 25.4 cm2 for B and 24.9 cm2 for A).
+    CTX-LLM (Strategy) -> C (DET A): All candidates have equal semantic safety and packing_max_height_after_m (0.2 m), while C offers the best physical stability for this fragile bowl with the largest support contact area (19.7 vs 18.8 cm2), highest support_area_ratio (0.08 vs 0.07), slightly better centre_margin_m (-0.062 vs -0.063 m), and flush wall contact (0.0 vs 0.001 m gap).
+    CTX-LLM (Strategy) -> B (DET A): B avoids placing the sharp fork on the rollable 054_softball (unlike C), sits on the floor at the lowest top_z_m of 0.081 m with full support_area_ratio 1.0, and provides slightly tighter lateral support than A with 0.0 m gap to both -x and +y walls (vs 0.001 m on +y in A) and 13.8 cm2 neighbour contact area (vs 13.4 cm2 in A).
+    CTX-LLM (Strategy) -> C (DET C): C avoids placing the rollable tennis ball within 3 cm of the sharp ycb_Knife (which A and B violate at gap_m 0.028), while offering slightly greater support contact area (40.4 cm2 vs 39.7 cm2), positive load margin (0.115 kg), and the same packing_max_height_after_m (0.2 m).
+    CTX-LLM (Strategy) -> A (DET A): Candidate A provides the best physical stability (support_area_ratio 1.0, centre_margin_m 0.036 m vs 0.78/0.021 m for B and no detected support for C) and compactness (lowest top_z_m at 0.117 m vs 0.191 m for B and 0.139 m for C), while staying safely within semantic limits with no sharp neighbours and 0.11 kg remaining load margin on bowl_0002.
+    CTX-LLM (Strategy) -> A (DET A): Candidates A and B have identical height (top_z_m 0.194 m), support metrics (support_area_ratio 0.57, centre_margin_m -0.01 m, remaining margins 0.1 kg and 4.8 kg), and neighbours, so A is chosen as the higher-ranked IR-BPP candidate (rank 1 vs rank 2).
+    CTX-LLM (Strategy) -> B (DET C): B avoids loading the fragile ceramic bowl_147_ (which has only 0.025 kg remaining margin in A and C) by resting on the non-fragile 017_orange (1.35 kg remaining margin), while also achieving a much lower top_z_m (0.169 m vs 0.194–0.195 m), better centre_margin_m (0.018 m vs 0.014 m), and more lateral supports (2 vs 1) for the rollable apple.
+    CTX-LLM (Strategy) -> A (DET A): Candidate A provides full support (support_area_ratio 1.0, centre_margin_m 0.023 m) with two opposing lateral supports including the bin wall and a lower top_z_m (0.187 m) than B (0.197 m, only 1 lateral support), while staying within all support load capacities (remaining_margin_kg 0.025 kg on bowl_147_) and avoiding C's poor stability (support_area_ratio 0.29, negative centre_margin_m -0.006 m on a rollable orange).
+    CTX-LLM (Strategy) -> B (DET A): B is the only candidate with a detected support (bowl_15_, support_area_ratio 0.03, remaining_margin_kg 0.23 kg) rather than none_detected with null centre_margin_m, has the tightest two-sided lateral support including direct bin-wall contact (-y wall gap 0.0 m, -x 013_apple gap 0.001 m) to help stabilize the rollable egg, has no sharp neighbours, and achieves the same packing_max_height_after_m (0.199 m) as A and C.
+   Violations: 6
+      - bowl_0076 on fragile mushroom_poisson_013
+      - bowl_0076 on fragile bowl_0002
+      - bowl_0046 on fragile bowl_44_
+      - bowl_0046 on fragile mushroom_poisson_010
+      - board_13 (0.40kg) on bowl_147_
+   SCS: 77.3%  (17/22 items safe, 5 with bad neighbours)
+--> REF5_CTX_LLM: U=100.0 Num=22 Viol=6 SCS=77.3 Stab=45.5 wall=276.0s
+switched solver

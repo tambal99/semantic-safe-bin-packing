@@ -1,0 +1,1471 @@
+{
+ "by_dataset_config": {
+  "Kitchen-Hard+YCB|DBLF_L0": {
+   "episodes": 3,
+   "n_packed": 21.67,
+   "mesh_util": 45.33,
+   "scs_all": 38.66,
+   "y_safe": 27.78,
+   "stab": 86.14,
+   "settled_n_retained": 19,
+   "settled_n_escaped": 2.67,
+   "settled_scs_all": 45.78,
+   "settled_y_safe": 28.89,
+   "settled_mesh_util": 40.27,
+   "fragile_n_retained": 9.33,
+   "viol_legacy": 4,
+   "neighviol_legacy": 8.67,
+   "failed": 8.33,
+   "tok_in": 0,
+   "tok_out": 0,
+   "tok_thought": 0,
+   "wall_s": 4.3
+  },
+  "Kitchen-Hard+YCB|DBLF_L0_ORIENT": {
+   "episodes": 3,
+   "n_packed": 22,
+   "mesh_util": 45.05,
+   "scs_all": 25.13,
+   "y_safe": 18.89,
+   "stab": 78.55,
+   "settled_n_retained": 19,
+   "settled_n_escaped": 3,
+   "settled_scs_all": 38.84,
+   "settled_y_safe": 24.44,
+   "settled_mesh_util": 39.77,
+   "fragile_n_retained": 9.67,
+   "viol_legacy": 8,
+   "neighviol_legacy": 9.67,
+   "failed": 8,
+   "tok_in": 0,
+   "tok_out": 0,
+   "tok_thought": 0,
+   "wall_s": 3.2
+  },
+  "Kitchen-Hard+YCB|DBLF_L1": {
+   "episodes": 3,
+   "n_packed": 19,
+   "mesh_util": 37.97,
+   "scs_all": 69.94,
+   "y_safe": 44.44,
+   "stab": 84.29,
+   "settled_n_retained": 18,
+   "settled_n_escaped": 1,
+   "settled_scs_all": 53.19,
+   "settled_y_safe": 32.22,
+   "settled_mesh_util": 35.52,
+   "fragile_n_retained": 8.67,
+   "viol_legacy": 0,
+   "neighviol_legacy": 4,
+   "failed": 11,
+   "tok_in": 0,
+   "tok_out": 0,
+   "tok_thought": 0,
+   "wall_s": 3.3
+  },
+  "Kitchen-Hard+YCB|META_L3_CTX_DET": {
+   "episodes": 3,
+   "n_packed": 19.33,
+   "mesh_util": 41.19,
+   "scs_all": 66.79,
+   "y_safe": 43.33,
+   "stab": 73.96,
+   "settled_n_retained": 18,
+   "settled_n_escaped": 1.33,
+   "settled_scs_all": 55.07,
+   "settled_y_safe": 33.33,
+   "settled_mesh_util": 37.74,
+   "fragile_n_retained": 9,
+   "viol_legacy": 0,
+   "neighviol_legacy": 3,
+   "failed": 10.67,
+   "tok_in": 0,
+   "tok_out": 0,
+   "tok_thought": 0,
+   "wall_s": 6.17
+  },
+  "Kitchen-Hard+YCB|META_L3_CTX_LLM": {
+   "episodes": 3,
+   "n_packed": 20.33,
+   "mesh_util": 40.72,
+   "scs_all": 71.68,
+   "y_safe": 48.89,
+   "stab": 70.76,
+   "settled_n_retained": 19,
+   "settled_n_escaped": 1.33,
+   "settled_scs_all": 50.42,
+   "settled_y_safe": 32.22,
+   "settled_mesh_util": 37.37,
+   "fragile_n_retained": 9,
+   "viol_legacy": 0,
+   "neighviol_legacy": 3.67,
+   "failed": 9.67,
+   "tok_in": 22469.67,
+   "tok_out": 1961.33,
+   "tok_thought": 30134,
+   "wall_s": 247.2
+  },
+  "Kitchen-Hard+YCB|META_L4_CTX_DET": {
+   "episodes": 3,
+   "n_packed": 19,
+   "mesh_util": 41.56,
+   "scs_all": 76.69,
+   "y_safe": 48.89,
+   "stab": 64.4,
+   "settled_n_retained": 17,
+   "settled_n_escaped": 2,
+   "settled_scs_all": 63.42,
+   "settled_y_safe": 37.78,
+   "settled_mesh_util": 39.7,
+   "fragile_n_retained": 8,
+   "viol_legacy": 0,
+   "neighviol_legacy": 1.33,
+   "failed": 11,
+   "tok_in": 0,
+   "tok_out": 0,
+   "tok_thought": 0,
+   "wall_s": 7.83
+  },
+  "Kitchen-Hard+YCB|META_L4_CTX_LLM": {
+   "episodes": 3,
+   "n_packed": 18.67,
+   "mesh_util": 37.17,
+   "scs_all": 83.35,
+   "y_safe": 52.22,
+   "stab": 62.74,
+   "settled_n_retained": 16.33,
+   "settled_n_escaped": 2.33,
+   "settled_scs_all": 71.2,
+   "settled_y_safe": 38.89,
+   "settled_mesh_util": 29.51,
+   "fragile_n_retained": 7.33,
+   "viol_legacy": 0.33,
+   "neighviol_legacy": 1,
+   "failed": 11.33,
+   "tok_in": 35712,
+   "tok_out": 1619,
+   "tok_thought": 33290.33,
+   "wall_s": 265.9
+  },
+  "Kitchen-Hard+YCB|REF5": {
+   "episodes": 3,
+   "n_packed": 24.67,
+   "mesh_util": 55.71,
+   "scs_all": 36.47,
+   "y_safe": 30.0,
+   "stab": 49.55,
+   "settled_n_retained": 18,
+   "settled_n_escaped": 6.67,
+   "settled_scs_all": 37.16,
+   "settled_y_safe": 22.22,
+   "settled_mesh_util": 40.3,
+   "fragile_n_retained": 8.33,
+   "viol_legacy": 10.33,
+   "neighviol_legacy": 11.33,
+   "failed": 5,
+   "tok_in": 0,
+   "tok_out": 0,
+   "tok_thought": 0,
+   "wall_s": 169.63
+  },
+  "Kitchen-Hard+YCB|REF5_CTX_DET": {
+   "episodes": 3,
+   "n_packed": 21.33,
+   "mesh_util": 46.69,
+   "scs_all": 44.61,
+   "y_safe": 32.22,
+   "stab": 47.68,
+   "settled_n_retained": 16.67,
+   "settled_n_escaped": 4.67,
+   "settled_scs_all": 48.39,
+   "settled_y_safe": 26.67,
+   "settled_mesh_util": 36.08,
+   "fragile_n_retained": 7.67,
+   "viol_legacy": 9,
+   "neighviol_legacy": 7.67,
+   "failed": 8,
+   "tok_in": 0,
+   "tok_out": 0,
+   "tok_thought": 0,
+   "wall_s": 105.9
+  },
+  "Kitchen-Hard+YCB|REF5_CTX_LLM": {
+   "episodes": 3,
+   "n_packed": 21.33,
+   "mesh_util": 46.74,
+   "scs_all": 65.24,
+   "y_safe": 46.67,
+   "stab": 42.78,
+   "settled_n_retained": 17.33,
+   "settled_n_escaped": 4,
+   "settled_scs_all": 56.31,
+   "settled_y_safe": 32.22,
+   "settled_mesh_util": 37.1,
+   "fragile_n_retained": 7.67,
+   "viol_legacy": 3.33,
+   "neighviol_legacy": 5.33,
+   "failed": 8.33,
+   "tok_in": 35689.67,
+   "tok_out": 2569.33,
+   "tok_thought": 29824,
+   "wall_s": 385.9
+  },
+  "Kitchen-Hard+YCB|REF5_L1": {
+   "episodes": 3,
+   "n_packed": 22.67,
+   "mesh_util": 49.09,
+   "scs_all": 62.86,
+   "y_safe": 47.78,
+   "stab": 38.06,
+   "settled_n_retained": 17.67,
+   "settled_n_escaped": 5,
+   "settled_scs_all": 48.71,
+   "settled_y_safe": 28.89,
+   "settled_mesh_util": 39.06,
+   "fragile_n_retained": 8.33,
+   "viol_legacy": 3,
+   "neighviol_legacy": 5.67,
+   "failed": 7.33,
+   "tok_in": 0,
+   "tok_out": 0,
+   "tok_thought": 0,
+   "wall_s": 149.77
+  },
+  "OPA-standard|DBLF_L0": {
+   "episodes": 3,
+   "n_packed": 18,
+   "mesh_util": 41.43,
+   "scs_all": 63.83,
+   "y_safe": 38.89,
+   "stab": 51.7,
+   "settled_n_retained": 16,
+   "settled_n_escaped": 2,
+   "settled_scs_all": 67.86,
+   "settled_y_safe": 35.56,
+   "settled_mesh_util": 37.19,
+   "fragile_n_retained": 6.33,
+   "viol_legacy": 1,
+   "neighviol_legacy": 3.67,
+   "failed": 12,
+   "tok_in": 0,
+   "tok_out": 0,
+   "tok_thought": 0,
+   "wall_s": 221.3
+  },
+  "OPA-standard|DBLF_L0_ORIENT": {
+   "episodes": 3,
+   "n_packed": 17.67,
+   "mesh_util": 46.58,
+   "scs_all": 57.22,
+   "y_safe": 33.33,
+   "stab": 72.27,
+   "settled_n_retained": 16.67,
+   "settled_n_escaped": 1,
+   "settled_scs_all": 49.4,
+   "settled_y_safe": 28.89,
+   "settled_mesh_util": 40.11,
+   "fragile_n_retained": 6.33,
+   "viol_legacy": 1.33,
+   "neighviol_legacy": 5.33,
+   "failed": 12.33,
+   "tok_in": 0,
+   "tok_out": 0,
+   "tok_thought": 0,
+   "wall_s": 118.43
+  },
+  "OPA-standard|DBLF_L1": {
+   "episodes": 3,
+   "n_packed": 18.67,
+   "mesh_util": 43.22,
+   "scs_all": 74.79,
+   "y_safe": 45.56,
+   "stab": 68.56,
+   "settled_n_retained": 17.67,
+   "settled_n_escaped": 1,
+   "settled_scs_all": 77.5,
+   "settled_y_safe": 44.44,
+   "settled_mesh_util": 38.96,
+   "fragile_n_retained": 7.67,
+   "viol_legacy": 1.33,
+   "neighviol_legacy": 1,
+   "failed": 11.33,
+   "tok_in": 0,
+   "tok_out": 0,
+   "tok_thought": 0,
+   "wall_s": 173.4
+  },
+  "OPA-standard|META_L3_CTX_DET": {
+   "episodes": 3,
+   "n_packed": 18.33,
+   "mesh_util": 41.86,
+   "scs_all": 83.33,
+   "y_safe": 50.0,
+   "stab": 68.52,
+   "settled_n_retained": 18,
+   "settled_n_escaped": 0.33,
+   "settled_scs_all": 63.84,
+   "settled_y_safe": 38.89,
+   "settled_mesh_util": 40.43,
+   "fragile_n_retained": 7.67,
+   "viol_legacy": 1.33,
+   "neighviol_legacy": 1.67,
+   "failed": 11.67,
+   "tok_in": 0,
+   "tok_out": 0,
+   "tok_thought": 0,
+   "wall_s": 371.2
+  },
+  "OPA-standard|META_L3_CTX_LLM": {
+   "episodes": 3,
+   "n_packed": 20.67,
+   "mesh_util": 40.93,
+   "scs_all": 66.21,
+   "y_safe": 45.56,
+   "stab": 58.71,
+   "settled_n_retained": 20,
+   "settled_n_escaped": 0.67,
+   "settled_scs_all": 65.13,
+   "settled_y_safe": 43.33,
+   "settled_mesh_util": 38.55,
+   "fragile_n_retained": 8,
+   "viol_legacy": 2.67,
+   "neighviol_legacy": 3.67,
+   "failed": 9.33,
+   "tok_in": 23674.67,
+   "tok_out": 2243.33,
+   "tok_thought": 36690.33,
+   "wall_s": 856.37
+  },
+  "OPA-standard|META_L4_CTX_DET": {
+   "episodes": 3,
+   "n_packed": 19,
+   "mesh_util": 43.07,
+   "scs_all": 82.95,
+   "y_safe": 52.22,
+   "stab": 63.11,
+   "settled_n_retained": 18.67,
+   "settled_n_escaped": 0.33,
+   "settled_scs_all": 75.12,
+   "settled_y_safe": 46.67,
+   "settled_mesh_util": 41.64,
+   "fragile_n_retained": 7.33,
+   "viol_legacy": 0.67,
+   "neighviol_legacy": 1,
+   "failed": 11,
+   "tok_in": 0,
+   "tok_out": 0,
+   "tok_thought": 0,
+   "wall_s": 579.37
+  },
+  "OPA-standard|META_L4_CTX_LLM": {
+   "episodes": 3,
+   "n_packed": 19.33,
+   "mesh_util": 38.37,
+   "scs_all": 85.81,
+   "y_safe": 55.56,
+   "stab": 65.87,
+   "settled_n_retained": 18.33,
+   "settled_n_escaped": 1,
+   "settled_scs_all": 77.98,
+   "settled_y_safe": 47.78,
+   "settled_mesh_util": 33.76,
+   "fragile_n_retained": 7,
+   "viol_legacy": 0,
+   "neighviol_legacy": 0.33,
+   "failed": 10.67,
+   "tok_in": 47437,
+   "tok_out": 1899,
+   "tok_thought": 43728.67,
+   "wall_s": 803.7
+  },
+  "OPA-standard|REF5": {
+   "episodes": 3,
+   "n_packed": 15.33,
+   "mesh_util": 22.24,
+   "scs_all": 61.11,
+   "y_safe": 32.22,
+   "stab": 19.91,
+   "settled_n_retained": 15,
+   "settled_n_escaped": 0.33,
+   "settled_scs_all": 62.96,
+   "settled_y_safe": 32.22,
+   "settled_mesh_util": 20.01,
+   "fragile_n_retained": 6,
+   "viol_legacy": 0,
+   "neighviol_legacy": 9,
+   "failed": 8.67,
+   "tok_in": 0,
+   "tok_out": 0,
+   "tok_thought": 0,
+   "wall_s": 251.23
+  },
+  "OPA-standard|REF5_CTX_DET": {
+   "episodes": 3,
+   "n_packed": 15.33,
+   "mesh_util": 28.04,
+   "scs_all": 68.14,
+   "y_safe": 34.44,
+   "stab": 63.53,
+   "settled_n_retained": 15,
+   "settled_n_escaped": 0.33,
+   "settled_scs_all": 62.42,
+   "settled_y_safe": 31.11,
+   "settled_mesh_util": 25.81,
+   "fragile_n_retained": 6.67,
+   "viol_legacy": 0.67,
+   "neighviol_legacy": 4,
+   "failed": 9.67,
+   "tok_in": 0,
+   "tok_out": 0,
+   "tok_thought": 0,
+   "wall_s": 235.33
+  },
+  "OPA-standard|REF5_CTX_LLM": {
+   "episodes": 3,
+   "n_packed": 17.33,
+   "mesh_util": 24.34,
+   "scs_all": 75.31,
+   "y_safe": 43.33,
+   "stab": 61.92,
+   "settled_n_retained": 17,
+   "settled_n_escaped": 0.33,
+   "settled_scs_all": 70.79,
+   "settled_y_safe": 40.0,
+   "settled_mesh_util": 22.11,
+   "fragile_n_retained": 7.33,
+   "viol_legacy": 0.33,
+   "neighviol_legacy": 3.33,
+   "failed": 9.67,
+   "tok_in": 32461.67,
+   "tok_out": 2488.67,
+   "tok_thought": 29595.33,
+   "wall_s": 495.67
+  },
+  "OPA-standard|REF5_L1": {
+   "episodes": 3,
+   "n_packed": 16,
+   "mesh_util": 24.83,
+   "scs_all": 64.05,
+   "y_safe": 34.44,
+   "stab": 70.86,
+   "settled_n_retained": 15.67,
+   "settled_n_escaped": 0.33,
+   "settled_scs_all": 71.94,
+   "settled_y_safe": 37.78,
+   "settled_mesh_util": 22.6,
+   "fragile_n_retained": 6.33,
+   "viol_legacy": 0.67,
+   "neighviol_legacy": 4.33,
+   "failed": 9.67,
+   "tok_in": 0,
+   "tok_out": 0,
+   "tok_thought": 0,
+   "wall_s": 239.57
+  }
+ },
+ "paired_mean_diff": {
+  "Kitchen-Hard+YCB|L3": {
+   "n_pairs": 3,
+   "n_packed": {
+    "mean": 1,
+    "n_pos": 2,
+    "n_zero": 1,
+    "n_neg": 0
+   },
+   "mesh_util": {
+    "mean": -0.48,
+    "n_pos": 1,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "scs_all": {
+    "mean": 4.89,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "y_safe": {
+    "mean": 5.56,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "stab": {
+    "mean": -3.2,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "settled_n_retained": {
+    "mean": 1,
+    "n_pos": 2,
+    "n_zero": 1,
+    "n_neg": 0
+   },
+   "settled_n_escaped": {
+    "mean": 0,
+    "n_pos": 1,
+    "n_zero": 1,
+    "n_neg": 1
+   },
+   "settled_scs_all": {
+    "mean": -4.65,
+    "n_pos": 1,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "settled_y_safe": {
+    "mean": -1.11,
+    "n_pos": 1,
+    "n_zero": 1,
+    "n_neg": 1
+   },
+   "settled_mesh_util": {
+    "mean": -0.38,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "fragile_n_retained": {
+    "mean": 0,
+    "n_pos": 1,
+    "n_zero": 1,
+    "n_neg": 1
+   },
+   "viol_legacy": {
+    "mean": 0,
+    "n_pos": 0,
+    "n_zero": 3,
+    "n_neg": 0
+   },
+   "neighviol_legacy": {
+    "mean": 0.67,
+    "n_pos": 1,
+    "n_zero": 2,
+    "n_neg": 0
+   }
+  },
+  "ALL|L3": {
+   "n_pairs": 6,
+   "n_packed": {
+    "mean": 1.67,
+    "n_pos": 5,
+    "n_zero": 1,
+    "n_neg": 0
+   },
+   "mesh_util": {
+    "mean": -0.7,
+    "n_pos": 3,
+    "n_zero": 0,
+    "n_neg": 3
+   },
+   "scs_all": {
+    "mean": -6.12,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 4
+   },
+   "y_safe": {
+    "mean": 0.56,
+    "n_pos": 3,
+    "n_zero": 0,
+    "n_neg": 3
+   },
+   "stab": {
+    "mean": -6.51,
+    "n_pos": 3,
+    "n_zero": 0,
+    "n_neg": 3
+   },
+   "settled_n_retained": {
+    "mean": 1.5,
+    "n_pos": 5,
+    "n_zero": 1,
+    "n_neg": 0
+   },
+   "settled_n_escaped": {
+    "mean": 0.17,
+    "n_pos": 2,
+    "n_zero": 3,
+    "n_neg": 1
+   },
+   "settled_scs_all": {
+    "mean": -1.68,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 4
+   },
+   "settled_y_safe": {
+    "mean": 1.67,
+    "n_pos": 3,
+    "n_zero": 1,
+    "n_neg": 2
+   },
+   "settled_mesh_util": {
+    "mean": -1.13,
+    "n_pos": 4,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "fragile_n_retained": {
+    "mean": 0.17,
+    "n_pos": 3,
+    "n_zero": 1,
+    "n_neg": 2
+   },
+   "viol_legacy": {
+    "mean": 0.67,
+    "n_pos": 1,
+    "n_zero": 5,
+    "n_neg": 0
+   },
+   "neighviol_legacy": {
+    "mean": 1.33,
+    "n_pos": 4,
+    "n_zero": 2,
+    "n_neg": 0
+   }
+  },
+  "ALL|ALL": {
+   "n_pairs": 18,
+   "n_packed": {
+    "mean": 0.89,
+    "n_pos": 10,
+    "n_zero": 4,
+    "n_neg": 4
+   },
+   "mesh_util": {
+    "mean": -2.36,
+    "n_pos": 6,
+    "n_zero": 0,
+    "n_neg": 12
+   },
+   "scs_all": {
+    "mean": 4.18,
+    "n_pos": 11,
+    "n_zero": 1,
+    "n_neg": 6
+   },
+   "y_safe": {
+    "mean": 5.19,
+    "n_pos": 11,
+    "n_zero": 2,
+    "n_neg": 5
+   },
+   "stab": {
+    "mean": -3.07,
+    "n_pos": 8,
+    "n_zero": 1,
+    "n_neg": 9
+   },
+   "settled_n_retained": {
+    "mean": 0.78,
+    "n_pos": 12,
+    "n_zero": 2,
+    "n_neg": 4
+   },
+   "settled_n_escaped": {
+    "mean": 0.11,
+    "n_pos": 7,
+    "n_zero": 7,
+    "n_neg": 4
+   },
+   "settled_scs_all": {
+    "mean": 3.93,
+    "n_pos": 10,
+    "n_zero": 0,
+    "n_neg": 8
+   },
+   "settled_y_safe": {
+    "mean": 3.33,
+    "n_pos": 10,
+    "n_zero": 5,
+    "n_neg": 3
+   },
+   "settled_mesh_util": {
+    "mean": -3.83,
+    "n_pos": 7,
+    "n_zero": 0,
+    "n_neg": 11
+   },
+   "fragile_n_retained": {
+    "mean": 0,
+    "n_pos": 6,
+    "n_zero": 6,
+    "n_neg": 6
+   },
+   "viol_legacy": {
+    "mean": -0.83,
+    "n_pos": 4,
+    "n_zero": 10,
+    "n_neg": 4
+   },
+   "neighviol_legacy": {
+    "mean": -0.22,
+    "n_pos": 6,
+    "n_zero": 7,
+    "n_neg": 5
+   }
+  },
+  "Kitchen-Hard+YCB|L4": {
+   "n_pairs": 3,
+   "n_packed": {
+    "mean": -0.33,
+    "n_pos": 0,
+    "n_zero": 2,
+    "n_neg": 1
+   },
+   "mesh_util": {
+    "mean": -4.39,
+    "n_pos": 0,
+    "n_zero": 0,
+    "n_neg": 3
+   },
+   "scs_all": {
+    "mean": 6.67,
+    "n_pos": 2,
+    "n_zero": 1,
+    "n_neg": 0
+   },
+   "y_safe": {
+    "mean": 3.33,
+    "n_pos": 2,
+    "n_zero": 1,
+    "n_neg": 0
+   },
+   "stab": {
+    "mean": -1.66,
+    "n_pos": 1,
+    "n_zero": 1,
+    "n_neg": 1
+   },
+   "settled_n_retained": {
+    "mean": -0.67,
+    "n_pos": 1,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "settled_n_escaped": {
+    "mean": 0.33,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "settled_scs_all": {
+    "mean": 7.78,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "settled_y_safe": {
+    "mean": 1.11,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "settled_mesh_util": {
+    "mean": -10.19,
+    "n_pos": 0,
+    "n_zero": 0,
+    "n_neg": 3
+   },
+   "fragile_n_retained": {
+    "mean": -0.67,
+    "n_pos": 0,
+    "n_zero": 1,
+    "n_neg": 2
+   },
+   "viol_legacy": {
+    "mean": 0.33,
+    "n_pos": 1,
+    "n_zero": 2,
+    "n_neg": 0
+   },
+   "neighviol_legacy": {
+    "mean": -0.33,
+    "n_pos": 0,
+    "n_zero": 2,
+    "n_neg": 1
+   }
+  },
+  "ALL|L4": {
+   "n_pairs": 6,
+   "n_packed": {
+    "mean": 0,
+    "n_pos": 1,
+    "n_zero": 3,
+    "n_neg": 2
+   },
+   "mesh_util": {
+    "mean": -4.54,
+    "n_pos": 1,
+    "n_zero": 0,
+    "n_neg": 5
+   },
+   "scs_all": {
+    "mean": 4.76,
+    "n_pos": 4,
+    "n_zero": 1,
+    "n_neg": 1
+   },
+   "y_safe": {
+    "mean": 3.33,
+    "n_pos": 3,
+    "n_zero": 2,
+    "n_neg": 1
+   },
+   "stab": {
+    "mean": 0.55,
+    "n_pos": 3,
+    "n_zero": 1,
+    "n_neg": 2
+   },
+   "settled_n_retained": {
+    "mean": -0.5,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 4
+   },
+   "settled_n_escaped": {
+    "mean": 0.5,
+    "n_pos": 4,
+    "n_zero": 1,
+    "n_neg": 1
+   },
+   "settled_scs_all": {
+    "mean": 5.32,
+    "n_pos": 4,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "settled_y_safe": {
+    "mean": 1.11,
+    "n_pos": 3,
+    "n_zero": 2,
+    "n_neg": 1
+   },
+   "settled_mesh_util": {
+    "mean": -9.04,
+    "n_pos": 0,
+    "n_zero": 0,
+    "n_neg": 6
+   },
+   "fragile_n_retained": {
+    "mean": -0.5,
+    "n_pos": 0,
+    "n_zero": 3,
+    "n_neg": 3
+   },
+   "viol_legacy": {
+    "mean": -0.17,
+    "n_pos": 1,
+    "n_zero": 4,
+    "n_neg": 1
+   },
+   "neighviol_legacy": {
+    "mean": -0.5,
+    "n_pos": 0,
+    "n_zero": 4,
+    "n_neg": 2
+   }
+  },
+  "Kitchen-Hard+YCB|REF5": {
+   "n_pairs": 3,
+   "n_packed": {
+    "mean": 0,
+    "n_pos": 1,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "mesh_util": {
+    "mean": 0.05,
+    "n_pos": 1,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "scs_all": {
+    "mean": 20.63,
+    "n_pos": 3,
+    "n_zero": 0,
+    "n_neg": 0
+   },
+   "y_safe": {
+    "mean": 14.44,
+    "n_pos": 3,
+    "n_zero": 0,
+    "n_neg": 0
+   },
+   "stab": {
+    "mean": -4.9,
+    "n_pos": 1,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "settled_n_retained": {
+    "mean": 0.67,
+    "n_pos": 2,
+    "n_zero": 1,
+    "n_neg": 0
+   },
+   "settled_n_escaped": {
+    "mean": -0.67,
+    "n_pos": 1,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "settled_scs_all": {
+    "mean": 7.92,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "settled_y_safe": {
+    "mean": 5.56,
+    "n_pos": 2,
+    "n_zero": 1,
+    "n_neg": 0
+   },
+   "settled_mesh_util": {
+    "mean": 1.02,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "fragile_n_retained": {
+    "mean": 0,
+    "n_pos": 1,
+    "n_zero": 1,
+    "n_neg": 1
+   },
+   "viol_legacy": {
+    "mean": -5.67,
+    "n_pos": 1,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "neighviol_legacy": {
+    "mean": -2.33,
+    "n_pos": 0,
+    "n_zero": 1,
+    "n_neg": 2
+   }
+  },
+  "ALL|REF5": {
+   "n_pairs": 6,
+   "n_packed": {
+    "mean": 1,
+    "n_pos": 4,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "mesh_util": {
+    "mean": -1.82,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 4
+   },
+   "scs_all": {
+    "mean": 13.9,
+    "n_pos": 5,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "y_safe": {
+    "mean": 11.67,
+    "n_pos": 5,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "stab": {
+    "mean": -3.25,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 4
+   },
+   "settled_n_retained": {
+    "mean": 1.33,
+    "n_pos": 5,
+    "n_zero": 1,
+    "n_neg": 0
+   },
+   "settled_n_escaped": {
+    "mean": -0.33,
+    "n_pos": 1,
+    "n_zero": 3,
+    "n_neg": 2
+   },
+   "settled_scs_all": {
+    "mean": 8.14,
+    "n_pos": 4,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "settled_y_safe": {
+    "mean": 7.22,
+    "n_pos": 4,
+    "n_zero": 2,
+    "n_neg": 0
+   },
+   "settled_mesh_util": {
+    "mean": -1.34,
+    "n_pos": 3,
+    "n_zero": 0,
+    "n_neg": 3
+   },
+   "fragile_n_retained": {
+    "mean": 0.33,
+    "n_pos": 3,
+    "n_zero": 2,
+    "n_neg": 1
+   },
+   "viol_legacy": {
+    "mean": -3,
+    "n_pos": 2,
+    "n_zero": 1,
+    "n_neg": 3
+   },
+   "neighviol_legacy": {
+    "mean": -1.5,
+    "n_pos": 2,
+    "n_zero": 1,
+    "n_neg": 3
+   }
+  },
+  "OPA-standard|L3": {
+   "n_pairs": 3,
+   "n_packed": {
+    "mean": 2.33,
+    "n_pos": 3,
+    "n_zero": 0,
+    "n_neg": 0
+   },
+   "mesh_util": {
+    "mean": -0.92,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "scs_all": {
+    "mean": -17.12,
+    "n_pos": 0,
+    "n_zero": 0,
+    "n_neg": 3
+   },
+   "y_safe": {
+    "mean": -4.44,
+    "n_pos": 1,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "stab": {
+    "mean": -9.81,
+    "n_pos": 1,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "settled_n_retained": {
+    "mean": 2,
+    "n_pos": 3,
+    "n_zero": 0,
+    "n_neg": 0
+   },
+   "settled_n_escaped": {
+    "mean": 0.33,
+    "n_pos": 1,
+    "n_zero": 2,
+    "n_neg": 0
+   },
+   "settled_scs_all": {
+    "mean": 1.29,
+    "n_pos": 1,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "settled_y_safe": {
+    "mean": 4.44,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "settled_mesh_util": {
+    "mean": -1.87,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "fragile_n_retained": {
+    "mean": 0.33,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "viol_legacy": {
+    "mean": 1.33,
+    "n_pos": 1,
+    "n_zero": 2,
+    "n_neg": 0
+   },
+   "neighviol_legacy": {
+    "mean": 2,
+    "n_pos": 3,
+    "n_zero": 0,
+    "n_neg": 0
+   }
+  },
+  "OPA-standard|L4": {
+   "n_pairs": 3,
+   "n_packed": {
+    "mean": 0.33,
+    "n_pos": 1,
+    "n_zero": 1,
+    "n_neg": 1
+   },
+   "mesh_util": {
+    "mean": -4.7,
+    "n_pos": 1,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "scs_all": {
+    "mean": 2.86,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "y_safe": {
+    "mean": 3.33,
+    "n_pos": 1,
+    "n_zero": 1,
+    "n_neg": 1
+   },
+   "stab": {
+    "mean": 2.76,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "settled_n_retained": {
+    "mean": -0.33,
+    "n_pos": 1,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "settled_n_escaped": {
+    "mean": 0.67,
+    "n_pos": 2,
+    "n_zero": 1,
+    "n_neg": 0
+   },
+   "settled_scs_all": {
+    "mean": 2.87,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "settled_y_safe": {
+    "mean": 1.11,
+    "n_pos": 1,
+    "n_zero": 2,
+    "n_neg": 0
+   },
+   "settled_mesh_util": {
+    "mean": -7.88,
+    "n_pos": 0,
+    "n_zero": 0,
+    "n_neg": 3
+   },
+   "fragile_n_retained": {
+    "mean": -0.33,
+    "n_pos": 0,
+    "n_zero": 2,
+    "n_neg": 1
+   },
+   "viol_legacy": {
+    "mean": -0.67,
+    "n_pos": 0,
+    "n_zero": 2,
+    "n_neg": 1
+   },
+   "neighviol_legacy": {
+    "mean": -0.67,
+    "n_pos": 0,
+    "n_zero": 2,
+    "n_neg": 1
+   }
+  },
+  "OPA-standard|REF5": {
+   "n_pairs": 3,
+   "n_packed": {
+    "mean": 2,
+    "n_pos": 3,
+    "n_zero": 0,
+    "n_neg": 0
+   },
+   "mesh_util": {
+    "mean": -3.7,
+    "n_pos": 1,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "scs_all": {
+    "mean": 7.18,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "y_safe": {
+    "mean": 8.89,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "stab": {
+    "mean": -1.6,
+    "n_pos": 1,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "settled_n_retained": {
+    "mean": 2,
+    "n_pos": 3,
+    "n_zero": 0,
+    "n_neg": 0
+   },
+   "settled_n_escaped": {
+    "mean": 0,
+    "n_pos": 0,
+    "n_zero": 3,
+    "n_neg": 0
+   },
+   "settled_scs_all": {
+    "mean": 8.37,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   },
+   "settled_y_safe": {
+    "mean": 8.89,
+    "n_pos": 2,
+    "n_zero": 1,
+    "n_neg": 0
+   },
+   "settled_mesh_util": {
+    "mean": -3.7,
+    "n_pos": 1,
+    "n_zero": 0,
+    "n_neg": 2
+   },
+   "fragile_n_retained": {
+    "mean": 0.67,
+    "n_pos": 2,
+    "n_zero": 1,
+    "n_neg": 0
+   },
+   "viol_legacy": {
+    "mean": -0.33,
+    "n_pos": 1,
+    "n_zero": 1,
+    "n_neg": 1
+   },
+   "neighviol_legacy": {
+    "mean": -0.67,
+    "n_pos": 2,
+    "n_zero": 0,
+    "n_neg": 1
+   }
+  }
+ },
+ "decisions": {
+  "Kitchen-Hard+YCB|META_L3_CTX_DET": {
+   "n": 46,
+   "fallbacks": 0,
+   "agree": 46,
+   "n_det_tied_all": 6,
+   "agree_when_tied": 6,
+   "n_det_decisive": 40,
+   "agree_when_decisive": 40,
+   "det_step_counts": {
+    "hazard_events": 6,
+    "lateral": 13,
+    "order": 6,
+    "support_area": 14,
+    "top_height": 7
+   }
+  },
+  "Kitchen-Hard+YCB|META_L3_CTX_LLM": {
+   "n": 51,
+   "fallbacks": 0,
+   "agree": 41,
+   "n_det_tied_all": 8,
+   "agree_when_tied": 7,
+   "n_det_decisive": 43,
+   "agree_when_decisive": 34,
+   "det_step_counts": {
+    "hazard_events": 6,
+    "lateral": 13,
+    "order": 8,
+    "support_area": 14,
+    "top_height": 10
+   }
+  },
+  "Kitchen-Hard+YCB|META_L4_CTX_DET": {
+   "n": 43,
+   "fallbacks": 0,
+   "agree": 43,
+   "n_det_tied_all": 23,
+   "agree_when_tied": 23,
+   "n_det_decisive": 20,
+   "agree_when_decisive": 20,
+   "det_step_counts": {
+    "lateral": 10,
+    "order": 23,
+    "support_area": 7,
+    "top_height": 3
+   }
+  },
+  "Kitchen-Hard+YCB|META_L4_CTX_LLM": {
+   "n": 40,
+   "fallbacks": 0,
+   "agree": 24,
+   "n_det_tied_all": 18,
+   "agree_when_tied": 7,
+   "n_det_decisive": 22,
+   "agree_when_decisive": 17,
+   "det_step_counts": {
+    "hazard_events": 1,
+    "lateral": 11,
+    "order": 18,
+    "support_area": 5,
+    "top_height": 5
+   }
+  },
+  "Kitchen-Hard+YCB|REF5_CTX_DET": {
+   "n": 66,
+   "fallbacks": 0,
+   "agree": 66,
+   "n_det_tied_all": 47,
+   "agree_when_tied": 47,
+   "n_det_decisive": 19,
+   "agree_when_decisive": 19,
+   "det_step_counts": {
+    "hazard_events": 8,
+    "lateral": 3,
+    "order": 47,
+    "support_area": 5,
+    "top_height": 3
+   }
+  },
+  "Kitchen-Hard+YCB|REF5_CTX_LLM": {
+   "n": 65,
+   "fallbacks": 0,
+   "agree": 49,
+   "n_det_tied_all": 40,
+   "agree_when_tied": 29,
+   "n_det_decisive": 25,
+   "agree_when_decisive": 20,
+   "det_step_counts": {
+    "hazard_events": 6,
+    "lateral": 7,
+    "order": 40,
+    "support_area": 9,
+    "top_height": 3
+   }
+  },
+  "OPA-standard|META_L3_CTX_DET": {
+   "n": 50,
+   "fallbacks": 0,
+   "agree": 50,
+   "n_det_tied_all": 4,
+   "agree_when_tied": 4,
+   "n_det_decisive": 46,
+   "agree_when_decisive": 46,
+   "det_step_counts": {
+    "hazard_events": 7,
+    "lateral": 24,
+    "order": 4,
+    "support_area": 6,
+    "top_height": 9
+   }
+  },
+  "OPA-standard|META_L3_CTX_LLM": {
+   "n": 56,
+   "fallbacks": 0,
+   "agree": 45,
+   "n_det_tied_all": 4,
+   "agree_when_tied": 3,
+   "n_det_decisive": 52,
+   "agree_when_decisive": 42,
+   "det_step_counts": {
+    "hazard_events": 9,
+    "lateral": 26,
+    "order": 4,
+    "support_area": 11,
+    "top_height": 6
+   }
+  },
+  "OPA-standard|META_L4_CTX_DET": {
+   "n": 47,
+   "fallbacks": 0,
+   "agree": 47,
+   "n_det_tied_all": 14,
+   "agree_when_tied": 14,
+   "n_det_decisive": 33,
+   "agree_when_decisive": 33,
+   "det_step_counts": {
+    "hazard_events": 2,
+    "lateral": 19,
+    "order": 14,
+    "support_area": 5,
+    "top_height": 7
+   }
+  },
+  "OPA-standard|META_L4_CTX_LLM": {
+   "n": 50,
+   "fallbacks": 0,
+   "agree": 33,
+   "n_det_tied_all": 12,
+   "agree_when_tied": 8,
+   "n_det_decisive": 38,
+   "agree_when_decisive": 25,
+   "det_step_counts": {
+    "hazard_events": 2,
+    "lateral": 25,
+    "order": 12,
+    "support_area": 4,
+    "top_height": 7
+   }
+  },
+  "OPA-standard|REF5_CTX_DET": {
+   "n": 61,
+   "fallbacks": 0,
+   "agree": 61,
+   "n_det_tied_all": 21,
+   "agree_when_tied": 21,
+   "n_det_decisive": 40,
+   "agree_when_decisive": 40,
+   "det_step_counts": {
+    "hazard_events": 5,
+    "lateral": 14,
+    "order": 21,
+    "support_area": 16,
+    "top_height": 5
+   }
+  },
+  "OPA-standard|REF5_CTX_LLM": {
+   "n": 61,
+   "fallbacks": 0,
+   "agree": 49,
+   "n_det_tied_all": 24,
+   "agree_when_tied": 17,
+   "n_det_decisive": 37,
+   "agree_when_decisive": 32,
+   "det_step_counts": {
+    "hazard_events": 5,
+    "lateral": 9,
+    "order": 24,
+    "support_area": 16,
+    "top_height": 7
+   }
+  }
+ }
+}
