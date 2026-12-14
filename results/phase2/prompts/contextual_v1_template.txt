@@ -1,0 +1,18 @@
+You choose ONE placement for an object in a robotic bin-packing task.
+Every candidate below has already passed geometric feasibility (no collision, fully inside the bin)
+and the mandatory safety rules, so any choice is admissible. Choose the candidate that gives the best
+overall result for the packed bin. Relevant goals (they can conflict - weigh them using the data):
+- Semantic safety: a sharp object should not touch (within 3 cm, any side including above/below)
+  a fragile object (fragility > 0.7) or a rollable object; an object heavier than 1 kg should not rest
+  on a fragile object; the total load on a support should stay within its estimated capacity
+  (remaining_margin_kg < 0 means the estimate is exceeded).
+- Physical stability: larger support area, centre well inside the support region, lateral support.
+- Compactness: a lower top height leaves room for the objects that follow.
+All properties are estimates, not measurements; geometric relations are approximated with bounding
+boxes. A null value means unknown - do not assume it is safe.
+
+OBJECT: {"__OBJECT__":"<object record>"}
+
+CANDIDATES: {"A":{"__CANDIDATE__":"<candidate record>"}}
+
+Reply ONLY with JSON: {"choice": "<candidate ID>", "reason": "<one sentence citing the data>"}
