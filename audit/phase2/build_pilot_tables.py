@@ -40,7 +40,9 @@ def row(r):
         "fragile_support_0p2": p2.get("fragile_support_0p2"),
         "viol_legacy": r.get("viol"), "neighviol_legacy": r.get("neighviol"),
         "stab": r.get("stab"), "sim_geom": (r.get("stab_detail") or {}).get("sim_geom"),
-        "init_pen_pairs": len((r.get("stab_detail") or {}).get("initial_penetration") or []),
+        # initial_penetration is a dict {pairs_gt_tol, max_depth_m, tol_m}; len() of it was always 3
+        "init_pen_pairs": ((r.get("stab_detail") or {}).get("initial_penetration") or {}).get("pairs_gt_tol"),
+        "init_pen_max_mm": round(1000 * (((r.get("stab_detail") or {}).get("initial_penetration") or {}).get("max_depth_m") or 0), 2),
         "settled_n_retained": cs.get("n_retained"), "settled_n_escaped": cs.get("n_escaped"),
         "settled_scs_all": cs.get("scs_all"), "settled_y_safe": cs.get("y_safe_retained"),
         "settled_mesh_util": cs.get("retained_mesh_util"),

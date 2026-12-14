@@ -6,7 +6,8 @@
 |---|---|
 | Phase 0/1 baseline (v2.1), tag `phase1-v2.1` | `07b5413` |
 | Phase 2 code: collision validation, contextual selectors, shortlist v2, metrics, audit scripts, tests | `ec7c8d5` (branch `phase2`) |
-| Phase 2 results: this folder | the commit that adds this file (branch `phase2`) |
+| Phase 2 results: this folder | `3f2c9fd` (branch `phase2`) |
+| Submission fixes: `init_pen_pairs` aggregation bug, orientation regression test, simulation validation | the commit that adds `simulation_validation.md` (branch `phase2`) |
 
 The Stage B episodes were run from the working tree that became `ec7c8d5`. After the
 runs, `src/` changed only in one comment in `packer.py`: it now states that the GREY_LO/GREY_HI
@@ -82,6 +83,8 @@ python audit/phase2/geometry_audit.py $P/opa_standard_raw.jsonl     results/phas
 python audit/phase2/geometry_audit.py results/phase01/pilot_raw.jsonl results/phase2/audit_raw/geometry_phase1_pilot
 python audit/phase2/irbpp_validation.py results/phase2/audit_raw/irbpp_stageB $P/kitchen_hard_ycb_raw.jsonl $P/opa_standard_raw.jsonl
 python audit/phase2/reeval_sim.py results/phase01/pilot_raw.jsonl results/phase2/sim_geometry_reeval_phase1_pilot.csv legacy,hull,vhacd
+# V-HACD proxy inflation vs the planner meshes (simulation_validation.md §3):
+python -I audit/phase2/vhacd_inflation.py $SEMPACK_CACHE/vhacd_v1 $SEMPACK_CACHE/relabel_meshes results/phase2/vhacd_inflation.json
 # 30 cm container diagnostic for IR-BPP (deterministic):
 SEMPACK_CONTAINER_H=0.30 python experiments/run_benchmark.py --dataset <ds> --configs REF5 --seeds 0-2 --llm replay --out <dir>
 ```
@@ -90,7 +93,7 @@ SEMPACK_CONTAINER_H=0.30 python experiments/run_benchmark.py --dataset <ds> --co
 
 ```bash
 # in a clean shell: do NOT export the protocol flags above
-PYTHONPATH=src:tests python -m pytest tests -q        # 101 passed
+PYTHONPATH=src:tests python -m pytest tests -q        # 106 passed (101 + 5 in test_sim_orientation.py)
 ```
 
 - The Phase 1 tests in `tests/test_rule_audit.py` compare the legacy and v2.1 behaviour by
