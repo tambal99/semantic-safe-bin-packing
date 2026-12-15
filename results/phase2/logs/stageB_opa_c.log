@@ -1,5 +1,5 @@
 LLM check: ok=True OK.
-OPA Loader initialized: /tmp/claude-1000/s/884991057439/scratchpad/sempack_data/opa_dataset (subset=None, max_per_class=1)
+OPA Loader initialized: $SEMPACK_DATA/opa_dataset (subset=None, max_per_class=1)
 
 ============================================================
 Loading OPA Dataset (all variants per class)
@@ -713,42 +713,42 @@ OPA: Loaded 342 variants across 69 classes
 
   [DBLF (Level 0)] Packing 30 items...
 Traceback (most recent call last):
-  File "/home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/experiments/run_benchmark.py", line 132, in <module>
+  File "<REPO>/experiments/run_benchmark.py", line 132, in <module>
     main()
-  File "/home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/experiments/run_benchmark.py", line 122, in main
+  File "<REPO>/experiments/run_benchmark.py", line 122, in main
     rec = ex.run_one(name, batch, dataset, cfg, seed, oversized)
           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/src/semantic_packing/experiment.py", line 316, in run_one
+  File "<REPO>/src/semantic_packing/experiment.py", line 316, in run_one
     res, wall, timing, decisions, llm_stats, extra = run_config(name, items, dataset, cfg, seed)
                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/src/semantic_packing/experiment.py", line 258, in run_config
+  File "<REPO>/src/semantic_packing/experiment.py", line 258, in run_config
     res = packer.pack_items(items, CONTAINER)
           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/src/semantic_packing/packing/packer.py", line 1078, in pack_items
+  File "<REPO>/src/semantic_packing/packing/packer.py", line 1078, in pack_items
     placement, shots_used = self._pack_single(
                             ^^^^^^^^^^^^^^^^^^
-  File "/home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/src/semantic_packing/evaluation/instrumentation.py", line 142, in single_wrapper
+  File "<REPO>/src/semantic_packing/evaluation/instrumentation.py", line 142, in single_wrapper
     return orig_single(self, item, *a, **k)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/src/semantic_packing/packing/packer.py", line 1204, in _pack_single
+  File "<REPO>/src/semantic_packing/packing/packer.py", line 1204, in _pack_single
     if not self._geom_ok(rot_id, space.to_xyz(lx, ly, posZ)):
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/src/semantic_packing/packing/packer.py", line 1528, in _geom_ok
+  File "<REPO>/src/semantic_packing/packing/packer.py", line 1528, in _geom_ok
     r = self._coll.check(self._rot_proxy(rot_id), xyz,
         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/src/semantic_packing/packing/packer.py", line 100, in check
+  File "<REPO>/src/semantic_packing/packing/packer.py", line 100, in check
     d = exact_pair_depth(cand_mesh, pm)["depth"]
         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/src/semantic_packing/geometry/solid.py", line 270, in exact_pair_depth
+  File "<REPO>/src/semantic_packing/geometry/solid.py", line 270, in exact_pair_depth
     ins = gwn(g2, pts) > 0.5
           ^^^^^^^^^^^^
-  File "/home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/src/semantic_packing/geometry/solid.py", line 81, in gwn
+  File "<REPO>/src/semantic_packing/geometry/solid.py", line 81, in gwn
     a, b, c = Tf[None, :, 0] - p, Tf[None, :, 1] - p, Tf[None, :, 2] - p
                                                       ~~~~~~~~~~~~~~~^~~
 torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 450.00 MiB. GPU 0 has a total capacity of 23.55 GiB of which 347.00 MiB is free. Process 954866 has 5.99 GiB memory in use. Process 954848 has 4.33 GiB memory in use. Process 954855 has 4.79 GiB memory in use. Process 955091 has 4.36 GiB memory in use. Including non-PyTorch memory, this process has 3.42 GiB memory in use. Of the allocated memory 2.96 GiB is allocated by PyTorch, and 169.34 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
 LLM check: ok=False 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at
 live LLM mode requested but the API is not usable: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at
-OPA Loader initialized: /tmp/claude-1000/s/884991057439/scratchpad/sempack_data/opa_dataset (subset=None, max_per_class=1)
+OPA Loader initialized: $SEMPACK_DATA/opa_dataset (subset=None, max_per_class=1)
 
 ============================================================
 Loading OPA Dataset (all variants per class)
@@ -1500,7 +1500,7 @@ pybullet build time: Jan 29 2025 23:17:20
    SCS: 88.2%  (15/17 items safe, 2 with bad neighbours)
 --> META_L4_CTX_DET: U=98.3 Num=17 Viol=0 SCS=88.2 Stab=35.3 wall=525.9s
 LLM check: ok=True OK.
-OPA Loader initialized: /tmp/claude-1000/s/884991057439/scratchpad/sempack_data/opa_dataset (subset=None, max_per_class=1)
+OPA Loader initialized: $SEMPACK_DATA/opa_dataset (subset=None, max_per_class=1)
 
 ============================================================
 Loading OPA Dataset (all variants per class)

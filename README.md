@@ -45,7 +45,7 @@ Figure 2: [PDF](docs/figures/architecture_v2.pdf), source
 | L1 | best-ranked candidate that passes the hard rules |
 | L3 | best passing candidate of DBLF, FirstFit and HM; contextual DET or LLM selects |
 | L4 | top-3 passing candidates per heuristic, rank-major merge, deduplication (< 2 cm and same orientation, keep first); selector runs if the candidates span ≥ 5 cm, else the first in merged order |
-| IR-BPP | learned policy [5] alone, with the rules, and with rules + contextual DET/LLM selection |
+| IR-BPP | learned policy (Zhao et al., 2023) alone, with the rules, and with rules + contextual DET/LLM selection |
 
 L2 was not rerun in the revision.
 
@@ -88,9 +88,10 @@ pip install -e .
 PYTHONPATH=src:tests python -m pytest tests -q     # 106 passed; no data, no API key, no protocol flags exported
 ```
 
-The Phase 2 collision check and IR-BPP additionally use `rtree`, `open3d`, `python-fcl` and
-`transforms3d` (versions in [`results/phase2/reproduction.md`](results/phase2/reproduction.md)). Do
-not install `embreex`/`pyembree`.
+`requirements.txt` includes the packages of the Phase 2 collision check (`rtree`, `open3d`) and of
+the IR-BPP baseline (`python-fcl`, `transforms3d`). The Stage B runs used the CUDA build of torch
+2.11.0 for the exact collision check (with automatic CPU fallback, which was used whenever the GPU ran out of memory); the CPU
+build is sufficient for the tests. Do not install `embreex`/`pyembree`.
 
 ## Reproducing the revised results
 
@@ -100,7 +101,9 @@ not install `embreex`/`pyembree`.
    python audit/phase2/make_manuscript_tables.py results/phase2 <out_dir>
    ```
 
-   writes `table_phase2_outcomes.tex`, `table_phase2_paired.tex`, `table_phase2_runtime.tex`.
+   writes `table_phase2_outcomes.tex`, `table_phase2_paired.tex`, `table_phase2_runtime.tex`
+   (committed in `results/phase2/manuscript_tables/`; CI checks that they and the pilot tables are
+   rebuilt identically from the raw records).
    `pilot_results.csv` itself is rebuilt from the raw records with `audit/phase2/build_pilot_tables.py`.
 
 2. **Datasets (protocol v2):** download the meshes (`scripts/setup_datasets.py`, IR-BPP kitchen
@@ -123,7 +126,7 @@ not install `embreex`/`pyembree`.
 
 ## IR-BPP
 
-IR-BPP [5] (Zhao et al., ACM TOG 2023; https://github.com/alexfrom0815/IR-BPP, commit `0951c4c`) is
+IR-BPP (Zhao et al., ACM TOG 2023; https://github.com/alexfrom0815/IR-BPP, commit `0951c4c`) is
 used unmodified with its released checkpoints: `kitchen` for Kitchen, `general` for OPA (see
 [third_party/README.md](third_party/README.md); hashes in `data_manifest.csv`).
 
@@ -136,19 +139,20 @@ experiments/run_benchmark.py episode runner (all configurations)
 audit/phase2/                Phase 2 tables, geometry/IR-BPP/simulation audits, proxy builders
 tests/                       unit and regression tests (incl. test_sim_orientation.py)
 data/annotations_v2/         frozen v2 class labels and manual corrections
-prompts/                     relabel prompt (v2) and first-submission prompts
+prompts/                     relabel prompt (v2) and prompts of the previous release
 results/phase2/              EVIDENCE OF THE REVISED MANUSCRIPT
 results/phase01/             data v2 preparation and rule audit (input to phase2)
 results/ (other folders)     superseded earlier experiments, see results/README.md
 docs/figures/                Figure 2 (architecture_v2.*)
-docs/archive/                README of the first submission
+docs/archive/v1_release/     documentation of the previous release (protocol v1)
 ```
 
 ## Earlier versions
 
-The first-submission pipeline (420 runs, `gemini-2.5-flash-lite`, Tables 1–2, index η) is still
+The previous public release (protocol v1: 420 runs, `gemini-2.5-flash-lite`, Tables 1–2, index η;
+the original submission used `gemini-2.5-flash`) is still
 runnable with the protocol flags unset; its documentation is in
-[`docs/archive/README_first_submission.md`](docs/archive/README_first_submission.md) and its archive in
+[`docs/archive/v1_release/`](docs/archive/v1_release/README.md) and its archive in
 `results/benchmark/` and `results/manuscript/`. Those results are superseded and are not
 reported in the revised manuscript.
 

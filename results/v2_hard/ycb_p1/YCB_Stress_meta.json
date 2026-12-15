@@ -1,5 +1,5 @@
 {
-  "command": "python experiments/run_benchmark.py --dataset ycb --configs all --seeds 0-4 --llm live --llm-model gemini-4-neon --out /home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/results/v2_hard/ycb_p1",
+  "command": "python experiments/run_benchmark.py --dataset ycb --configs all --seeds 0-4 --llm live --llm-model gemini-4-neon --out <REPO>/results/v2_hard/ycb_p1",
   "started": "2026-12-08T20:31:13",
   "dataset": "YCB-Stress",
   "seeds": [

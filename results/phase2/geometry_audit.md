@@ -1,4 +1,4 @@
-# Geometry audit (Phase 2, Task 3.1)
+# Geometry audit (Phase 2)
 
 Files:
 - `geometry_audit.csv`: every pair deeper than 1 mm and every containment failure, for Stage B

@@ -4,10 +4,14 @@ Third-party meshes are **not** included. This folder contains only files created
 
 | File | Content |
 |---|---|
-| `annotations/llm_properties_cache.json` | frozen LLM property annotations (fragility, max. load, material): 584 entries covering every object of the three pools (491 from the first submission with `gemini-2.5-flash`, 93 added with `gemini-2.5-flash-lite`: 92 OPA, 1 YCB; see `docs/limitations.md`) |
+| `annotations/llm_properties_cache.json` | frozen LLM property annotations (fragility, max. load, material): 584 entries covering every object of the three pools (491 from the first submission with `gemini-2.5-flash`, 93 added with `gemini-2.5-flash-lite`: 92 OPA, 1 YCB; see `docs/archive/v1_release/limitations.md`) |
 | `annotations/opa_annotations.json` | OPA-Pack class properties used by the OPA loader (copy to `opa_dataset/annotations.json`) |
 | `annotations/dataset_manifest.json` | every mesh file used, with SHA-256 checksum (and Objaverse UID for OPA) |
-| `splits/<dataset>.json` | the 10 stress-test instances per dataset: object ids in arrival order, frozen tags, masses |
+| `splits/<dataset>.json` | previous release (protocol v1) only: the 10 stress-test instances per dataset: object ids in arrival order, frozen tags, masses |
+| `annotations_v2/class_labels.json` | **revised evaluation (protocol v2):** class labels from `gemini-4-neon`, with prompts and raw responses (`scripts/relabel_classes.py`, prompt `prompts/relabel_classes.txt`) |
+| `annotations_v2/label_corrections.json` | **revised evaluation:** manual label corrections with reasons |
+
+The revised evaluation (`results/phase2/`) uses `annotations_v2/` with rescaling and mass clipping (per-object result: `results/phase01/preprocessing_manifest.csv`); its sampled instances are stored in the raw records (`results/phase2/pilot_raw/`).
 
 ## Expected layout
 
@@ -50,11 +54,11 @@ not use its meshes. From OPA-Pack it takes the 69 object classes, their grouping
 subsets and the per-class semantic properties (`annotations/opa_annotations.json`). For each class,
 4–5 meshes were taken from Objaverse 1.0 by class name; their UIDs, files and SHA-256 checksums are
 in the manifest. Every mesh of a class inherits the class properties. Mesh units are detected
-heuristically and masses are density class × mesh volume (see `docs/limitations.md`). Per seed,
+heuristically and masses are density class × mesh volume (see `docs/archive/v1_release/limitations.md`). Per seed,
 the sampler first draws one mesh per class, so a trial sees at most one mesh of each class.
 
 **Sampling.** The stress-test sampling procedure (quotas, overlapping categories, seeds, object
-order) is described in `docs/methodology.md`. The resulting 10 instances per dataset are stored in
+order) is described in `docs/archive/v1_release/methodology.md`. The resulting 10 instances per dataset are stored in
 `splits/<dataset>.json` and are identical to the `batch_ids` of the archived records (checked by
 the tests).
 
@@ -64,4 +68,4 @@ the tests).
 - OPA: class properties in `annotations/opa_annotations.json`.
 - All datasets: LLM property enrichment in `annotations/llm_properties_cache.json`.
 
-Labels are frozen before any run; see `docs/methodology.md`.
+Labels are frozen before any run; see `docs/archive/v1_release/methodology.md`.

@@ -1,5 +1,5 @@
 {
-  "command": "python /home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/experiments/run_benchmark.py --dataset opa --configs META_L3_CTX_LLM,META_L4_CTX_LLM --seeds 0,1 --llm live --llm-model gemini-4-neon --out /tmp/claude-1000/s/884991057439/scratchpad/stageB/opa_a",
+  "command": "python <REPO>/experiments/run_benchmark.py --dataset opa --configs META_L3_CTX_LLM,META_L4_CTX_LLM --seeds 0,1 --llm live --llm-model gemini-4-neon --out <WORKDIR>/stageB/opa_a",
   "started": "2026-12-10T01:04:53",
   "dataset": "OPA-Full-Stress",
   "seeds": [

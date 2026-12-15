@@ -1,3 +1,7 @@
+> **Archived documentation of the previous release (protocol v1: 420 runs, `gemini-2.5-flash-lite`).**
+> It does not describe the revised manuscript, whose evidence is in [`results/phase2/`](../../../results/phase2/);
+> see the [main README](../../../README.md). Kept unchanged except for this note and the link paths.
+
 # Semantic Safety in Robotic 3D Bin Packing Through Multi-Level LLM Reasoning
 
 Research code and archived results for the manuscript
@@ -24,9 +28,9 @@ Physical stability is evaluated separately, after planning, in PyBullet.
 
 ## Architecture
 
-![Multi-level candidate selection architecture](docs/figures/architecture.png)
+![Multi-level candidate selection architecture](../../figures/architecture.png)
 
-Manuscript Figure 2 ([PDF](docs/figures/architecture.pdf)). All levels share the same geometric
+Manuscript Figure 2 ([PDF](../../figures/architecture.pdf)). All levels share the same geometric
 candidate generation; they differ in which information may influence the choice among feasible
 candidates.
 
@@ -92,7 +96,7 @@ test. If no candidate passes, the object is skipped.
 | **Runtime** | wall-clock time per processed object: candidate generation, rules and LLM calls including retries (for IR-BPP also network inference and in-loop simulation). The final stability simulation is excluded. |
 
 The thresholds of the L1 filter and of the metrics differ; see
-[docs/limitations.md](docs/limitations.md).
+[docs/limitations.md](limitations.md).
 
 ## Datasets
 
@@ -107,8 +111,8 @@ samples 30 objects with the stress-test procedure: at least 4 fragile, 3 heavy n
 (≥ 0.3 kg), 2 rollable or spherical and 2 sharp objects, then random filling and shuffling. For
 OPA, one mesh per class is drawn first. Seeds are 0–9, and all configurations of a seed receive
 the same object sequence. Details, including how overlapping categories are handled:
-[data/README.md](data/README.md) and
-[docs/methodology.md](docs/methodology.md#stress-test-sampling).
+[data/README.md](../../../data/README.md) and
+[docs/methodology.md](methodology.md#stress-test-sampling).
 
 Third-party meshes are not redistributed. The repository contains the frozen annotations, a
 SHA-256 manifest of every mesh (with Objaverse UIDs) and the sampled instances (`data/splits/`).
@@ -135,7 +139,7 @@ use a different ray caster than the one used for the reported experiments.
 ## Reproducing the manuscript
 
 There are three modes, from cheapest to most expensive (details in
-[docs/reproducibility.md](docs/reproducibility.md)):
+[docs/reproducibility.md](reproducibility.md)):
 
 | Mode | Command | Needs | What it does |
 |---|---|---|---|
@@ -179,7 +183,7 @@ python scripts/setup_datasets.py --check             # SHA-256 check against the
 ```
 
 The IR-BPP baseline also needs the IR-BPP source code (git submodule `third_party/IR-BPP`, pinned
-commit) and the released pretrained weights (see [third_party/README.md](third_party/README.md)).
+commit) and the released pretrained weights (see [third_party/README.md](../../../third_party/README.md)).
 
 ### Running individual configurations
 
@@ -213,16 +217,16 @@ The IR-BPP code and weights are used unmodified, without retraining. The setting
 IR-BPP's own: the bin is 0.20 m high instead of 0.30 m, objects can be skipped, poses are
 planar-stable with eight yaw rotations, and physics runs in the loop. Settled poses are not
 checked against the container bounds. See
-[docs/methodology.md](docs/methodology.md#ir-bpp-baseline) and
-[docs/limitations.md](docs/limitations.md).
+[docs/methodology.md](methodology.md#ir-bpp-baseline) and
+[docs/limitations.md](limitations.md).
 
 ## LLM configuration
 
 - Model `gemini-2.5-flash-lite` (Google Gemini API, `google-genai`), API-default generation
   parameters (temperature not set), one user message per call, no system prompt. The first
   submission used `gemini-2.5-flash`, which is no longer available to new API projects.
-- Prompt templates: [prompts/](prompts/); recorded requests and responses:
-  [prompts/examples.md](prompts/examples.md). Every placement-selection prompt and answer of the
+- Prompt templates: [prompts/](../../../prompts); recorded requests and responses:
+  [prompts/examples.md](../../../prompts/examples.md). Every placement-selection prompt and answer of the
   archived runs is stored in the records (`llm_decisions`).
 - Object properties are frozen before any run (`data/annotations/llm_properties_cache.json`);
   no property request is made during the experiments.
@@ -279,7 +283,7 @@ tests/                         unit, regression and reproduction tests (no data 
 
 ## Limitations
 
-See [docs/limitations.md](docs/limitations.md). In short:
+See [docs/limitations.md](limitations.md). In short:
 - semantic metrics refer to planned poses; physical stability is evaluated only after planning,
   and there is no replanning or recovery when an object moves;
 - the L1 filter and the metrics use different tolerances and property sources;
@@ -293,14 +297,14 @@ See [docs/limitations.md](docs/limitations.md). In short:
 
 ## Citation
 
-If you use this code, please cite the manuscript (see [CITATION.cff](CITATION.cff)). Publication
+If you use this code, please cite the manuscript (see [CITATION.cff](../../../CITATION.cff)). Publication
 details will be added after acceptance.
 
 ## License and acknowledgments
 
-The code in this repository is released under the [MIT License](LICENSE). Datasets, model weights
+The code in this repository is released under the [MIT License](../../../LICENSE). Datasets, model weights
 and archived third-party material are not covered by this license. Third-party components keep
-their own licenses (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)):
+their own licenses (see [THIRD_PARTY_NOTICES.md](../../../THIRD_PARTY_NOTICES.md)):
 - IR-BPP (MIT License, © 2026 Hang Zhao);
 - YCB object set (CC BY 4.0);
 - Objaverse objects (per-object licenses);

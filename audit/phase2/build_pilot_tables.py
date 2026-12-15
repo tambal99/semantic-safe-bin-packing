@@ -1,4 +1,4 @@
-"""Build Stage B pilot tables (Phase 2, Task 5).
+"""Build Stage B pilot tables (Phase 2).
 
 usage: build_pilot_tables.py <out_dir> <raw.jsonl> [<raw.jsonl> ...]
 Writes  <out_dir>/pilot_results.csv           one row per episode

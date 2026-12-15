@@ -1,5 +1,5 @@
 """
-Multi-level semantic packer (manuscript Section 3).
+Multi-level semantic packer (levels L0-L4).
 
 Geometric candidate generation is a port of the heightmap packing logic of IR-BPP
 (Zhao et al., ACM TOG 2023; https://github.com/alexfrom0815/IR-BPP):
@@ -16,7 +16,7 @@ Semantic integration levels:
   L4: top-3 passing candidates per heuristic (up to 9); the LLM selects only if the
       de-duplicated candidates are spatially spread out.
 
-Container fit (manuscript Eq. 9): a rotation whose extent exceeds the container in X or Y
+Container fit: a rotation whose extent exceeds the container in X or Y
 has no valid position (ENFORCE_CONTAINER_FIT, enabled in all reported experiments).
 """
 
@@ -31,7 +31,7 @@ from ..schemas import Item, Container, Placement, Pose6D, PackingResult, Packing
 from ..geometry.rotations import Rotations24
 from ..evaluation.diagnostics import DIAG, ENABLED as DIAG_ENABLED, summarise_rule_scan
 
-# Reject rotations whose X or Y extent exceeds the container (manuscript Eq. 9).
+# Reject rotations whose X or Y extent exceeds the container.
 # All experiments reported in the revised manuscript use True.
 ENFORCE_CONTAINER_FIT = True
 
@@ -544,27 +544,27 @@ def check_hard_rules(item: Item, item_props: ItemProperties,
     # Rule 3: sharp item must not be adjacent to rollable or fragile neighbors
     if "sharp" in tags_str:
         for side in ["neg_x", "pos_x", "neg_y", "pos_y"]:
-          for neighbor in _side_neighbours(context, side):
-            if neighbor["type"] != "item":
-                continue
-            nid = neighbor["item_id"]
-            nprops = item_properties.get(nid, ItemProperties(nid))
-            if nprops.is_rollable:
-                return False, f"SHARP_ROLL: {item.id} (sharp) adjacent to {nid} (rollable)"
-            if nprops.fragility > 0.7:
-                return False, f"SHARP_FRAGILE: {item.id} (sharp) adjacent to {nid} (fragile)"
+            for neighbor in _side_neighbours(context, side):
+                if neighbor["type"] != "item":
+                    continue
+                nid = neighbor["item_id"]
+                nprops = item_properties.get(nid, ItemProperties(nid))
+                if nprops.is_rollable:
+                    return False, f"SHARP_ROLL: {item.id} (sharp) adjacent to {nid} (rollable)"
+                if nprops.fragility > 0.7:
+                    return False, f"SHARP_FRAGILE: {item.id} (sharp) adjacent to {nid} (fragile)"
 
     # Rule 4 (mirror of Rule 3): fragile/rollable item next to an already-placed sharp neighbor.
     # evaluate_violations checks both directions — we must too, or L3 gets post-hoc violations.
     if item_props.fragility > 0.7 or item_props.is_rollable:
         for side in ["neg_x", "pos_x", "neg_y", "pos_y"]:
-          for neighbor in _side_neighbours(context, side):
-            if neighbor["type"] != "item":
-                continue
-            nid = neighbor["item_id"]
-            nprops = item_properties.get(nid, ItemProperties(nid))
-            if nprops.is_sharp:
-                return False, f"SHARP_ADJ: {nid} (sharp) adjacent to {item.id} (fragile/rollable)"
+            for neighbor in _side_neighbours(context, side):
+                if neighbor["type"] != "item":
+                    continue
+                nid = neighbor["item_id"]
+                nprops = item_properties.get(nid, ItemProperties(nid))
+                if nprops.is_sharp:
+                    return False, f"SHARP_ADJ: {nid} (sharp) adjacent to {item.id} (fragile/rollable)"
 
     return True, "OK"
 
@@ -594,22 +594,22 @@ def all_rule_violations(item: Item, item_props: ItemProperties,
             out.append("ROLL")
     if "sharp" in tags_str:
         for side in ["neg_x", "pos_x", "neg_y", "pos_y"]:
-          for nb in _side_neighbours(context, side):
-            if nb["type"] != "item":
-                continue
-            npr = item_properties.get(nb["item_id"], ItemProperties(nb["item_id"]))
-            if npr.is_rollable:
-                out.append("SHARP_ROLL")
-            if npr.fragility > 0.7:
-                out.append("SHARP_FRAGILE")
+            for nb in _side_neighbours(context, side):
+                if nb["type"] != "item":
+                    continue
+                npr = item_properties.get(nb["item_id"], ItemProperties(nb["item_id"]))
+                if npr.is_rollable:
+                    out.append("SHARP_ROLL")
+                if npr.fragility > 0.7:
+                    out.append("SHARP_FRAGILE")
     if item_props.fragility > 0.7 or item_props.is_rollable:
         for side in ["neg_x", "pos_x", "neg_y", "pos_y"]:
-          for nb in _side_neighbours(context, side):
-            if nb["type"] != "item":
-                continue
-            npr = item_properties.get(nb["item_id"], ItemProperties(nb["item_id"]))
-            if npr.is_sharp:
-                out.append("SHARP_ADJ")
+            for nb in _side_neighbours(context, side):
+                if nb["type"] != "item":
+                    continue
+                npr = item_properties.get(nb["item_id"], ItemProperties(nb["item_id"]))
+                if npr.is_sharp:
+                    out.append("SHARP_ADJ")
     return sorted(set(out))
 
 
@@ -853,7 +853,7 @@ Reply ONLY JSON: {{"choice": "A", "reason": "one sentence explaining the decidin
                         "choice": choice,
                         "reason": reason,
                         "n_candidates": len(candidates_to_eval),
-                        # shadow deterministic selector on the SAME shortlist (Task B/C);
+                        # shadow deterministic selector on the SAME shortlist;
                         # does not influence the decision
                         "det_choice": chr(65 + det["index"]), "det_step": det["deciding_step"],
                         "det_tied_all": det["tied_under_all_priorities"],
@@ -879,7 +879,7 @@ Reply ONLY JSON: {{"choice": "A", "reason": "one sentence explaining the decidin
 
 
 # ═══════════════════════════════════════════════════════════════
-#  DETERMINISTIC SELECTOR  (Task C: matched control for the LLM selector)
+#  DETERMINISTIC SELECTOR  (matched control for the LLM selector)
 # ═══════════════════════════════════════════════════════════════
 
 # Operationalisation of the LLM selection prompt (LLMSelector.choose), using ONLY the candidate
@@ -1010,7 +1010,7 @@ class UnifiedPacker:
                  llm_config: Dict = None,
                  selector: str = "llm",
                  orient_only: bool = False):
-        """selector='det': DeterministicSelector instead of the LLM (Task C, *_DET configs).
+        """selector='det': DeterministicSelector instead of the LLM (*_DET configs).
         orient_only (level 0 only): use the object's admissible (L1) rotations, no hard rules,
         no LLM (DBLF_L0_ORIENT control)."""
         self.scoring_method = scoring_method

@@ -1,4 +1,4 @@
-"""Task F: per-object preprocessing manifest of protocol v2.
+"""Per-object preprocessing manifest of protocol v2.
 
 For every object of every pool: original and final dimensions, scale, shrink-to-fit flag,
 original and final mass, label source and manual correction, fit in an EMPTY container under

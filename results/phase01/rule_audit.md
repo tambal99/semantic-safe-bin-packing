@@ -1,6 +1,6 @@
-# Rule and metric audit (Tasks A and H), protocol v2 / v2.1
+# Rule and metric audit, protocol v2 / v2.1
 
-Code: branch `relabel-gemini-4-neon` (worktree `semantic-safe-bin-packing-relabel`).
+Code: tag `phase1-v2.1` (`533d379`).
 Every statement below was checked against the implementation and, where marked "test", by a unit
 test in `tests/test_rule_audit.py` (68 tests in the suite pass) or by the synthetic scenes in
 `audit/rule_cases.py`. The machine-readable table of all synthetic decisions (expected-by-documentation
@@ -82,7 +82,7 @@ support are not accumulated (test `CUMULATIVE_LOAD`).
    and no sharpness of the item itself** (only object names). The prompt's semantic rule 1 can only
    be applied by inferring sharpness from names. This bounds what any model can do with the prompt.
 
-## 4. Deterministic selector (Task C): operationalisation of the prompt
+## 4. Deterministic selector: operationalisation of the prompt
 
 `packer.deterministic_choice` uses only the information in the prompt:
 
@@ -97,7 +97,7 @@ A after failed calls). A support without properties raises an error (missing dat
 as safe). Tests: priorities, exclusion, fallback, unknown support, identical shortlists for the LLM
 and DET packers at an identical state (L3 and L4).
 
-## 5. Task H — L2 closeness, L3/L4 de-duplication and diversity
+## 5. L2 closeness, L3/L4 de-duplication and diversity
 
 **Scores** (`HeightmapSpace.score_all`, lower = better; X, Y grid indices of the 2 cm action grid,
 posZ in m, hm' the heightmap after placement over the footprint, in m per 1 cm cell):
@@ -136,7 +136,7 @@ gate; de-duplication at 2 cm (first kept wins); selector if more than one remain
 **REF5_L1 takes candidate A of exactly this shortlist** (first passing by Q), so REF5_L1 is the
 "always A" selector of the REF5_LLM shortlist; REF5_DET_MATCHED applies the prompt priorities to it.
 
-## 6. Containment audit (Task E) and the planner defect fixed in v2.1
+## 6. Containment audit and the planner defect fixed in v2.1
 
 `audit/containment_audit.py` transforms every placed mesh (`v' = R v - min + xyz`, the convention
 check error is at most 5e-7 m), tests it against the container (tolerance 1 mm) and tests all pairs
@@ -165,7 +165,7 @@ be estimated and the counts include plain face contact.
 Utilisation: mesh-volume utilisation is the main compactness metric; AABB utilisation is reported
 unclipped (`uti_aabb_unclipped`) and exceeds 100 % for REF5 because settled, tilted AABBs overlap.
 
-## 7. Preprocessing and annotation agreement (Task F)
+## 7. Preprocessing and annotation agreement
 
 `preprocessing_manifest.csv` (563 objects; original/final size, scale, rescaled, shrunk-to-fit,
 masses, label source, correction, allowed rotations, fit in the empty container before/after,
@@ -195,7 +195,7 @@ and fell back to candidate A. Predeclared policy: rerun once with identical inpu
 v2 settings, no v2.1 flags), keep the original record. Rerun (`invalid_rerun/`): 1 call, 0 fallbacks,
 identical batch, **same outcome** (20 packed, SCS 60.0). The archived numbers are unaffected.
 
-## 9. Task D (filter sensitivity)
+## 9. Filter sensitivity
 
 Not run. The audit found no physically validated alternative threshold: `max_load_kg` and fragility
 are LLM estimates per class, and no load test exists. Raising the 0.2 kg limit (e.g. to 1 kg) would be

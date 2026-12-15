@@ -7,11 +7,11 @@ Experiment protocol of the revised manuscript ("Fit" protocol).
     plus the cached LLM property enrichment (data/annotations/llm_properties_cache.json), applied
     to the whole object pool, so that every configuration of a seed is run and evaluated on
     identical labels; every configuration receives a deep copy of the seed's batch;
-  * container fit (manuscript Eq. 9) is enforced (packer.ENFORCE_CONTAINER_FIT);
+  * container fit is enforced (packer.ENFORCE_CONTAINER_FIT);
   * LLM: gemini-2.5-flash-lite, API-default generation parameters, no system prompt.
 
 Configurations: L0-L2 for each heuristic (DBLF, FIRSTFIT, HM), L3 and L4 (cross-heuristic),
-and IR-BPP [5] alone, with L1 rules, and with L1 rules + LLM selection.
+and IR-BPP alone, with L1 rules, and with L1 rules + LLM selection.
 """
 import copy
 import itertools
@@ -63,7 +63,7 @@ PAPER_CONFIGS = [
 REF5_CONFIGS = [("REF5", None), ("REF5_L1", "L1"), ("REF5_LLM", "LLM")]
 ALL_CONFIGS = [c[0] for c in PAPER_CONFIGS] + [c[0] for c in REF5_CONFIGS]
 
-# Phase-1 controls (Task C); the 14 configurations above are unchanged.
+# Phase-1 controls; the 14 configurations above are unchanged.
 #   *_DET           : identical shortlist / trigger / fallback, packer.DeterministicSelector decides
 #   *_L0_ORIENT     : level 0 (no rules, no LLM) restricted to the admissible (L1) rotations
 CONTROL_CONFIGS = [

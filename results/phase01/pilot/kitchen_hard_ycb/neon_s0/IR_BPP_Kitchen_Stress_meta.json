@@ -1,5 +1,5 @@
 {
-  "command": "python experiments/run_benchmark.py --dataset ir_bpp_kitchen --configs DBLF_L0,DBLF_L0_ORIENT,DBLF_L1,META_L3_DET,META_L4_DET,REF5_L1,REF5_DET_MATCHED,META_L3,META_L4,REF5_LLM --seeds 0 --llm live --llm-model gemini-4-neon --out /home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/results/phase01/pilot/kitchen_hard_ycb/neon_s0",
+  "command": "python experiments/run_benchmark.py --dataset ir_bpp_kitchen --configs DBLF_L0,DBLF_L0_ORIENT,DBLF_L1,META_L3_DET,META_L4_DET,REF5_L1,REF5_DET_MATCHED,META_L3,META_L4,REF5_LLM --seeds 0 --llm live --llm-model gemini-4-neon --out <REPO>/results/phase01/pilot/kitchen_hard_ycb/neon_s0",
   "started": "2026-12-09T01:39:27",
   "dataset": "IR-BPP-Kitchen-Stress",
   "seeds": [

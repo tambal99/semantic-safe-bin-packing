@@ -1,6 +1,6 @@
 LLM check: ok=True OK.
    id2shape: 180 entries
-IRBPPLoader: kitchen (/tmp/claude-1000/s/884991057439/scratchpad/sempack_data/ir_bpp/kitchen)
+IRBPPLoader: kitchen ($SEMPACK_DATA/ir_bpp/kitchen)
    Shape dirs: ['board', 'concave', 'objects']
 
 ============================================================
@@ -8,7 +8,7 @@ Loading IR-BPP kitchen
 ============================================================
 
 Loaded: 120 objects from kitchen
-YCB Loader initialized: /tmp/claude-1000/s/884991057439/scratchpad/sempack_data/YCB_Dataset
+YCB Loader initialized: $SEMPACK_DATA/YCB_Dataset
 
 ============================================================
 Loading YCB Dataset
@@ -164,7 +164,7 @@ pybullet build time: Jan 29 2025 23:17:20
 === IR-BPP-Kitchen-Stress seed=0 META_L3_CTX_LLM (live) ===
 LLM check: ok=True OK.
    id2shape: 180 entries
-IRBPPLoader: kitchen (/tmp/claude-1000/s/884991057439/scratchpad/sempack_data/ir_bpp/kitchen)
+IRBPPLoader: kitchen ($SEMPACK_DATA/ir_bpp/kitchen)
    Shape dirs: ['board', 'concave', 'objects']
 
 ============================================================
@@ -172,7 +172,7 @@ Loading IR-BPP kitchen
 ============================================================
 
 Loaded: 120 objects from kitchen
-YCB Loader initialized: /tmp/claude-1000/s/884991057439/scratchpad/sempack_data/YCB_Dataset
+YCB Loader initialized: $SEMPACK_DATA/YCB_Dataset
 
 ============================================================
 Loading YCB Dataset
@@ -351,7 +351,7 @@ pybullet build time: Jan 29 2025 23:17:20
 
 === IR-BPP-Kitchen-Stress seed=0 REF5 (live) ===
 PyBullet: Constraint Solver: MLCP + PGS
-Loading pretrained model: /home/ulugbek/Documents/ulugbek/robot/third_party/ref5_weights/IR_BPP_Model/kitchen_online.pt
+Loading pretrained model: <IRBPP_WEIGHTS>/IR_BPP_Model/kitchen_online.pt
    Violations: 10
       - bowl_83_ on fragile bowl_0037
       - bowl_67_ (0.32kg) on bowl_0037

@@ -6,7 +6,7 @@ REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "src"))
 from semantic_packing.geometry import solid
 from semantic_packing.geometry.mesh import TwoLevelGeometry
-MM = json.load(open(REPO / "results/phase01/mesh_map.json"))
+MM = {k: __import__("os").path.expandvars(v) for k, v in json.load(open(REPO / "results/phase01/mesh_map.json")).items()}  # paths use $SEMPACK_DATA / $SEMPACK_CACHE
 out = REPO / "results/phase2/solid_proxies.csv"; out.parent.mkdir(parents=True, exist_ok=True)
 rows = []
 for k in sorted(MM, key=lambda k: Path(MM[k]).stat().st_size):

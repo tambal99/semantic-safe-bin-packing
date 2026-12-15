@@ -1,3 +1,7 @@
+> **Archived documentation of the previous release (protocol v1: 420 runs, `gemini-2.5-flash-lite`).**
+> It does not describe the revised manuscript, whose evidence is in [`results/phase2/`](../../../results/phase2/);
+> see the [main README](../../../README.md). Kept unchanged except for this note and the link paths.
+
 # Known limitations
 
 These are properties of the implementation used for the reported results. They are documented,

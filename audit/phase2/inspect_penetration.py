@@ -5,7 +5,7 @@ import numpy as np, trimesh
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
-MM = json.load(open(REPO / "results/phase01/mesh_map.json"))
+MM = {k: __import__("os").path.expandvars(v) for k, v in json.load(open(REPO / "results/phase01/mesh_map.json")).items()}  # paths use $SEMPACK_DATA / $SEMPACK_CACHE
 recs, seed, cfg, a, b, out = sys.argv[1], int(sys.argv[2]), sys.argv[3], sys.argv[4], sys.argv[5], sys.argv[6]
 test = sys.argv[7] if len(sys.argv) > 7 else None
 for line in open(recs):

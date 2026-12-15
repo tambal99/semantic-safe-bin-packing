@@ -4,16 +4,19 @@
 
 | what | commit |
 |---|---|
-| Phase 0/1 baseline (v2.1), tag `phase1-v2.1` | `07b5413` |
-| Phase 2 code: collision validation, contextual selectors, shortlist v2, metrics, audit scripts, tests | `ec7c8d5` (branch `phase2`) |
-| Phase 2 results: this folder | `3f2c9fd` (branch `phase2`) |
-| Submission fixes: `init_pen_pairs` aggregation bug, orientation regression test, simulation validation | the commit that adds `simulation_validation.md` (branch `phase2`) |
+| Phase 0/1 baseline (v2.1), tag `phase1-v2.1` | `533d379` |
+| Phase 2 code: collision validation, contextual selectors, shortlist v2, metrics, audit scripts, tests | `b1a664f` |
+| Phase 2 results: this folder | `f31309a` |
+| Fixes after the pilot: `init_pen_pairs` aggregation bug, orientation regression test, simulation validation | `cb43a6e` |
+| Revised-manuscript release | tag `phase2-submission` |
 
-The Stage B episodes were run from the working tree that became `ec7c8d5`. After the
-runs, `src/` changed only in one comment in `packer.py`: it now states that the GREY_LO/GREY_HI
-calibration was not run. No logic changed. The scripts under `audit/phase2/` only read records and meshes.
+The Stage B episodes were run from the working tree that became `b1a664f`. After the
+runs, `src/` changed only in comments and whitespace (for example, a comment in `packer.py` now states
+that the GREY_LO/GREY_HI calibration was not run). No logic changed. The scripts under `audit/phase2/` only read records and meshes.
 
-Nothing under `robot/`, `results/phase01/` or any archived result was modified.
+No archived record (`*.jsonl`) was modified. Local absolute paths in run metadata and logs were
+replaced by `$SEMPACK_DATA`, `$SEMPACK_CACHE`, `<REPO>` and similar placeholders; the manifest
+hashes refer to the files as published.
 
 ## Environment
 
@@ -43,7 +46,7 @@ SEMPACK_SHORTLIST=v2           # rank-based merge, orientation-aware 2 cm dedup,
 SEMPACK_SIM_GEOM=vhacd         # common final simulation: V-HACD parts, orientation applied once
 SEMPACK_PROMPT_LABELS=v2       # FRAGILE at fragility > 0.7 with numeric value
 SEMPACK_DATA=<data root>  SEMPACK_CACHE=<cache root>  EGL_PLATFORM=surfaceless OMP_NUM_THREADS=2
-IRBPP_ROOT=<robot>/third_party/ref5  IRBPP_WEIGHTS=<robot>/third_party/ref5_weights/IR_BPP_Model
+IRBPP_ROOT=third_party/IR-BPP  IRBPP_WEIGHTS=third_party/IR-BPP-weights/IR_BPP_Model   # defaults
 # Kitchen-Hard+YCB:  SEMPACK_STRESS=hard SEMPACK_KITCHEN_SHARP=ycb   --dataset ir_bpp_kitchen
 # OPA standard:      SEMPACK_STRESS=standard                         --dataset opa
 # live LLM only:     GEMINI_API_KEY in the environment (never written to a file)

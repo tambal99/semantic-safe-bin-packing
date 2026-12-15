@@ -17,7 +17,16 @@ jobs:
         env:
           MPLBACKEND: Agg
         run: python -m pytest -q
-      - name: Offline reproduction of the manuscript tables
+      - name: Revised manuscript - rebuild Stage B tables from the raw records and compare
+        run: |
+          P=results/phase2/pilot_raw; mkdir -p /tmp/stageB /tmp/stageB_tex
+          python audit/phase2/build_pilot_tables.py /tmp/stageB $P/kitchen_hard_ycb_raw.jsonl $P/opa_standard_raw.jsonl
+          for f in pilot_results.csv pilot_paired.csv pilot_decisions.csv pilot_aggregates.json candidate_diagnostics.jsonl; do
+            cmp /tmp/stageB/$f results/phase2/$f
+          done
+          python audit/phase2/make_manuscript_tables.py results/phase2 /tmp/stageB_tex
+          diff -r /tmp/stageB_tex results/phase2/manuscript_tables
+      - name: Previous release (protocol v1) - offline reproduction of the archived tables
         env:
           MPLBACKEND: Agg
         run: python experiments/reproduce_paper.py --offline

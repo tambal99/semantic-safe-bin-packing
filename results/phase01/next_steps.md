@@ -10,7 +10,7 @@ per-seed differences are in `pilot_summary.json` → `paired`.
 
 ## 1. What the pilot shows
 
-### 1.1 At a fixed state, the LLM mostly does what its own prompt says (Task B, C)
+### 1.1 At a fixed state, the LLM mostly does what its own prompt says
 Every LLM decision also logs the deterministic (DET) choice on the **same** shortlist.
 
 | Policy (Neon) | decisions | LLM = DET | LLM = DET when DET is not tied | DET tied under all priorities |
@@ -48,7 +48,7 @@ Cost of the DET selector: $0, about 0.06 s per object (ours) against 5–9 s per
 Restricting rotations alone does not raise SCS_all; the semantic gate does (+25 / +14 points over
 ORIENT), at a cost of 12 / 6 points of mesh utilisation.
 
-### 1.4 Headroom for a selector (Task B)
+### 1.4 Headroom for a selector
 - The selector is invoked on 46–97 % of objects (the REF5 shortlist yields ≥ 2 distinct candidates
   for 46 % of Kitchen objects and 86–88 % of OPA objects).
 - In Kitchen-Hard+YCB, 31–42 % of objects have **no** rule-passing position: the container is
@@ -57,7 +57,7 @@ ORIENT), at a cost of 12 / 6 points of mesh utilisation.
   14 %, sharp next to fragile 10 %, rollable 6 %; in OPA 2–4 % each. Bowls (80 %), boards (68 %) and the
   YCB fork (54 %) are rejected most often.
 
-### 1.5 Model comparison (Task G)
+### 1.5 Model comparison
 Flash-Lite on META_L3: SCS_all 71.1 vs Neon 63.7 (Kitchen) and 82.2 vs 66.6 (OPA), cost $0.005 vs
 $0.87–1.01 per three episodes, latency 0.6–1.2 s vs 6.5–15.8 s per call. But in Kitchen it packs fewer
 objects (17.3 vs 20.7), which raises SCS by itself, and it follows the prompt priorities less often
@@ -88,18 +88,12 @@ matched control and the safety gain attributed to the gate, or (b) give the LLM 
 cannot use (neighbour sharpness, object geometry, images) and test that against DET. Option (a) needs
 no new LLM runs.
 
-## 4. Decisions needed from you
-1. **Which framing (3a or 3b)?** 3b needs a prompt change and new runs.
-2. **Confirmatory run size.** To detect a difference of ~5 SCS points with a per-pair SD of ~15, about 70
-   pairs per scenario are needed. Cost estimate (Neon, ~$0.30 per LLM episode): 3 LLM policies × 2
-   scenarios × 70 seeds ≈ **$125**, about 10 h on 3 processes; DET and ORIENT controls cost nothing.
-   A no-LLM alternative: fixed-state evaluation only (agreement and per-decision features on stored
-   states) — about $15 for 500 decisions.
-3. **v2.1 for the paper?** The gate and floor fixes change L1–L4 behaviour; the main tables would have
-   to be rerun (no LLM needed for L0/L1/DET; LLM configs as in item 2) or the defects disclosed as
-   limitations of the archived protocol.
-4. **Task D:** confirm that the gate thresholds stay unchanged (no validated alternative exists).
-5. **Commit:** all phase-0/1 code is uncommitted on branch `relabel-gemini-4-neon`.
+## 4. Open questions at the end of Phase 1 and how they were resolved
+1. **Framing.** The matched contextual DET/LLM design (Phase 2) was adopted.
+2. **Confirmatory run size.** About 70 pairs per scenario would be needed to detect ~5 SCS points; this
+   campaign was not run. Phase 2 reports a 3-seed exploratory pilot.
+3. **v2.1 for the paper.** The gate and floor fixes are part of protocol v2.2 used in Phase 2.
+4. **Gate thresholds** were kept unchanged (no validated alternative exists).
 
 ## 5. Files
 `rule_audit.md`, `rule_decisions.csv`, `l2_trigger_cases.csv`, `preprocessing_manifest.csv`,

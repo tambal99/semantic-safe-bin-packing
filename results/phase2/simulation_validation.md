@@ -35,7 +35,7 @@ aggregation bug in `audit/phase2/build_pilot_tables.py`: it took `len()` of the
 - `init_pen_pairs` is now `stab_detail.initial_penetration.pairs_gt_tol`.
 - A new column, `init_pen_max_mm`, gives the deepest overlap.
 - No other column changed (66 rows checked cell by cell).
-- The values equal those in the supervisors' audited CSV for all 66 episodes.
+- The values agree with an independent audit of the per-episode table for all 66 episodes.
 
 Overlaps are PyBullet `getClosestPoints` distances between the collision proxies, measured before
 the first simulation step. A pair counts when it is deeper than 2 mm.

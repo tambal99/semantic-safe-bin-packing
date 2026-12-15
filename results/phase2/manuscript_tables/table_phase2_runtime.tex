@@ -1,0 +1,17 @@
+\begin{table}[H]\centering\scriptsize
+\caption{Wall-clock time per processed object (s): mean / 95th percentile over the 90 object steps (three episodes of 30 objects, skipped objects included), and selector invocations per processed object (for the LLM configurations, each invocation is one model query; the contextual DET is invoked in the same situations without a model call). Robot motion and the common final simulation are excluded; IR-BPP times include its in-loop physics. L2 was not re-run under the Stage~B protocol.}
+\label{tab:runtime}
+\begin{tabular}{lrrrr}\toprule
+Configuration & Kitchen mean / P95 & Kitchen sel./obj. & OPA mean / P95 & OPA sel./obj. \\ \midrule
+L0 DBLF & 0.14 / 0.34 & 0.00 & 7.38 / 24.39 & 0.00 \\
+L0 DBLF, L1 orientations & 0.11 / 0.30 & 0.00 & 3.95 / 16.40 & 0.00 \\
+L1 DBLF & 0.11 / 0.34 & 0.00 & 5.78 / 18.48 & 0.00 \\
+L3 contextual DET & 0.20 / 0.67 & 0.51 & 12.37 / 59.31 & 0.56 \\
+L3 contextual LLM & 8.24 / 22.78 & 0.57 & 28.54 / 104.66 & 0.62 \\
+L4 contextual DET & 0.26 / 0.94 & 0.48 & 19.31 / 89.50 & 0.52 \\
+L4 contextual LLM & 8.86 / 29.66 & 0.44 & 26.79 / 82.84 & 0.56 \\
+IR-BPP & 5.52 / 19.45 & 0.00 & 3.56 / 11.16 & 0.00 \\
+IR-BPP + rules & 4.87 / 16.84 & 0.00 & 3.23 / 10.80 & 0.00 \\
+IR-BPP + rules + ctx.\ DET & 3.41 / 12.10 & 0.73 & 3.11 / 9.35 & 0.68 \\
+IR-BPP + rules + ctx.\ LLM & 12.74 / 33.86 & 0.72 & 11.72 / 32.34 & 0.68 \\
+\bottomrule\end{tabular}\end{table}

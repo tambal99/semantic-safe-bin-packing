@@ -1,5 +1,5 @@
 {
-  "command": "python experiments/run_benchmark.py --dataset ir_bpp_kitchen --configs REF5_LLM --seeds 0 --llm live --llm-model gemini-4-neon --out /home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/results/phase01/pilot/kitchen_hard_ycb/neon_s0_resume",
+  "command": "python experiments/run_benchmark.py --dataset ir_bpp_kitchen --configs REF5_LLM --seeds 0 --llm live --llm-model gemini-4-neon --out <REPO>/results/phase01/pilot/kitchen_hard_ycb/neon_s0_resume",
   "started": "2026-12-09T01:59:11",
   "dataset": "IR-BPP-Kitchen-Stress",
   "seeds": [

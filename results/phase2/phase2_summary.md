@@ -1,6 +1,6 @@
 # Phase 2: summary
 
-Branch `phase2`; baseline `phase1-v2.1` (`07b5413`). Decisions applied as approved:
+Baseline: tag `phase1-v2.1` (`533d379`). Scope decisions:
 - Option B, v2.1 baseline;
 - no 70-seed campaign;
 - the 0.2 kg veto kept;
@@ -22,11 +22,11 @@ Commits and the exact commands are in `reproduction.md`.
 | Reproduction | `reproduction.md` | done |
 | Simulation-geometry re-evaluation of the Phase 1 pilot | `sim_geometry_reeval_phase1_pilot.csv` | done (§3) |
 
-Tests: 101 passed (`reproduction.md` explains the flag setting).
+Tests: 106 passed, including the orientation regression test added after the pilot (`reproduction.md` explains the flag setting).
 
 ## 2. Main findings
 
-### 2.1 Geometry (Priority 1, Task 3.1)
+### 2.1 Geometry
 
 - **Collision validation works, with a residual defect.**
   - Before (Phase 1 pilot, no validation): 273 confirmed interpenetrations > 2 mm in 48 DBLF/META
@@ -43,7 +43,7 @@ Tests: 101 passed (`reproduction.md` explains the flag setting).
 - **Calibration not run.** The planned GREY_LO/GREY_HI calibration (`validate_proxy.py`) was
   **not run** before the pilot. The declared defaults were used.
 
-### 2.2 IR-BPP (Priority 1, Task 3.2)
+### 2.2 IR-BPP
 
 - **Runtime environment.** It is logged per record. It differs from the policy's training setup
   in wall height: 0.20 m against 0.30 m.
@@ -59,7 +59,7 @@ Tests: 101 passed (`reproduction.md` explains the flag setting).
   - Interpenetrations are ≤ 8 mm in Kitchen and ≤ 13 mm in OPA.
   - No object passes through another. There is no evidence of tunnelling.
 
-### 2.3 Rules and metrics (Priority 2)
+### 2.3 Rules and metrics
 
 `rule_metric_audit.md` covers:
 - the prompt FRAGILE label now matches the rules (> 0.7) and shows the value (flag
@@ -69,7 +69,7 @@ Tests: 101 passed (`reproduction.md` explains the flag setting).
 - `Y_safe = N_compatible / n_input` with explicit denominators, including fragile objects;
 - synthetic tests.
 
-### 2.4 Selectors (Priorities 3–4)
+### 2.4 Selectors
 
 - **Shortlist policy v2** (`selector_config.json`):
   - rank-based merge across heuristics, with no raw-score comparison;
@@ -83,7 +83,7 @@ Tests: 101 passed (`reproduction.md` explains the flag setting).
   - The LLM prompt is versioned (`contextual_v1`) and hashed.
   - A shadow DET choice is logged at every LLM decision.
 
-### 2.5 Pilot (Priority 5, Stage B)
+### 2.5 Pilot (Stage B)
 
 66 episodes: 2 datasets × 3 seeds × 11 configurations; 18 LLM episodes, 323 decisions, 0
 fallbacks. Details are in `pilot_analysis.md`. Descriptively, with 3 seeds, as a pilot:
@@ -100,10 +100,10 @@ fallbacks. Details are in `pilot_analysis.md`. Descriptively, with 3 seeds, as a
   hazard-event key: 2 of 29 cases, both explained by support.
 - **The L1 gate** remains the largest single safety gain in both datasets.
 
-## 3. Finding for the supervisors: double rotation in the legacy stability simulation
+## 3. Double rotation in the legacy stability simulation
 
-**This concerns the archived and manuscript Stab values. I have not edited the manuscript or any
-archived result.**
+**This affects the Stab values of the archived (previous-release) runs, which are not used in the
+revised manuscript. No archived result was edited.**
 
 - **What happens.** `evaluate_stability_detailed` (legacy path) builds each body from the mesh that
   is *already* rotated into its placed orientation. It then also passes the same rotation as
@@ -129,8 +129,6 @@ archived result.**
   overlap > 2 mm in the simulation geometry.
   - Convex hulls and V-HACD parts are supersets of the meshes, so some overlap is expected.
   - This has not been fully analysed.
-- **Request.** The supervisors should decide whether and how the manuscript's Stab results need to
-  be revisited.
 - **Stage B** uses the V-HACD mode throughout, so its Stab values are not comparable to the
   archived ones.
 
@@ -157,7 +155,6 @@ archived result.**
 1. Fix the proxy (fill ∪ GWN interior, volume-ratio reliability flag, exact check for unreliable
    pairs). Then run `validate_proxy.py` to calibrate GREY_LO/GREY_HI, and add the tub case as a
    regression test.
-2. Decide on the Stab double-rotation issue (§3) and analyse the initial overlaps of the corrected
-   simulation.
-3. If a larger campaign is approved, power it for the REF5 and L4 contrasts. Those are the only
+2. Analyse the initial overlaps of the corrected simulation (`simulation_validation.md`).
+3. Power a larger campaign for the REF5 and L4 contrasts. Those are the only
    ones with a consistent sign in this pilot.

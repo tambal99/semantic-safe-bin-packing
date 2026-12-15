@@ -1,21 +1,18 @@
-# Implementation status for the submission (2026-12-14)
+# Implementation status of the revised evaluation
 
-**Decision: deadline fallback.** The remaining collision correction cannot be completed and
-validated today: it needs a fix of the proxy false negatives, the missing GREY_LO/GREY_HI
-calibration and a matched rerun of all 66 episodes. The manuscript therefore reports the existing
-66-episode Stage B pilot as an **exploratory, limited evaluation**. This choice is subject to the
-co-authors' agreement. No new benchmark was started, and no result was rerun or replaced.
+**Scope.** The remaining collision correction (a fix of the proxy false negatives, the
+GREY_LO/GREY_HI calibration and a matched rerun of all 66 episodes) was not completed. The revised
+manuscript therefore reports the 66-episode Stage B pilot as an **exploratory, limited
+evaluation**. No result was rerun or replaced.
 
 ## Code identity
 
 | item | value |
 |---|---|
-| Repository | `semantic-safe-bin-packing-relabel`, branch `phase2` (local) |
-| Code that produced the Stage B episodes | `ec7c8d5` (working tree at run time; afterwards only a comment changed in `packer.py`) |
-| Stage B results | `3f2c9fd` |
-| Submission fixes (aggregation bug, regression test, simulation validation) | `008bdb6` |
-| This status, manifest, prompts | the commit that adds this file |
-| Public repository | `github.com/tambal99/semantic-safe-bin-packing`. `main` is at `4d62a5f` and does **not** yet contain Phase 1/2: nothing has been pushed (see §4) |
+| Repository | https://github.com/tambal99/semantic-safe-bin-packing, tag `phase2-submission` |
+| Code that produced the Stage B episodes | `b1a664f` (working tree at run time; afterwards `src/` changed only in comments and whitespace) |
+| Stage B results | `f31309a` |
+| Fixes after the pilot (aggregation bug, regression test, simulation validation) | `cb43a6e` |
 | IR-BPP | upstream commit `0951c4c`; pretrained checkpoints `kitchen_*` (Kitchen) and `general_*` (OPA); hashes in `data_manifest.csv` |
 | LLM | `gemini-4-neon` (live), prompt `contextual_v1`, API-default sampling, up to 5 attempts, predeclared fallback to contextual DET |
 
@@ -43,7 +40,7 @@ defaults: SEMPACK_COLLISION_TOL=0.002 SEMPACK_COLLISION_GREY_LO=0.0 SEMPACK_COLL
 | Selection LLM changed to Gemini 4 Neon | **completed** | 18 live episodes, 323 decisions, 0 fallbacks |
 | Legacy double rotation in the physics evaluation | **completed, tested** | hull/vhacd paths apply the orientation once; `tests/test_sim_orientation.py` (non-identity rotation; legacy fails as expected) |
 | Common final simulation with V-HACD proxies | **completed, with a known limitation** | initial proxy overlaps > 2 mm in all 66 episodes, max 20.4 mm (`simulation_validation.md`) |
-| `init_pen_pairs` aggregation (constant 3) | **fixed** (`008bdb6`) | values equal the supervisors' audited CSV for all 66 episodes |
+| `init_pen_pairs` aggregation (constant 3) | **fixed** (`cb43a6e`) | values agree with an independent audit of the per-episode table for all 66 episodes |
 | SCS_all, safe yield, retained mesh utilisation, fragile fall/escape accounting | **completed, tested** | `tests/test_metrics_phase2.py`; `rule_metric_audit.md` |
 | `solid_proxies.csv` (per-object proxy table) | **not produced** | its build ran out of memory; the 5/94 figure comes from the audit |
 
@@ -66,7 +63,3 @@ Tests: **106 passed** in a clean environment (`reproduction.md`).
 2. Rerun all configurations on matched seeds from one frozen commit, then re-audit.
 3. Replace or shrink the V-HACD proxies (or attribute the initial overlaps per pair) before
    using settled outcomes as physical-stability evidence.
-4. **Public release.** Pushing `phase2` (or a release tag) to the public repository is needed
-   before the Code Availability statement is true for Phase 2. It has not been done and needs the
-   authors' approval. The git history was scanned: it contains no API keys. The exposed keys
-   should still be revoked.

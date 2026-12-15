@@ -1,5 +1,5 @@
 {
-  "command": "python experiments/run_benchmark.py --dataset opa --configs FIRSTFIT_L2 --seeds 4 --llm live --llm-model gemini-4-neon --out /home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/results/phase01/invalid_rerun",
+  "command": "python experiments/run_benchmark.py --dataset opa --configs FIRSTFIT_L2 --seeds 4 --llm live --llm-model gemini-4-neon --out <REPO>/results/phase01/invalid_rerun",
   "started": "2026-12-09T02:56:00",
   "dataset": "OPA-Full-Stress",
   "seeds": [

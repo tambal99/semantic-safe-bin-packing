@@ -1,3 +1,7 @@
+> **Archived documentation of the previous release (protocol v1: 420 runs, `gemini-2.5-flash-lite`).**
+> It does not describe the revised manuscript, whose evidence is in [`results/phase2/`](../../../results/phase2/);
+> see the [main README](../../../README.md). Kept unchanged except for this note and the link paths.
+
 # Reproducibility
 
 ## What is archived
@@ -40,7 +44,8 @@ one file per dataset). Its values are archived unchanged, except that the absolu
 Python interpreter in `command` was replaced by `python`.
 
 The archived experiments were executed on 2026-12-04 with the authors' experiment harness
-(`results/revision/code/harness.py` in their working tree), for example
+(`results/revision/code/harness.py` in their working tree; not part of this repository, whose
+released equivalent is `experiments/run_benchmark.py`), for example
 
 ```
 python results/revision/code/harness.py --dataset IR-BPP-Kitchen-Stress --seeds 0-9 --configs all \

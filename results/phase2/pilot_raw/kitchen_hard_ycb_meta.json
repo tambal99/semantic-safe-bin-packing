@@ -1,5 +1,5 @@
 {
-  "command": "python /home/ulugbek/Documents/ulugbek/semantic-safe-bin-packing-relabel/experiments/run_benchmark.py --dataset ir_bpp_kitchen --configs DBLF_L0,DBLF_L0_ORIENT,DBLF_L1,META_L3_CTX_DET,META_L3_CTX_LLM,META_L4_CTX_DET,META_L4_CTX_LLM,REF5,REF5_L1,REF5_CTX_DET,REF5_CTX_LLM --seeds 0,1,2 --llm live --llm-model gemini-4-neon --out /tmp/claude-1000/s/884991057439/scratchpad/stageB/kitchen",
+  "command": "python <REPO>/experiments/run_benchmark.py --dataset ir_bpp_kitchen --configs DBLF_L0,DBLF_L0_ORIENT,DBLF_L1,META_L3_CTX_DET,META_L3_CTX_LLM,META_L4_CTX_DET,META_L4_CTX_LLM,REF5,REF5_L1,REF5_CTX_DET,REF5_CTX_LLM --seeds 0,1,2 --llm live --llm-model gemini-4-neon --out <WORKDIR>/stageB/kitchen",
   "started": "2026-12-09T20:27:43",
   "dataset": "IR-BPP-Kitchen-Stress",
   "seeds": [

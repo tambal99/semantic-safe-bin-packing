@@ -9,7 +9,7 @@ The manuscript metrics (Viol, NeighViol, SCS) are computed by the functions in
     fallen (fragile) objects can be counted. Its Stab value equals ``evaluate_stability``.
   * violation_breakdown: splits Viol into its two event types (overload, fragile support)
     and NeighViol into sharp-rollable / sharp-fragile pairs.
-  * utilization (AABB-based, manuscript Eq. 24), utilization_mesh (object volume / bin
+  * utilization (AABB-based), utilization_mesh (object volume / bin
     volume, the IR-BPP compactness measure) and aabb_overlap_fraction (diagnostic).
 """
 import gc
@@ -31,7 +31,7 @@ from ..geometry.rotations import Rotations24
 #   vhacd  : orientation applied once; convex decomposition (PyBullet V-HACD, cached) so that
 #            valid nesting in cavities is not turned into hull overlap (protocol v2.2).
 SIM_GEOM = os.getenv("SEMPACK_SIM_GEOM", "legacy")
-STAB_THRESHOLD = 0.02   # m, paper §4.4
+STAB_THRESHOLD = 0.02   # m, displacement threshold of the stability metric
 FALL_DZ = 0.02          # m, drop in z counted as "fell" (fragile fall-rate proxy)
 
 
@@ -275,7 +275,7 @@ def violation_breakdown(result, items):
 
 
 def utilization(result, items, container):
-    """AABB volume of packed items / container volume, capped at 1 (manuscript Eq. 24)."""
+    """AABB volume of packed items / container volume, capped at 1."""
     items_dict = {it.id: it for it in items}
     real_vol = 0.0
     for p in result.placements:
@@ -290,7 +290,7 @@ def utilization(result, items, container):
 def utilization_mesh(result, items, container):
     """Added metric (IR-BPP's own 'ratio'): sum of packed object volumes / bin volume.
     Unlike the AABB proxy it is not inflated by tilted or nested placements, so it is
-    the fair compactness measure when comparing with [5] (whose simulated poses are
+    the fair compactness measure when comparing with IR-BPP (whose simulated poses are
     often non-axis-aligned)."""
     items_dict = {it.id: it for it in items}
     vol = sum(items_dict[p.item_id].volume_m3 for p in result.placements if p.item_id in items_dict)

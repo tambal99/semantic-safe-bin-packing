@@ -1,5 +1,5 @@
 """
-Per-object candidate diagnostics (Task B), enabled with SEMPACK_DIAG=1.
+Per-object candidate diagnostics, enabled with SEMPACK_DIAG=1.
 
 One record per processed object: admissible orientations and empty-container fit, geometric
 candidates, hard-rule rejections (every triggered rule, overlaps allowed), shortlist before /

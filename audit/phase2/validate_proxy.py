@@ -16,7 +16,7 @@ from semantic_packing.geometry import solid
 from semantic_packing.geometry.mesh import TwoLevelGeometry
 
 NR = int(sys.argv[1]) if len(sys.argv) > 1 else 150
-MM = json.load(open(REPO / "results/phase01/mesh_map.json"))
+MM = {k: __import__("os").path.expandvars(v) for k, v in json.load(open(REPO / "results/phase01/mesh_map.json")).items()}  # paths use $SEMPACK_DATA / $SEMPACK_CACHE
 flag = set()
 for f in ("containment_audit.csv", "containment_audit_pilot.csv"):
     for r in csv.DictReader(open(REPO / "results/phase01" / f)):

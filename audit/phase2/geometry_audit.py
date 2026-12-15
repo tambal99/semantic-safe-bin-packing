@@ -1,4 +1,4 @@
-"""Independent final geometry audit of placed objects (Phase 2, Task 3.1).
+"""Independent final geometry audit of placed objects (Phase 2).
 
 For every record: (1) containment of the transformed mesh vertices in the container
 [0,W]x[0,D]x[0,H] (tolerance 1e-6 m); (2) every pair of objects whose boxes overlap: exact
@@ -30,7 +30,7 @@ recs, prefix = sys.argv[1], sys.argv[2]
 creg = re.compile(sys.argv[3]) if len(sys.argv) > 3 else re.compile(".*")
 TOL = float(sys.argv[4]) if len(sys.argv) > 4 else 0.002
 W, D, H = 0.32, 0.32, float(sys.argv[5]) if len(sys.argv) > 5 else 0.20
-MM = json.load(open(REPO / "results/phase01/mesh_map.json"))
+MM = {k: __import__("os").path.expandvars(v) for k, v in json.load(open(REPO / "results/phase01/mesh_map.json")).items()}  # paths use $SEMPACK_DATA / $SEMPACK_CACHE
 _m = {}
 def mesh(k):
     if k not in _m:

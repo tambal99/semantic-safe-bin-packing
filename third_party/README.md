@@ -1,6 +1,6 @@
 # Third-party components
 
-## IR-BPP (reference [5])
+## IR-BPP (Zhao et al., ACM TOG 2023)
 
 - Repository: https://github.com/alexfrom0815/IR-BPP (MIT License, © 2026 Hang Zhao)
 - Pinned commit: `0951c4cccc10695b3d4dfd4f75e301ba51772e82` (git submodule `third_party/IR-BPP`;
@@ -19,6 +19,8 @@ Download the released models from the link in the IR-BPP README (Google Drive fo
 ```
 third_party/IR-BPP-weights/IR_BPP_Model/kitchen_online.pt
 third_party/IR-BPP-weights/IR_BPP_Model/general_online.pt
+# (the revised evaluation used kitchen_* for Kitchen and general_* for OPA;
+#  SHA-256 of all released checkpoints: results/phase2/data_manifest.csv)
 ```
 
 (or set `IRBPP_WEIGHTS`). Only these two online location policies are used. The weights are not

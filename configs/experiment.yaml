@@ -1,4 +1,6 @@
-# Experimental protocol of the revised manuscript ("Fit" protocol).
+# Protocol v1 of the PREVIOUS RELEASE ("Fit" protocol: 420 runs, seeds 0-9, gemini-2.5-flash-lite).
+# It is NOT the protocol of the revised manuscript. The revised evaluation (protocol v2.2, Stage B)
+# is defined by the flags in results/phase2/selector_config.json and results/phase2/reproduction.md.
 # These values are defined in the source code; tests/test_reproduction.py checks that this
 # file and the code agree. Editing this file does not change the experiments.
 

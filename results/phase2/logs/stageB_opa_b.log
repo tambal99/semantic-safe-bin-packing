@@ -1,5 +1,5 @@
 LLM check: ok=True OK
-OPA Loader initialized: /tmp/claude-1000/s/884991057439/scratchpad/sempack_data/opa_dataset (subset=None, max_per_class=1)
+OPA Loader initialized: $SEMPACK_DATA/opa_dataset (subset=None, max_per_class=1)
 
 ============================================================
 Loading OPA Dataset (all variants per class)
@@ -192,7 +192,7 @@ Loading OPA Dataset (all variants per class)
    [dm] cookie: 0.195×0.113×0.196m  0.417kg
   Cookie_00880e30  (00880e3095534192)
    [mm] cookie: 0.110×0.020×0.087m  0.005kgLLM check: ok=True OK.
-OPA Loader initialized: /tmp/claude-1000/s/884991057439/scratchpad/sempack_data/opa_dataset (subset=None, max_per_class=1)
+OPA Loader initialized: $SEMPACK_DATA/opa_dataset (subset=None, max_per_class=1)
 
 ============================================================
 Loading OPA Dataset (all variants per class)
@@ -905,7 +905,7 @@ OPA: Loaded 342 variants across 69 classes
 === OPA-Full-Stress seed=0 REF5 (live) ===
 pybullet build time: Jan 29 2025 23:17:20
 PyBullet: Constraint Solver: MLCP + PGS
-Loading pretrained model: /home/ulugbek/Documents/ulugbek/robot/third_party/ref5_weights/IR_BPP_Model/general_online.pt
+Loading pretrained model: <IRBPP_WEIGHTS>/IR_BPP_Model/general_online.pt
    Violations: 0
    SCS: 54.2%  (13/24 items safe, 11 with bad neighbours)
 --> REF5: U=100.0 Num=24 Viol=0 SCS=54.2 Stab=29.2 wall=293.2s
@@ -1019,7 +1019,7 @@ PyBullet: Constraint Solver: MLCP + PGS
 === OPA-Full-Stress seed=2 REF5 (live) ===
 LLM check: ok=False 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at
 live LLM mode requested but the API is not usable: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at
-OPA Loader initialized: /tmp/claude-1000/s/884991057439/scratchpad/sempack_data/opa_dataset (subset=None, max_per_class=1)
+OPA Loader initialized: $SEMPACK_DATA/opa_dataset (subset=None, max_per_class=1)
 
 ============================================================
 Loading OPA Dataset (all variants per class)
@@ -1731,7 +1731,7 @@ OPA: Loaded 342 variants across 69 classes
 === OPA-Full-Stress seed=2 REF5 (replay) ===
 pybullet build time: Jan 29 2025 23:17:20
 PyBullet: Constraint Solver: MLCP + PGS
-Loading pretrained model: /home/ulugbek/Documents/ulugbek/robot/third_party/ref5_weights/IR_BPP_Model/general_online.pt
+Loading pretrained model: <IRBPP_WEIGHTS>/IR_BPP_Model/general_online.pt
    Violations: 0
    SCS: 57.9%  (11/19 items safe, 8 with bad neighbours)
 --> REF5: U=100.0 Num=19 Viol=0 SCS=57.9 Stab=21.1 wall=233.6s
@@ -1752,7 +1752,7 @@ PyBullet: Constraint Solver: MLCP + PGS
 --> REF5_CTX_DET: U=100.0 Num=18 Viol=0 SCS=83.3 Stab=66.7 wall=228.3s
 switched solver
 LLM check: ok=True OK.
-OPA Loader initialized: /tmp/claude-1000/s/884991057439/scratchpad/sempack_data/opa_dataset (subset=None, max_per_class=1)
+OPA Loader initialized: $SEMPACK_DATA/opa_dataset (subset=None, max_per_class=1)
 
 ============================================================
 Loading OPA Dataset (all variants per class)
@@ -2465,7 +2465,7 @@ OPA: Loaded 342 variants across 69 classes
 === OPA-Full-Stress seed=2 REF5_CTX_LLM (live) ===
 pybullet build time: Jan 29 2025 23:17:20
 PyBullet: Constraint Solver: MLCP + PGS
-Loading pretrained model: /home/ulugbek/Documents/ulugbek/robot/third_party/ref5_weights/IR_BPP_Model/general_online.pt
+Loading pretrained model: <IRBPP_WEIGHTS>/IR_BPP_Model/general_online.pt
   LLM: gemini-4-neon
   All 30 items from LLM cache
     CTX-LLM (Strategy) -> A (DET A): Candidate A achieves the lowest top height (0.147 m) with full floor support (ratio 1.0, centre margin 0.079 m), no semantic safety issues, tighter lateral wall support than B (0.0 m gap on -x vs 0.005 m on +x), and holds the top IR-BPP rank (rank 1) over identical-metric candidate C.

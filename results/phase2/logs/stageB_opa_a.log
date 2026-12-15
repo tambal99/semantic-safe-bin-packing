@@ -1,5 +1,5 @@
 LLM check: ok=True OK
-OPA Loader initialized: /tmp/claude-1000/s/884991057439/scratchpad/sempack_data/opa_dataset (subset=None, max_per_class=1)
+OPA Loader initialized: $SEMPACK_DATA/opa_dataset (subset=None, max_per_class=1)
 
 ============================================================
 Loading OPA Dataset (all variants per class)
@@ -192,7 +192,7 @@ Loading OPA Dataset (all variants per class)
    [dm] cookie: 0.195×0.113×0.196m  0.417kg
   Cookie_00880e30  (00880e3095534192)
    [mm] cookie: 0.110×0.020×0.087m  0.005kgLLM check: ok=True OK.
-OPA Loader initialized: /tmp/claude-1000/s/884991057439/scratchpad/sempack_data/opa_dataset (subset=None, max_per_class=1)
+OPA Loader initialized: $SEMPACK_DATA/opa_dataset (subset=None, max_per_class=1)
 
 ============================================================
 Loading OPA Dataset (all variants per class)
@@ -1455,7 +1455,7 @@ pybullet build time: Jan 29 2025 23:17:20
 
 === OPA-Full-Stress seed=2 DBLF_L0 (live) ===
 LLM check: ok=True OK.
-OPA Loader initialized: /tmp/claude-1000/s/884991057439/scratchpad/sempack_data/opa_dataset (subset=None, max_per_class=1)
+OPA Loader initialized: $SEMPACK_DATA/opa_dataset (subset=None, max_per_class=1)
 
 ============================================================
 Loading OPA Dataset (all variants per class)

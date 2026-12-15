@@ -1,12 +1,12 @@
 # Phase 2 Stage B pilot: analysis
 
-Scope as approved: Kitchen-Hard+YCB (`SEMPACK_STRESS=hard SEMPACK_KITCHEN_SHARP=ycb`) and OPA standard
+Scope: Kitchen-Hard+YCB (`SEMPACK_STRESS=hard SEMPACK_KITCHEN_SHARP=ycb`) and OPA standard
 (`SEMPACK_STRESS=standard`), seeds 0–2, 11 configurations per dataset and seed: 66 episodes, 18 of
 them with the live LLM (`gemini-4-neon`). Protocol v2.2: collision validation on, all-neighbour
 gating, floor clamp, shortlist policy v2, prompt labels v2 (FRAGILE at fragility > 0.7, value
 shown), common final evaluation in the V-HACD simulation (`SEMPACK_SIM_GEOM=vhacd`).
 
-**This is a pilot. With 3 seeds per cell no difference below is statistically established.** I
+**This is a pilot. With 3 seeds per cell no difference below is statistically established.** We
 report signs (`n+ / n= / n−` over pairs) and means, not tests.
 
 Files:
@@ -82,7 +82,7 @@ Per dataset (`pilot_aggregates.json` → `paired_mean_diff`):
     every extra object placed next to an incompatible neighbour lowers it. Y_safe has a fixed
     denominator.
 - **Stab.** Lower on average (−3.1, 8/1/9). Stab is chaotically sensitive in PyBullet: one moved
-  object can change it by 5–7 pp (§5). I don't read the sign at n = 3.
+  object can change it by 5–7 pp (§5). Its sign is not interpreted at n = 3.
 
 ## 3. Decision-level agreement with the shadow contextual DET
 
@@ -136,7 +136,7 @@ Disagreements by the key on which DET decided:
 | OPA | DBLF_L1 | 18.7 | 45.6 | 74.8 | 44.4 | 1.0 | 39.0 | 68.6 |
 | OPA | META_L3_CTX_DET | 18.3 | 50.0 | 83.3 | 38.9 | 0.3 | 40.4 | 68.5 |
 | OPA | META_L3_CTX_LLM | 20.7 | 45.6 | 66.2 | 43.3 | 0.7 | 38.6 | 58.7 |
-| OPA | META_L4_CTX_DET | 19.0 | 52.2 | 83.0 | 46.7 | 0.3 | 41.6 | 63.1 |
+| OPA | META_L4_CTX_DET | 19.0 | 52.2 | 82.9 | 46.7 | 0.3 | 41.6 | 63.1 |
 | OPA | META_L4_CTX_LLM | 19.3 | 55.6 | 85.8 | 47.8 | 1.0 | 33.8 | 65.9 |
 | OPA | REF5 | 15.3 | 32.2 | 61.1 | 32.2 | 0.3 | 20.0 | 19.9 |
 | OPA | REF5_L1 | 16.0 | 34.4 | 64.1 | 37.8 | 0.3 | 22.6 | 70.9 |
@@ -170,8 +170,7 @@ Observations, all descriptive:
 
 ## 5. Caveats that affect interpretation
 
-1. **Only 3 seeds.** All effects above are pilot-level. The approved plan does not include the
-   70-seed campaign.
+1. **Only 3 seeds.** All effects above are pilot-level; a larger matched-seed campaign was not run.
 2. **Stab uses the corrected simulation geometry (V-HACD, orientation applied once).**
    - It is therefore not comparable to the Stab values of the archived or manuscript runs. In
      those runs the legacy simulation applied each object's rotation twice

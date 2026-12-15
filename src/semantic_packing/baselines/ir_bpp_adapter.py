@@ -1,6 +1,6 @@
 """
 Adapter: run IR-BPP (Zhao et al., "Learning Physically Realizable Skills for Online Packing
-of General 3D Shapes", ACM TOG 42(5), 2023; reference [5] of the manuscript) on our instances.
+of General 3D Shapes", ACM TOG 42(5), 2023) on our instances.
 
 The IR-BPP code (https://github.com/alexfrom0815/IR-BPP, MIT License, commit
 0951c4cccc10695b3d4dfd4f75e301ba51772e82) is imported unmodified from ``IRBPP_ROOT``
@@ -29,7 +29,7 @@ Protocol alignment with our paper (documented deviations):
     IR-BPP); for YCB/OPA the most probable planar-stable pose of the convex
     hull is used (trimesh.poses.compute_stable_poses), then 8 Z-rotations.
 
-Semantic plug-in on top of [5] (packer-agnostic use of our framework):
+Semantic plug-in on top of IR-BPP (packer-agnostic use of our framework):
   * mode 'L1'  : candidates ranked by IR-BPP Q; the first that passes our
                  deterministic rules (check_hard_rules, identical to paper L1)
   * mode 'LLM' : top-3 rule-passing candidates by Q, positional dedup 2 cm,

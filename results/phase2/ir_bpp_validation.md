@@ -1,4 +1,4 @@
-# IR-BPP (REF5) validation (Phase 2, Task 3.2)
+# IR-BPP (REF5) validation (Phase 2)
 
 Data:
 - `audit_raw/irbpp_stageB.csv` and `_summary.json`: Stage B, 0.20 m container.

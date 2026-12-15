@@ -1,5 +1,5 @@
 """
-Evaluation metrics used in the manuscript (Section 4.4).
+Evaluation metrics (planned-pose and simulation-based).
 
   evaluate_6side_semantic_score : Semantic Compatibility Score (SCS, %).
   evaluate_violations           : load/fragility stacking violations (Viol).

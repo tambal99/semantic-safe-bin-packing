@@ -1,4 +1,4 @@
-"""Phase-0 rule audit (Task A/H) and matched-selector tests (Task C)."""
+"""Phase-0 rule audit and matched-selector tests."""
 import json
 import sys
 import types

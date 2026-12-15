@@ -1,4 +1,4 @@
-"""Figure 2 (architecture): the first-submission drawing with minimal corrections for the Phase 2
+"""Figure 2 (architecture): the original drawing with minimal corrections for the Phase 2
 implementation (SEMPACK_SHORTLIST=v2): DET/LLM selector, rank merge, orientation-aware dedup, fixed-order fallback.
 
 Usage: python make_architecture_v2.py out.pdf

@@ -17,7 +17,7 @@ from semantic_packing.geometry.rotations import Rotations24
 recs, out = sys.argv[1], sys.argv[2]
 modes = (sys.argv[3] if len(sys.argv) > 3 else "legacy,hull,vhacd").split(",")
 creg = re.compile(sys.argv[4]) if len(sys.argv) > 4 else re.compile(".*")
-MM = json.load(open(REPO / "results/phase01/mesh_map.json"))
+MM = {k: __import__("os").path.expandvars(v) for k, v in json.load(open(REPO / "results/phase01/mesh_map.json")).items()}  # paths use $SEMPACK_DATA / $SEMPACK_CACHE
 ROT = Rotations24.generate_rotations_24()
 C = Container(id="Box", size=(0.32, 0.32, 0.20), payload_limit_kg=100.0)
 

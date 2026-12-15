@@ -1,4 +1,4 @@
-"""Task E: containment and interpenetration audit of archived (or new) placements on the
+"""Containment and interpenetration audit of archived (or new) placements on the
 full transformed meshes.
 
 Reference convention (verified per placement): the archived pose stores the rotation matrix R
@@ -22,6 +22,7 @@ Usage: containment_audit.py <records.jsonl> <mesh_map.json> <out_prefix> [n_work
 Writes <out_prefix>.csv (one row per violation) and <out_prefix>_summary.json.
 """
 import csv
+import os
 import json
 import sys
 from collections import defaultdict
@@ -113,7 +114,7 @@ def audit_record(line):
 
 def init(mesh_map_path):
     global MESH_MAP
-    MESH_MAP = json.loads(Path(mesh_map_path).read_text())
+    MESH_MAP = {k: os.path.expandvars(v) for k, v in json.loads(Path(mesh_map_path).read_text()).items()}
 
 
 def main():

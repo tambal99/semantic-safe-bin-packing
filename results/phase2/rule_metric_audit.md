@@ -1,4 +1,4 @@
-# Rule / metric audit (Phase 2, Priority 2)
+# Rule / metric audit (Phase 2)
 
 Code: `src/semantic_packing/packing/packer.py` (`check_hard_rules`, `get_5side_context`,
 `context_to_text`), `src/semantic_packing/evaluation/scs_all.py`,

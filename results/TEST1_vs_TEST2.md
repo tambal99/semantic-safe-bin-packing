@@ -2,9 +2,11 @@
 
 This document explains what was changed relative to the manuscript protocol, which rules apply in Test 1 and Test 2, how the two tests differ, and why each change was made. The original manuscript results were not modified.
 
-- Test 1 results: `test1_v2.zip`
-- Test 2 results: `test2_v2_hard.zip`
-- Both tests, all 840 records: `v2_all_results.jsonl` (field `test` = `standard` or `hard`)
+> **Superseded.** These intermediate protocol-v2 tests are not used in the revised manuscript
+> (see `results/README.md`).
+
+- Test 1 records: `results/v2/`
+- Test 2 records: `results/v2_hard/`
 
 ---
 

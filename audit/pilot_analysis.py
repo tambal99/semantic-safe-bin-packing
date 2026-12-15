@@ -2,7 +2,7 @@
 paired comparisons. Writes into results/phase01/:
   pilot_raw.jsonl                 all pilot records (+ scenario, model)
   pilot_results.csv               one row per episode (all outcomes, incl. failures)
-  candidate_diagnostics.jsonl     one row per processed object (Task B)
+  candidate_diagnostics.jsonl     one row per processed object
   pilot_summary.json              aggregates used in next_steps.md
 """
 import csv
@@ -72,7 +72,7 @@ with open(OUT / "pilot_results.csv", "w", newline="") as f:
     keys = sorted({k for x in rows for k in x}, key=lambda k: list(rows[0]).index(k) if k in rows[0] else 99)
     w = csv.DictWriter(f, fieldnames=keys); w.writeheader(); w.writerows(rows)
 
-# ---------------- candidate diagnostics (Task B)
+# ---------------- candidate diagnostics
 DS = {"kitchen_hard_ycb": "IR-BPP-Kitchen-Stress", "opa_standard": "OPA-Full-Stress"}
 diag_rows = []
 for r in recs:

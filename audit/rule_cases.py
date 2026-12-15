@@ -1,4 +1,4 @@
-"""Task A/H: synthetic boundary cases for every implemented rule and metric.
+"""Synthetic boundary cases for every implemented rule and metric.
 
 Each case builds a small scene of axis-aligned boxes, runs the IMPLEMENTED code
 (get_5side_context + check_hard_rules / all_rule_violations for L1, the legacy SCS,
@@ -225,7 +225,7 @@ def cases():
     return out
 
 
-# ---- L2 trigger (Task H) ----------------------------------------------------------------
+# ---- L2 trigger ----------------------------------------------------------------
 def l2_trigger(s1, s2, p1, p2):
     """Implemented rule (packer._pack_single): |s1 - s2| <= 0.05 AND ||p1 - p2|| >= 0.05 m."""
     return abs(s1 - s2) <= 0.05 and float(np.linalg.norm(np.array(p1) - np.array(p2))) >= 0.05

@@ -17,7 +17,7 @@ def one(path):
     return path, len(parts), round(time.time() - t, 1)
 
 if __name__ == "__main__":
-    MM = json.load(open(REPO / "results/phase01/mesh_map.json"))
+    MM = {k: __import__("os").path.expandvars(v) for k, v in json.load(open(REPO / "results/phase01/mesh_map.json")).items()}  # paths use $SEMPACK_DATA / $SEMPACK_CACHE
     paths = sorted(set(MM.values()), key=lambda q: Path(q).stat().st_size)
     with Pool(int(sys.argv[1]) if len(sys.argv) > 1 else 4) as pool:
         for i, (pth, n, t) in enumerate(pool.imap_unordered(one, paths)):
