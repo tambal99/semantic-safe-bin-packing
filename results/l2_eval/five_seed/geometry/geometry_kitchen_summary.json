@@ -1,0 +1,124 @@
+{
+ "tolerance_m": 0.002,
+ "container_m": [
+  0.32,
+  0.32,
+  0.2
+ ],
+ "groups": {
+  "IR-BPP-Kitchen-Stress|DBLF_L0": {
+   "episodes": 2.0,
+   "objects": 41.0,
+   "box_overlapping_pairs": 57.0,
+   "contact": 45.0,
+   "within_tolerance": 12.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L0_ORIENT": {
+   "episodes": 2.0,
+   "objects": 41.0,
+   "box_overlapping_pairs": 49.0,
+   "contact": 40.0,
+   "within_tolerance": 9.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L1": {
+   "episodes": 2.0,
+   "objects": 41.0,
+   "box_overlapping_pairs": 51.0,
+   "contact": 42.0,
+   "within_tolerance": 9.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "IR-BPP-Kitchen-Stress|META_L3_CTX_DET": {
+   "episodes": 2.0,
+   "objects": 38.0,
+   "box_overlapping_pairs": 42.0,
+   "contact": 33.0,
+   "within_tolerance": 9.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "IR-BPP-Kitchen-Stress|META_L4_CTX_DET": {
+   "episodes": 2.0,
+   "objects": 38.0,
+   "box_overlapping_pairs": 34.0,
+   "contact": 23.0,
+   "within_tolerance": 11.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "IR-BPP-Kitchen-Stress|DBLF_L2_CTX_LLM": {
+   "episodes": 2.0,
+   "objects": 40.0,
+   "box_overlapping_pairs": 48.0,
+   "contact": 37.0,
+   "within_tolerance": 11.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "IR-BPP-Kitchen-Stress|META_L3_CTX_LLM": {
+   "episodes": 2.0,
+   "objects": 38.0,
+   "box_overlapping_pairs": 54.0,
+   "contact": 49.0,
+   "within_tolerance": 5.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "IR-BPP-Kitchen-Stress|META_L4_CTX_LLM": {
+   "episodes": 2.0,
+   "objects": 38.0,
+   "box_overlapping_pairs": 40.0,
+   "contact": 37.0,
+   "within_tolerance": 3.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "IR-BPP-Kitchen-Stress|FIRSTFIT_L0": {
+   "episodes": 5.0,
+   "objects": 83.0,
+   "box_overlapping_pairs": 108.0,
+   "contact": 90.0,
+   "within_tolerance": 18.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "IR-BPP-Kitchen-Stress|HM_L0": {
+   "episodes": 5.0,
+   "objects": 110.0,
+   "box_overlapping_pairs": 144.0,
+   "contact": 122.0,
+   "within_tolerance": 22.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "IR-BPP-Kitchen-Stress|FIRSTFIT_L1": {
+   "episodes": 5.0,
+   "objects": 89.0,
+   "box_overlapping_pairs": 95.0,
+   "contact": 74.0,
+   "within_tolerance": 21.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "IR-BPP-Kitchen-Stress|HM_L1": {
+   "episodes": 5.0,
+   "objects": 102.0,
+   "box_overlapping_pairs": 118.0,
+   "contact": 103.0,
+   "within_tolerance": 15.0,
+   "episodes_with_confirmed": 0.0
+  },
+  "IR-BPP-Kitchen-Stress|FIRSTFIT_L2_CTX_LLM": {
+   "episodes": 5.0,
+   "objects": 87.0,
+   "box_overlapping_pairs": 95.0,
+   "contact": 70.0,
+   "within_tolerance": 24.0,
+   "confirmed_penetration": 1.0,
+   "max_confirmed_mm": 2.3721601029492723,
+   "episodes_with_confirmed": 1.0
+  },
+  "IR-BPP-Kitchen-Stress|HM_L2_CTX_LLM": {
+   "episodes": 5.0,
+   "objects": 98.0,
+   "box_overlapping_pairs": 108.0,
+   "contact": 96.0,
+   "within_tolerance": 12.0,
+   "episodes_with_confirmed": 0.0
+  }
+ }
+}
