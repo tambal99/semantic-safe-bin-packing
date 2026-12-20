@@ -1,5 +1,5 @@
 dataset,config,object_steps,mean_s_per_object,p95_s_per_object,calls_per_object,mean_latency_per_call_s,p95_latency_per_call_s
-Kitchen-Hard+YCB,DBLF_L1,90,0.108,0.345,0.0,n/a (no calls),n/a (no calls)
-Kitchen-Hard+YCB,DBLF_L2_CTX_LLM,90,0.752,0.831,0.0333,18.82,39.82
-OPA-standard,DBLF_L1,90,5.778,18.671,0.0,n/a (no calls),n/a (no calls)
-OPA-standard,DBLF_L2_CTX_LLM,90,15.195,34.061,0.0444,13.07,26.82
+Kitchen-Hard+YCB,DBLF_L1,90,0.108,0.344,0.0,n/a (no calls),n/a (no calls)
+Kitchen-Hard+YCB,DBLF_L2_CTX_LLM,90,0.752,0.759,0.0333,18.82,36.73
+OPA-standard,DBLF_L1,90,5.778,18.479,0.0,n/a (no calls),n/a (no calls)
+OPA-standard,DBLF_L2_CTX_LLM,90,15.195,33.572,0.0444,13.07,24.54

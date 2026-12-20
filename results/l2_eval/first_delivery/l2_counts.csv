@@ -1,7 +1,7 @@
-dataset,seed,steps,steps_ge2_safe,steps_only_A,steps_no_safe,l2_triggers,valid_llm_choices,chose_B,agree_with_ctx_det,retries,fallbacks,model_versions,prompt_version,prompt_sha256_16_distinct
-Kitchen-Hard+YCB,0,30,19,0,11,1,1,0,1,0,0,gemini-4-neon,contextual_v1,1
-Kitchen-Hard+YCB,1,30,17,1,12,0,0,0,0,0,0,,,0
-Kitchen-Hard+YCB,2,30,17,3,10,2,2,1,0,0,0,gemini-4-neon,contextual_v1,2
-OPA-standard,0,30,21,1,8,2,2,1,2,0,0,gemini-4-neon,contextual_v1,2
-OPA-standard,1,30,17,0,13,2,2,2,2,0,0,gemini-4-neon,contextual_v1,2
-OPA-standard,2,30,18,0,12,0,0,0,0,0,0,,,0
+dataset,seed,steps,steps_ge2_safe,steps_score_gap_le_0p05,close_score_but_dist_lt_5cm,steps_only_A,steps_no_safe,l2_triggers,valid_llm_choices,chose_B,agree_with_ctx_det,retries,fallbacks,model_versions,prompt_version,prompt_sha256_16_distinct
+Kitchen-Hard+YCB,0,30,19,10,9,0,11,1,1,0,1,0,0,gemini-4-neon,contextual_v1,1
+Kitchen-Hard+YCB,1,30,17,12,12,1,12,0,0,0,0,0,0,,,0
+Kitchen-Hard+YCB,2,30,17,11,9,3,10,2,2,1,0,0,0,gemini-4-neon,contextual_v1,2
+OPA-standard,0,30,21,17,15,1,8,2,2,1,2,0,0,gemini-4-neon,contextual_v1,2
+OPA-standard,1,30,17,15,13,0,13,2,2,2,2,0,0,gemini-4-neon,contextual_v1,2
+OPA-standard,2,30,18,10,10,0,12,0,0,0,0,0,0,,,0

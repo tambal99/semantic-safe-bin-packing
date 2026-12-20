@@ -46,8 +46,10 @@ No fallback occurred.
 | OPA | 2 | 18 | 0 | 0 | 0 | 0 | 0 |
 
 Totals:
-- **Triggers:** 7 in 180 object steps, from 108 steps with two safe candidates. The trigger rarely fires,
-  because a DBLF score gap ≤ 0.05 requires almost the same height (100·z term).
+- **Triggers:** 7 in 180 object steps. 109 steps had two safe candidates; in 75 of them the DBLF score gap
+  was ≤ 0.05, and 68 of these 75 failed the 5 cm separation requirement (A and B were close neighbours).
+  The separation condition, not the score gap, is what limits L2 calls (columns
+  `steps_score_gap_le_0p05` and `close_score_but_dist_lt_5cm` in `l2_counts.csv`).
 - **Model choices:** B in 4 of 7 calls. The model agreed with the contextual DET in 5 of 7.
 - **Tokens:** 6,342 in, 864 out and 13,623 thinking, about $0.24 at $3 / $15 per 1M tokens.
 
@@ -73,13 +75,13 @@ Fragile falls/escapes as counts over packed fragile objects (L1 → L2):
 With three batches and 7 calls in total, these differences come from two or three individual decisions. They
 do not show that L2 improves on L1.
 
-## Timing (`l2_timing.csv`; per input object, including skipped objects and steps without a call; robot motion and the final simulation are excluded)
+## Timing (`l2_timing.csv`; P95 = numpy linear percentile, as in the manuscript timing table; per input object, including skipped objects and steps without a call; robot motion and the final simulation are excluded)
 | Scenario | Config | Mean s/object | P95 s/object | Calls/object | Mean (P95) latency per call |
 |---|---|---|---|---|---|
-| Kitchen | L1 | 0.11 | 0.35 | 0 | n/a (no calls) |
-| Kitchen | L2 | 0.75 | 0.83 | 0.033 | 18.8 s (39.8 s) |
-| OPA | L1 | 5.78 | 18.67 | 0 | n/a (no calls) |
-| OPA | L2 | 15.20 | 34.06 | 0.044 | 13.1 s (26.8 s) |
+| Kitchen | L1 | 0.11 | 0.34 | 0 | n/a (no calls) |
+| Kitchen | L2 | 0.75 | 0.76 | 0.033 | 18.8 s (36.7 s) |
+| OPA | L1 | 5.78 | 18.48 | 0 | n/a (no calls) |
+| OPA | L2 | 15.20 | 33.57 | 0.044 | 13.1 s (24.5 s) |
 
 **Caveat on the OPA timing.** The L2 runs were the first OPA runs after the geometry caches were rebuilt on this
 machine, and they ran in parallel with other jobs. OPA seed 2 has placements identical to L1 and no model call, yet it took
@@ -109,3 +111,10 @@ stage and is not used.
 | `raw/` | Full run records (placements, diagnostics, decision logs with prompts), run metadata |
 | `geometry/` | Independent geometry audit |
 | `logs/`, `settings/` | Run logs, flags and the prompt example |
+
+## Corrections (after an independent check of commit cb784a6)
+- Steps with two safe candidates: **109**, not 108 (summation error in the first version of this note).
+- `l2_episodes.csv`: the L2 rows are now labelled `pair_level=L2, selector=ctx_llm` (previously `control/none`,
+  because the generic table builder did not know the new configuration).
+- P95 values now use the same definition as the manuscript timing table (numpy linear interpolation);
+  previously a nearest-rank P95 was used. Means and all performance results are unchanged.

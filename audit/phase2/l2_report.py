@@ -11,14 +11,15 @@ No metric is recomputed: every value is read from the run_benchmark records.
 """
 import csv, json, sys
 from statistics import mean
+import numpy as np
 from build_pilot_tables import row, DS
 
 L1, L2 = "DBLF_L1", "DBLF_L2_CTX_LLM"
 
 
 def p95(v):
-    v = sorted(v)
-    return v[min(len(v) - 1, int(round(0.95 * (len(v) - 1))))] if v else None
+    # same definition as the manuscript timing table (make_manuscript_tables.py): numpy linear interpolation
+    return float(np.percentile(v, 95)) if v else None
 
 
 def write(path, rows):
@@ -38,6 +39,8 @@ def main():
     for k in keys:
         a, b = l1[k], l2[k]
         ra, rb = row(a), row(b)
+        ra.update(pair_level="L1", selector="none")         # L1: no selector
+        rb.update(pair_level="L2", selector="ctx_llm")      # L2: contextual LLM tie-break
         eps += [ra, rb]
         diag = b.get("diagnostics") or []
         dl = b.get("llm_decisions") or []
@@ -45,6 +48,11 @@ def main():
         counts.append({
             "dataset": DS[k[0]], "seed": k[1], "steps": len(diag),
             "steps_ge2_safe": sum(1 for d in diag if d.get("l2_n_safe") == 2),
+            "steps_score_gap_le_0p05": sum(1 for d in diag if d.get("l2_n_safe") == 2
+                                           and d.get("l2_score_gap", 1) <= 0.05 + 1e-9),
+            "close_score_but_dist_lt_5cm": sum(1 for d in diag if d.get("l2_n_safe") == 2
+                                               and d.get("l2_score_gap", 1) <= 0.05 + 1e-9
+                                               and not d.get("l2_trigger")),
             "steps_only_A": sum(1 for d in diag if d.get("l2_n_safe") == 1),
             "steps_no_safe": sum(1 for d in diag if not d.get("placed")),
             "l2_triggers": len(trig),
