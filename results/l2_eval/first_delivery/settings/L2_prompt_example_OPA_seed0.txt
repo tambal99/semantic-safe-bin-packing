@@ -1,0 +1,22 @@
+model: gemini-4-neon (model_version reported: gemini-4-neon)
+prompt_version: contextual_v1  sha256[:16]: f8dd48610f9ffb08
+item: Mug_56e92fcf  choice: A  contextual DET: A
+
+You choose ONE placement for an object in a robotic bin-packing task.
+Every candidate below has already passed geometric feasibility (no collision, fully inside the bin)
+and the mandatory safety rules, so any choice is admissible. Choose the candidate that gives the best
+overall result for the packed bin. Relevant goals (they can conflict - weigh them using the data):
+- Semantic safety: a sharp object should not touch (within 3 cm, any side including above/below)
+  a fragile object (fragility > 0.7) or a rollable object; an object heavier than 1 kg should not rest
+  on a fragile object; the total load on a support should stay within its estimated capacity
+  (remaining_margin_kg < 0 means the estimate is exceeded).
+- Physical stability: larger support area, centre well inside the support region, lateral support.
+- Compactness: a lower top height leaves room for the objects that follow.
+All properties are estimates, not measurements; geometric relations are approximated with bounding
+boxes. A null value means unknown - do not assume it is safe.
+
+OBJECT: {"id":"Mug_56e92fcf","mass_kg":0.5,"material":"ceramic","fragility":0.85,"fragile":true,"sharp":false,"rollable":false,"load_capacity_kg_estimate":0.5,"admissible_rotations":4}
+
+CANDIDATES: {"A":{"source":"DBLF","rank":1,"rot_id":0,"pose_min_corner_m":[0.08,0.0,0.0],"bottom_z_m":0.0,"top_z_m":0.085,"packing_max_height_after_m":0.085,"neighbours":[{"relation":"-x","gap_m":0.008,"contact_area_cm2":51.6,"id":"Tomato_017e5dfc","known":true,"fragility":0.85,"fragile":true,"sharp":false,"rollable":true,"material":"organic","max_load_kg":0.2}],"lateral_supports":{"count":2,"sides":{"-y":{"by":"wall","gap_m":0.0},"-x":{"by":"Tomato_017e5dfc","gap_m":0.008}}},"support":{"type":"floor","supports":[],"support_area_ratio":1.0,"centre_margin_m":0.038},"approximations":"box-based contacts; centre of mass = box centre; equal load sharing"},"B":{"source":"DBLF","rank":2,"rot_id":3,"pose_min_corner_m":[0.0,0.08,0.0],"bottom_z_m":0.0,"top_z_m":0.085,"packing_max_height_after_m":0.085,"neighbours":[],"lateral_supports":{"count":1,"sides":{"-x":{"by":"wall","gap_m":0.0}}},"support":{"type":"floor","supports":[],"support_area_ratio":1.0,"centre_margin_m":0.038},"approximations":"box-based contacts; centre of mass = box centre; equal load sharing"}}
+
+Reply ONLY with JSON: {"choice": "<candidate ID>", "reason": "<one sentence citing the data>"}

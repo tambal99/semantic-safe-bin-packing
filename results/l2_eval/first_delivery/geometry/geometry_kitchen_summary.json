@@ -1,0 +1,18 @@
+{
+ "tolerance_m": 0.002,
+ "container_m": [
+  0.32,
+  0.32,
+  0.2
+ ],
+ "groups": {
+  "IR-BPP-Kitchen-Stress|DBLF_L2_CTX_LLM": {
+   "episodes": 3.0,
+   "objects": 57.0,
+   "box_overlapping_pairs": 63.0,
+   "contact": 53.0,
+   "within_tolerance": 10.0,
+   "episodes_with_confirmed": 0.0
+  }
+ }
+}

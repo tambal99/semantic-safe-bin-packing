@@ -1,0 +1,6 @@
+<REPO>/src/semantic_packing/geometry/solid.py:84: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  T = torch.as_tensor(tri, device=dev, dtype=torch.float64)
+IR-BPP-Kitchen-Stress|DBLF_L2_CTX_LLM seed 0 2s
+IR-BPP-Kitchen-Stress|DBLF_L2_CTX_LLM seed 1 4s
+IR-BPP-Kitchen-Stress|DBLF_L2_CTX_LLM seed 2 5s
+done 10

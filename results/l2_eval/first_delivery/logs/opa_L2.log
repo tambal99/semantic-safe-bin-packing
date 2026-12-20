@@ -1,0 +1,3027 @@
+LLM check: ok=True OK.
+<ROBOT>/.venv/lib/python3.11/site-packages/trimesh/triangles.py:302: RuntimeWarning: divide by zero encountered in divide
+  center_mass = integrated[1:4] / volume
+<ROBOT>/.venv/lib/python3.11/site-packages/trimesh/triangles.py:302: RuntimeWarning: invalid value encountered in divide
+  center_mass = integrated[1:4] / volume
+OPA Loader initialized: <WORK>/data/opa_dataset (subset=None, max_per_class=1)
+
+============================================================
+Loading OPA Dataset (all variants per class)
+============================================================
+   [cm] knife: 0.289×0.066×0.033m  3.079kg
+  Knife_00613a37  (00613a37109548a9)
+   [dm] knife: 0.041×0.200×0.022m  0.461kg
+  Knife_24ade829  (24ade8295ad54611)
+   [cm] knife: 0.128×0.018×0.004m  0.037kg
+  Knife_30e088cb  (30e088cb487b47fe)
+   [dm] knife: 0.188×0.017×0.392m  3.888kg
+  Knife_7a974cb6  (7a974cb6f38c483e)
+   [cm] knife: 0.020×0.091×0.011m  0.046kg
+  Knife_94db219c  (94db219c31574290)
+   [cm] fork: 0.063×0.109×0.064m  1.640kg
+  Fork_047d421f  (047d421fa2044bdb)
+   [dm] fork: 0.044×0.045×0.448m  3.726kg
+  Fork_1332dcaf  (1332dcafbe5448a6)
+   Scaling: original 16151.75 -> target 0.3m (x0.0000)
+   [smart_scale] fork: 0.300×0.062×0.225m  5.000kg
+  Fork_306cb512  (306cb51250224815)
+   [cm] fork: 0.015×0.121×0.010m  0.059kg
+  Fork_39dd6225  (39dd6225eae9439f)
+   [mm] fork: 0.045×0.040×0.083m  0.190kg
+  Fork_c18cd11d  (c18cd11d917f4090)
+   [cm] spoon: 0.078×0.019×0.010m  0.042kg
+  Spoon_02c0dd0a  (02c0dd0a4a9f4e7f)
+   [cm] spoon: 0.019×0.077×0.013m  0.070kg
+  Spoon_4c7cd232  (4c7cd232cb7d4d75)
+   [cm] spoon: 0.036×0.178×0.015m  0.257kg
+  Spoon_59086023  (590860231989457a)
+   [dm] spoon: 0.200×0.018×0.066m  0.608kg
+  Spoon_e6823583  (e6823583dbca4d21)
+   [dm] mug: 0.248×0.199×0.200m  5.000kg
+  Mug_0166cd30  (0166cd3012284d0c)
+   [mm] mug: 0.080×0.015×0.016m  0.010kg
+  Mug_22eba4ae  (22eba4ae92fd429b)
+   [cm] mug: 0.077×0.107×0.085m  0.528kg
+  Mug_56e92fcf  (56e92fcf38dc45ba)
+   [cm] mug: 0.100×0.089×0.034m  0.123kg
+  Mug_8673add9  (8673add97f1144c6)
+   [dm] mug: 0.196×0.276×0.149m  5.000kg
+  Mug_c363504d  (c363504df73f4120)
+   [m] bowl: 0.310×0.133×0.300m  5.000kg
+  Bowl_0d82cbd4  (0d82cbd4aa44404b)
+   [mm] bowl: 0.565×0.575×0.040m  5.000kg
+  Bowl_31cfa404  (31cfa4047fbd4742)
+   [mm] bowl: 0.100×0.098×0.091m  0.555kg
+  Bowl_37823374  (3782337418fd48b2)
+   [cm] bowl: 0.063×0.047×0.061m  0.078kg
+  Bowl_4800e31e  (4800e31e40584ccb)
+   [dm] bowl: 0.422×0.307×0.422m  5.000kg
+  Bowl_4de5e01d  (4de5e01d5c46492b)
+   [cm] plate: 0.108×0.011×0.256m  0.349kg
+  Plate_0287751e  (0287751e95534929)
+   [cm] plate: 0.048×0.033×0.078m  0.068kg
+  Plate_052d76ff  (052d76ff8adc4887)
+   [cm] plate: 0.100×0.030×0.100m  0.122kg
+  Plate_351d724e  (351d724e9f054cd3)
+   [dm] plate: 0.257×0.015×0.257m  0.064kg
+  Plate_d2219bd6  (d2219bd6937b4e06)
+   [mm] plate: 0.199×0.183×0.046m  0.938kg
+  Plate_d5f9587e  (d5f9587e275d4bde)
+   [cm] cup: 0.073×0.073×0.073m  0.142kg
+  Cup_40e14910  (40e14910f4614d9a)
+   [dm] cup: 0.154×0.200×0.154m  2.116kg
+  Cup_609aed8d  (609aed8d9cb84df5)
+   [dm] cup: 0.154×0.154×0.229m  2.422kg
+  Cup_89938b8e  (89938b8ecedf4ab8)
+   [cm] cup: 0.072×0.069×0.129m  0.192kg
+  Cup_8a74ad02  (8a74ad02a98b4e83)
+   [mm] cup: 0.186×0.226×0.219m  4.165kg
+  Cup_b829b92c  (b829b92c917c498a)
+   Scaling: original 1708.58 -> target 0.3m (x0.0002)
+   [smart_scale] wine glass: 0.118×0.300×0.118m  1.967kg
+  Wine_Glass_018dab01  (018dab01b3194931)
+   [dm] wine glass: 0.164×0.164×0.421m  5.000kg
+  Wine_Glass_03673365  (0367336574904207)
+   [dm] wine glass: 0.286×0.286×0.585m  5.000kg
+  Wine_Glass_0772bd24  (0772bd240afb4595)
+   [cm] wine glass: 0.034×0.072×0.034m  0.036kg
+  Wine_Glass_6a035d21  (6a035d2105c64cbe)
+   [dm] wine glass: 0.270×0.533×0.270m  5.000kg
+  Wine_Glass_851aaf35  (851aaf35f79b457f)
+   [dm] bottle: 0.262×0.575×0.262m  5.000kg
+  Bottle_06db9266  (06db9266713247fa)
+   [dm] bottle: 0.055×0.055×0.105m  0.141kg
+  Bottle_0c101570  (0c101570f9b14d0f)
+   [cm] bottle: 0.026×0.074×0.219m  0.123kg
+  Bottle_26733e51  (26733e519ffb4933)
+   [cm] bottle: 0.127×0.474×0.127m  3.159kg
+  Bottle_c3de7f8b  (c3de7f8b092e4092)
+   [cm] bottle: 0.040×0.466×0.040m  0.244kg
+  Bottle_efbc8da1  (efbc8da1b1c2411d)
+   [cm] candle: 0.053×0.141×0.067m  0.089kg
+  Candle_04e4354b  (04e4354b5c5048a6)
+   [cm] candle: 0.103×0.026×0.066m  0.027kg
+  Candle_30256f20  (30256f207c5e4500)
+   [m] candle: 0.173×0.175×0.087m  0.349kg
+  Candle_847d5c24  (847d5c24a19847f3)
+   [cm] candle: 0.175×0.207×0.175m  1.901kg
+  Candle_d9f66a5f  (d9f66a5fd1394542)
+   [cm] candle: 0.025×0.127×0.025m  0.025kg
+  Candle_fa6c8234  (fa6c823459404713)
+   Scaling: original 1236.91 -> target 0.3m (x0.0002)
+   [smart_scale] fig: 0.264×0.300×0.040m  0.053kg
+  Fig_8ec6c29f  (8ec6c29fcfc34f58)
+   Scaling: original 1781.28 -> target 0.3m (x0.0002)
+   [smart_scale] fig: 0.300×0.204×0.083m  0.357kg
+  Fig_af8d7467  (af8d7467c8264bc7)
+   Scaling: original 1504.50 -> target 0.3m (x0.0002)
+   [smart_scale] fig: 0.300×0.218×0.063m  0.064kg
+  Fig_b5b6f83f  (b5b6f83f6c6442e9)
+   [dm] fig: 0.092×0.095×0.109m  0.164kg
+  Fig_f7fadf43  (f7fadf43cedb4f83)
+   Scaling: original 1000.00 -> target 0.3m (x0.0003)
+   [smart_scale] fig: 0.299×0.300×0.299m  4.701kg
+  Fig_fde4ceab  (fde4ceab6eb645a2)
+   [cm] apple: 0.100×0.075×0.056m  0.075kg
+  Apple_3ce1f250  (3ce1f25066bf497f)
+   [mm] apple: 0.179×0.164×0.200m  1.203kg
+  Apple_4e05c41f  (4e05c41fd5c14f84)
+   [dm] apple: 0.208×0.222×0.204m  1.949kg
+  Apple_5948de67  (5948de6770a5491e)
+   [dm] apple: 0.120×0.030×0.150m  0.165kg
+  Apple_5fcf38f9  (5fcf38f9a98945e7)
+   [mm] apple: 0.130×0.090×0.052m  0.038kg
+  Apple_7b8302b8  (7b8302b818b742fa)
+   [cm] banana: 0.107×0.046×0.020m  0.015kg
+  Banana_0238adfc  (0238adfcca3e4727)
+   [m] banana: 0.304×0.144×0.070m  0.352kg
+  Banana_03c53bd7  (03c53bd7f7644377)
+   [mm] banana: 0.226×0.134×0.052m  0.282kg
+  Banana_49a9b8df  (49a9b8df2a364a42)
+   [cm] banana: 0.017×0.101×0.028m  0.009kg
+  Banana_ade2b59f  (ade2b59ff37c4405)
+   [cm] banana: 0.030×0.038×0.071m  0.012kg
+  Banana_ff9fb3fc  (ff9fb3fc5bfa4fa1)
+   Scaling: original 1619686.03 -> target 0.3m (x0.0000)
+   [smart_scale] orange: 0.300×0.267×0.260m  3.748kg
+  Orange_0318b84b  (0318b84b37804cd2)
+   [dm] orange: 0.231×0.236×0.468m  4.248kg
+  Orange_035c9c52  (035c9c52469e476f)
+   [cm] orange: 0.118×0.118×0.020m  0.110kg
+  Orange_68524112  (685241120ef4496d)
+   [dm] orange: 0.058×0.046×0.143m  0.063kg
+  Orange_c9925caf  (c9925cafa2684506)
+   [dm] orange: 0.184×0.200×0.177m  1.315kg
+  Orange_d4b6090d  (d4b6090d1e8e4247)
+   [m] strawberry: 0.042×0.044×0.063m  0.021kg
+  Strawberry_00380c3f  (00380c3f5cf548c9)
+   [dm] strawberry: 0.200×0.006×0.200m  0.032kg
+  Strawberry_06c6f236  (06c6f236b7c74c85)
+   [dm] strawberry: 0.519×0.518×0.562m  5.000kg
+  Strawberry_1e81e965  (1e81e965fbba41ba)
+   [m] strawberry: 0.191×0.052×0.188m  0.391kg
+  Strawberry_549897d7  (549897d7b43c490e)
+   [cm] strawberry: 0.200×0.302×0.200m  2.005kg
+  Strawberry_b2304708  (b23047086bb54eb7)
+   [mm] lemon: 0.318×0.245×0.245m  3.443kg
+  Lemon_1fbade86  (1fbade868cbb40a6)
+   [dm] lemon: 0.414×0.288×0.200m  4.703kg
+  Lemon_558bab97  (558bab97e1b4404a)
+   [mm] lemon: 0.308×0.200×0.200m  2.256kg
+  Lemon_59138070  (5913807043744e27)
+   [m] lemon: 0.550×0.458×0.457m  5.000kg
+  Lemon_5afaf3ae  (5afaf3ae0c6d496e)
+   [dm] lemon: 0.401×0.580×0.402m  5.000kg
+  Lemon_b2e5732d  (b2e5732dd9584e57)
+   [cm] tomato: 0.112×0.141×0.090m  0.237kg
+  Tomato_017e5dfc  (017e5dfc6d0d4c12)
+   [cm] tomato: 0.113×0.113×0.108m  0.282kg
+  Tomato_017eaa0c  (017eaa0c64f749df)
+   [cm] tomato: 0.225×0.058×0.212m  0.338kg
+  Tomato_0419bd83  (0419bd8379344124)
+   [mm] tomato: 0.200×0.200×0.200m  2.072kg
+  Tomato_a83251eb  (a83251eb76fb44d5)
+   [mm] tomato: 0.208×0.176×0.312m  1.281kg
+  Tomato_e0b55969  (e0b559690e384fc0)
+   [cm] bread: 0.023×0.016×0.091m  0.005kg
+  Bread_0222b2e4  (0222b2e45aa64d21)
+   [dm] bread: 0.364×0.083×0.143m  0.557kg
+  Bread_03cc1e92  (03cc1e92bbdc4d44)
+   [cm] bread: 0.038×0.027×0.128m  0.013kg
+  Bread_3dc1e779  (3dc1e779dee34dc9)
+   [m] bread: 0.131×0.041×0.124m  0.088kg
+  Bread_c2f9b76e  (c2f9b76e6b184138)
+   [dm] bread: 0.590×0.214×0.377m  3.191kg
+  Bread_c32ef4a9  (c32ef4a9fc9d479c)
+   [dm] cookie: 0.195×0.113×0.196m  0.417kg
+  Cookie_00880e30  (00880e3095534192)
+   [mm] cookie: 0.110×0.020×0.087m  0.005kg
+  Cookie_04441342  (04441342ab4247a8)
+   [dm] cookie: 0.403×0.248×0.442m  4.751kg
+  Cookie_56cd6b67  (56cd6b67cb70411c)
+   [dm] cookie: 0.200×0.200×0.129m  0.626kg
+  Cookie_c2a7c16b  (c2a7c16b8cdb483f)
+   [mm] cookie: 0.080×0.073×0.020m  0.016kg
+  Cookie_e5c60c13  (e5c60c1375924968)
+   [dm] doughnut: 0.324×0.200×0.448m  3.026kg
+  Doughnut_1df7f3b3  (1df7f3b3ce3c444c)
+   [dm] doughnut: 0.330×0.135×0.331m  1.800kg
+  Doughnut_309c1d95  (309c1d959ae84fd1)
+   [dm] doughnut: 0.210×0.213×0.270m  1.232kg
+  Doughnut_33d98be6  (33d98be6ffc84acb)
+   [dm] doughnut: 0.182×0.079×0.200m  0.361kg
+  Doughnut_b4d50597  (b4d50597ef97453f)
+   [dm] doughnut: 0.189×0.200×0.249m  0.876kg
+  Doughnut_f454bca8  (f454bca8383044f2)
+   [dm] cake: 0.219×0.228×0.219m  1.339kg
+  Cake_0002c6ea  (0002c6eafa154e8b)
+   [m] cake: 0.235×0.103×0.235m  0.668kg
+  Cake_01e6aa06  (01e6aa0666a64738)
+   [dm] cake: 0.303×0.303×0.166m  1.319kg
+  Cake_03e84c43  (03e84c43e4994bfc)
+   [cm] cake: 0.047×0.085×0.056m  0.006kg
+  Cake_71ac952c  (71ac952cbbc644c8)
+   [m] cake: 0.168×0.155×0.106m  0.305kg
+  Cake_b51c7c04  (b51c7c0437bb4fb4)
+   [dm] vase: 0.264×0.277×0.255m  5.000kg
+  Vase_04bef8e5  (04bef8e589524b8c)
+   [cm] vase: 0.170×0.038×0.156m  0.249kg
+  Vase_057589dc  (057589dce19147cb)
+   [m] vase: 0.130×0.232×0.130m  1.485kg
+  Vase_2509e000  (2509e00082b047c4)
+   [dm] vase: 0.200×0.255×0.200m  4.884kg
+  Vase_5ae05087  (5ae0508720f84273)
+   [dm] vase: 0.280×0.201×0.222m  1.097kg
+  Vase_b70633c7  (b70633c767274ae6)
+   [dm] pot: 0.140×0.229×0.181m  5.000kg
+  Pot_01146261  (01146261d288473f)
+   [m] pot: 0.188×0.078×0.079m  3.870kg
+  Pot_057934f9  (057934f97c4042e0)
+   [dm] pot: 0.384×0.365×0.384m  5.000kg
+  Pot_16ebf152  (16ebf15281a34764)
+   [dm] pot: 0.200×0.127×0.200m  5.000kg
+  Pot_a27b5683  (a27b5683a13d4ead)
+   [cm] pot: 0.146×0.103×0.263m  5.000kg
+  Pot_d75e06c3  (d75e06c3ff8f44f9)
+   [mm] pan: 0.100×0.046×0.017m  0.339kg
+  Pan_3b897495  (3b8974956355439a)
+   [dm] pan: 0.146×0.100×0.133m  4.956kg
+  Pan_47c4277a  (47c4277a3e414b90)
+   [cm] pan: 0.093×0.019×0.159m  0.733kg
+  Pan_ad932414  (ad93241454534401)
+   [cm] pan: 0.402×0.241×0.042m  5.000kg
+  Pan_b5e7351d  (b5e7351d46154411)
+   [mm] pan: 0.102×0.020×0.099m  1.345kg
+  Pan_e61a6257  (e61a6257ad184791)
+   [dm] spatula: 0.014×0.200×0.068m  0.129kg
+  Spatula_5c63082a  (5c63082ac6604335)
+   [cm] spatula: 0.302×0.072×0.046m  0.278kg
+  Spatula_7e5d8eb8  (7e5d8eb8aa2943e1)
+   [dm] spatula: 0.225×0.020×0.081m  0.141kg
+  Spatula_947753ce  (947753cea4e64737)
+   [cm] spatula: 0.123×0.028×0.022m  0.050kg
+  Spatula_956a499a  (956a499a753c4a0e)
+   [mm] spatula: 0.129×0.291×0.177m  1.990kg
+  Spatula_c23d1553  (c23d1553c62e4cf6)
+   [mm] cutting board: 0.335×0.253×0.020m  0.286kg
+  Cutting_Board_8c8e0a8d  (8c8e0a8d0d344afb)
+   [mm] cutting board: 0.210×0.159×0.059m  0.052kg
+  Cutting_Board_8e7de830  (8e7de830aa974420)
+   [cm] cutting board: 0.095×0.051×0.059m  0.019kg
+  Cutting_Board_a0216d3d  (a0216d3d531d4fe5)
+   [dm] cutting board: 0.099×0.100×0.099m  0.195kg
+  Cutting_Board_c1e6ac57  (c1e6ac573c37485f)
+   [dm] cutting board: 0.416×0.026×0.598m  1.295kg
+  Cutting_Board_ce34c8bf  (ce34c8bf389d4053)
+   [cm] pitcher: 0.061×0.065×0.063m  0.071kg
+  Pitcher_0e4c1aab  (0e4c1aaba78242c4)
+   [dm] pitcher: 0.161×0.158×0.239m  2.213kg
+  Pitcher_7b911df6  (7b911df6404546a5)
+   [dm] pitcher: 0.384×0.376×0.183m  5.000kg
+  Pitcher_ccf51a37  (ccf51a3783cb4889)
+   [dm] pitcher: 0.360×0.574×0.248m  5.000kg
+  Pitcher_dd1436c8  (dd1436c813654143)
+   [mm] pitcher: 0.121×0.067×0.159m  0.456kg
+  Pitcher_f6680a5a  (f6680a5a9b5647a4)
+   [dm] teapot: 0.558×0.371×0.388m  5.000kg
+  Teapot_15141904  (15141904e5e7418e)
+   [cm] teapot: 0.222×0.130×0.131m  1.769kg
+  Teapot_3abee9e4  (3abee9e4162b433c)
+   [dm] teapot: 0.498×0.399×0.233m  5.000kg
+  Teapot_73d7b6f9  (73d7b6f9a0b7410b)
+   [dm] teapot: 0.386×0.386×0.282m  5.000kg
+  Teapot_917ca243  (917ca2439b014fcb)
+   [cm] teapot: 0.089×0.097×0.075m  0.305kg
+  Teapot_ae49e732  (ae49e732d4204f55)
+   [cm] colander: 0.272×0.230×0.231m  5.000kg
+  Colander_477068da  (477068da531c4c2c)
+   [m] colander: 0.181×0.121×0.175m  5.000kg
+  Colander_72b6d65d  (72b6d65decf04cc1)
+   [m] colander: 0.120×0.237×0.000m  0.008kg
+  Colander_7f3cd0e0  (7f3cd0e0ad2e4727)
+   [dm] colander: 0.131×0.093×0.095m  3.102kg
+  Colander_e650fec4  (e650fec43e474bab)
+   [dm] drill: 0.051×0.200×0.193m  5.000kg
+  Drill_023c84c3  (023c84c399814304)
+   [dm] drill: 0.051×0.200×0.255m  5.000kg
+  Drill_032b4472  (032b4472d1364069)
+   [mm] drill: 0.023×0.072×0.008m  0.050kg
+  Drill_18f78871  (18f788714b7c4fdd)
+   [dm] drill: 0.145×0.459×0.276m  5.000kg
+  Drill_a2ed0147  (a2ed01473ab249ac)
+   [mm] drill: 0.272×0.167×0.161m  5.000kg
+  Drill_e8695a56  (e8695a56e49b4ac0)
+   [dm] hammer: 0.122×0.230×0.035m  0.561kg
+  Hammer_035efce4  (035efce4fae54600)
+   [dm] hammer: 0.105×0.177×0.551m  5.000kg
+  Hammer_3812462c  (3812462cf5424282)
+   [cm] hammer: 0.186×0.598×0.065m  3.209kg
+  Hammer_4dfd32bb  (4dfd32bbef3943b3)
+   [dm] hammer: 0.200×0.025×0.068m  0.221kg
+  Hammer_93ac3e24  (93ac3e247f77497e)
+   [cm] hammer: 0.110×0.385×0.495m  5.000kg
+  Hammer_976b4290  (976b4290ac7f4a6d)
+   [dm] screwdriver: 0.037×0.037×0.465m  0.344kg
+  Screwdriver_2f28edff  (2f28edffa22d4fd1)
+   [cm] screwdriver: 0.080×0.480×0.080m  2.202kg
+  Screwdriver_4f129c89  (4f129c89ec6a4864)
+   [cm] screwdriver: 0.039×0.242×0.034m  0.214kg
+  Screwdriver_5cef5d36  (5cef5d36107c43df)
+   [cm] screwdriver: 0.025×0.025×0.192m  0.088kg
+  Screwdriver_c31402b4  (c31402b4cfc1401e)
+   [cm] screwdriver: 0.391×0.317×0.117m  3.942kg
+  Screwdriver_fe627250  (fe62725079ff4410)
+   [dm] scissors: 0.200×0.409×0.328m  5.000kg
+  Scissors_001d8f96  (001d8f96a18a49f2)
+   [cm] scissors: 0.142×0.005×0.106m  0.137kg
+  Scissors_0d26e1fd  (0d26e1fdc4c34f56)
+   [cm] scissors: 0.044×0.120×0.006m  0.104kg
+  Scissors_3596c955  (3596c9550d1e4a19)
+   [mm] scissors: 0.081×0.089×0.155m  0.260kg
+  Scissors_7c483413  (7c483413eab340d9)
+   [cm] scissors: 0.238×0.169×0.057m  5.000kg
+  Scissors_83649af2  (83649af2f59d49d3)
+   [m] wrench: 0.086×0.024×0.354m  4.317kg
+  Wrench_04ac24f0  (04ac24f004a24df5)
+   [dm] wrench: 0.200×0.008×0.036m  0.389kg
+  Wrench_242d37a1  (242d37a17a334d3c)
+   [cm] wrench: 0.180×0.060×0.011m  0.409kg
+  Wrench_35dda11c  (35dda11c35ba4d77)
+   [dm] wrench: 0.102×0.018×0.538m  5.000kg
+  Wrench_4b3176e4  (4b3176e4258b4e0e)
+   [cm] wrench: 0.073×0.015×0.137m  0.629kg
+  Wrench_c871c724  (c871c724955a46c1)
+   [cm] pliers: 0.087×0.463×0.027m  3.263kg
+  Pliers_00794185  (0079418517784f2b)
+   [dm] pliers: 0.019×0.183×0.429m  5.000kg
+  Pliers_0e6bc800  (0e6bc80088714c04)
+   [cm] pliers: 0.159×0.034×0.011m  0.215kg
+  Pliers_3a5c7feb  (3a5c7febda0c4a41)
+   [dm] pliers: 0.054×0.017×0.313m  1.148kg
+  Pliers_c98bd768  (c98bd7685f2644ea)
+   [mm] pliers: 0.469×0.148×0.069m  5.000kg
+  Pliers_e3757fce  (e3757fce61064938)
+   [dm] saw: 0.027×0.003×0.088m  0.005kg
+  Saw_00602ef5  (00602ef508784e53)
+   [dm] saw: 0.048×0.003×0.138m  0.019kg
+  Saw_04ad5288  (04ad5288fef14bd4)
+   [cm] saw: 0.257×0.240×0.220m  5.000kg
+  Saw_4d987792  (4d987792c92842f0)
+   [mm] saw: 0.093×0.059×0.010m  0.031kg
+  Saw_a1274c87  (a1274c875aa249c5)
+   [mm] saw: 0.094×0.005×0.058m  0.015kg
+  Saw_ed90d51a  (ed90d51ae9954635)
+   [mm] ruler: 0.061×0.006×0.023m  0.005kg
+  Ruler_0087a622  (0087a62214cd4185)
+   [cm] ruler: 0.176×0.001×0.016m  0.005kg
+  Ruler_5657ebac  (5657ebac36544373)
+   [mm] ruler: 0.045×0.044×0.130m  0.047kg
+  Ruler_91e4a821  (91e4a821c997459b)
+   [mm] ruler: 0.022×0.096×0.063m  0.017kg
+  Ruler_de691d14  (de691d14a054487e)
+   [dm] ruler: 0.061×0.061×0.061m  0.091kg
+  Ruler_e1684983  (e16849830e4c4d1a)
+   [dm] stapler: 0.102×0.470×0.112m  5.000kg
+  Stapler_0adcf177  (0adcf1771a3c4b5c)
+   [cm] stapler: 0.337×0.108×0.569m  5.000kg
+  Stapler_36c8998a  (36c8998a6cd64895)
+   [dm] stapler: 0.038×0.053×0.200m  0.429kg
+  Stapler_eb02cd20  (eb02cd20aafd4e21)
+   Scaling: original 611.74 -> target 0.3m (x0.0005)
+   [smart_scale] stapler: 0.300×0.232×0.143m  2.580kg
+  Stapler_f4895029  (f4895029d3cb415e)
+   [mm] stapler: 0.044×0.078×0.062m  0.064kg
+  Stapler_fa49952c  (fa49952caaf147dc)
+   [cm] tape: 0.094×0.060×0.011m  0.021kg
+  Tape_2159e8b2  (2159e8b27b8647dd)
+   [dm] tape: 0.139×0.233×0.243m  2.450kg
+  Tape_9b8f2241  (9b8f22416e1d4f06)
+   [mm] tape: 0.174×0.137×0.176m  1.329kg
+  Tape_c5c52334  (c5c52334712048a1)
+   [m] tape: 0.118×0.117×0.051m  0.217kg
+  Tape_d3eaa3c2  (d3eaa3c222364b41)
+   [dm] tape: 0.055×0.378×0.241m  1.861kg
+  Tape_d595b87c  (d595b87c10d8405c)
+   [m] pen: 0.275×0.161×0.135m  1.670kg
+  Pen_03166e7f  (03166e7f39484df6)
+   [mm] pen: 0.081×0.004×0.013m  0.005kg
+  Pen_0e57a865  (0e57a865bdd14911)
+   [dm] pen: 0.035×0.071×0.024m  0.005kg
+  Pen_151af3e8  (151af3e845d94202)
+   [mm] pen: 0.011×0.012×0.102m  0.005kg
+  Pen_18e3dd35  (18e3dd35bbad4774)
+   [cm] pen: 0.022×0.196×0.020m  0.019kg
+  Pen_392270b6  (392270b6df534e7f)
+   Scaling: original 1000.00 -> target 0.3m (x0.0003)
+   [smart_scale] pencil: 0.223×0.300×0.205m  1.910kg
+  Pencil_01e28cab  (01e28caba4a64c40)
+   [cm] pencil: 0.020×0.020×0.380m  0.019kg
+  Pencil_04f0887d  (04f0887da3a443ee)
+   [dm] pencil: 0.005×0.078×0.005m  0.005kg
+  Pencil_44b6c784  (44b6c784e1894345)
+   [cm] pencil: 0.016×0.013×0.095m  0.005kg
+  Pencil_5ada8b1b  (5ada8b1b8ca045d2)
+   [dm] pencil: 0.200×0.200×0.200m  1.249kg
+  Pencil_e642950d  (e642950d58964c7f)
+   [cm] eraser: 0.105×0.053×0.213m  0.433kg
+  Eraser_4e08ec17  (4e08ec177cc9464f)
+   [m] eraser: 0.228×0.053×0.081m  0.390kg
+  Eraser_5d9c4951  (5d9c4951abec46a6)
+   [dm] eraser: 0.003×0.110×0.078m  0.006kg
+  Eraser_92b7fe4f  (92b7fe4f00444d22)
+   [mm] eraser: 0.257×0.330×0.343m  1.382kg
+  Eraser_93b0b1db  (93b0b1db71574edd)
+   [mm] eraser: 0.033×0.072×0.017m  0.013kg
+  Eraser_c4e7f8a9  (c4e7f8a99136452c)
+   [cm] notebook: 0.182×0.032×0.203m  0.173kg
+  Notebook_79f30cb4  (79f30cb4af5a40c4)
+   [dm] notebook: 0.062×0.060×0.003m  0.005kg
+  Notebook_a5483e74  (a5483e74a73143cd)
+   [m] notebook: 0.274×0.028×0.182m  0.189kg
+  Notebook_e35406e6  (e35406e626264ef9)
+   [cm] notebook: 0.305×0.029×0.152m  0.219kg
+  Notebook_f4299cc4  (f4299cc43d0a4885)
+   [mm] notebook: 0.110×0.180×0.012m  0.048kg
+  Notebook_fccc83cc  (fccc83cc82484a75)
+   [mm] book: 0.102×0.102×0.062m  0.083kg
+  Book_02230deb  (02230deb5a8c4050)
+   [m] book: 0.194×0.300×0.030m  0.347kg
+  Book_0283a4e6  (0283a4e6c0364efc)
+   [dm] book: 0.105×0.160×0.019m  0.063kg
+  Book_0574df9d  (0574df9de0884e7d)
+   [mm] book: 0.138×0.045×0.048m  0.019kg
+  Book_30dddada  (30dddadabd2a4115)
+   [dm] book: 0.109×0.079×0.109m  0.189kg
+  Book_a98eb89f  (a98eb89f0f2343fe)
+   [dm] soccer ball: 0.172×0.171×0.172m  0.526kg
+  Soccer_Ball_00ad7478  (00ad7478cf0447f3)
+   [dm] soccer ball: 0.199×0.198×0.200m  0.819kg
+  Soccer_Ball_0a96f1f1  (0a96f1f19afc432b)
+   [mm] soccer ball: 0.129×0.128×0.128m  0.223kg
+  Soccer_Ball_2f77a26a  (2f77a26ab3ec4cbb)
+   [dm] soccer ball: 0.200×0.199×0.201m  0.819kg
+  Soccer_Ball_607bca1f  (607bca1f9bb2447e)
+   [dm] soccer ball: 0.200×0.200×0.201m  0.841kg
+  Soccer_Ball_e393be9a  (e393be9a47a24a7c)
+   [mm] tape measure: 0.073×0.069×0.076m  0.130kg
+  Tape_Measure_11307d06  (11307d06bb254318)
+   [mm] tape measure: 0.090×0.081×0.051m  0.151kg
+  Tape_Measure_5737180a  (5737180a77a2417a)
+   [cm] tape measure: 0.210×0.156×0.182m  0.934kg
+  Tape_Measure_95882cad  (95882cadeeef441c)
+   [cm] tape measure: 0.033×0.121×0.100m  0.070kg
+  Tape_Measure_d1d1c4b2  (d1d1c4b27f5c45a2)
+   [cm] tape measure: 0.397×0.106×0.042m  0.701kg
+  Tape_Measure_e074099f  (e074099f0ce948ac)
+   [cm] level: 0.418×0.334×0.305m  5.000kg
+  Level_51c8e8de  (51c8e8de80104877)
+   [mm] level: 0.106×0.131×0.117m  0.377kg
+  Level_5d48aad5  (5d48aad5e4b44411)
+   [mm] level: 0.104×0.084×0.058m  0.059kg
+  Level_6ab27cc4  (6ab27cc4a57946a7)
+   [cm] level: 0.239×0.174×0.205m  1.337kg
+  Level_6b38d70f  (6b38d70f3d384e7c)
+   [cm] level: 0.065×0.094×0.225m  0.262kg
+  Level_b6838aaf  (b6838aaff5c64b6e)
+   [cm] paint brush: 0.042×0.042×0.343m  0.081kg
+  Paint_Brush_55ef65b7  (55ef65b7add44d66)
+   [cm] paint brush: 0.202×0.011×0.071m  0.023kg
+  Paint_Brush_5e68e46f  (5e68e46fe7c146e2)
+   [cm] paint brush: 0.020×0.076×0.018m  0.005kg
+  Paint_Brush_87952732  (87952732b2854a61)
+   [cm] paint brush: 0.013×0.078×0.040m  0.005kg
+  Paint_Brush_bb0132a6  (bb0132a6ec3d4af9)
+   [dm] paint brush: 0.165×0.583×0.025m  0.329kg
+  Paint_Brush_f74bfe01  (f74bfe01ca1e459b)
+   Scaling: original 1125.00 -> target 0.3m (x0.0003)
+   [smart_scale] calculator: 0.233×0.300×0.019m  0.869kg
+  Calculator_054be0c3  (054be0c3f09143f3)
+   [dm] calculator: 0.071×0.187×0.071m  0.623kg
+  Calculator_17be370c  (17be370cc3174514)
+   [mm] calculator: 0.191×0.071×0.305m  1.467kg
+  Calculator_4517087c  (4517087c2557468d)
+   Scaling: original 681.16 -> target 0.3m (x0.0004)
+   [smart_scale] calculator: 0.183×0.300×0.182m  4.894kg
+  Calculator_4fc9664b  (4fc9664b36f44f10)
+   [cm] calculator: 0.052×0.119×0.008m  0.032kg
+  Calculator_85e43288  (85e43288cd4f432c)
+   [mm] detergent: 0.102×0.125×0.171m  0.408kg
+  Detergent_072fe13c  (072fe13c7a0d4081)
+   [m] detergent: 0.208×0.104×0.339m  3.181kg
+  Detergent_4401e614  (4401e6147cfa4c83)
+   [dm] detergent: 0.213×0.289×0.314m  5.000kg
+  Detergent_68a23aa7  (68a23aa70dc84a9a)
+   [cm] detergent: 0.049×0.075×0.047m  0.037kg
+  Detergent_811e2e25  (811e2e25ca914409)
+   [dm] detergent: 0.043×0.072×0.090m  0.094kg
+  Detergent_b75ebab8  (b75ebab85be94b6c)
+   [mm] shampoo: 0.054×0.061×0.117m  0.234kg
+  Shampoo_03b4dc53  (03b4dc538afb409e)
+   [cm] shampoo: 0.044×0.066×0.035m  0.026kg
+  Shampoo_2a4e2eba  (2a4e2eba857a4cbd)
+   [cm] shampoo: 0.074×0.052×0.168m  0.287kg
+  Shampoo_58a02d15  (58a02d153ab34741)
+   [dm] shampoo: 0.148×0.041×0.070m  0.239kg
+  Shampoo_96a1f471  (96a1f4716a6440fc)
+   [dm] shampoo: 0.197×0.092×0.199m  1.298kg
+  Shampoo_c67fae23  (c67fae2350d94e30)
+   [mm] soap: 0.087×0.007×0.087m  0.007kg
+  Soap_127148e2  (127148e2c75d459b)
+   [cm] soap: 0.111×0.239×0.092m  0.546kg
+  Soap_4632433d  (4632433de0934b05)
+   [cm] soap: 0.350×0.190×0.165m  4.388kg
+  Soap_528f0249  (528f0249f5d148a2)
+   [mm] soap: 0.125×0.107×0.060m  0.145kg
+  Soap_a453b2a1  (a453b2a175ee4055)
+   [mm] soap: 0.094×0.062×0.073m  0.048kg
+  Soap_b53852c2  (b53852c259fd4a98)
+   [cm] toothbrush: 0.531×0.436×0.291m  2.185kg
+  Toothbrush_2ddde85e  (2ddde85e7c1740bf)
+   [cm] toothbrush: 0.013×0.066×0.012m  0.005kg
+  Toothbrush_7b9cb39e  (7b9cb39ee5a946f5)
+   [cm] toothbrush: 0.425×0.535×0.511m  5.000kg
+  Toothbrush_920597e8  (920597e8c86a4e9f)
+   [cm] toothbrush: 0.016×0.019×0.200m  0.016kg
+  Toothbrush_c4d91f74  (c4d91f7419674673)
+   [cm] toothbrush: 0.140×0.225×0.314m  1.249kg
+  Toothbrush_f3e2ea0d  (f3e2ea0d2794455b)
+   [m] toothpaste: 0.030×0.030×0.150m  0.028kg
+  Toothpaste_109c4312  (109c4312840843a0)
+   [dm] toothpaste: 0.208×0.077×0.205m  0.312kg
+  Toothpaste_2b198a4b  (2b198a4b95084f5e)
+   [cm] toothpaste: 0.034×0.129×0.019m  0.011kg
+  Toothpaste_4fb86aec  (4fb86aec89ff44e0)
+   [cm] toothpaste: 0.096×0.044×0.022m  0.011kg
+  Toothpaste_b9b93c83  (b9b93c83af804889)
+   [dm] toothpaste: 0.126×0.045×0.037m  0.080kg
+  Toothpaste_fca3e384  (fca3e38405554873)
+   [mm] vial: 0.114×0.072×0.086m  0.453kg
+  Vial_29a88828  (29a888287df1449e)
+   [dm] vial: 0.376×0.376×0.426m  5.000kg
+  Vial_3d8de612  (3d8de612d4e442d4)
+   [dm] vial: 0.200×0.200×0.267m  3.349kg
+  Vial_c3a7aa8d  (c3a7aa8dbaac40cb)
+   [dm] vial: 0.093×0.196×0.093m  0.929kg
+  Vial_e7a4a2bf  (e7a4a2bf00fc4797)
+   [cm] medicine: 0.092×0.231×0.063m  0.495kg
+  Medicine_0dad0475  (0dad0475745c4ef5)
+   [cm] medicine: 0.360×0.150×0.150m  2.103kg
+  Medicine_4bc52e02  (4bc52e02577c4c57)
+   [dm] medicine: 0.155×0.200×0.124m  0.737kg
+  Medicine_6dfc256e  (6dfc256e90504f20)
+   [cm] medicine: 0.028×0.028×0.184m  0.037kg
+  Medicine_c5c360e2  (c5c360e292be4e8f)
+   [cm] medicine: 0.320×0.300×0.340m  5.000kg
+  Medicine_e1ef0cd1  (e1ef0cd124134ab9)
+   [dm] pill bottle: 0.209×0.217×0.210m  2.796kg
+  Pill_Bottle_3075564a  (3075564ada9e4753)
+   [dm] pill bottle: 0.517×0.393×0.393m  5.000kg
+  Pill_Bottle_a617998f  (a617998f72574da0)
+   [mm] pill bottle: 0.083×0.083×0.167m  0.320kg<ROBOT>/.venv/lib/python3.11/site-packages/trimesh/triangles.py:302: RuntimeWarning: invalid value encountered in divide
+  center_mass = integrated[1:4] / volume
+
+  Pill_Bottle_b4ac7887  (b4ac78873641461f)
+   [dm] pill bottle: 0.097×0.080×0.144m  0.294kg
+  Pill_Bottle_c5bfdf00  (c5bfdf003ead4c47)
+   [m] pill bottle: 0.327×0.376×0.333m  1.326kg
+  Pill_Bottle_c9223261  (c922326181b943eb)
+   [cm] controller: 0.097×0.034×0.060m  0.088kg
+  Controller_043dc9a9  (043dc9a9464a4a09)
+   [m] controller: 0.193×0.029×0.194m  0.459kg
+  Controller_0a7d9f70  (0a7d9f70a6774519)
+   [dm] controller: 0.416×0.134×0.100m  1.390kg
+  Controller_332c4b91  (332c4b913ca1421b)
+   [cm] controller: 0.071×0.020×0.050m  0.033kg
+  Controller_78f6b344  (78f6b3449ed5463e)
+   [cm] controller: 0.074×0.028×0.074m  0.086kg
+  Controller_bd954304  (bd954304702f4001)
+   [dm] phone: 0.171×0.342×0.034m  1.319kg
+  Phone_2094c249  (2094c2498e9846ad)
+   [m] phone: 0.186×0.301×0.235m  4.331kg
+  Phone_5c416044  (5c416044a0524172)
+   [mm] phone: 0.070×0.081×0.034m  0.060kg
+  Phone_e730b4ef  (e730b4ef77154496)
+   [dm] phone: 0.362×0.322×0.029m  1.507kg
+  Phone_e8b5f720  (e8b5f720f70d4a7d)
+   [mm] phone: 0.063×0.024×0.049m  0.019kg
+  Phone_ea423c67  (ea423c67f4db409d)
+   [cm] headphones: 0.417×0.080×0.441m  1.671kg
+  Headphones_334a59d1  (334a59d1a86f40aa)
+   [mm] headphones: 0.168×0.054×0.160m  0.389kg
+  Headphones_4c737628  (4c7376288b05447c)
+   [cm] headphones: 0.205×0.072×0.204m  0.717kg
+  Headphones_55716497  (557164977dfc49f2)
+   [cm] headphones: 0.458×0.383×0.458m  5.000kg
+  Headphones_7a093bca  (7a093bca3275487a)
+   [cm] headphones: 0.175×0.187×0.086m  0.574kg
+  Headphones_bb0a6552  (bb0a6552410e4485)
+   [cm] wallet: 0.086×0.019×0.052m  0.030kg
+  Wallet_25e82e5c  (25e82e5c50fd4a05)
+   Scaling: original 805.80 -> target 0.3m (x0.0004)
+   [smart_scale] wallet: 0.300×0.295×0.020m  0.331kg
+  Wallet_25ea4bd8  (25ea4bd81d584104)
+   [cm] wallet: 0.231×0.085×0.263m  0.911kg
+  Wallet_53ab0dbb  (53ab0dbbc5784d4f)
+   [cm] wallet: 0.063×0.087×0.009m  0.015kg
+  Wallet_ccfcc4ae  (ccfcc4ae6efa44a2)
+   [dm] wallet: 0.279×0.159×0.219m  2.139kg
+  Wallet_dbb07d13  (dbb07d13a33546f0)
+   [m] sunglasses: 0.140×0.144×0.052m  0.255kg
+  Sunglasses_00d1cb5a  (00d1cb5aa8274522)
+   [cm] sunglasses: 0.168×0.189×0.059m  0.389kg
+  Sunglasses_1b895028  (1b89502851754885)
+   [cm] sunglasses: 0.074×0.074×0.024m  0.033kg
+  Sunglasses_69d530f7  (69d530f7e6bd45b9)
+   Scaling: original 60612.07 -> target 0.3m (x0.0000)
+   [smart_scale] sunglasses: 0.291×0.300×0.056m  1.107kg
+  Sunglasses_7d9529af  (7d9529afd2604bb9)
+   [cm] sunglasses: 0.349×0.165×0.341m  2.353kg
+  Sunglasses_f8e2ff2b  (f8e2ff2b17244f6a)
+   [cm] watch: 0.251×0.414×0.515m  5.000kg
+  Watch_000f88bb  (000f88bb21164319)
+   Scaling: original 795.40 -> target 0.3m (x0.0004)
+   [smart_scale] watch: 0.157×0.267×0.300m  5.000kg
+  Watch_0c8cd630  (0c8cd63076de4f7f)
+   [mm] watch: 0.130×0.090×0.052m  0.115kg
+  Watch_7b8302b8  (7b8302b818b742fa)
+   [cm] watch: 0.089×0.486×0.023m  0.584kg
+  Watch_af31e837  (af31e83769ec495a)
+   [cm] watch: 0.065×0.094×0.225m  0.787kg
+  Watch_b6838aaf  (b6838aaff5c64b6e)
+   [cm] umbrella: 0.513×0.513×0.532m  5.000kg
+  Umbrella_123096fa  (123096fa63924cd9)
+   Scaling: original 630.14 -> target 0.3m (x0.0005)
+   [smart_scale] umbrella: 0.007×0.003×0.300m  0.005kg
+  Umbrella_6c4cdf27  (6c4cdf271285434d)
+   [dm] umbrella: 0.449×0.443×0.339m  5.000kg
+  Umbrella_bac84862  (bac8486298ab41ab)
+   [cm] umbrella: 0.047×0.069×0.047m  0.014kg
+  Umbrella_c3788fd6  (c3788fd68cc0423b)
+   [cm] umbrella: 0.060×0.062×0.069m  0.034kg
+  Umbrella_f21a2fe1  (f21a2fe135c14509)
+   [m] lighter: 0.051×0.047×0.018m  0.015kg
+  Lighter_2661cf97  (2661cf97b7c84197)
+   [cm] lighter: 0.067×0.118×0.020m  0.035kg
+  Lighter_a14fe35b  (a14fe35b864b401a)
+   [cm] lighter: 0.147×0.007×0.015m  0.005kg
+  Lighter_b8ef7ff0  (b8ef7ff0581648ab)
+   [mm] lighter: 0.026×0.010×0.083m  0.006kg
+  Lighter_e58ee4e0  (e58ee4e0ae04416e)
+   [mm] lighter: 0.020×0.107×0.087m  0.055kg
+  Lighter_faca79d0  (faca79d0e96442e0)
+   [mm] cigarettes: 0.100×0.154×0.078m  0.197kg
+  Cigarettes_0b5d6a99  (0b5d6a9919bd438e)
+   [dm] cigarettes: 0.200×0.200×0.200m  1.600kg
+  Cigarettes_73663d0f  (73663d0f60334992)
+   [mm] cigarettes: 0.506×0.256×0.139m  2.498kg
+  Cigarettes_7a890511  (7a89051127924a2b)
+   [mm] cigarettes: 0.040×0.040×0.082m  0.010kg
+  Cigarettes_9df990ed  (9df990ed741349c5)
+   [cm] cigarettes: 0.361×0.361×0.016m  0.303kg
+  Cigarettes_a20b66a6  (a20b66a6cc9a4a65)
+   [dm] spray bottle: 0.098×0.098×0.368m  1.107kg
+  Spray_Bottle_821d73fb  (821d73fb6ff2472b)
+   [dm] spray bottle: 0.092×0.096×0.330m  0.692kg
+  Spray_Bottle_889b89ea  (889b89ea39324595)
+   [dm] spray bottle: 0.262×0.147×0.490m  3.514kg
+  Spray_Bottle_ce1f5cfa  (ce1f5cfa69a74e0a)
+   [mm] spray bottle: 0.079×0.088×0.146m  0.073kg
+  Spray_Bottle_dbf5eb75  (dbf5eb754bed4d26)
+   [cm] spray bottle: 0.040×0.466×0.040m  0.139kg
+  Spray_Bottle_efbc8da1  (efbc8da1b1c2411d)
+   [cm] bleach: 0.270×0.200×0.122m  2.751kg
+  Bleach_18bf5a07  (18bf5a0776bf4742)
+   [cm] bleach: 0.051×0.034×0.306m  0.143kg
+  Bleach_204f9485  (204f94859eba43c2)
+   [mm] bleach: 0.039×0.126×0.013m  0.011kg
+  Bleach_5c7b859d  (5c7b859d166542c3)
+   [mm] bleach: 0.027×0.194×0.003m  0.006kg
+  Bleach_8cb58515  (8cb58515c55943fa)
+   [mm] bleach: 0.120×0.164×0.043m  0.257kg
+  Bleach_c9511b43  (c9511b4305c24c77)
+   [dm] perfume: 0.304×0.297×0.222m  2.590kg
+  Perfume_17aad172  (17aad172171a4a6d)
+   [mm] perfume: 0.049×0.050×0.063m  0.044kg
+  Perfume_7953e463  (7953e463523641af)
+   [mm] perfume: 0.051×0.040×0.115m  0.093kg
+  Perfume_8a9782ad  (8a9782ade2764984)
+   [dm] perfume: 0.245×0.362×0.245m  5.000kg
+  Perfume_c5d40270  (c5d4027044a740eb)
+   [cm] perfume: 0.087×0.046×0.083m  0.145kg
+  Perfume_e3e705c0  (e3e705c0e4d94395)
+
+OPA: Loaded 342 variants across 69 classes
+  LLM: gemini-4-neon
+  All 342 items from LLM cache
+  [biased_sample] 30 items: 9 fragile, 5 rollable, 3 sharp
+
+=== OPA-Full-Stress seed=0 DBLF_L2_CTX_LLM (live) ===
+<REPO>/src/semantic_packing/geometry/solid.py:84: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  T = torch.as_tensor(tri, device=dev, dtype=torch.float64)
+<ROBOT>/.venv/lib/python3.11/site-packages/trimesh/triangles.py:659: RuntimeWarning: invalid value encountered in divide
+  v = (d1[is_ab] / (d1[is_ab] - d3[is_ab])).reshape((-1, 1))
+pybullet build time: Jan 29 2025 23:17:20
+<ROBOT>/.venv/lib/python3.11/site-packages/trimesh/triangles.py:302: RuntimeWarning: invalid value encountered in divide
+  center_mass = integrated[1:4] / volume
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+
+  [DBLF (Level 2)] Packing 30 items...
+    CTX-LLM (L2) -> A (DET A): Candidate A ties B on floor support (support_area_ratio 1.0, centre_margin_m 0.038), height (packing_max_height_after_m 0.085), and semantic safety (neither Mug_56e92fcf nor Tomato_017e5dfc is sharp and the mug rests on the floor), while offering stronger lateral support (count 2 vs 1) and higher DBLF rank (1 vs 2).
+    CTX-LLM (L2) -> B (DET B): Both candidates have identical floor support and height (top_z_m 0.1 m, packing_max_height_after_m 0.172 m), but B provides 2 lateral supports (the -y wall and non-fragile Toothbrush_f3e2ea0d at 0.0 m gap) to stabilize the rollable orange, whereas A has 0 lateral supports and sits near fragile neighbours (Mug_56e92fcf at 0.85 and Strawberry_1e81e965 at 0.9 fragility).
+   Violations: 4
+      - Saw_a1274c87 (1.00kg) on Banana_ff9fb3fc
+      - Saw_a1274c87 on fragile Banana_ff9fb3fc
+      - Saw_a1274c87 (1.00kg) on Vase_057589dc
+      - Saw_a1274c87 on fragile Vase_057589dc
+   SCS: 72.7%  (16/22 items safe, 6 with bad neighbours)
+--> DBLF_L2_CTX_LLM: U=91.4 Num=22 Viol=4 SCS=72.7 Stab=72.7 wall=356.3s
+<ROBOT>/.venv/lib/python3.11/site-packages/trimesh/triangles.py:302: RuntimeWarning: divide by zero encountered in divide
+  center_mass = integrated[1:4] / volume
+  [biased_sample] 30 items: 14 fragile, 4 rollable, 3 sharp
+
+=== OPA-Full-Stress seed=1 DBLF_L2_CTX_LLM (live) ===
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+
+  [DBLF (Level 2)] Packing 30 items...
+    CTX-LLM (L2) -> B (DET B): Both candidates have identical floor support (support_area_ratio 1.0, centre_margin_m 0.02), no neighbours, and the same heights (top_z_m 0.124, packing_max_height_after_m 0.159), but B provides better physical stability with 1 lateral support against the -x wall (gap_m 0.0) compared to 0 for A.
+    CTX-LLM (L2) -> B (DET B): Candidate B achieves a much lower top height (0.074 m vs 0.168 m) for better compactness and stability on the floor, avoids leaning against the fragile Vase and Banana (fragility 0.85) as in A, and safely borders the sharp Fork since the plastic Shampoo is neither fragile (0.25) nor rollable.
+   Violations: 0
+   SCS: 58.8%  (10/17 items safe, 7 with bad neighbours)
+--> DBLF_L2_CTX_LLM: U=84.3 Num=17 Viol=0 SCS=58.8 Stab=94.1 wall=130.9s
+  [biased_sample] 30 items: 11 fragile, 4 rollable, 3 sharp
+
+=== OPA-Full-Stress seed=2 DBLF_L2_CTX_LLM (live) ===
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/6690c41a757dd3a5_3238118_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/6690c41a757dd3a5_3238118_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/6690c41a757dd3a5_3238118.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  49% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  49% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  49% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  49% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  55% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  55% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  55% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  55% ] Subdivision level 3  25%
+ 15% [ Approximate Convex Decomposition  55% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  55% ] Subdivision level 3  75%
+ 15% [ Approximate Convex Decomposition  75% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  75% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  75% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  75% ] Subdivision level 4  13%
+ 15% [ Approximate Convex Decomposition  75% ] Subdivision level 4  25%
+ 15% [ Approximate Convex Decomposition  75% ] Subdivision level 4  38%
+ 15% [ Approximate Convex Decomposition  75% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  75% ] Subdivision level 4  63%
+ 15% [ Approximate Convex Decomposition  75% ] Subdivision level 4  75%
+ 15% [ Approximate Convex Decomposition  75% ] Subdivision level 4  88%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 4 100%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 5   8%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 5  17%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 5  25%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 5  33%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 5  42%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 5  50%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 5  58%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 5  67%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 5  75%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 5  83%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 5  92%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5 100%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6   6%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  11%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  17%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  22%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  28%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  33%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  39%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  44%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  50%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  56%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  61%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  67%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  72%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  78%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  83%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  89%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  94%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6 100%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7   3%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7   6%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7   8%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  11%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  14%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  17%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  19%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  22%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  25%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  28%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  31%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  33%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  36%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  39%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  42%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  44%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  47%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  50%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  53%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  56%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  58%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  61%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  64%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  67%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  69%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  72%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  75%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  78%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  81%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  83%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  86%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  89%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  92%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  94%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  97%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 7 100%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8   3%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8   7%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  10%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  13%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  17%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  20%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  23%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  27%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  30%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  33%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  37%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  40%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  43%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  47%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  53%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  57%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  60%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  63%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  67%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  70%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  73%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  77%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  80%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  83%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  87%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  90%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  93%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  97%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 8 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   2%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   4%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   5%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   7%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   9%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  11%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  13%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  14%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  16%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  18%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  20%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  21%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  23%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  25%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  27%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  29%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  30%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  32%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  34%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  36%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  38%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  39%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  41%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  43%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  45%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  46%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  48%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  50%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  52%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  54%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  55%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  57%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  59%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  61%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  63%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  64%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  66%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  68%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  70%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  71%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  73%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  75%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  77%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  79%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  80%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  82%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  84%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  86%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  88%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  89%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  91%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  93%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  95%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  96%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  98%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 0 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/88e7021f75e646f1_3238118_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/88e7021f75e646f1_3238118_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/88e7021f75e646f1_3238118.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  22% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  22% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  22% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  22% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  62% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  62% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  62% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  62% ] Subdivision level 3  25%
+ 15% [ Approximate Convex Decomposition  62% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  62% ] Subdivision level 3  75%
+ 15% [ Approximate Convex Decomposition  85% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  85% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  85% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  85% ] Subdivision level 4  13%
+ 15% [ Approximate Convex Decomposition  85% ] Subdivision level 4  25%
+ 15% [ Approximate Convex Decomposition  85% ] Subdivision level 4  38%
+ 15% [ Approximate Convex Decomposition  85% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  85% ] Subdivision level 4  63%
+ 15% [ Approximate Convex Decomposition  85% ] Subdivision level 4  75%
+ 15% [ Approximate Convex Decomposition  85% ] Subdivision level 4  88%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 4 100%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5   6%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  13%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  19%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  25%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  31%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  38%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  44%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  50%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  56%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  63%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  69%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  75%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  81%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  88%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  94%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5 100%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6   4%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6   8%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  12%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  15%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  19%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  23%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  27%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  31%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  35%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  38%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  42%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  46%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  50%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  54%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  58%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  62%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  65%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  69%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  73%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  77%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  81%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  85%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  88%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  92%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  96%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6 100%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7   4%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7   7%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  11%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  14%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  18%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  21%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  25%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  29%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  32%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  36%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  39%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  43%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  46%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  50%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  54%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  57%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  61%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  64%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  68%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  71%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  75%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  79%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  82%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  86%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  89%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  93%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  96%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 7 100%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8   8%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  17%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  25%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  33%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  42%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  58%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  67%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  75%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  83%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  92%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 8 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   2%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   4%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   6%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   8%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  10%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  12%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  14%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  16%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  18%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  20%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  22%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  24%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  27%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  29%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  31%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  33%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  35%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  37%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  39%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  41%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  43%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  45%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  47%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  49%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  51%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  53%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  55%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  57%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  59%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  61%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  63%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  65%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  67%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  69%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  71%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  73%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  76%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  78%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  80%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  82%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  84%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  86%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  88%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  90%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  92%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  94%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  96%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  98%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 1 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/852388251e340249_3238118_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/852388251e340249_3238118_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/852388251e340249_3238118.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 3  25%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 3  75%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 4 100%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 5  50%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 5 100%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 6  50%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6 100%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 7  50%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 7 100%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 8   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 8   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 8  50%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 8 100%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 9 100%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 10   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 10   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 10  25%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 10  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 10  75%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 10 100%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11  25%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11  75%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 11 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   7%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  14%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  21%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  29%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  36%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  43%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  50%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  57%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  64%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  71%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  79%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  86%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  93%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 2 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/dfc6f2be8bb6846c_3238118_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/dfc6f2be8bb6846c_3238118_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/dfc6f2be8bb6846c_3238118.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  48% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  48% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  48% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  48% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 3  25%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 3  75%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 4  17%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 4  33%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 4  67%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 4  83%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 4 100%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 5  10%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 5  20%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 5  30%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 5  40%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 5  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 5  60%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 5  70%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 5  80%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 5  90%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 5 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 5 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   8%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  17%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  25%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  33%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  42%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  50%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  58%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  67%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  75%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  83%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  92%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 0 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/12119dce1a6db6d0_3238118_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/12119dce1a6db6d0_3238118_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/12119dce1a6db6d0_3238118.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  24% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  24% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  24% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  24% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  53% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  53% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  53% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  53% ] Subdivision level 3  25%
+ 15% [ Approximate Convex Decomposition  53% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  53% ] Subdivision level 3  75%
+ 15% [ Approximate Convex Decomposition  67% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  67% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  67% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  67% ] Subdivision level 4  13%
+ 15% [ Approximate Convex Decomposition  67% ] Subdivision level 4  25%
+ 15% [ Approximate Convex Decomposition  67% ] Subdivision level 4  38%
+ 15% [ Approximate Convex Decomposition  67% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  67% ] Subdivision level 4  63%
+ 15% [ Approximate Convex Decomposition  67% ] Subdivision level 4  75%
+ 15% [ Approximate Convex Decomposition  67% ] Subdivision level 4  88%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 4 100%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 5   6%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 5  13%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 5  19%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 5  25%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 5  31%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 5  38%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 5  44%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 5  50%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 5  56%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 5  63%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 5  69%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 5  75%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 5  81%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 5  88%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 5  94%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 5 100%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6   3%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6   7%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  10%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  13%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  17%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  20%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  23%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  27%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  30%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  33%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  37%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  40%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  43%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  47%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  50%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  53%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  57%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  60%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  63%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  67%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  70%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  73%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  77%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  80%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  83%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  87%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  90%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  93%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 6  97%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 6 100%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7   2%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7   4%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7   6%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7   8%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  10%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  12%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  14%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  16%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  18%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  20%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  22%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  24%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  26%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  28%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  30%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  32%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  34%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  36%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  38%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  40%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  42%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  44%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  46%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  48%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  50%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  52%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  54%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  56%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  58%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  60%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  62%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  64%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  66%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  68%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  70%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  72%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  74%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  76%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  78%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  80%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  82%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  84%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  86%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  88%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  90%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  92%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  94%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  96%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 7  98%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7 100%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8   0%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8   0%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8   2%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8   4%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8   6%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8   8%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  10%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  12%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  13%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  15%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  17%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  19%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  21%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  23%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  25%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  27%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  29%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  31%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  33%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  35%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  37%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  38%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  40%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  42%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  44%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  46%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  48%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  50%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  52%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  54%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  56%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  58%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  60%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  62%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  63%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  65%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  67%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  69%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  71%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  73%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  75%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  77%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  79%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  81%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  83%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  85%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  87%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  88%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  90%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  92%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  94%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  96%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 8  98%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 8 100%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9   2%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9   4%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9   6%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9   8%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  10%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  13%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  15%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  17%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  19%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  21%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  23%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  25%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  27%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  29%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  31%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  33%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  35%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  38%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  40%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  42%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  44%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  46%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  48%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  50%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  52%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  54%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  56%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  58%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  60%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  63%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  65%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  67%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  69%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  71%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  73%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  75%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  77%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  79%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  81%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  83%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  85%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  88%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  90%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  92%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  94%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  96%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 9  98%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 9 100%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 10   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 10   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 10   6%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 10  13%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 10  19%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 10  25%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 10  31%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 10  38%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 10  44%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 10  50%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 10  56%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 10  63%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 10  69%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 10  75%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 10  81%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 10  88%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 10  94%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 10 100%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11   8%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11  17%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11  25%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11  33%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11  42%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11  58%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11  67%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11  75%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11  83%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11  92%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 11 100%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 12   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 12   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 12  17%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 12  33%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 12  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 12  67%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 12  83%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 12 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 12 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   1%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   2%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   2%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   3%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   4%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   5%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   6%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   7%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   7%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   8%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   9%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  10%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  11%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  11%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  12%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  13%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  14%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  15%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  15%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  16%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  17%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  18%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  19%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  20%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  20%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  21%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  22%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  23%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  24%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  24%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  25%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  26%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  27%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  28%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  28%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  29%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  30%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  31%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  32%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  33%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  33%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  34%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  35%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  36%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  37%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  37%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  38%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  39%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  40%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  41%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  41%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  42%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  43%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  44%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  45%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  46%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  46%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  47%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  48%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  49%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  50%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  50%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  51%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  52%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  53%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  54%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  54%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  55%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  56%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  57%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  58%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  59%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  59%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  60%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  61%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  62%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  63%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  63%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  64%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  65%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  66%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  67%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  67%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  68%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  69%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  70%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  71%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  72%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  72%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  73%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  74%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  75%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  76%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  76%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  77%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  78%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  79%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  80%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  80%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  81%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  82%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  83%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  84%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  85%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  85%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  86%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  87%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  88%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  89%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  89%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  90%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  91%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  92%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  93%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  93%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  94%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  95%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  96%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  97%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  98%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  98%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  99%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 11 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/7392e9bd7aee9acd_3238118_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/7392e9bd7aee9acd_3238118_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/7392e9bd7aee9acd_3238118.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  51% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  51% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  51% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  51% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  72% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  72% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  72% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  72% ] Subdivision level 3  25%
+ 15% [ Approximate Convex Decomposition  72% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  72% ] Subdivision level 3  75%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 4  13%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 4  25%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 4  38%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 4  63%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 4  75%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 4  88%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4 100%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 5   7%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 5  14%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 5  21%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 5  29%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 5  36%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 5  43%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 5  50%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 5  57%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 5  64%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 5  71%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 5  79%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 5  86%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 5  93%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5 100%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 6   6%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 6  13%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 6  19%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 6  25%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 6  31%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 6  38%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 6  44%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 6  50%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 6  56%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 6  63%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 6  69%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 6  75%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 6  81%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 6  88%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 6  94%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 6 100%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7   5%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7   9%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  14%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  18%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  23%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  27%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  32%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  36%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  41%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  45%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  50%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  55%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  59%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  64%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  68%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  73%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  77%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  82%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  86%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  91%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 7  95%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 7 100%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 8   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 8   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 8  10%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 8  20%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 8  30%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 8  40%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 8  50%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 8  60%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 8  70%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 8  80%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 8  90%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8 100%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 9   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 9   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 9  25%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 9  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 9  75%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 9 100%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 10   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 10   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 10  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 10 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 10 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   2%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   5%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   7%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  10%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  12%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  14%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  17%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  19%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  21%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  24%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  26%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  29%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  31%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  33%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  36%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  38%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  40%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  43%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  45%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  48%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  50%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  52%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  55%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  57%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  60%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  62%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  64%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  67%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  69%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  71%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  74%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  76%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  79%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  81%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  83%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  86%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  88%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  90%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  93%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  95%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  98%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 0 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/ce25436eb0fd62d7_3238118_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/ce25436eb0fd62d7_3238118_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/ce25436eb0fd62d7_3238118.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1  60%
+ 15% [ Approximate Convex Decomposition  49% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  49% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  49% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  49% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  71% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  71% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  71% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  71% ] Subdivision level 3  25%
+ 15% [ Approximate Convex Decomposition  71% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  71% ] Subdivision level 3  75%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 4  17%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 4  33%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 4  67%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 4  83%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 4 100%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  13%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  25%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  38%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  50%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  63%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  75%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 5  88%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 5 100%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 6  13%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 6  25%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 6  38%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 6  50%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 6  63%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 6  75%
+ 15% [ Approximate Convex Decomposition  92% ] Subdivision level 6  88%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6 100%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7   8%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  17%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  25%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  33%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  42%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  50%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  58%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  67%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  75%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  83%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  92%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 7 100%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  13%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  25%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  38%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  63%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  75%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  88%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 8 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   4%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   8%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  12%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  16%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  20%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  24%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  28%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  32%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  36%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  40%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  44%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  48%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  52%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  56%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  60%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  64%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  68%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  72%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  76%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  80%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  84%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  88%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  92%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  96%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 0 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/2c4a891a66aefaed_3238118_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/2c4a891a66aefaed_3238118_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/2c4a891a66aefaed_3238118.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Generate convex-hulls 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/075682759eb133c3_3238118_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/075682759eb133c3_3238118_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/075682759eb133c3_3238118.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  32% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  32% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  32% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  32% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  45% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  45% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  45% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  45% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 4  25%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 4  75%
+ 15% [ Approximate Convex Decomposition  87% ] Subdivision level 4 100%
+ 15% [ Approximate Convex Decomposition  87% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  87% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  87% ] Subdivision level 5  13%
+ 15% [ Approximate Convex Decomposition  87% ] Subdivision level 5  25%
+ 15% [ Approximate Convex Decomposition  87% ] Subdivision level 5  38%
+ 15% [ Approximate Convex Decomposition  87% ] Subdivision level 5  50%
+ 15% [ Approximate Convex Decomposition  87% ] Subdivision level 5  63%
+ 15% [ Approximate Convex Decomposition  87% ] Subdivision level 5  75%
+ 15% [ Approximate Convex Decomposition  87% ] Subdivision level 5  88%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5 100%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6   6%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  13%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  19%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  25%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  31%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  38%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  44%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  50%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  56%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  63%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  69%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  75%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  81%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  88%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  94%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6 100%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7   4%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7   8%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  12%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  15%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  19%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  23%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  27%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  31%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  35%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  38%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  42%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  46%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  50%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  54%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  58%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  62%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  65%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  69%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  73%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  77%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  81%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  85%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  88%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  92%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 7  96%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 7 100%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8   5%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  10%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  15%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  20%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  25%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  30%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  35%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  40%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  45%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  55%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  60%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  65%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  70%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  75%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  80%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  85%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  90%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  95%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8 100%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 9   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 9   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 9  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 9 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 9 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   2%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   5%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   7%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  10%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  12%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  15%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  17%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  20%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  22%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  24%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  27%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  29%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  32%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  34%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  37%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  39%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  41%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  44%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  46%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  49%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  51%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  54%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  56%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  59%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  61%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  63%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  66%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  68%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  71%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  73%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  76%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  78%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  80%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  83%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  85%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  88%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  90%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  93%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  95%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  98%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 6 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/9a4d72d0c8ef36ca_3238118_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/9a4d72d0c8ef36ca_3238118_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/9a4d72d0c8ef36ca_3238118.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  22% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  22% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  22% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  22% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  57% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  57% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  57% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  57% ] Subdivision level 3  25%
+ 15% [ Approximate Convex Decomposition  57% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  57% ] Subdivision level 3  75%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 4  13%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 4  25%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 4  38%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 4  63%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 4  75%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 4  88%
+ 15% [ Approximate Convex Decomposition  80% ] Subdivision level 4 100%
+ 15% [ Approximate Convex Decomposition  80% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  80% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  80% ] Subdivision level 5  17%
+ 15% [ Approximate Convex Decomposition  80% ] Subdivision level 5  33%
+ 15% [ Approximate Convex Decomposition  80% ] Subdivision level 5  50%
+ 15% [ Approximate Convex Decomposition  80% ] Subdivision level 5  67%
+ 15% [ Approximate Convex Decomposition  80% ] Subdivision level 5  83%
+ 15% [ Approximate Convex Decomposition  84% ] Subdivision level 5 100%
+ 15% [ Approximate Convex Decomposition  84% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  84% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  84% ] Subdivision level 6  17%
+ 15% [ Approximate Convex Decomposition  84% ] Subdivision level 6  33%
+ 15% [ Approximate Convex Decomposition  84% ] Subdivision level 6  50%
+ 15% [ Approximate Convex Decomposition  84% ] Subdivision level 6  67%
+ 15% [ Approximate Convex Decomposition  84% ] Subdivision level 6  83%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 6 100%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 7  17%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 7  33%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 7  50%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 7  67%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 7  83%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 7 100%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 8 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 8 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   6%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  11%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  17%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  22%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  28%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  33%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  39%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  44%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  50%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  56%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  61%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  67%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  72%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  78%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  83%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  89%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  94%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 2 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/59b4b95d9f7abe01_3238118_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/59b4b95d9f7abe01_3238118_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/59b4b95d9f7abe01_3238118.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  58% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  58% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  58% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  58% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  83% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  83% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  83% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  83% ] Subdivision level 3  25%
+ 15% [ Approximate Convex Decomposition  83% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  83% ] Subdivision level 3  75%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 4 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 4 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  20%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  40%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  60%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  80%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 0 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/059959d47687ab39_3238118_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/059959d47687ab39_3238118_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/059959d47687ab39_3238118.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Generate convex-hulls 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/e612d8ac6e5d2a34_3238118_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/e612d8ac6e5d2a34_3238118_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/e612d8ac6e5d2a34_3238118.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  83% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  83% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  83% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  83% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 4 100%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 5  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 5 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 5 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  20%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  40%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  60%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  80%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 0 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/814b1cc8540c2671_3238118_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/814b1cc8540c2671_3238118_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/814b1cc8540c2671_3238118.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  69% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  69% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  69% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  69% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 3  25%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  79% ] Subdivision level 3  75%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 4  25%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 4  75%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 4 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 4 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  17%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  33%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  50%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  67%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  83%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 0 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+
+  [DBLF (Level 2)] Packing 30 items...
+   Violations: 0
+   SCS: 77.8%  (14/18 items safe, 4 with bad neighbours)
+--> DBLF_L2_CTX_LLM: U=99.9 Num=18 Viol=0 SCS=77.8 Stab=50.0 wall=880.6s

@@ -1,0 +1,157 @@
+LLM check: ok=True OK.
+   id2shape: 180 entries
+IRBPPLoader: kitchen (<WORK>/data/ir_bpp/kitchen)
+   Shape dirs: ['board', 'concave', 'objects']
+
+============================================================
+Loading IR-BPP kitchen
+============================================================
+
+Loaded: 120 objects from kitchen
+YCB Loader initialized: <WORK>/data/YCB_Dataset
+
+============================================================
+Loading YCB Dataset
+============================================================
+  Chips_Can
+  Master_Chef_Can
+  Cracker_Box
+  Sugar_Box
+  Tomato_Soup_Can
+  Mustard_Bottle
+  Tuna_Fish_Can
+  Pudding_Box
+  Gelatin_Box
+  Potted_Meat_Can
+  Banana
+  Strawberry
+  Apple
+  Lemon
+  Peach
+  Pear
+  Orange
+  Plum
+  Pitcher
+  Bleach_Cleanser
+  Windex_Bottle
+  Wine_Glass
+  Bowl
+  Mug
+  Sponge
+  Skillet_Lid
+  Plate
+  Fork
+  Spoon
+  Knife
+  Spatula
+  Power_Drill
+  Wood_Block
+  Scissors
+  Padlock
+  Key
+  Large_Marker
+  Small_Marker
+  Adjustable_Wrench
+  Phillips_Screwdriver
+  Flat_Screwdriver
+  046_plastic_bolt: mesh not found
+  Plastic_Nut
+  Hammer
+  Small_Clamp
+  Medium_Clamp
+  Large_Clamp
+  Extra_Large_Clamp
+  Mini_Soccer_Ball
+  Softball
+  Baseball
+  Tennis_Ball
+  Racquetball
+  Golf_Ball
+  059 Chain
+  Foam_Brick
+  Dice
+  063-A Marbles
+  063-B Marbles
+  063-c_marbles: mesh not found
+  063-D Marbles
+  063-f_marbles: mesh not found
+  065-A Cups
+  065-B Cups
+  065-C Cups
+  065-D Cups
+  065-E Cups
+  065-F Cups
+  065-G Cups
+  065-H Cups
+  065-I Cups
+  065-J Cups
+  070-A Colored Wood Blocks
+  070-B Colored Wood Blocks
+  071 Nine Hole Peg Test
+  072-A Toy Airplane
+  072-B Toy Airplane
+  072-C Toy Airplane
+  072-D Toy Airplane
+  072-E Toy Airplane
+  072-F Toy Airplane
+  072-G Toy Airplane
+  072-H Toy Airplane
+  072-I Toy Airplane
+  072-J Toy Airplane
+  072-K Toy Airplane
+  073-A Lego Duplo
+  073-B Lego Duplo
+  073-C Lego Duplo
+  073-D Lego Duplo
+  073-E Lego Duplo
+  073-F Lego Duplo
+  073-G Lego Duplo
+  073-H Lego Duplo
+  073-I Lego Duplo
+  073-J Lego Duplo
+  073-K Lego Duplo
+  073-L Lego Duplo
+  073-M Lego Duplo
+  Timer
+  Rubiks_Cube
+  processed_meshes_v3: mesh not found
+
+Loaded: 98 objects
+  LLM: gemini-4-neon
+  All 123 items from LLM cache
+  [biased_sample_hard] 30 items: 13 fragile, 3 sharp
+
+=== IR-BPP-Kitchen-Stress seed=0 DBLF_L2_CTX_LLM (live) ===
+<REPO>/src/semantic_packing/geometry/solid.py:84: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  T = torch.as_tensor(tri, device=dev, dtype=torch.float64)
+pybullet build time: Jan 29 2025 23:17:20
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+
+  [DBLF (Level 2)] Packing 30 items...
+    CTX-LLM (L2) -> A (DET A): Both candidates have identical floor support (support_area_ratio 1.0, centre_margin_m 0.08), height (top_z_m 0.045 m, packing_max_height_after_m 0.143 m), 3 lateral supports, and no semantic safety conflicts, so A is chosen for its higher DBLF rank (rank 1 vs 2) and slightly larger lateral contact area (71.9 vs 71.6 cm2).
+   Violations: 0
+   SCS: 63.2%  (12/19 items safe, 7 with bad neighbours)
+--> DBLF_L2_CTX_LLM: U=67.7 Num=19 Viol=0 SCS=63.2 Stab=68.4 wall=12.6s
+  [biased_sample_hard] 30 items: 18 fragile, 3 sharp
+
+=== IR-BPP-Kitchen-Stress seed=1 DBLF_L2_CTX_LLM (live) ===
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+
+  [DBLF (Level 2)] Packing 30 items...
+   Violations: 0
+   SCS: 66.7%  (12/18 items safe, 6 with bad neighbours)
+--> DBLF_L2_CTX_LLM: U=68.8 Num=18 Viol=0 SCS=66.7 Stab=94.4 wall=3.0s
+  [biased_sample_hard] 30 items: 15 fragile, 3 sharp
+
+=== IR-BPP-Kitchen-Stress seed=2 DBLF_L2_CTX_LLM (live) ===
+  LLM: gemini-4-neon
+  All 30 items from LLM cache
+
+  [DBLF (Level 2)] Packing 30 items...
+    CTX-LLM (L2) -> B (DET A): Both candidates have identical floor support (support_area_ratio 1.0, centre_margin_m 0.035) and height (top_z_m 0.069 m), but B provides tighter lateral support against the bin wall (gap 0.0 m) and a sturdy softball (fragility 0.05, gap 0.005 m) while avoiding A's proximity to the fragile mushroom_poisson_013 (fragility 0.85, gap 0.011 m) and sharp ycb_Knife (gap -0.024 m below).
+    CTX-LLM (L2) -> A (DET B): Both candidates have identical full floor support (support_area_ratio 1.0, centre_margin_m 0.08) and height (top_z_m 0.064, packing_max_height_after_m 0.095), so A is safer for the fragile bowl (fragility 0.85) because it substantially reduces contact overlap with the sharp ycb_Knife (5.2 cm² vs 13.6 cm² in B), outweighing B's extra lateral supports which are less critical on the floor and include a rollable 054_softball.
+   Violations: 0
+   SCS: 65.0%  (13/20 items safe, 7 with bad neighbours)
+--> DBLF_L2_CTX_LLM: U=71.2 Num=20 Viol=0 SCS=65.0 Stab=65.0 wall=52.2s

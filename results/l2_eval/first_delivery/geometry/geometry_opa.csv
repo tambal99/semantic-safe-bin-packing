@@ -1,0 +1,14 @@
+test,dataset,seed,config,stage,kind,item,magnitude_mm,class
+,OPA-Full-Stress,0,DBLF_L2_CTX_LLM,planned,pair,Tomato_017e5dfc|Cup_8a74ad02,1.54,within_tolerance
+,OPA-Full-Stress,0,DBLF_L2_CTX_LLM,planned,pair,Tomato_017e5dfc|Fork_39dd6225,1.57,within_tolerance
+,OPA-Full-Stress,0,DBLF_L2_CTX_LLM,planned,pair,Mug_56e92fcf|Toothbrush_f3e2ea0d,1.94,within_tolerance
+,OPA-Full-Stress,0,DBLF_L2_CTX_LLM,planned,pair,Fig_fde4ceab|Watch_af31e837,1.9,within_tolerance
+,OPA-Full-Stress,0,DBLF_L2_CTX_LLM,planned,pair,Soccer_Ball_00ad7478|Saw_a1274c87,1.0,within_tolerance
+,OPA-Full-Stress,0,DBLF_L2_CTX_LLM,planned,pair,Pliers_e3757fce|Controller_78f6b344,5.95,confirmed_penetration
+,OPA-Full-Stress,1,DBLF_L2_CTX_LLM,planned,pair,Hammer_93ac3e24|Pencil_04f0887d,1.43,within_tolerance
+,OPA-Full-Stress,1,DBLF_L2_CTX_LLM,planned,pair,Bread_c2f9b76e|Cup_8a74ad02,1.21,within_tolerance
+,OPA-Full-Stress,2,DBLF_L2_CTX_LLM,planned,pair,Wine_Glass_851aaf35|Scissors_0d26e1fd,8.72,ambiguous_penetration
+,OPA-Full-Stress,2,DBLF_L2_CTX_LLM,planned,pair,Apple_7b8302b8|Lemon_b2e5732d,1.75,within_tolerance
+,OPA-Full-Stress,2,DBLF_L2_CTX_LLM,planned,pair,Bowl_31cfa404|Sunglasses_f8e2ff2b,1.78,within_tolerance
+,OPA-Full-Stress,2,DBLF_L2_CTX_LLM,planned,pair,Bowl_31cfa404|Bleach_c9511b43,1.51,within_tolerance
+,OPA-Full-Stress,2,DBLF_L2_CTX_LLM,planned,pair,Tomato_0419bd83|Bottle_0c101570,1.7,within_tolerance

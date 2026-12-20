@@ -1,0 +1,11 @@
+test,dataset,seed,config,stage,kind,item,magnitude_mm,class
+,IR-BPP-Kitchen-Stress,0,DBLF_L2_CTX_LLM,planned,pair,cup_0087|bowl_67_,1.66,within_tolerance
+,IR-BPP-Kitchen-Stress,0,DBLF_L2_CTX_LLM,planned,pair,mushroom_poisson_013|063-a_marbles,1.37,within_tolerance
+,IR-BPP-Kitchen-Stress,0,DBLF_L2_CTX_LLM,planned,pair,board_10|bowl_2_,1.67,within_tolerance
+,IR-BPP-Kitchen-Stress,0,DBLF_L2_CTX_LLM,planned,pair,mushroom_poisson_003|ycb_Scissors,1.41,within_tolerance
+,IR-BPP-Kitchen-Stress,0,DBLF_L2_CTX_LLM,planned,pair,bowl_67_|orange_poisson_001,1.19,within_tolerance
+,IR-BPP-Kitchen-Stress,1,DBLF_L2_CTX_LLM,planned,pair,bowl_65_|mushroom_poisson_013,1.56,within_tolerance
+,IR-BPP-Kitchen-Stress,1,DBLF_L2_CTX_LLM,planned,pair,bowl_0062|bowl_0_,1.02,within_tolerance
+,IR-BPP-Kitchen-Stress,2,DBLF_L2_CTX_LLM,planned,pair,bowl_147_|bowl_0076,1.9,within_tolerance
+,IR-BPP-Kitchen-Stress,2,DBLF_L2_CTX_LLM,planned,pair,bowl_147_|013_apple,1.89,within_tolerance
+,IR-BPP-Kitchen-Stress,2,DBLF_L2_CTX_LLM,planned,pair,bowl_0076|tennis_ball_poisson_000,1.27,within_tolerance

@@ -7,6 +7,7 @@ metrics).
 | Folder / file | Status | Content |
 |---|---|---|
 | `phase2/` | **revised manuscript** | Stage B pilot: 66 episodes (Kitchen-Hard+YCB and OPA-standard, seeds 0–2, 11 configurations), geometry/IR-BPP/simulation audits, prompts, data manifest. Flags: protocol v2.2 (`phase2/selector_config.json`). |
+| `l2_eval/` | **revision extension (in progress)** | Contextual L2 (`DBLF_L2_CTX_LLM`) on the six Stage B batches, paired with the saved DBLF_L1 episodes (`l2_eval/first_delivery/NOTE.md`). The 66 Stage B episodes are unchanged. Further seeds and FirstFit/HM levels will be added here. |
 | `phase01/` | input to `phase2/` | Phase 0/1: data v2 preprocessing manifest, annotation agreement, rule audit, containment audit, Phase 1 pilot (tag `phase1-v2.1`). Its pilot numbers are superseded by `phase2/`. |
 | `v2/`, `v2_hard/`, `TEST1_vs_TEST2.md` | superseded | first protocol-v2 runs (relabelled data, `gemini-4-neon`, standard and hard stress sampling) before the collision validation, shortlist v2 and contextual selectors existed. Not used in the revised manuscript. |
 | `benchmark/`, `manuscript/` | superseded (previous release, protocol v1) | 420 runs with `gemini-2.5-flash-lite` and the v1 data, Tables 1–2, index η (the original submission used `gemini-2.5-flash`). Documentation: `../docs/archive/v1_release/`. Not used in the revised manuscript. |

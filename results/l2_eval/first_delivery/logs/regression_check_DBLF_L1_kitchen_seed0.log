@@ -1,0 +1,1800 @@
+   id2shape: 180 entries
+IRBPPLoader: kitchen (<WORK>/data/ir_bpp/kitchen)
+   Shape dirs: ['board', 'concave', 'objects']
+
+============================================================
+Loading IR-BPP kitchen
+============================================================
+
+Loaded: 120 objects from kitchen
+YCB Loader initialized: <WORK>/data/YCB_Dataset
+
+============================================================
+Loading YCB Dataset
+============================================================
+  Chips_Can
+  Master_Chef_Can
+  Cracker_Box
+  Sugar_Box
+  Tomato_Soup_Can
+  Mustard_Bottle
+  Tuna_Fish_Can
+  Pudding_Box
+  Gelatin_Box
+  Potted_Meat_Can
+  Banana
+  Strawberry
+  Apple
+  Lemon
+  Peach
+  Pear
+  Orange
+  Plum
+  Pitcher
+  Bleach_Cleanser
+  Windex_Bottle
+  Wine_Glass
+  Bowl
+  Mug
+  Sponge
+  Skillet_Lid
+  Plate
+  Fork
+  Spoon
+  Knife
+  Spatula
+  Power_Drill
+  Wood_Block
+  Scissors
+  Padlock
+  Key
+  Large_Marker
+  Small_Marker
+  Adjustable_Wrench
+  Phillips_Screwdriver
+  Flat_Screwdriver
+  046_plastic_bolt: mesh not found
+  Plastic_Nut
+  Hammer
+  Small_Clamp
+  Medium_Clamp
+  Large_Clamp
+  Extra_Large_Clamp
+  Mini_Soccer_Ball
+  Softball
+  Baseball
+  Tennis_Ball
+  Racquetball
+  Golf_Ball
+  059 Chain
+  Foam_Brick
+  Dice
+  063-A Marbles
+  063-B Marbles
+  063-c_marbles: mesh not found
+  063-D Marbles
+  063-f_marbles: mesh not found
+  065-A Cups
+  065-B Cups
+  065-C Cups
+  065-D Cups
+  065-E Cups
+  065-F Cups
+  065-G Cups
+  065-H Cups
+  065-I Cups
+  065-J Cups
+  070-A Colored Wood Blocks
+  070-B Colored Wood Blocks
+  071 Nine Hole Peg Test
+  072-A Toy Airplane
+  072-B Toy Airplane
+  072-C Toy Airplane
+  072-D Toy Airplane
+  072-E Toy Airplane
+  072-F Toy Airplane
+  072-G Toy Airplane
+  072-H Toy Airplane
+  072-I Toy Airplane
+  072-J Toy Airplane
+  072-K Toy Airplane
+  073-A Lego Duplo
+  073-B Lego Duplo
+  073-C Lego Duplo
+  073-D Lego Duplo
+  073-E Lego Duplo
+  073-F Lego Duplo
+  073-G Lego Duplo
+  073-H Lego Duplo
+  073-I Lego Duplo
+  073-J Lego Duplo
+  073-K Lego Duplo
+  073-L Lego Duplo
+  073-M Lego Duplo
+  Timer
+  Rubiks_Cube
+  processed_meshes_v3: mesh not found
+
+Loaded: 98 objects
+  All 123 items from LLM cache
+  [biased_sample_hard] 30 items: 13 fragile, 3 sharp
+
+=== IR-BPP-Kitchen-Stress seed=0 DBLF_L1 (replay) ===
+<REPO>/src/semantic_packing/geometry/solid.py:84: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  T = torch.as_tensor(tri, device=dev, dtype=torch.float64)
+pybullet build time: Jan 29 2025 23:17:20
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/45d32282929fa1d0_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/45d32282929fa1d0_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/45d32282929fa1d0_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+ 10% [ Voxelization 100% ] Iteration 1 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  34% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  34% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  34% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  34% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  54% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  54% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  54% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  54% ] Subdivision level 3  25%
+ 15% [ Approximate Convex Decomposition  54% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  54% ] Subdivision level 3  75%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 4  13%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 4  25%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 4  38%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 4  63%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 4  75%
+ 15% [ Approximate Convex Decomposition  88% ] Subdivision level 4  88%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 4 100%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5   6%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  13%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  19%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  25%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  31%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  38%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  44%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  50%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  56%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  63%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  69%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  75%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  81%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  88%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  94%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5 100%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  17%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  33%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  50%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  67%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  83%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 6 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 6 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   5%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  11%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  16%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  21%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  26%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  32%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  37%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  42%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  47%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  53%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  58%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  63%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  68%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  74%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  79%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  84%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  89%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  95%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 0 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/50fdde674d2d5cfe_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/50fdde674d2d5cfe_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/50fdde674d2d5cfe_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+ 10% [ Voxelization 100% ] Iteration 1 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1  75%
+ 15% [ Approximate Convex Decomposition  41% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  41% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  41% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  41% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  78% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  78% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  78% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  78% ] Subdivision level 3  25%
+ 15% [ Approximate Convex Decomposition  78% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  78% ] Subdivision level 3  75%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  13%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  25%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  38%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  63%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  75%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  88%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 4 100%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5   6%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  13%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  19%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  25%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  31%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  38%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  44%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  50%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  56%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  63%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  69%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  75%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  81%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  88%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  94%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5 100%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 6 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 6 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   6%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  12%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  18%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  24%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  29%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  35%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  41%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  47%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  53%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  59%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  65%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  71%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  76%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  82%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  88%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  94%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 0 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/eec33a172ba5addb_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/eec33a172ba5addb_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/eec33a172ba5addb_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Generate convex-hulls 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/6d1b400a09384cdc_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/6d1b400a09384cdc_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/6d1b400a09384cdc_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Generate convex-hulls 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/ffde09b969c3e9e3_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/ffde09b969c3e9e3_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/ffde09b969c3e9e3_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Generate convex-hulls 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/6e18723405fdf595_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/6e18723405fdf595_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/6e18723405fdf595_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  55% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  55% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  55% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  55% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 3  25%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  82% ] Subdivision level 3  75%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 4  13%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 4  25%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 4  38%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 4  63%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 4  75%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 4  88%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 4 100%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  13%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  25%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  38%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  50%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  63%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  75%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5  88%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 5 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 5 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   8%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  17%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  25%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  33%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  42%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  50%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  58%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  67%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  75%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  83%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  92%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 0 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/0ebf9d2f42607176_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/0ebf9d2f42607176_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/0ebf9d2f42607176_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Generate convex-hulls 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/61f3b6fb72dd2c72_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/61f3b6fb72dd2c72_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/61f3b6fb72dd2c72_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+  0% [ Voxelization  60% ] Iteration 3   0%
+  0% [ Voxelization  60% ] Iteration 3 100%
+ 10% [ Voxelization 100% ] Iteration 3 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  91% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 2 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 2 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  50%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 0 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/3e83a4f2ea902667_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/3e83a4f2ea902667_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/3e83a4f2ea902667_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  43% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  43% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  43% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  43% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  77% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  77% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  77% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  77% ] Subdivision level 3  25%
+ 15% [ Approximate Convex Decomposition  77% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  77% ] Subdivision level 3  75%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  13%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  25%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  38%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  63%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  75%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  88%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 4 100%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  13%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  25%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  38%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  50%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  63%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  75%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  88%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 5 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 5 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   8%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  17%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  25%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  33%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  42%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  50%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  58%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  67%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  75%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  83%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  92%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 0 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/d9bcb853937e2e6b_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/d9bcb853937e2e6b_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/d9bcb853937e2e6b_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Generate convex-hulls 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/d367e562d80c053e_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/d367e562d80c053e_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/d367e562d80c053e_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 2 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 2 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  50%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 0 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/87fd8c415b87d101_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/87fd8c415b87d101_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/87fd8c415b87d101_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  64% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  64% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  64% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  64% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  71% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  71% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  71% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  71% ] Subdivision level 3  25%
+ 15% [ Approximate Convex Decomposition  71% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  71% ] Subdivision level 3  75%
+ 15% [ Approximate Convex Decomposition  85% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  85% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  85% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  85% ] Subdivision level 4  25%
+ 15% [ Approximate Convex Decomposition  85% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  85% ] Subdivision level 4  75%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 4 100%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 5  25%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 5  50%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 5  75%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5 100%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  13%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  25%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  38%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  50%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  63%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  75%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  88%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 6 100%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 7  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 7 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 7 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   8%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  15%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  23%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  31%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  38%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  46%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  54%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  62%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  69%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  77%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  85%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  92%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 0 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/f313f4e4dcefe44e_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/f313f4e4dcefe44e_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/f313f4e4dcefe44e_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  71% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  71% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  71% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  71% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  80% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  80% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  80% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  80% ] Subdivision level 3  25%
+ 15% [ Approximate Convex Decomposition  80% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  80% ] Subdivision level 3  75%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  86% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 4 100%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  90% ] Subdivision level 5  50%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5 100%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 6  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 6 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 6 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  14%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  29%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  43%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  57%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  71%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  86%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 0 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/4510d32ef5e05a14_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/4510d32ef5e05a14_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/4510d32ef5e05a14_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  24% ] Subdivision level 1 100%
+ 15% [ Approximate Convex Decomposition  24% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  24% ] Subdivision level 2   0%
+ 15% [ Approximate Convex Decomposition  24% ] Subdivision level 2  50%
+ 15% [ Approximate Convex Decomposition  75% ] Subdivision level 2 100%
+ 15% [ Approximate Convex Decomposition  75% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  75% ] Subdivision level 3   0%
+ 15% [ Approximate Convex Decomposition  75% ] Subdivision level 3  25%
+ 15% [ Approximate Convex Decomposition  75% ] Subdivision level 3  50%
+ 15% [ Approximate Convex Decomposition  75% ] Subdivision level 3  75%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 3 100%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4   0%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  13%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  25%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  38%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  50%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  63%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  75%
+ 15% [ Approximate Convex Decomposition  89% ] Subdivision level 4  88%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 4 100%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5   0%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5   6%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  13%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  19%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  25%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  31%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  38%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  44%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  50%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  56%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  63%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  69%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  75%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  81%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  88%
+ 15% [ Approximate Convex Decomposition  93% ] Subdivision level 5  94%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 5 100%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6   0%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6   6%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  13%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  19%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  25%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  31%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  38%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  44%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  50%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  56%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  63%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  69%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  75%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  81%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  88%
+ 15% [ Approximate Convex Decomposition  94% ] Subdivision level 6  94%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 6 100%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 7   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 7  50%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 7 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 7 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   4%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   8%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  12%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  16%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  20%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  24%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  28%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  32%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  36%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  40%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  44%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  48%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  52%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  56%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  60%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  64%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  68%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  72%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  76%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  80%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  84%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  88%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  92%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls  96%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Iteration 0 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/70b9ed3bb673c8f5_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/70b9ed3bb673c8f5_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/70b9ed3bb673c8f5_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Generate convex-hulls 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/d62cd70542f53ac9_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/d62cd70542f53ac9_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/d62cd70542f53ac9_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Generate convex-hulls 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/4e23908d1e75a92e_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/4e23908d1e75a92e_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/4e23908d1e75a92e_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Generate convex-hulls 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/bc7eac686e1adf71_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/bc7eac686e1adf71_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/bc7eac686e1adf71_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Generate convex-hulls 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+V-HACD V2.2
+Syntax: testVHACD [options] --input infile.obj --output outfile.obj --log logfile.txt
+
+Options:
+       --input                     Wavefront .obj input file name
+       --output                    VRML 2.0 output file name
+       --log                       Log file name
+       --resolution                Maximum number of voxels generated during the voxelization stage (default=100,000, range=10,000-16,000,000)
+       --depth                     Maximum number of clipping stages. During each split stage, parts with a concavity higher than the user defined threshold are clipped according the "best" clipping plane (default=20, range=1-32)
+       --concavity                 Maximum allowed concavity (default=0.0025, range=0.0-1.0)
+       --planeDownsampling         Controls the granularity of the search for the "best" clipping plane (default=4, range=1-16)
+       --convexhullDownsampling    Controls the precision of the convex-hull generation process during the clipping plane selection stage (default=4, range=1-16)
+       --alpha                     Controls the bias toward clipping along symmetry planes (default=0.05, range=0.0-1.0)
+       --beta                      Controls the bias toward clipping along revolution axes (default=0.05, range=0.0-1.0)
+       --gamma                     Controls the maximum allowed concavity during the merge stage (default=0.00125, range=0.0-1.0)
+       --delta                     Controls the bias toward maximaxing local concavity (default=0.05, range=0.0-1.0)
+       --pca                       Enable/disable normalizing the mesh before applying the convex decomposition (default=0, range={0,1})
+       --mode                      0: voxel-based approximate convex decomposition, 1: tetrahedron-based approximate convex decomposition (default=0, range={0,1})
+       --maxNumVerticesPerCH       Controls the maximum number of triangles per convex-hull (default=64, range=4-1024)
+       --minVolumePerCH            Controls the adaptive sampling of the generated convex-hulls (default=0.0001, range=0.0-0.01)
+       --convexhullApproximation   Enable/disable approximation when computing convex-hulls (default=1, range={0,1})
+       --oclAcceleration           Enable/disable OpenCL acceleration (default=0, range={0,1})
+       --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
+       --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
+       --help                      Print usage
+
+Examples:
+       testVHACD.exe --input bunny.obj --output bunny_acd.obj --log log.txt
+
++ OpenCL (OFF)
++ Parameters
+	 input                                       <WORK>/cache/vhacd_v1/b4992cfdb628b1f1_3229821_in.obj
+	 resolution                                  200000
+	 max. depth                                  20
+	 max. concavity                              0.0025
+	 plane down-sampling                         4
+	 convex-hull down-sampling                   4
+	 alpha                                       0.05
+	 beta                                        0.05
+	 gamma                                       0.0005
+	 pca                                         0
+	 mode                                        0
+	 max. vertices per convex-hull               64
+	 min. volume to add vertices to convex-hulls 0.0001
+	 convex-hull approximation                   1
+	 OpenCL acceleration                         1
+	 OpenCL platform ID                          0
+	 OpenCL device ID                            0
+	 output                                      <WORK>/cache/vhacd_v1/b4992cfdb628b1f1_3229821_out.obj
+	 log                                         <WORK>/cache/vhacd_v1/b4992cfdb628b1f1_3229821.log
++ Load mesh
+  0% [ Voxelization  20% ] Iteration 1   0%
+  0% [ Voxelization  20% ] Iteration 1 100%
+  0% [ Voxelization  40% ] Iteration 2   0%
+  0% [ Voxelization  40% ] Iteration 2 100%
+ 10% [ Voxelization 100% ] Iteration 2 100%
+ 10% [ Compute primitive set   0% ] Convert volume to pset   0%
+ 15% [ Compute primitive set 100% ] Convert volume to pset 100%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition   0% ] Subdivision level 1   0%
+ 15% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Subdivision level 1 100%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 90% [ Approximate Convex Decomposition  95% ] Generate convex-hulls   0%
+ 95% [ Approximate Convex Decomposition 100% ] Generate convex-hulls 100%
+ 99% [ Merge Convex Hulls 100% ] Generate convex-hulls 100%
+ 99% [ Simplify convex-hulls   0% ] Simplify convex-hulls   0%
+100% [ Simplify convex-hulls 100% ] Simplify convex-hulls 100%
+  All 30 items from LLM cache
+
+  [DBLF (Level 1)] Packing 30 items...
+   Violations: 0
+   SCS: 63.2%  (12/19 items safe, 7 with bad neighbours)
+--> DBLF_L1: U=67.7 Num=19 Viol=0 SCS=63.2 Stab=68.4 wall=5.1s
+
+real	0m49.041s
+user	0m46.071s
+sys	0m1.575s
