@@ -141,6 +141,38 @@ def test_support_requires_abs_gap_below_tolerance(make_item, container):
     assert [s["id"] for s in r["support"]["supports"]] == ["touch"]
 
 
+def test_neighbours_match_scs_all_contact(make_item, container):
+    # every pair that SCS_all evaluates as in contact must be reported to the selectors, and only those
+    from semantic_packing.evaluation.scs_all import _contact, _box as sbox
+    rng = np.random.default_rng(0)
+    it = make_item("c", (0.06, 0.06, 0.06), mass=0.2)
+    cand = place("c", (0.12, 0.12, 0.06), (0.06, 0.06, 0.06))
+    props = {"c": _P(), "o": _P()}
+    n_contact = 0
+    for _ in range(3000):
+        d = rng.uniform(0.02, 0.10, 3)
+        xyz = rng.uniform(0.0, 0.22, 3) - np.array([0.0, 0.0, 0.1])
+        xyz[2] = max(0.0, xyz[2])
+        o = place("o", tuple(xyz), tuple(d))
+        r = _rec(it, cand, [o], props, container, {"c": 0.2, "o": 0.3})
+        want = _contact(sbox(cand)[1], sbox(o)[1])
+        n_contact += want
+        assert (len(r["neighbours"]) == 1) == want
+    assert n_contact > 100
+
+
+def test_knife_next_to_overlapping_cup_is_reported(make_item, container):
+    # boxes overlapping by 5 mm along x (irregular meshes): v1 reported no neighbour
+    it = make_item("knife", (0.05, 0.05, 0.05), mass=0.1)
+    cand = place("knife", (0.0, 0.0, 0.0), (0.05, 0.05, 0.05))
+    cup = place("cup", (0.045, 0.0, 0.0), (0.05, 0.05, 0.05))
+    props = {"knife": _P(sharp=True), "cup": _P(fragility=0.9)}
+    r = _rec(it, cand, [cup], props, container, {"knife": 0.1, "cup": 0.3})
+    assert [(n["id"], n["relation"]) for n in r["neighbours"]] == [("cup", "+x")]
+    obj = cx.object_record(it, props["knife"], {"knife": set()})
+    assert cx._hazards(obj, r)["sharp_fragile"] == 1
+
+
 def test_contextual_det_priorities():
     obj = {"mass_kg": 0.3, "sharp": True, "fragile": False, "rollable": False}
     def R(hz_frag, sar, lat, top):

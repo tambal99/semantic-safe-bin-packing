@@ -112,16 +112,21 @@ def candidate_record(pl, item, item_props, placements, item_properties, containe
         blo, bhi = _box(p)
         ox = _overlap_len(lo[0], hi[0], blo[0], bhi[0]); oy = _overlap_len(lo[1], hi[1], blo[1], bhi[1])
         oz = _overlap_len(lo[2], hi[2], blo[2], bhi[2])
+        # contact relation = scs_all._contact: the boxes overlap in the two other axes and the
+        # face distance along the contact axis is |d| < NEIGH_M (overlapping boxes included).
+        # v1 skipped neighbours whose boxes overlapped along the contact axis (negative gap).
         rel = None
         if ox > 0 and oy > 0:
-            if abs(lo[2] - bhi[2]) < NEIGH_M and lo[2] >= bhi[2] - NEIGH_M:
+            if abs(lo[2] - bhi[2]) < NEIGH_M:
                 rel, gap, area = "below", float(lo[2] - bhi[2]), ox * oy
-            elif abs(blo[2] - hi[2]) < NEIGH_M and blo[2] >= hi[2] - NEIGH_M:
+            elif abs(blo[2] - hi[2]) < NEIGH_M:
                 rel, gap, area = "above", float(blo[2] - hi[2]), ox * oy
-        if rel is None and oz > 0:
-            for side, g, a in (("-x", lo[0] - bhi[0], oy * oz), ("+x", blo[0] - hi[0], oy * oz),
-                               ("-y", lo[1] - bhi[1], ox * oz), ("+y", blo[1] - hi[1], ox * oz)):
-                if -1e-9 <= g < NEIGH_M and a > 0:
+        if rel is None:
+            for side, g, a, ok in (("-x", lo[0] - bhi[0], oy * oz, oy > 0 and oz > 0),
+                                   ("+x", blo[0] - hi[0], oy * oz, oy > 0 and oz > 0),
+                                   ("-y", lo[1] - bhi[1], ox * oz, ox > 0 and oz > 0),
+                                   ("+y", blo[1] - hi[1], ox * oz, ox > 0 and oz > 0)):
+                if ok and abs(g) < NEIGH_M:
                     rel, gap, area = side, float(g), a
                     break
         if rel is None:
@@ -129,7 +134,7 @@ def candidate_record(pl, item, item_props, placements, item_properties, containe
         n = {"relation": rel, "gap_m": round(gap, 3), "contact_area_cm2": round(area * 1e4, 1),
              **_props(p.item_id, item_properties, tags_of)}
         neigh.append(n)
-        if rel in ("-x", "+x", "-y", "+y") and gap < LATERAL_OBJ_M and rel not in lateral:
+        if rel in ("-x", "+x", "-y", "+y") and abs(gap) < LATERAL_OBJ_M and rel not in lateral:
             lateral[rel] = {"by": p.item_id, "gap_m": round(gap, 3)}
         if rel == "below" and abs(gap) < SUPPORT_TOL:          # same |gap| < 1 cm as SCS_all and _existing_loads
             sup.append((p, ox * oy, (max(lo[0], blo[0]), max(lo[1], blo[1]), min(hi[0], bhi[0]), min(hi[1], bhi[1]))))
@@ -236,7 +241,7 @@ def contextual_det_choice(obj, records) -> dict:
 
 
 # ───────────────────────────── contextual prompt
-PROMPT_VERSION = "contextual_v1.1"   # v1.1: direct support requires |gap| < 1 cm (v1 also counted box overlaps up to 3 cm)
+PROMPT_VERSION = "contextual_v1.2"   # v1.2: direct support requires |gap| < 1 cm; neighbours use the SCS_all contact rule (overlapping boxes included)
 
 
 def contextual_prompt(obj, records) -> str:
