@@ -639,6 +639,17 @@ class _RateLimiter:
 _GLOBAL_RL = _RateLimiter(max_calls=100)
 
 
+# Contextual L2 trigger (Eqs. 19-21). L2_EPS only absorbs floating-point error, so that a
+# score gap of exactly 0.05 and a distance of exactly 5 cm trigger a call.
+L2_TAU_SCORE = 0.05
+L2_TAU_DIST = 0.05
+L2_EPS = 1e-9
+
+
+def l2_trigger(score_gap: float, dist_m: float) -> bool:
+    return score_gap <= L2_TAU_SCORE + L2_EPS and dist_m >= L2_TAU_DIST - L2_EPS
+
+
 class LLMSelector:
     CACHE_FILE = "llm_properties_cache.json"
 
@@ -1027,6 +1038,9 @@ class UnifiedPacker:
         else:
             self.llm = LLMSelector(llm_config)
         self.selector_kind = selector
+        # Contextual L2 (DBLF_L2_CTX_*): same records, prompt and model settings as the
+        # contextual L3/L4 selectors; A/B = first two safe candidates in heuristic order.
+        self._l2_ctx = experiment_level == 2 and selector in ("ctx_llm", "ctx_det")
         self.stats = {'hard_blocks': 0, 'llm_calls': 0, 'llm_fallbacks': 0,
                       'llm_diverged': 0, 'llm_contested': 0}
 
@@ -1228,8 +1242,8 @@ class UnifiedPacker:
             passing.append((sc, rot_id, lx, ly, posZ, aabb, ctx))
             if self.experiment_level == 1:
                 break  # Level 1: first passing candidate
-            if len(passing) >= 3:
-                break  # Level 2: top-3 for LLM
+            if len(passing) >= (2 if self._l2_ctx else 3):
+                break  # Level 2: A and B (contextual L2) / top-3 (legacy L2)
 
         self._diag_coll()
         if not passing:
@@ -1240,7 +1254,11 @@ class UnifiedPacker:
             DIAG.set(shortlist_n=1, trigger="none (level 1: first passing candidate)")
             return self._make_placement(item, rot_id, lx, ly, posZ, aabb, space), shots
 
-        # Level 2: LLM tie-break when top-2 ambiguous
+        if self._l2_ctx:
+            return self._level2_ctx(passing, item, item_properties, space, shots,
+                                    placements, container)
+
+        # Level 2 (legacy, archived v1 runs): LLM tie-break when top-2 ambiguous
         eval_candidates = []
         for sc, rot_id, lx, ly, posZ, aabb, ctx in passing:
             pl = self._make_placement(item, rot_id, lx, ly, posZ, aabb, space)
@@ -1447,6 +1465,46 @@ class UnifiedPacker:
         # No LLM available → best score
         best = min(unique, key=lambda c: c[1])
         return best[0], shots
+
+    def _level2_ctx(self, passing, item, item_properties, space, shots, placements, container):
+        """Contextual L2 (Algorithm 1, Eqs. 19-21): A, B = first two safe candidates in the
+        heuristic order; the selector is called only if |psi(A) - psi(B)| <= 0.05 (raw score
+        units) AND the distance between their rotated-bounding-box minimum corners >= 0.05 m.
+        Otherwise A is placed without a call."""
+        cands = []
+        for sc, rot_id, lx, ly, posZ, aabb, ctx in passing[:2]:
+            pl = self._make_placement(item, rot_id, lx, ly, posZ, aabb, space)
+            pl._prov = {"source": self.scoring_method, "rank": len(cands) + 1, "raw_score": float(sc),
+                        "rot": int(rot_id), "cell": [int(lx), int(ly)]}
+            cands.append((pl, sc, ctx, self.scoring_method))
+        if len(cands) == 1:
+            DIAG.set(l2_n_safe=1, l2_trigger=False, l2_reason="only A", selector_invoked=False,
+                     shortlist_n=1, trigger="none (L2: single safe candidate)", chosen_index=0)
+            return cands[0][0], shots
+        (pa, sa, _, _), (pb, sb, _, _) = cands
+        gap = abs(float(sa) - float(sb))
+        dist = float(np.linalg.norm(np.array([pa.pose.x, pa.pose.y, pa.pose.z]) -
+                                    np.array([pb.pose.x, pb.pose.y, pb.pose.z])))
+        trig = l2_trigger(gap, dist)
+        DIAG.set(l2_n_safe=2, l2_score_gap=round(gap, 6), l2_dist_m=round(dist, 4), l2_trigger=trig,
+                 l2_reason=("ambiguous" if trig else
+                            ("score gap > 0.05" if gap > L2_TAU_SCORE + L2_EPS else "distance < 0.05 m")),
+                 shortlist_n=2, chosen_index=0, selector_invoked=bool(trig and self.llm),
+                 trigger=f"L2 gap={gap:.4f} dist={dist*100:.1f}cm -> {'call' if trig else 'A'}")
+        if not trig or not self.llm:
+            return pa, shots
+        self._set_selector_state(placements, container, item_properties)
+        self._diag_shortlist(cands, cands, item, item_properties, invoked=True,
+                             reason=f"L2 gap={gap:.4f} dist={dist*100:.1f}cm")
+        DIAG.set(l2_trigger=True)
+        self.stats['llm_contested'] += 1
+        n_log = len(self.llm.decision_log)
+        chosen = self.llm.choose(cands, item, item_properties, "L2")
+        self._diag_selection(cands, chosen, n_log)
+        new = self.llm.decision_log[n_log:]
+        DIAG.set(l2_attempts=(new[-1].get("attempt") if new else None),
+                 l2_fallback=bool(new and new[-1].get("fallback")))
+        return chosen, shots
 
     def _level4_v2(self, all_candidates, item, item_properties, shots, min_spread):
         """L4 with shortlist policy v2: rank-major merge (rank 1 of DBLF, FIRSTFIT, HM, then rank 2,

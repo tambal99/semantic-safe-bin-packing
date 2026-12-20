@@ -72,13 +72,18 @@ CONTROL_CONFIGS = [
     # Phase 2: information-matched contextual selectors (shared records, shortlist policy v2)
     ("META_L3_CTX_DET", "DBLF", 3, "ctx_det"), ("META_L3_CTX_LLM", "DBLF", 3, "ctx_llm"),
     ("META_L4_CTX_DET", "DBLF", 4, "ctx_det"), ("META_L4_CTX_LLM", "DBLF", 4, "ctx_llm"),
+    # L2 evaluation: contextual L2 tie-break (same records/prompt/model as L3/L4 CTX);
+    # the _DET variant is a zero-cost trigger-count / matched control
+    ("DBLF_L2_CTX_LLM", "DBLF", 2, "ctx_llm"), ("DBLF_L2_CTX_DET", "DBLF", 2, "ctx_det"),
+    ("FIRSTFIT_L2_CTX_LLM", "FIRSTFIT", 2, "ctx_llm"), ("HM_L2_CTX_LLM", "HM", 2, "ctx_llm"),
 ]
 REF5_CONTROL_CONFIGS = [("REF5_DET_MATCHED", "LLM", "det"),
                         # Phase 2: information-matched contextual selectors (shared records)
                         ("REF5_CTX_DET", "LLM", "ctx_det"), ("REF5_CTX_LLM", "LLM", "ctx_llm")]
 KNOWN_CONFIGS = ALL_CONFIGS + [c[0] for c in CONTROL_CONFIGS] + [c[0] for c in REF5_CONTROL_CONFIGS]
 LLM_CONFIGS = {"DBLF_L2", "FIRSTFIT_L2", "HM_L2", "META_L3", "META_L4", "REF5_LLM",
-               "META_L3_CTX_LLM", "META_L4_CTX_LLM", "REF5_CTX_LLM"}
+               "META_L3_CTX_LLM", "META_L4_CTX_LLM", "REF5_CTX_LLM", "DBLF_L2_CTX_LLM",
+               "FIRSTFIT_L2_CTX_LLM", "HM_L2_CTX_LLM"}
 DETERMINISTIC_CONFIGS = [c for c in ALL_CONFIGS if c not in LLM_CONFIGS]
 
 
