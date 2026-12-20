@@ -126,6 +126,21 @@ def test_support_loads_and_unknown_capacity(make_item, container):
     assert cx._hazards(obj, r)["unknown"] >= 1                        # unknown is not treated as safe
 
 
+def test_support_requires_abs_gap_below_tolerance(make_item, container):
+    # a box overlapping the candidate by 2 cm in z is a neighbour "below" but not a direct support
+    it = make_item("top", (0.1, 0.1, 0.05), mass=0.4)
+    cand = place("top", (0.0, 0.0, 0.05), (0.1, 0.1, 0.05))
+    props = {"top": _P(), "deep": _P(), "touch": _P()}
+    masses = {"top": 0.4, "deep": 1.0, "touch": 1.0}
+    deep = place("deep", (0.0, 0.0, 0.0), (0.1, 0.1, 0.07))               # top at 0.07: 20 mm overlap
+    r = _rec(it, cand, [deep], props, container, masses)
+    assert any(n["id"] == "deep" and n["relation"] == "below" for n in r["neighbours"])
+    assert r["support"]["supports"] == [] and r["support"]["type"] == "none_detected"
+    touch = place("touch", (0.0, 0.0, 0.0), (0.1, 0.1, 0.055))           # top at 0.055: 5 mm overlap
+    r = _rec(it, cand, [touch], props, container, masses)
+    assert [s["id"] for s in r["support"]["supports"]] == ["touch"]
+
+
 def test_contextual_det_priorities():
     obj = {"mass_kg": 0.3, "sharp": True, "fragile": False, "rollable": False}
     def R(hz_frag, sar, lat, top):

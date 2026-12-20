@@ -131,7 +131,7 @@ def candidate_record(pl, item, item_props, placements, item_properties, containe
         neigh.append(n)
         if rel in ("-x", "+x", "-y", "+y") and gap < LATERAL_OBJ_M and rel not in lateral:
             lateral[rel] = {"by": p.item_id, "gap_m": round(gap, 3)}
-        if rel == "below" and gap < SUPPORT_TOL:
+        if rel == "below" and abs(gap) < SUPPORT_TOL:          # same |gap| < 1 cm as SCS_all and _existing_loads
             sup.append((p, ox * oy, (max(lo[0], blo[0]), max(lo[1], blo[1]), min(hi[0], bhi[0]), min(hi[1], bhi[1]))))
     rec["neighbours"] = neigh
     rec["lateral_supports"] = {"count": len(lateral), "sides": lateral}
@@ -236,7 +236,7 @@ def contextual_det_choice(obj, records) -> dict:
 
 
 # ───────────────────────────── contextual prompt
-PROMPT_VERSION = "contextual_v1"
+PROMPT_VERSION = "contextual_v1.1"   # v1.1: direct support requires |gap| < 1 cm (v1 also counted box overlaps up to 3 cm)
 
 
 def contextual_prompt(obj, records) -> str:
