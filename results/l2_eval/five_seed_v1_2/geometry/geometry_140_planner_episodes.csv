@@ -1,0 +1,141 @@
+scenario,seed,config,source,checkpoint,objects,outside_container,contact,within_tolerance,confirmed_penetration,ambiguous_penetration,untestable,max_confirmed_mm
+IR-BPP-Kitchen-Stress,0,DBLF_L0,"unaffected Stage B, audited 21 Dec",geometry_kitchen_stageB_dblf_episodes.jsonl,24,0,30,6,0,0,0,0
+IR-BPP-Kitchen-Stress,0,DBLF_L0_ORIENT,"unaffected Stage B, audited 21 Dec",geometry_kitchen_stageB_dblf_episodes.jsonl,24,0,20,6,0,0,0,0
+IR-BPP-Kitchen-Stress,0,DBLF_L1,"unaffected Stage B, audited 21 Dec",geometry_kitchen_stageB_dblf_episodes.jsonl,19,0,13,5,0,0,0,0
+IR-BPP-Kitchen-Stress,0,DBLF_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,19,0,13,5,0,0,0,0
+IR-BPP-Kitchen-Stress,0,FIRSTFIT_L0,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,15,0,15,4,0,0,0,0
+IR-BPP-Kitchen-Stress,0,FIRSTFIT_L1,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,16,0,11,3,0,0,0,0
+IR-BPP-Kitchen-Stress,0,FIRSTFIT_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,15,0,8,3,1,0,0,2.37
+IR-BPP-Kitchen-Stress,0,HM_L0,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,24,0,23,2,0,0,0,0
+IR-BPP-Kitchen-Stress,0,HM_L1,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,22,0,17,4,0,0,0,0
+IR-BPP-Kitchen-Stress,0,HM_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,20,0,12,4,0,0,0,0
+IR-BPP-Kitchen-Stress,0,META_L3_CTX_DET,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,22,0,14,3,0,0,0,0
+IR-BPP-Kitchen-Stress,0,META_L3_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,20,0,12,4,0,0,0,0
+IR-BPP-Kitchen-Stress,0,META_L4_CTX_DET,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,18,0,8,3,0,0,0,0
+IR-BPP-Kitchen-Stress,0,META_L4_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,19,0,8,5,0,0,0,0
+IR-BPP-Kitchen-Stress,1,DBLF_L0,"unaffected Stage B, audited 21 Dec",geometry_kitchen_stageB_dblf_episodes.jsonl,19,0,28,4,0,0,0,0
+IR-BPP-Kitchen-Stress,1,DBLF_L0_ORIENT,"unaffected Stage B, audited 21 Dec",geometry_kitchen_stageB_dblf_episodes.jsonl,19,0,21,4,0,0,0,0
+IR-BPP-Kitchen-Stress,1,DBLF_L1,"unaffected Stage B, audited 21 Dec",geometry_kitchen_stageB_dblf_episodes.jsonl,18,0,18,2,0,0,0,0
+IR-BPP-Kitchen-Stress,1,DBLF_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,18,0,18,2,0,0,0,0
+IR-BPP-Kitchen-Stress,1,FIRSTFIT_L0,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,17,0,20,5,0,0,0,0
+IR-BPP-Kitchen-Stress,1,FIRSTFIT_L1,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,19,0,10,9,0,0,0,0
+IR-BPP-Kitchen-Stress,1,FIRSTFIT_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,19,0,10,9,0,0,0,0
+IR-BPP-Kitchen-Stress,1,HM_L0,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,19,0,23,4,0,0,0,0
+IR-BPP-Kitchen-Stress,1,HM_L1,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,19,0,22,2,0,0,0,0
+IR-BPP-Kitchen-Stress,1,HM_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,19,0,22,2,0,0,0,0
+IR-BPP-Kitchen-Stress,1,META_L3_CTX_DET,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,18,0,9,4,0,0,0,0
+IR-BPP-Kitchen-Stress,1,META_L3_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,19,0,16,6,0,0,0,0
+IR-BPP-Kitchen-Stress,1,META_L4_CTX_DET,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,19,0,16,7,0,0,0,0
+IR-BPP-Kitchen-Stress,1,META_L4_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,18,0,13,5,0,0,0,0
+IR-BPP-Kitchen-Stress,2,DBLF_L0,"unaffected Stage B, audited 21 Dec",geometry_kitchen_stageB_dblf_episodes.jsonl,22,0,31,5,0,0,0,0
+IR-BPP-Kitchen-Stress,2,DBLF_L0_ORIENT,"unaffected Stage B, audited 21 Dec",geometry_kitchen_stageB_dblf_episodes.jsonl,23,0,36,3,0,0,0,0
+IR-BPP-Kitchen-Stress,2,DBLF_L1,"unaffected Stage B, audited 21 Dec",geometry_kitchen_stageB_dblf_episodes.jsonl,20,0,28,3,0,0,0,0
+IR-BPP-Kitchen-Stress,2,DBLF_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,20,0,22,3,0,0,0,0
+IR-BPP-Kitchen-Stress,2,FIRSTFIT_L0,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,16,0,17,5,0,0,0,0
+IR-BPP-Kitchen-Stress,2,FIRSTFIT_L1,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,18,0,15,5,0,0,0,0
+IR-BPP-Kitchen-Stress,2,FIRSTFIT_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,18,0,12,5,0,0,0,0
+IR-BPP-Kitchen-Stress,2,HM_L0,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,24,0,25,9,0,0,0,0
+IR-BPP-Kitchen-Stress,2,HM_L1,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,22,0,27,2,0,0,0,0
+IR-BPP-Kitchen-Stress,2,HM_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,21,0,23,1,0,0,0,0
+IR-BPP-Kitchen-Stress,2,META_L3_CTX_DET,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,19,0,17,1,0,0,0,0
+IR-BPP-Kitchen-Stress,2,META_L3_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,22,0,25,0,0,0,0,0
+IR-BPP-Kitchen-Stress,2,META_L4_CTX_DET,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,19,0,22,0,0,0,0,0
+IR-BPP-Kitchen-Stress,2,META_L4_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,21,0,24,4,0,0,0,0
+IR-BPP-Kitchen-Stress,3,DBLF_L0,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,20,0,18,5,0,0,0,0
+IR-BPP-Kitchen-Stress,3,DBLF_L0_ORIENT,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,21,0,24,4,0,0,0,0
+IR-BPP-Kitchen-Stress,3,DBLF_L1,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,22,0,20,5,0,0,0,0
+IR-BPP-Kitchen-Stress,3,DBLF_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,22,0,20,5,0,0,0,0
+IR-BPP-Kitchen-Stress,3,FIRSTFIT_L0,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,17,0,18,2,0,0,0,0
+IR-BPP-Kitchen-Stress,3,FIRSTFIT_L1,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,19,0,16,2,0,0,0,0
+IR-BPP-Kitchen-Stress,3,FIRSTFIT_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,17,0,16,3,0,0,0,0
+IR-BPP-Kitchen-Stress,3,HM_L0,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,22,0,31,5,0,0,0,0
+IR-BPP-Kitchen-Stress,3,HM_L1,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,20,0,20,2,0,0,0,0
+IR-BPP-Kitchen-Stress,3,HM_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,20,0,20,2,0,0,0,0
+IR-BPP-Kitchen-Stress,3,META_L3_CTX_DET,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,22,0,23,7,0,0,0,0
+IR-BPP-Kitchen-Stress,3,META_L3_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,21,0,24,3,0,0,0,0
+IR-BPP-Kitchen-Stress,3,META_L4_CTX_DET,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,20,0,15,4,0,0,0,0
+IR-BPP-Kitchen-Stress,3,META_L4_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,18,0,13,3,1,0,0,2.19
+IR-BPP-Kitchen-Stress,4,DBLF_L0,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,21,0,27,7,0,0,0,0
+IR-BPP-Kitchen-Stress,4,DBLF_L0_ORIENT,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,20,0,16,5,0,0,0,0
+IR-BPP-Kitchen-Stress,4,DBLF_L1,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,19,0,22,4,0,0,0,0
+IR-BPP-Kitchen-Stress,4,DBLF_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,18,0,17,6,0,0,0,0
+IR-BPP-Kitchen-Stress,4,FIRSTFIT_L0,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,18,0,20,2,0,0,0,0
+IR-BPP-Kitchen-Stress,4,FIRSTFIT_L1,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,17,0,22,2,0,0,0,0
+IR-BPP-Kitchen-Stress,4,FIRSTFIT_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,18,0,24,4,0,0,0,0
+IR-BPP-Kitchen-Stress,4,HM_L0,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,21,0,20,2,0,0,0,0
+IR-BPP-Kitchen-Stress,4,HM_L1,"unaffected, first five-seed audit",five_seed_geometry_kitchen_episodes.jsonl,19,0,17,5,0,0,0,0
+IR-BPP-Kitchen-Stress,4,HM_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,18,0,19,3,0,0,0,0
+IR-BPP-Kitchen-Stress,4,META_L3_CTX_DET,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,19,0,12,8,0,0,0,0
+IR-BPP-Kitchen-Stress,4,META_L3_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,18,0,10,4,0,0,0,0
+IR-BPP-Kitchen-Stress,4,META_L4_CTX_DET,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,18,0,10,6,0,0,0,0
+IR-BPP-Kitchen-Stress,4,META_L4_CTX_LLM,v1.2 rerun,v1_2_geometry_kitchen_episodes.jsonl,18,0,17,2,0,0,0,0
+OPA-Full-Stress,0,DBLF_L0,unaffected Stage B (results/phase2/audit_raw),stageB_geometry_opa_part_dm_episodes.jsonl,22,0,35,6,1,0,0,6.94
+OPA-Full-Stress,0,DBLF_L0_ORIENT,unaffected Stage B (results/phase2/audit_raw),stageB_geometry_opa_part_dm_episodes.jsonl,21,0,45,6,0,0,0,0
+OPA-Full-Stress,0,DBLF_L1,unaffected Stage B (results/phase2/audit_raw),stageB_geometry_opa_part_dm_episodes.jsonl,22,0,34,7,0,0,0,0
+OPA-Full-Stress,0,DBLF_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,22,0,35,5,1,0,0,5.95
+OPA-Full-Stress,0,FIRSTFIT_L0,"unaffected, existing checkpoint",geometry_unaffected_opa_episodes.jsonl,20,0,35,10,1,0,0,2.42
+OPA-Full-Stress,0,FIRSTFIT_L1,"unaffected, existing checkpoint",geometry_unaffected_opa_episodes.jsonl,22,0,34,14,0,1,0,0
+OPA-Full-Stress,0,FIRSTFIT_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,22,0,44,7,0,0,0,0
+OPA-Full-Stress,0,HM_L0,"unaffected, existing checkpoint",geometry_unaffected_opa_episodes.jsonl,22,0,46,6,0,0,0,0
+OPA-Full-Stress,0,HM_L1,"unaffected, existing checkpoint",geometry_unaffected_opa_episodes.jsonl,20,0,26,5,0,0,0,0
+OPA-Full-Stress,0,HM_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,20,0,31,2,0,0,0,0
+OPA-Full-Stress,0,META_L3_CTX_DET,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,20,0,27,4,0,0,0,0
+OPA-Full-Stress,0,META_L3_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,21,0,32,5,0,0,0,0
+OPA-Full-Stress,0,META_L4_CTX_DET,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,20,0,25,5,0,0,0,0
+OPA-Full-Stress,0,META_L4_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,23,0,43,4,0,0,0,0
+OPA-Full-Stress,1,DBLF_L0,unaffected Stage B (results/phase2/audit_raw),stageB_geometry_opa_part_dm_episodes.jsonl,16,0,22,3,0,0,0,0
+OPA-Full-Stress,1,DBLF_L0_ORIENT,unaffected Stage B (results/phase2/audit_raw),stageB_geometry_opa_part_dm_episodes.jsonl,17,0,40,5,0,2,0,0
+OPA-Full-Stress,1,DBLF_L1,unaffected Stage B (results/phase2/audit_raw),stageB_geometry_opa_part_dm_episodes.jsonl,16,0,28,6,0,1,0,0
+OPA-Full-Stress,1,DBLF_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,17,0,27,2,0,0,0,0
+OPA-Full-Stress,1,FIRSTFIT_L0,"unaffected, existing checkpoint",geometry_unaffected_opa_episodes.jsonl,17,0,32,1,0,1,0,0
+OPA-Full-Stress,1,FIRSTFIT_L1,"unaffected, existing checkpoint",geometry_unaffected_opa_episodes.jsonl,17,0,30,4,0,0,0,0
+OPA-Full-Stress,1,FIRSTFIT_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,17,0,28,5,0,0,0,0
+OPA-Full-Stress,1,HM_L0,"unaffected, existing checkpoint",geometry_unaffected_opa_episodes.jsonl,20,0,27,5,0,0,0,0
+OPA-Full-Stress,1,HM_L1,"unaffected, existing checkpoint",geometry_unaffected_opa_episodes.jsonl,18,0,32,5,0,0,0,0
+OPA-Full-Stress,1,HM_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,20,0,37,7,0,0,0,0
+OPA-Full-Stress,1,META_L3_CTX_DET,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,18,0,38,2,0,0,0,0
+OPA-Full-Stress,1,META_L3_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,18,0,31,2,0,0,0,0
+OPA-Full-Stress,1,META_L4_CTX_DET,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,18,0,32,1,0,0,0,0
+OPA-Full-Stress,1,META_L4_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,18,0,27,2,0,0,0,0
+OPA-Full-Stress,2,DBLF_L0,unaffected Stage B (results/phase2/audit_raw),stageB_geometry_opa_part_dm_episodes.jsonl,16,0,20,5,0,0,0,0
+OPA-Full-Stress,2,DBLF_L0_ORIENT,unaffected Stage B (results/phase2/audit_raw),stageB_geometry_opa_part_dm_episodes.jsonl,15,0,20,5,0,0,0,0
+OPA-Full-Stress,2,DBLF_L1,unaffected Stage B (results/phase2/audit_raw),stageB_geometry_opa_part_dm_episodes.jsonl,18,0,26,4,0,1,0,0
+OPA-Full-Stress,2,DBLF_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,18,0,26,4,0,1,0,0
+OPA-Full-Stress,2,FIRSTFIT_L0,"unaffected, audited 21 Dec",geometry_unaffected_opa_rest_episodes.jsonl,19,0,36,6,0,1,0,0
+OPA-Full-Stress,2,FIRSTFIT_L1,"unaffected, existing checkpoint",geometry_unaffected_opa_episodes.jsonl,19,0,40,10,0,0,0,0
+OPA-Full-Stress,2,FIRSTFIT_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,20,0,29,10,0,0,0,0
+OPA-Full-Stress,2,HM_L0,"unaffected, existing checkpoint",geometry_unaffected_opa_episodes.jsonl,16,0,28,3,0,0,0,0
+OPA-Full-Stress,2,HM_L1,"unaffected, existing checkpoint",geometry_unaffected_opa_episodes.jsonl,16,0,24,4,0,0,0,0
+OPA-Full-Stress,2,HM_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,16,0,24,4,0,0,0,0
+OPA-Full-Stress,2,META_L3_CTX_DET,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,18,0,29,5,0,0,0,0
+OPA-Full-Stress,2,META_L3_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,19,0,32,4,0,1,0,0
+OPA-Full-Stress,2,META_L4_CTX_DET,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,17,0,22,4,1,0,0,5.9
+OPA-Full-Stress,2,META_L4_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,17,0,26,3,0,0,0,0
+OPA-Full-Stress,3,DBLF_L0,"unaffected, audited 21 Dec",geometry_unaffected_opa_rest_episodes.jsonl,21,0,57,9,0,0,0,0
+OPA-Full-Stress,3,DBLF_L0_ORIENT,"unaffected, audited 21 Dec",geometry_unaffected_opa_rest_episodes.jsonl,19,0,41,2,1,0,0,5.9
+OPA-Full-Stress,3,DBLF_L1,"unaffected, audited 21 Dec",geometry_unaffected_opa_rest_episodes.jsonl,18,0,38,1,1,0,0,5.9
+OPA-Full-Stress,3,DBLF_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,20,0,44,4,0,0,0,0
+OPA-Full-Stress,3,FIRSTFIT_L0,"unaffected, existing checkpoint",geometry_unaffected_opa_episodes.jsonl,22,0,47,13,0,2,0,0
+OPA-Full-Stress,3,FIRSTFIT_L1,"unaffected, existing checkpoint",geometry_unaffected_opa_episodes.jsonl,19,0,35,7,0,1,0,0
+OPA-Full-Stress,3,FIRSTFIT_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,19,0,35,7,0,1,0,0
+OPA-Full-Stress,3,HM_L0,"unaffected, existing checkpoint",geometry_unaffected_opa_episodes.jsonl,24,0,56,10,3,1,0,5.93
+OPA-Full-Stress,3,HM_L1,"unaffected, existing checkpoint",geometry_unaffected_opa_episodes.jsonl,20,0,37,1,0,0,0,0
+OPA-Full-Stress,3,HM_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,20,0,37,1,0,0,0,0
+OPA-Full-Stress,3,META_L3_CTX_DET,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,20,0,41,1,0,0,0,0
+OPA-Full-Stress,3,META_L3_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,19,0,27,6,0,0,0,0
+OPA-Full-Stress,3,META_L4_CTX_DET,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,19,0,38,5,0,0,0,0
+OPA-Full-Stress,3,META_L4_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,19,0,36,6,0,0,0,0
+OPA-Full-Stress,4,DBLF_L0,"unaffected, existing checkpoint",geometry_unaffected_opa_episodes.jsonl,23,0,48,6,0,1,0,0
+OPA-Full-Stress,4,DBLF_L0_ORIENT,"unaffected, existing checkpoint",geometry_unaffected_opa_episodes.jsonl,23,0,53,6,0,1,0,0
+OPA-Full-Stress,4,DBLF_L1,"unaffected, existing checkpoint",geometry_unaffected_opa_episodes.jsonl,23,0,51,5,0,2,0,0
+OPA-Full-Stress,4,DBLF_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,23,0,50,3,0,2,0,0
+OPA-Full-Stress,4,FIRSTFIT_L0,"unaffected, audited 21 Dec",geometry_unaffected_opa_rest_episodes.jsonl,23,0,54,6,0,0,0,0
+OPA-Full-Stress,4,FIRSTFIT_L1,"unaffected, audited 21 Dec",geometry_unaffected_opa_rest_episodes.jsonl,22,0,40,7,0,0,0,0
+OPA-Full-Stress,4,FIRSTFIT_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,23,0,44,6,0,0,0,0
+OPA-Full-Stress,4,HM_L0,"unaffected, audited 21 Dec",geometry_unaffected_opa_rest_episodes.jsonl,23,0,46,5,1,0,0,2.52
+OPA-Full-Stress,4,HM_L1,"unaffected, audited 21 Dec",geometry_unaffected_opa_rest_episodes.jsonl,22,0,17,8,0,0,0,0
+OPA-Full-Stress,4,HM_L2_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,22,0,18,7,0,0,0,0
+OPA-Full-Stress,4,META_L3_CTX_DET,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,23,0,36,7,0,2,0,0
+OPA-Full-Stress,4,META_L3_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,21,0,30,7,0,1,0,0
+OPA-Full-Stress,4,META_L4_CTX_DET,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,23,0,48,3,0,1,0,0
+OPA-Full-Stress,4,META_L4_CTX_LLM,v1.2 rerun,v1_2_geometry_opa_all_episodes.jsonl,22,0,26,10,0,0,0,0
