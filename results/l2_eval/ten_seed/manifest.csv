@@ -1,0 +1,9 @@
+path,machine,label
+../five_seed_v1_2/raw/fixed_v1_2_raw.jsonl,PC1,rerun_v1_2
+../five_seed_v1_2/raw/unaffected_PC1_stageB_raw.jsonl,PC1,stageB
+../five_seed_v1_2/raw/unaffected_PC1_new_raw.jsonl,PC1,new
+../five_seed_v1_2/raw/unaffected_PC2_new_raw.jsonl,PC2,new
+raw/s5_9_v1_2_PC1_raw.jsonl,PC1,rerun_v1_2
+raw/s5_9_v1_2_PC2_raw.jsonl,PC2,rerun_v1_2
+raw/s5_9_unaffected_PC1_raw.jsonl,PC1,new
+raw/s5_9_unaffected_PC2_raw.jsonl,PC2,new
