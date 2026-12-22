@@ -1,0 +1,3 @@
+OPA-Full-Stress|5|DBLF_L0: classes identical=True; pairs >1mm old=8 gpu=8; max|depth diff|=0.0 mm; max confirmed old=5.025 gpu=5.025
+OPA-Full-Stress|8|DBLF_L1: classes identical=True; pairs >1mm old=4 gpu=4; max|depth diff|=0.0 mm; max confirmed old=0.000 gpu=0.000
+OPA-Full-Stress|8|HM_L1: classes identical=True; pairs >1mm old=3 gpu=3; max|depth diff|=0.0 mm; max confirmed old=8.046 gpu=8.046

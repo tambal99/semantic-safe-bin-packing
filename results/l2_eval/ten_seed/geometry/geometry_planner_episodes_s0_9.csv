@@ -69,76 +69,76 @@ IR-BPP-Kitchen-Stress,4,META_L3_CTX_DET,five_seed_v1_2/geometry (v1.2 rerun),0,1
 IR-BPP-Kitchen-Stress,4,META_L3_CTX_LLM,five_seed_v1_2/geometry (v1.2 rerun),0,10,4,0,0,0.0
 IR-BPP-Kitchen-Stress,4,META_L4_CTX_DET,five_seed_v1_2/geometry (v1.2 rerun),0,10,6,0,0,0.0
 IR-BPP-Kitchen-Stress,4,META_L4_CTX_LLM,five_seed_v1_2/geometry (v1.2 rerun),0,17,2,0,0,0.0
-IR-BPP-Kitchen-Stress,5,DBLF_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,21,6,0,0,0
-IR-BPP-Kitchen-Stress,5,DBLF_L0_ORIENT,"ten_seed/geometry, audited 21 Dec on PC1",0,26,5,0,0,0
-IR-BPP-Kitchen-Stress,5,DBLF_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,19,7,0,0,0
-IR-BPP-Kitchen-Stress,5,DBLF_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,19,7,0,0,0
-IR-BPP-Kitchen-Stress,5,FIRSTFIT_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,21,3,0,0,0
-IR-BPP-Kitchen-Stress,5,FIRSTFIT_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,16,4,0,0,0
-IR-BPP-Kitchen-Stress,5,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,16,4,0,0,0
-IR-BPP-Kitchen-Stress,5,HM_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,28,4,0,0,0
-IR-BPP-Kitchen-Stress,5,HM_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,13,5,0,0,0
-IR-BPP-Kitchen-Stress,5,HM_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,13,5,0,0,0
-IR-BPP-Kitchen-Stress,5,META_L3_CTX_DET,"ten_seed/geometry, audited 21 Dec on PC1",0,13,3,0,0,0
-IR-BPP-Kitchen-Stress,5,META_L3_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,12,3,0,0,0
-IR-BPP-Kitchen-Stress,5,META_L4_CTX_DET,"ten_seed/geometry, audited 21 Dec on PC1",0,10,2,0,0,0
-IR-BPP-Kitchen-Stress,5,META_L4_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,6,4,0,0,0
-IR-BPP-Kitchen-Stress,6,DBLF_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,12,3,0,0,0
-IR-BPP-Kitchen-Stress,6,DBLF_L0_ORIENT,"ten_seed/geometry, audited 21 Dec on PC1",0,25,0,0,0,0
-IR-BPP-Kitchen-Stress,6,DBLF_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,18,6,0,0,0
-IR-BPP-Kitchen-Stress,6,DBLF_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,24,2,0,0,0
-IR-BPP-Kitchen-Stress,6,FIRSTFIT_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,20,3,0,0,0
-IR-BPP-Kitchen-Stress,6,FIRSTFIT_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,19,5,0,0,0
-IR-BPP-Kitchen-Stress,6,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,17,8,0,0,0
-IR-BPP-Kitchen-Stress,6,HM_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,15,1,0,0,0
-IR-BPP-Kitchen-Stress,6,HM_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,26,4,0,0,0
-IR-BPP-Kitchen-Stress,6,HM_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,26,4,0,0,0
-IR-BPP-Kitchen-Stress,6,META_L3_CTX_DET,"ten_seed/geometry, audited 21 Dec on PC1",0,14,3,0,0,0
-IR-BPP-Kitchen-Stress,6,META_L3_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,13,3,0,0,0
-IR-BPP-Kitchen-Stress,6,META_L4_CTX_DET,"ten_seed/geometry, audited 21 Dec on PC1",0,20,4,0,0,0
-IR-BPP-Kitchen-Stress,6,META_L4_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,10,4,0,0,0
-IR-BPP-Kitchen-Stress,7,DBLF_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,24,6,0,0,0
-IR-BPP-Kitchen-Stress,7,DBLF_L0_ORIENT,"ten_seed/geometry, audited 21 Dec on PC1",0,23,4,0,0,0
-IR-BPP-Kitchen-Stress,7,DBLF_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,25,4,0,0,0
-IR-BPP-Kitchen-Stress,7,DBLF_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,12,3,0,0,0
-IR-BPP-Kitchen-Stress,7,FIRSTFIT_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,17,4,0,0,0
-IR-BPP-Kitchen-Stress,7,FIRSTFIT_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,10,1,0,0,0
-IR-BPP-Kitchen-Stress,7,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,10,2,1,0,2.08
-IR-BPP-Kitchen-Stress,7,HM_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,25,4,0,0,0
-IR-BPP-Kitchen-Stress,7,HM_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,11,5,0,0,0
-IR-BPP-Kitchen-Stress,7,HM_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,15,3,0,0,0
-IR-BPP-Kitchen-Stress,7,META_L3_CTX_DET,"ten_seed/geometry, audited 21 Dec on PC1",0,19,5,0,0,0
-IR-BPP-Kitchen-Stress,7,META_L3_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,17,3,0,0,0
-IR-BPP-Kitchen-Stress,7,META_L4_CTX_DET,"ten_seed/geometry, audited 21 Dec on PC1",0,19,2,0,0,0
-IR-BPP-Kitchen-Stress,7,META_L4_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,23,2,0,0,0
-IR-BPP-Kitchen-Stress,8,DBLF_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,32,3,0,0,0
-IR-BPP-Kitchen-Stress,8,DBLF_L0_ORIENT,"ten_seed/geometry, audited 21 Dec on PC1",0,34,6,0,0,0
-IR-BPP-Kitchen-Stress,8,DBLF_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,26,4,0,0,0
-IR-BPP-Kitchen-Stress,8,DBLF_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,22,5,0,0,0
-IR-BPP-Kitchen-Stress,8,FIRSTFIT_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,17,5,0,0,0
-IR-BPP-Kitchen-Stress,8,FIRSTFIT_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,23,5,0,0,0
-IR-BPP-Kitchen-Stress,8,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,13,4,0,0,0
-IR-BPP-Kitchen-Stress,8,HM_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,16,4,0,0,0
-IR-BPP-Kitchen-Stress,8,HM_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,12,5,0,0,0
-IR-BPP-Kitchen-Stress,8,HM_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,12,5,0,0,0
-IR-BPP-Kitchen-Stress,8,META_L3_CTX_DET,"ten_seed/geometry, audited 21 Dec on PC1",0,20,3,0,0,0
-IR-BPP-Kitchen-Stress,8,META_L3_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,14,4,0,0,0
-IR-BPP-Kitchen-Stress,8,META_L4_CTX_DET,"ten_seed/geometry, audited 21 Dec on PC1",0,14,5,0,0,0
-IR-BPP-Kitchen-Stress,8,META_L4_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,14,3,0,0,0
-IR-BPP-Kitchen-Stress,9,DBLF_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,24,2,0,0,0
-IR-BPP-Kitchen-Stress,9,DBLF_L0_ORIENT,"ten_seed/geometry, audited 21 Dec on PC1",0,15,4,0,0,0
-IR-BPP-Kitchen-Stress,9,DBLF_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,14,5,0,0,0
-IR-BPP-Kitchen-Stress,9,DBLF_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,12,3,0,0,0
-IR-BPP-Kitchen-Stress,9,FIRSTFIT_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,20,4,0,0,0
-IR-BPP-Kitchen-Stress,9,FIRSTFIT_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,16,3,0,0,0
-IR-BPP-Kitchen-Stress,9,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,14,4,0,0,0
-IR-BPP-Kitchen-Stress,9,HM_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,21,2,0,0,0
-IR-BPP-Kitchen-Stress,9,HM_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,9,4,0,0,0
-IR-BPP-Kitchen-Stress,9,HM_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,9,4,0,0,0
-IR-BPP-Kitchen-Stress,9,META_L3_CTX_DET,"ten_seed/geometry, audited 21 Dec on PC1",0,16,2,0,0,0
-IR-BPP-Kitchen-Stress,9,META_L3_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,9,2,0,0,0
-IR-BPP-Kitchen-Stress,9,META_L4_CTX_DET,"ten_seed/geometry, audited 21 Dec on PC1",0,16,2,0,0,0
-IR-BPP-Kitchen-Stress,9,META_L4_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,10,3,0,0,0
+IR-BPP-Kitchen-Stress,5,DBLF_L0,"ten_seed/geometry, PC1",0,21,6,0,0,0
+IR-BPP-Kitchen-Stress,5,DBLF_L0_ORIENT,"ten_seed/geometry, PC1",0,26,5,0,0,0
+IR-BPP-Kitchen-Stress,5,DBLF_L1,"ten_seed/geometry, PC1",0,19,7,0,0,0
+IR-BPP-Kitchen-Stress,5,DBLF_L2_CTX_LLM,"ten_seed/geometry, PC1",0,19,7,0,0,0
+IR-BPP-Kitchen-Stress,5,FIRSTFIT_L0,"ten_seed/geometry, PC1",0,21,3,0,0,0
+IR-BPP-Kitchen-Stress,5,FIRSTFIT_L1,"ten_seed/geometry, PC1",0,16,4,0,0,0
+IR-BPP-Kitchen-Stress,5,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, PC1",0,16,4,0,0,0
+IR-BPP-Kitchen-Stress,5,HM_L0,"ten_seed/geometry, PC1",0,28,4,0,0,0
+IR-BPP-Kitchen-Stress,5,HM_L1,"ten_seed/geometry, PC1",0,13,5,0,0,0
+IR-BPP-Kitchen-Stress,5,HM_L2_CTX_LLM,"ten_seed/geometry, PC1",0,13,5,0,0,0
+IR-BPP-Kitchen-Stress,5,META_L3_CTX_DET,"ten_seed/geometry, PC1",0,13,3,0,0,0
+IR-BPP-Kitchen-Stress,5,META_L3_CTX_LLM,"ten_seed/geometry, PC1",0,12,3,0,0,0
+IR-BPP-Kitchen-Stress,5,META_L4_CTX_DET,"ten_seed/geometry, PC1",0,10,2,0,0,0
+IR-BPP-Kitchen-Stress,5,META_L4_CTX_LLM,"ten_seed/geometry, PC1",0,6,4,0,0,0
+IR-BPP-Kitchen-Stress,6,DBLF_L0,"ten_seed/geometry, PC1",0,12,3,0,0,0
+IR-BPP-Kitchen-Stress,6,DBLF_L0_ORIENT,"ten_seed/geometry, PC1",0,25,0,0,0,0
+IR-BPP-Kitchen-Stress,6,DBLF_L1,"ten_seed/geometry, PC1",0,18,6,0,0,0
+IR-BPP-Kitchen-Stress,6,DBLF_L2_CTX_LLM,"ten_seed/geometry, PC1",0,24,2,0,0,0
+IR-BPP-Kitchen-Stress,6,FIRSTFIT_L0,"ten_seed/geometry, PC1",0,20,3,0,0,0
+IR-BPP-Kitchen-Stress,6,FIRSTFIT_L1,"ten_seed/geometry, PC1",0,19,5,0,0,0
+IR-BPP-Kitchen-Stress,6,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, PC1",0,17,8,0,0,0
+IR-BPP-Kitchen-Stress,6,HM_L0,"ten_seed/geometry, PC1",0,15,1,0,0,0
+IR-BPP-Kitchen-Stress,6,HM_L1,"ten_seed/geometry, PC1",0,26,4,0,0,0
+IR-BPP-Kitchen-Stress,6,HM_L2_CTX_LLM,"ten_seed/geometry, PC1",0,26,4,0,0,0
+IR-BPP-Kitchen-Stress,6,META_L3_CTX_DET,"ten_seed/geometry, PC1",0,14,3,0,0,0
+IR-BPP-Kitchen-Stress,6,META_L3_CTX_LLM,"ten_seed/geometry, PC1",0,13,3,0,0,0
+IR-BPP-Kitchen-Stress,6,META_L4_CTX_DET,"ten_seed/geometry, PC1",0,20,4,0,0,0
+IR-BPP-Kitchen-Stress,6,META_L4_CTX_LLM,"ten_seed/geometry, PC1",0,10,4,0,0,0
+IR-BPP-Kitchen-Stress,7,DBLF_L0,"ten_seed/geometry, PC1",0,24,6,0,0,0
+IR-BPP-Kitchen-Stress,7,DBLF_L0_ORIENT,"ten_seed/geometry, PC1",0,23,4,0,0,0
+IR-BPP-Kitchen-Stress,7,DBLF_L1,"ten_seed/geometry, PC1",0,25,4,0,0,0
+IR-BPP-Kitchen-Stress,7,DBLF_L2_CTX_LLM,"ten_seed/geometry, PC1",0,12,3,0,0,0
+IR-BPP-Kitchen-Stress,7,FIRSTFIT_L0,"ten_seed/geometry, PC1",0,17,4,0,0,0
+IR-BPP-Kitchen-Stress,7,FIRSTFIT_L1,"ten_seed/geometry, PC1",0,10,1,0,0,0
+IR-BPP-Kitchen-Stress,7,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, PC1",0,10,2,1,0,2.08
+IR-BPP-Kitchen-Stress,7,HM_L0,"ten_seed/geometry, PC1",0,25,4,0,0,0
+IR-BPP-Kitchen-Stress,7,HM_L1,"ten_seed/geometry, PC1",0,11,5,0,0,0
+IR-BPP-Kitchen-Stress,7,HM_L2_CTX_LLM,"ten_seed/geometry, PC1",0,15,3,0,0,0
+IR-BPP-Kitchen-Stress,7,META_L3_CTX_DET,"ten_seed/geometry, PC1",0,19,5,0,0,0
+IR-BPP-Kitchen-Stress,7,META_L3_CTX_LLM,"ten_seed/geometry, PC1",0,17,3,0,0,0
+IR-BPP-Kitchen-Stress,7,META_L4_CTX_DET,"ten_seed/geometry, PC1",0,19,2,0,0,0
+IR-BPP-Kitchen-Stress,7,META_L4_CTX_LLM,"ten_seed/geometry, PC1",0,23,2,0,0,0
+IR-BPP-Kitchen-Stress,8,DBLF_L0,"ten_seed/geometry, PC1",0,32,3,0,0,0
+IR-BPP-Kitchen-Stress,8,DBLF_L0_ORIENT,"ten_seed/geometry, PC1",0,34,6,0,0,0
+IR-BPP-Kitchen-Stress,8,DBLF_L1,"ten_seed/geometry, PC1",0,26,4,0,0,0
+IR-BPP-Kitchen-Stress,8,DBLF_L2_CTX_LLM,"ten_seed/geometry, PC1",0,22,5,0,0,0
+IR-BPP-Kitchen-Stress,8,FIRSTFIT_L0,"ten_seed/geometry, PC1",0,17,5,0,0,0
+IR-BPP-Kitchen-Stress,8,FIRSTFIT_L1,"ten_seed/geometry, PC1",0,23,5,0,0,0
+IR-BPP-Kitchen-Stress,8,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, PC1",0,13,4,0,0,0
+IR-BPP-Kitchen-Stress,8,HM_L0,"ten_seed/geometry, PC1",0,16,4,0,0,0
+IR-BPP-Kitchen-Stress,8,HM_L1,"ten_seed/geometry, PC1",0,12,5,0,0,0
+IR-BPP-Kitchen-Stress,8,HM_L2_CTX_LLM,"ten_seed/geometry, PC1",0,12,5,0,0,0
+IR-BPP-Kitchen-Stress,8,META_L3_CTX_DET,"ten_seed/geometry, PC1",0,20,3,0,0,0
+IR-BPP-Kitchen-Stress,8,META_L3_CTX_LLM,"ten_seed/geometry, PC1",0,14,4,0,0,0
+IR-BPP-Kitchen-Stress,8,META_L4_CTX_DET,"ten_seed/geometry, PC1",0,14,5,0,0,0
+IR-BPP-Kitchen-Stress,8,META_L4_CTX_LLM,"ten_seed/geometry, PC1",0,14,3,0,0,0
+IR-BPP-Kitchen-Stress,9,DBLF_L0,"ten_seed/geometry, PC1",0,24,2,0,0,0
+IR-BPP-Kitchen-Stress,9,DBLF_L0_ORIENT,"ten_seed/geometry, PC1",0,15,4,0,0,0
+IR-BPP-Kitchen-Stress,9,DBLF_L1,"ten_seed/geometry, PC1",0,14,5,0,0,0
+IR-BPP-Kitchen-Stress,9,DBLF_L2_CTX_LLM,"ten_seed/geometry, PC1",0,12,3,0,0,0
+IR-BPP-Kitchen-Stress,9,FIRSTFIT_L0,"ten_seed/geometry, PC1",0,20,4,0,0,0
+IR-BPP-Kitchen-Stress,9,FIRSTFIT_L1,"ten_seed/geometry, PC1",0,16,3,0,0,0
+IR-BPP-Kitchen-Stress,9,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, PC1",0,14,4,0,0,0
+IR-BPP-Kitchen-Stress,9,HM_L0,"ten_seed/geometry, PC1",0,21,2,0,0,0
+IR-BPP-Kitchen-Stress,9,HM_L1,"ten_seed/geometry, PC1",0,9,4,0,0,0
+IR-BPP-Kitchen-Stress,9,HM_L2_CTX_LLM,"ten_seed/geometry, PC1",0,9,4,0,0,0
+IR-BPP-Kitchen-Stress,9,META_L3_CTX_DET,"ten_seed/geometry, PC1",0,16,2,0,0,0
+IR-BPP-Kitchen-Stress,9,META_L3_CTX_LLM,"ten_seed/geometry, PC1",0,9,2,0,0,0
+IR-BPP-Kitchen-Stress,9,META_L4_CTX_DET,"ten_seed/geometry, PC1",0,16,2,0,0,0
+IR-BPP-Kitchen-Stress,9,META_L4_CTX_LLM,"ten_seed/geometry, PC1",0,10,3,0,0,0
 OPA-Full-Stress,0,DBLF_L0,five_seed_v1_2/geometry (unaffected Stage B (results/phase2/audit_raw)),0,35,6,1,0,6.94
 OPA-Full-Stress,0,DBLF_L0_ORIENT,five_seed_v1_2/geometry (unaffected Stage B (results/phase2/audit_raw)),0,45,6,0,0,0.0
 OPA-Full-Stress,0,DBLF_L1,five_seed_v1_2/geometry (unaffected Stage B (results/phase2/audit_raw)),0,34,7,0,0,0.0
@@ -209,67 +209,73 @@ OPA-Full-Stress,4,META_L3_CTX_DET,five_seed_v1_2/geometry (v1.2 rerun),0,36,7,0,
 OPA-Full-Stress,4,META_L3_CTX_LLM,five_seed_v1_2/geometry (v1.2 rerun),0,30,7,0,1,0.0
 OPA-Full-Stress,4,META_L4_CTX_DET,five_seed_v1_2/geometry (v1.2 rerun),0,48,3,0,1,0.0
 OPA-Full-Stress,4,META_L4_CTX_LLM,five_seed_v1_2/geometry (v1.2 rerun),0,26,10,0,0,0.0
-OPA-Full-Stress,5,DBLF_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,31,7,1,0,5.02
-OPA-Full-Stress,5,DBLF_L0_ORIENT,"ten_seed/geometry, audited 21 Dec on PC1",0,13,5,0,0,0
-OPA-Full-Stress,5,DBLF_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,14,3,0,0,0
-OPA-Full-Stress,5,DBLF_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,14,3,0,0,0
-OPA-Full-Stress,5,FIRSTFIT_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,21,5,0,1,0
-OPA-Full-Stress,5,FIRSTFIT_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,16,9,1,0,5.05
-OPA-Full-Stress,5,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,16,9,1,0,5.05
-OPA-Full-Stress,5,HM_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,26,9,1,1,5.05
-OPA-Full-Stress,5,HM_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,18,7,0,1,0
-OPA-Full-Stress,5,HM_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,19,6,0,1,0
-OPA-Full-Stress,5,META_L3_CTX_DET,"ten_seed/geometry, audited 21 Dec on PC1",0,18,1,0,1,0
-OPA-Full-Stress,5,META_L3_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,13,3,1,0,5.05
-OPA-Full-Stress,5,META_L4_CTX_DET,"ten_seed/geometry, audited 21 Dec on PC1",0,17,1,0,2,0
-OPA-Full-Stress,5,META_L4_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,15,2,0,2,0
-OPA-Full-Stress,6,DBLF_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,28,6,1,1,2.18
-OPA-Full-Stress,6,DBLF_L0_ORIENT,"ten_seed/geometry, audited 21 Dec on PC1",0,28,10,0,1,0
-OPA-Full-Stress,6,DBLF_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,35,5,1,1,2.24
-OPA-Full-Stress,6,DBLF_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,35,5,1,1,2.24
-OPA-Full-Stress,6,FIRSTFIT_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,28,14,0,1,0
-OPA-Full-Stress,6,FIRSTFIT_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,24,8,0,1,0
-OPA-Full-Stress,6,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,34,4,0,2,0
-OPA-Full-Stress,6,HM_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,35,9,0,0,0
-OPA-Full-Stress,6,HM_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,36,3,0,0,0
-OPA-Full-Stress,6,HM_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,36,3,0,0,0
-OPA-Full-Stress,6,META_L3_CTX_DET,"ten_seed/geometry, audited 21 Dec on PC1",0,17,3,0,1,0
-OPA-Full-Stress,6,META_L3_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,26,9,0,2,0
-OPA-Full-Stress,6,META_L4_CTX_DET,"ten_seed/geometry, audited 21 Dec on PC1",0,23,4,0,1,0
-OPA-Full-Stress,6,META_L4_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,31,8,0,2,0
-OPA-Full-Stress,7,DBLF_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,37,10,2,0,7.42
-OPA-Full-Stress,7,DBLF_L0_ORIENT,"ten_seed/geometry, audited 21 Dec on PC1",0,29,12,1,0,3.83
-OPA-Full-Stress,7,DBLF_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,30,11,1,0,3.83
-OPA-Full-Stress,7,DBLF_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,30,11,1,0,3.83
-OPA-Full-Stress,7,FIRSTFIT_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,30,7,1,0,2.51
-OPA-Full-Stress,7,FIRSTFIT_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,26,9,1,0,2.51
-OPA-Full-Stress,7,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,26,9,1,0,2.51
-OPA-Full-Stress,7,HM_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,37,13,0,0,0
-OPA-Full-Stress,8,DBLF_L0,"ten_seed/geometry, audited 21 Dec on PC2",0,32,5,1,0,2.31
-OPA-Full-Stress,8,DBLF_L0_ORIENT,"ten_seed/geometry, audited 21 Dec on PC2",0,35,4,1,0,2.08
-OPA-Full-Stress,8,DBLF_L1,"ten_seed/geometry, audited 21 Dec on PC2",0,31,4,0,0,0
-OPA-Full-Stress,8,DBLF_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC2",0,31,4,0,0,0
-OPA-Full-Stress,8,FIRSTFIT_L0,"ten_seed/geometry, audited 21 Dec on PC2",0,25,8,0,0,0
-OPA-Full-Stress,8,FIRSTFIT_L1,"ten_seed/geometry, audited 21 Dec on PC2",0,20,6,0,0,0
-OPA-Full-Stress,8,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC2",0,20,6,0,0,0
-OPA-Full-Stress,8,HM_L0,"ten_seed/geometry, audited 21 Dec on PC2",0,39,3,0,1,0
-OPA-Full-Stress,8,HM_L1,"ten_seed/geometry, audited 21 Dec on PC2",0,25,2,1,0,8.05
-OPA-Full-Stress,8,HM_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC2",0,25,2,1,0,8.05
-OPA-Full-Stress,8,META_L3_CTX_DET,"ten_seed/geometry, audited 21 Dec on PC2",0,22,4,0,0,0
-OPA-Full-Stress,8,META_L3_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC2",0,16,8,1,0,4.46
-OPA-Full-Stress,8,META_L4_CTX_DET,"ten_seed/geometry, audited 21 Dec on PC1",0,22,1,0,0,0
-OPA-Full-Stress,8,META_L4_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,26,3,0,0,0
-OPA-Full-Stress,9,DBLF_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,33,5,1,2,20.15
-OPA-Full-Stress,9,DBLF_L0_ORIENT,"ten_seed/geometry, audited 21 Dec on PC1",0,36,4,1,2,2.01
-OPA-Full-Stress,9,DBLF_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,31,4,0,1,0
-OPA-Full-Stress,9,DBLF_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,32,10,0,0,0
-OPA-Full-Stress,9,FIRSTFIT_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,31,4,0,1,0
-OPA-Full-Stress,9,FIRSTFIT_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,22,3,0,1,0
-OPA-Full-Stress,9,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,26,5,0,0,0
-OPA-Full-Stress,9,HM_L0,"ten_seed/geometry, audited 21 Dec on PC1",0,23,4,1,1,4.29
-OPA-Full-Stress,9,HM_L1,"ten_seed/geometry, audited 21 Dec on PC1",0,26,2,0,0,0
-OPA-Full-Stress,9,HM_L2_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,31,6,0,0,0
-OPA-Full-Stress,9,META_L3_CTX_DET,"ten_seed/geometry, audited 21 Dec on PC1",0,27,6,0,0,0
-OPA-Full-Stress,9,META_L3_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,36,6,0,0,0
-OPA-Full-Stress,9,META_L4_CTX_DET,"ten_seed/geometry, audited 21 Dec on PC1",0,34,7,0,0,0
-OPA-Full-Stress,9,META_L4_CTX_LLM,"ten_seed/geometry, audited 21 Dec on PC1",0,28,4,0,0,0
+OPA-Full-Stress,5,DBLF_L0,"ten_seed/geometry, PC1",0,31,7,1,0,5.02
+OPA-Full-Stress,5,DBLF_L0_ORIENT,"ten_seed/geometry, PC1",0,13,5,0,0,0
+OPA-Full-Stress,5,DBLF_L1,"ten_seed/geometry, PC1",0,14,3,0,0,0
+OPA-Full-Stress,5,DBLF_L2_CTX_LLM,"ten_seed/geometry, PC1",0,14,3,0,0,0
+OPA-Full-Stress,5,FIRSTFIT_L0,"ten_seed/geometry, PC1",0,21,5,0,1,0
+OPA-Full-Stress,5,FIRSTFIT_L1,"ten_seed/geometry, PC1",0,16,9,1,0,5.05
+OPA-Full-Stress,5,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, PC1",0,16,9,1,0,5.05
+OPA-Full-Stress,5,HM_L0,"ten_seed/geometry, PC1",0,26,9,1,1,5.05
+OPA-Full-Stress,5,HM_L1,"ten_seed/geometry, PC1",0,18,7,0,1,0
+OPA-Full-Stress,5,HM_L2_CTX_LLM,"ten_seed/geometry, PC1",0,19,6,0,1,0
+OPA-Full-Stress,5,META_L3_CTX_DET,"ten_seed/geometry, PC1",0,18,1,0,1,0
+OPA-Full-Stress,5,META_L3_CTX_LLM,"ten_seed/geometry, PC1",0,13,3,1,0,5.05
+OPA-Full-Stress,5,META_L4_CTX_DET,"ten_seed/geometry, PC1",0,17,1,0,2,0
+OPA-Full-Stress,5,META_L4_CTX_LLM,"ten_seed/geometry, PC1",0,15,2,0,2,0
+OPA-Full-Stress,6,DBLF_L0,"ten_seed/geometry, PC1",0,28,6,1,1,2.18
+OPA-Full-Stress,6,DBLF_L0_ORIENT,"ten_seed/geometry, PC1",0,28,10,0,1,0
+OPA-Full-Stress,6,DBLF_L1,"ten_seed/geometry, PC1",0,35,5,1,1,2.24
+OPA-Full-Stress,6,DBLF_L2_CTX_LLM,"ten_seed/geometry, PC1",0,35,5,1,1,2.24
+OPA-Full-Stress,6,FIRSTFIT_L0,"ten_seed/geometry, PC1",0,28,14,0,1,0
+OPA-Full-Stress,6,FIRSTFIT_L1,"ten_seed/geometry, PC1",0,24,8,0,1,0
+OPA-Full-Stress,6,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, PC1",0,34,4,0,2,0
+OPA-Full-Stress,6,HM_L0,"ten_seed/geometry, PC1",0,35,9,0,0,0
+OPA-Full-Stress,6,HM_L1,"ten_seed/geometry, PC1",0,36,3,0,0,0
+OPA-Full-Stress,6,HM_L2_CTX_LLM,"ten_seed/geometry, PC1",0,36,3,0,0,0
+OPA-Full-Stress,6,META_L3_CTX_DET,"ten_seed/geometry, PC1",0,17,3,0,1,0
+OPA-Full-Stress,6,META_L3_CTX_LLM,"ten_seed/geometry, PC1",0,26,9,0,2,0
+OPA-Full-Stress,6,META_L4_CTX_DET,"ten_seed/geometry, PC1",0,23,4,0,1,0
+OPA-Full-Stress,6,META_L4_CTX_LLM,"ten_seed/geometry, PC1",0,31,8,0,2,0
+OPA-Full-Stress,7,DBLF_L0,"ten_seed/geometry, PC1",0,37,10,2,0,7.42
+OPA-Full-Stress,7,DBLF_L0_ORIENT,"ten_seed/geometry, PC1",0,29,12,1,0,3.83
+OPA-Full-Stress,7,DBLF_L1,"ten_seed/geometry, PC1",0,30,11,1,0,3.83
+OPA-Full-Stress,7,DBLF_L2_CTX_LLM,"ten_seed/geometry, PC1",0,30,11,1,0,3.83
+OPA-Full-Stress,7,FIRSTFIT_L0,"ten_seed/geometry, PC1",0,30,7,1,0,2.51
+OPA-Full-Stress,7,FIRSTFIT_L1,"ten_seed/geometry, PC1",0,26,9,1,0,2.51
+OPA-Full-Stress,7,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, PC1",0,26,9,1,0,2.51
+OPA-Full-Stress,7,HM_L0,"ten_seed/geometry, PC1",0,37,13,0,0,0
+OPA-Full-Stress,7,HM_L1,"ten_seed/geometry, PC1, GPU distance",0,21,8,7,0,166.68
+OPA-Full-Stress,7,HM_L2_CTX_LLM,"ten_seed/geometry, PC2, GPU distance",0,21,8,7,0,166.68
+OPA-Full-Stress,7,META_L3_CTX_DET,"ten_seed/geometry, PC2, GPU distance",0,32,5,0,0,0
+OPA-Full-Stress,7,META_L3_CTX_LLM,"ten_seed/geometry, PC2, GPU distance",0,31,8,0,0,0
+OPA-Full-Stress,7,META_L4_CTX_DET,"ten_seed/geometry, PC2, GPU distance",0,24,13,1,0,10.37
+OPA-Full-Stress,7,META_L4_CTX_LLM,"ten_seed/geometry, PC2, GPU distance",0,32,7,1,0,6.67
+OPA-Full-Stress,8,DBLF_L0,"ten_seed/geometry, PC2",0,32,5,1,0,2.31
+OPA-Full-Stress,8,DBLF_L0_ORIENT,"ten_seed/geometry, PC2",0,35,4,1,0,2.08
+OPA-Full-Stress,8,DBLF_L1,"ten_seed/geometry, PC2",0,31,4,0,0,0
+OPA-Full-Stress,8,DBLF_L2_CTX_LLM,"ten_seed/geometry, PC2",0,31,4,0,0,0
+OPA-Full-Stress,8,FIRSTFIT_L0,"ten_seed/geometry, PC2",0,25,8,0,0,0
+OPA-Full-Stress,8,FIRSTFIT_L1,"ten_seed/geometry, PC2",0,20,6,0,0,0
+OPA-Full-Stress,8,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, PC2",0,20,6,0,0,0
+OPA-Full-Stress,8,HM_L0,"ten_seed/geometry, PC2",0,39,3,0,1,0
+OPA-Full-Stress,8,HM_L1,"ten_seed/geometry, PC2",0,25,2,1,0,8.05
+OPA-Full-Stress,8,HM_L2_CTX_LLM,"ten_seed/geometry, PC2",0,25,2,1,0,8.05
+OPA-Full-Stress,8,META_L3_CTX_DET,"ten_seed/geometry, PC2",0,22,4,0,0,0
+OPA-Full-Stress,8,META_L3_CTX_LLM,"ten_seed/geometry, PC2",0,16,8,1,0,4.46
+OPA-Full-Stress,8,META_L4_CTX_DET,"ten_seed/geometry, PC1",0,22,1,0,0,0
+OPA-Full-Stress,8,META_L4_CTX_LLM,"ten_seed/geometry, PC1",0,26,3,0,0,0
+OPA-Full-Stress,9,DBLF_L0,"ten_seed/geometry, PC1",0,33,5,1,2,20.15
+OPA-Full-Stress,9,DBLF_L0_ORIENT,"ten_seed/geometry, PC1",0,36,4,1,2,2.01
+OPA-Full-Stress,9,DBLF_L1,"ten_seed/geometry, PC1",0,31,4,0,1,0
+OPA-Full-Stress,9,DBLF_L2_CTX_LLM,"ten_seed/geometry, PC1",0,32,10,0,0,0
+OPA-Full-Stress,9,FIRSTFIT_L0,"ten_seed/geometry, PC1",0,31,4,0,1,0
+OPA-Full-Stress,9,FIRSTFIT_L1,"ten_seed/geometry, PC1",0,22,3,0,1,0
+OPA-Full-Stress,9,FIRSTFIT_L2_CTX_LLM,"ten_seed/geometry, PC1",0,26,5,0,0,0
+OPA-Full-Stress,9,HM_L0,"ten_seed/geometry, PC1",0,23,4,1,1,4.29
+OPA-Full-Stress,9,HM_L1,"ten_seed/geometry, PC1",0,26,2,0,0,0
+OPA-Full-Stress,9,HM_L2_CTX_LLM,"ten_seed/geometry, PC1",0,31,6,0,0,0
+OPA-Full-Stress,9,META_L3_CTX_DET,"ten_seed/geometry, PC1",0,27,6,0,0,0
+OPA-Full-Stress,9,META_L3_CTX_LLM,"ten_seed/geometry, PC1",0,36,6,0,0,0
+OPA-Full-Stress,9,META_L4_CTX_DET,"ten_seed/geometry, PC1",0,34,7,0,0,0
+OPA-Full-Stress,9,META_L4_CTX_LLM,"ten_seed/geometry, PC1",0,28,4,0,0,0
