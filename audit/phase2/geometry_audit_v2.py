@@ -42,7 +42,9 @@ creg = re.compile(sys.argv[3]) if len(sys.argv) > 3 else re.compile(".*")
 TOL = float(sys.argv[4]) if len(sys.argv) > 4 else 0.002
 W, D, H = 0.32, 0.32, float(sys.argv[5]) if len(sys.argv) > 5 else 0.20
 BOUND_SLACK = 0.0005
-MM = {k: os.path.expandvars(v) for k, v in json.load(open(REPO / "results/phase01/mesh_map.json")).items()}
+# SEMPACK_AUDIT_MESHMAP: mesh map of another prepared object set (OPA rerun of 24 Dec: data_v2)
+MM = {k: os.path.expandvars(v) for k, v in json.load(open(os.getenv("SEMPACK_AUDIT_MESHMAP")
+                                                          or REPO / "results/phase01/mesh_map.json")).items()}
 
 
 def clean(m: trimesh.Trimesh) -> trimesh.Trimesh:

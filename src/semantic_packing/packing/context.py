@@ -292,6 +292,18 @@ class ContextualMixin:
         return build_records(candidates, item, item_properties, self.state)
 
 
+# OPA rerun (24 Dec 2026): Gemini answered 503 UNAVAILABLE ("high demand") for hours. With five
+# quick attempts, such an outage ended in the predeclared fallback, which is not a model decision.
+# Transient server errors are now waited out (up to TRANSIENT_MAX_WAITS waits of at most 60 s) without
+# using an attempt. Answers and prompts are unchanged; records carry "transient_waits".
+TRANSIENT_MAX_WAITS = 90
+
+
+def transient_api_error(e) -> bool:
+    t = str(e).upper()
+    return any(k in t for k in ("503", "UNAVAILABLE", "OVERLOADED", "500 INTERNAL", "504", "DEADLINE"))
+
+
 def make_contextual_selectors(base_llm_cls, base_det_cls):
     class ContextualLLMSelector(ContextualMixin, base_llm_cls):
         def choose(self, candidates_to_eval, item, item_properties, log_prefix="CTX"):
@@ -304,7 +316,8 @@ def make_contextual_selectors(base_llm_cls, base_det_cls):
             det = contextual_det_choice(obj, recs)
             prompt = contextual_prompt(obj, recs)
             sha = hashlib.sha256(prompt.encode()).hexdigest()[:16]
-            for attempt in range(5):
+            attempt, transient = 0, 0
+            while attempt < 5:
                 try:
                     self._rl.wait()
                     t0 = time.perf_counter()
@@ -328,6 +341,7 @@ def make_contextual_selectors(base_llm_cls, base_det_cls):
                             "det_tied_all": det["tied_under_all_priorities"],
                             "det_keys": [{k: v for k, v in kk.items()} for kk in det["keys"]],
                             "model_version": mv if isinstance(mv, str) else None, "attempt": attempt + 1,
+                            "transient_waits": transient,
                             "latency_s": round(lat, 3),
                             "tok_in": int(getattr(um, "prompt_token_count", 0) or 0) if um else None,
                             "tok_out": int(getattr(um, "candidates_token_count", 0) or 0) if um else None,
@@ -336,12 +350,22 @@ def make_contextual_selectors(base_llm_cls, base_det_cls):
                         return candidates_to_eval[idx][0]
                     self.stats["invalid_id"] = self.stats.get("invalid_id", 0) + 1
                     print(f"    CTX-LLM returned an invalid candidate id {choice!r} (attempt {attempt + 1}/5)")
+                    attempt += 1
                 except Exception as e:
                     if "429" in str(e) or "quota" in str(e).lower():
                         time.sleep(30 + attempt * 15)
+                        attempt += 1
+                        continue
+                    if transient_api_error(e) and transient < TRANSIENT_MAX_WAITS:
+                        # server overload (503): wait without using one of the 5 attempts
+                        transient += 1
+                        self.stats["transient_waits"] = self.stats.get("transient_waits", 0) + 1
+                        print(f"    CTX-LLM unavailable, waiting ({transient}/{TRANSIENT_MAX_WAITS}): {str(e)[:60]}")
+                        time.sleep(min(60, 10 + 5 * transient))
                         continue
                     print(f"    CTX-LLM error (attempt {attempt + 1}/5): {e}")
                     time.sleep(2 * (attempt + 1))
+                    attempt += 1
             # predeclared fallback: the contextual DET choice (valid, deterministic, same shortlist)
             self.stats["fallbacks"] += 1
             self.decision_log.append({"item_id": item.id, "prompt_version": PROMPT_VERSION,

@@ -72,3 +72,10 @@ def test_fixed_batch_file(tmp_path, monkeypatch):
     f.write_text(json.dumps({"OPA-Full-Stress": {"3": ["B_9"]}}))
     with pytest.raises(KeyError):
         ex.sample_batch(pool, 3, "OPA-Full-Stress")
+
+
+def test_transient_api_error_classification():
+    from semantic_packing.packing.context import transient_api_error
+    assert transient_api_error(Exception("503 UNAVAILABLE. {'error': {'code': 503}}"))
+    assert not transient_api_error(Exception("400 INVALID_ARGUMENT"))
+    assert not transient_api_error(ValueError("Expecting value: line 1 column 1"))

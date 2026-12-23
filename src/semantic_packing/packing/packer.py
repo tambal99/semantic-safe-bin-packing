@@ -842,7 +842,9 @@ SELECTION RULES (apply strictly in this order):
 
 Reply ONLY JSON: {{"choice": "A", "reason": "one sentence explaining the deciding rule"}}"""
 
-        for attempt in range(5):
+        from .context import transient_api_error, TRANSIENT_MAX_WAITS
+        attempt, transient = 0, 0
+        while attempt < 5:
             try:
                 self._rl.wait()
                 resp = self.client.models.generate_content(model=self.model, contents=prompt)
@@ -869,7 +871,7 @@ Reply ONLY JSON: {{"choice": "A", "reason": "one sentence explaining the decidin
                         "det_choice": chr(65 + det["index"]), "det_step": det["deciding_step"],
                         "det_tied_all": det["tied_under_all_priorities"],
                         "model_version": model_version if isinstance(model_version, str) else None,
-                        "attempt": attempt + 1,
+                        "attempt": attempt + 1, "transient_waits": transient,
                     })
                     return candidates_to_eval[idx][0]
                 break
@@ -878,11 +880,18 @@ Reply ONLY JSON: {{"choice": "A", "reason": "one sentence explaining the decidin
                     wait = 30 + attempt * 15
                     print(f"    LLM quota (attempt {attempt+1}/5), waiting {wait}s...")
                     time.sleep(wait)
+                    attempt += 1
+                elif transient_api_error(e) and transient < TRANSIENT_MAX_WAITS:
+                    transient += 1
+                    self.stats['transient_waits'] = self.stats.get('transient_waits', 0) + 1
+                    print(f"    LLM unavailable, waiting ({transient}/{TRANSIENT_MAX_WAITS}): {str(e)[:60]}")
+                    time.sleep(min(60, 10 + 5 * transient))
                 else:
                     self.stats['fallbacks'] += 1
                     print(f"    LLM error (attempt {attempt+1}/5): {e}")
                     if attempt < 4:
                         time.sleep(2 * (attempt + 1))
+                        attempt += 1
                     else:
                         break
 
