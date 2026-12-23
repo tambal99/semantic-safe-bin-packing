@@ -1,0 +1,7 @@
+scenario,seeds,episodes,episodes_confirmed,confirmed_pairs,max_confirmed_mm,ambiguous_pairs,inconsistent_bound_pairs,containment_failures,v1_episodes_confirmed,v1_confirmed_pairs,v1_max_confirmed_mm
+IR-BPP-Kitchen-Stress,0-4,70,2,2,2.37,0,0,0,2,2,2.37
+IR-BPP-Kitchen-Stress,5-9,70,1,1,2.08,0,0,0,1,1,2.08
+IR-BPP-Kitchen-Stress,0-9,140,3,3,2.37,0,0,0,3,3,2.37
+OPA-Full-Stress,0-4,70,7,9,6.94,36,0,0,8,10,6.94
+OPA-Full-Stress,5-9,70,18,21,7.43,37,11,0,27,40,166.68
+OPA-Full-Stress,0-9,140,25,30,7.43,73,11,0,35,50,166.68

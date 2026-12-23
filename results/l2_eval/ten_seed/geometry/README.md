@@ -1,5 +1,7 @@
 # Geometry audit: all 280 planner episodes of the ten-seed set
 
+> **Superseded by `../geometry_v2` (23 Dec).** The Bleach_18bf5a07 depths below (65-167 mm) are invalid (broken decimation of a mesh with duplicated faces), and Bleach was not placed in the other 12 seed 7 configurations (placement failed). See `../geometry_v2/README.md`.
+
 Same independent mesh audit as before (`audit/phase2/geometry_audit.py`, tolerance 2 mm). 14 planner configurations
 x 10 seeds x 2 scenarios = 280 episodes, all audited (0 missing). IR-BPP configurations are not part of the planner
 collision check.
