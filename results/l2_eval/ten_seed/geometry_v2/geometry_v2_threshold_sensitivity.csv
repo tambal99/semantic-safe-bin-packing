@@ -1,0 +1,7 @@
+scenario,ambiguous_threshold_pct,confirmed_pairs,episodes_confirmed,max_confirmed_mm,ambiguous_pairs,inconsistent_bound_pairs,within_tolerance_pairs
+IR-BPP-Kitchen-Stress,0,3,3,2.37,0,0,545
+IR-BPP-Kitchen-Stress,1,3,3,2.37,0,0,545
+IR-BPP-Kitchen-Stress,5,3,3,2.37,0,0,545
+OPA-Full-Stress,0,25,21,7.43,54,35,778
+OPA-Full-Stress,1,30,25,7.43,49,35,778
+OPA-Full-Stress,5,30,25,7.43,49,35,778

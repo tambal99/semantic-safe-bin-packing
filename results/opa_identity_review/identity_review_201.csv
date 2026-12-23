@@ -1,0 +1,202 @@
+n,experiment_id,assigned_class,source_title,screen,seeds,lvis_category,class_after_inspection,decision,parts_misplaced,max_part_offset_rel,nonuniform_global_scale,global_rotation_axis_aligned,glb_parts,notes
+1,Apple_7b8302b8,Apple,Apple Watch Stand v5,Priority,2,,watch stand,replace,False,0.0,False,True,1,Apple Watch stand
+2,Banana_ff9fb3fc,Banana,Banana de dinamite no estilo de ps1,Priority,0 3,sparkler_(fireworks),dynamite stick (stylised),replace,False,0.0,False,True,1,"dynamite, not a banana"
+3,Bleach_18bf5a07,Bleach,office building in seireitei from BLEACH,Priority,7,,building,replace,True,43.287,False,False,5810,"office building from the series Bleach; 4.76M faces, 98% duplicated"
+4,Bleach_204f9485,Bleach,Bleach Zangetsu. First form.,Priority,3,,sword prop,replace,False,0.0,False,True,1,sword Zangetsu from the series Bleach
+5,Bleach_5c7b859d,Bleach,Bleach - Ichigo's Sword,Priority,4,,sword prop,replace,True,0.776,False,False,4,Ichigo's sword from the series Bleach
+6,Bleach_c9511b43,Bleach,Bleach - Kon,Priority,2 6 9,,plush character,replace,True,0.994,False,True,11,character Kon from the series Bleach
+7,Bottle_0c101570,Bottle,BAROK NATURAL DYE ECO PRINT - BOTTLE HOLDER,Priority,2 8,padlock,bottle holder,replace,True,0.383,False,True,6,frame that holds a bottle
+8,Calculator_17be370c,Calculator,Calculator Button,Priority,4,,single key,replace,False,0.0,False,True,1,one calculator button
+9,Cookie_c2a7c16b,Cookie,Proptober Day 4: Cookie Table,Priority,2 3,,table with cookies,replace,False,0.0,False,True,1,table
+10,Fig_af8d7467,Fig,Kville 125 1 Fig 4 Skepp SHFA,Priority,8,,rock-carving scan,replace,False,0.0,False,True,25,"Kville/Tanum rock carving, 'Fig' = figure"
+11,Fig_b5b6f83f,Fig,Tanum 28 1 Fig 3 SHFA,Priority,5,,rock-carving scan,replace,False,0.0,False,True,21,"Tanum rock carving, 'Fig' = figure"
+12,Fig_fde4ceab,Fig,Moreton Bay Fig Tree 6,Priority,0 9,trunk,tree,replace,False,0.0,False,False,5,Moreton Bay fig tree
+13,Fork_306cb512,Fork,"Clark Fork Canyon, Wyoming, USA (x2)",Priority,4 5 8,,terrain,replace,False,0.0,False,True,3,Clark Fork canyon terrain
+14,Level_5d48aad5,Level,Test Task Shooter Level (Deset Location),Priority,8,,game level,replace,True,0.819,True,False,143,level geometry
+15,Level_6ab27cc4,Level,Diorama / Level Design,Priority,4 6,,diorama,replace,True,0.708,False,True,479,level design diorama
+16,Level_6b38d70f,Level,torbjorn turret level one,Priority,0 9,,game level,replace,False,0.0,False,True,6,turret level
+17,Orange_035c9c52,Orange,Orange Snowman,Priority,0 4,snowman,snowman figure,replace,False,0.0,False,True,12,orange snowman
+18,Pan_b5e7351d,Pan,Pan and a Satyr,Priority,5,,sculpture relief,replace,False,0.0,False,True,4,'Pan and a Satyr'
+19,Pan_e61a6257,Pan,Oil pan 2.0,Priority,6,,engine oil pan,replace,False,0.0,False,True,2,car part
+20,Pen_151af3e8,Pen,"Pen Box, Foster 926",Priority,6 9,,pen box,replace,False,0.0,False,False,2,box for pens
+21,Ruler_91e4a821,Ruler,102040 MNPM Terme Ruler,Priority,9,,statue,replace,False,0.0,False,True,20,'Terme Ruler' statue
+22,Saw_4d987792,Saw,Thorpe Park Saw Ride Vehicle,Priority,2,,ride vehicle,replace,False,0.0,False,True,8,Thorpe Park 'Saw' ride vehicle
+23,Scissors_83649af2,Scissors,Rev B Attic Roof With Scissors,Priority,1 7,,roof truss,replace,False,0.0,False,True,3,attic roof
+24,Strawberry_1e81e965,Strawberry,Strawberry Pound Cake,Priority,0,,cake,replace,False,0.0,False,True,1,"strawberry pound cake (cake, not strawberry)"
+25,Strawberry_549897d7,Strawberry,Fresh strawberry cake,Priority,1 7 8,,cake,replace,False,0.0,False,True,1,strawberry cake
+26,Tomato_017e5dfc,Tomato,Two Tomato plants,Priority,0 1,,plant,replace,True,1.15,False,False,74,two tomato plants
+27,Tomato_0419bd83,Tomato,Bob The Tomato,Priority,2 4,tomato,tomato character,unresolved,True,0.875,True,False,15,Bob the Tomato; tomato-like body plus a detached flat part
+28,Tomato_a83251eb,Tomato,Tomato Plant,Priority,9,,plant,replace,False,0.0,False,True,1,tomato plant
+29,Tomato_e0b55969,Tomato,Tomato Plant,Priority,3 5 6,,plant,replace,False,0.0,False,True,1,tomato plant
+30,Toothbrush_920597e8,Toothbrush,Oral-B electric toothbrush holder (Elephant),Priority,4,,toothbrush holder,replace,False,0.0,False,True,1,electric toothbrush holder
+31,Apple_3ce1f250,Apple,Bad Apple,Visual review,6,,apple,keep_fix_assembly,True,0.626,False,True,23,apple plus a separate flat part
+32,Apple_5fcf38f9,Apple,Honey Apple - Minecraft,Visual review,1 5,,blocky apple,replace,False,0.0,False,True,1,"Minecraft voxel apple, not round"
+33,Book_30dddada,Book,first-christmas-gift book version,Visual review,0,,gift ornament,replace,False,0.0,False,True,2,"ribbon and bell, no book geometry visible"
+34,Bowl_0d82cbd4,Bowl,half eaten bowl of oatmeal with wooden spoon,Visual review,1 5,,bowl with food,keep,False,0.0,False,True,3,bowl of oatmeal with spoon
+35,Bowl_31cfa404,Bowl,Rose Bowl,Visual review,2 9,,stadium,replace,False,0.0,False,True,36,Rose Bowl stadium
+36,Bowl_4800e31e,Bowl,Foot of a bowl - PG.2807.1397,Visual review,4,,bowl fragment,replace,False,0.0,False,False,1,archaeological fragment
+37,Candle_d9f66a5f,Candle,Candle Checker,Visual review,9,,cylinder,unresolved,False,0.0,False,True,3,'Candle Checker'; plain cylinder
+38,Cigarettes_a20b66a6,Cigarettes,Drain and cigarettes,Visual review,4,,drain grate with cigarettes,replace,False,0.0,False,True,2,scene
+39,Cup_40e14910,Cup,Clay Cup & Urn - Medieval Game Props Series,Visual review,8 9,,cup and urn,replace,True,1.355,False,True,2,two objects
+40,Detergent_072fe13c,Detergent,Detergent Bottles,Visual review,9,gargle,detergent bottle,keep,False,0.0,False,False,21,"plural title, one bottle visible"
+41,Doughnut_f454bca8,Doughnut,Low Poly Doughnut Ring,Visual review,0 7,,ring,unresolved,False,0.0,False,False,6,'Doughnut Ring'; looks like a finger ring
+42,Drill_18f78871,Drill,Bow Drill Handle or Base XCB-105-3583,Visual review,3,,archaeological tool,replace,False,0.0,False,False,2,bow-drill handle or base
+43,Drill_a2ed0147,Drill,Industrial Drill press,Visual review,6 9,,drill press,replace,False,0.0,False,True,2,industrial machine
+44,Eraser_5d9c4951,Eraser,Blackboard eraser from Poly by Google,Visual review,6,,eraser,keep,False,0.0,False,True,1,
+45,Fork_047d421f,Fork,Fork Lif 2 Obj Files,Visual review,2 6,forklift,forklift,replace,False,0.0,False,True,28,'Fork Lif'; LVIS forklift
+46,Notebook_79f30cb4,Notebook,PB153 Notebook Low,Visual review,3,passport,notebook,keep,False,0.0,False,True,1,
+47,Notebook_a5483e74,Notebook,EnergyOS notebook,Visual review,5,laptop_computer,laptop,replace,True,0.819,False,False,4,"notebook computer (EnergyOS), not a paper notebook; open, 7.1 mm"
+48,Pen_392270b6,Pen,Diplomat Ballpoint Pen and Fountain Pen,Visual review,2,,pens,keep_fix_assembly,True,1.262,False,True,9,two pens and a cap
+49,Perfume_7953e463,Perfume,Perfume bottle Sailor Moon design,Visual review,6,,perfume bottle,keep_fix_assembly,True,1.294,False,False,27,
+50,Phone_ea423c67,Phone,FNAF 4 PHONE TOY GMOD/SFM,Visual review,8,,toy phone,unresolved,True,0.854,False,True,12,FNAF toy phone
+51,Pitcher_f6680a5a,Pitcher,A MNS-474- Pitcher Ray,Visual review,1 8 9,,pitcher?,unresolved,False,0.0,False,True,6,'Pitcher Ray'
+52,Pot_d75e06c3,Pot,Plant pot Cat,Visual review,7,,plant pot,replace,False,0.0,False,True,7,"plant pot, not a cooking pot"
+53,Screwdriver_c31402b4,Screwdriver,Sonic Screwdriver,Visual review,6,,screwdriver prop,unresolved,False,0.0,False,True,1,Sonic Screwdriver prop
+54,Tape_2159e8b2,Tape,Tape Clue,Visual review,7,cassette,flat object,unresolved,False,0.0,False,False,1,'Tape Clue'
+55,Toothpaste_2b198a4b,Toothpaste,Toothpaste Isle,Visual review,8,,scene,replace,False,0.0,False,True,2,'Toothpaste Isle'
+56,Umbrella_bac84862,Umbrella,Parasol lowpoly - beach umbrella,Visual review,7,,beach umbrella,keep_fix_assembly,True,1.186,False,True,4,two parts
+57,Umbrella_f21a2fe1,Umbrella,Umbrella Shade,Visual review,3 8,umbrella,umbrella shade,unresolved,False,0.0,False,True,2,
+58,Vase_057589dc,Vase,HANGING FLOWER VASE,Visual review,0 3,basket,hanging vase,keep_fix_assembly,True,1.237,False,True,2,
+59,Vase_b70633c7,Vase,Fragment of a vase - PG.2000.1521.003,Visual review,6,,vase fragment,replace,False,0.0,False,False,15,archaeological fragment
+60,Apple_4e05c41f,Apple,Apple,No title flag,0 7,,apple,keep,False,0.0,False,True,4,
+61,Apple_5948de67,Apple,Apple,No title flag,3 4,,apple,keep,False,0.0,False,True,3,
+62,Banana_0238adfc,Banana,Banana,No title flag,1 4 7 8,banana,banana,keep,False,0.0,False,True,1,
+63,Banana_03c53bd7,Banana,low poly banana FREE,No title flag,5,banana,banana,keep,False,0.0,False,True,1,
+64,Banana_49a9b8df,Banana,Banana,No title flag,6,,banana,keep,False,0.0,False,True,1,
+65,Book_02230deb,Book,Book,No title flag,9,tablecloth,book?,unresolved,False,0.0,False,True,6,tilted frame-like geometry
+66,Book_0283a4e6,Book,Generic Historical Hardback Book,No title flag,2,notebook,book,keep,False,0.0,False,True,1,
+67,Bottle_c3de7f8b,Bottle,Beer Bottle,No title flag,1,,bottle,keep,False,0.0,False,True,5,
+68,Bottle_efbc8da1,Bottle,Spray Bottle,No title flag,9,inhaler,spray bottle,keep_fix_assembly,True,0.852,False,True,5,
+69,Bread_03cc1e92,Bread,Bread Scan,No title flag,9,bread,bread,keep,False,0.0,False,True,1,
+70,Bread_c2f9b76e,Bread,ambientCG Preview: 3D Bread 005,No title flag,1,bagel,bread ring,keep,False,0.0,False,True,1,
+71,Cake_01e6aa06,Cake,Cake 3,No title flag,3 9,birthday_cake,cake,keep_fix_assembly,True,1.139,False,False,281,
+72,Cake_03e84c43,Cake,Cake (gradient),No title flag,2 4,cake,cake,keep,False,0.0,False,True,1,
+73,Cake_71ac952c,Cake,Birthday cake,No title flag,8,,cake,keep,False,0.0,False,False,3,
+74,Cake_b51c7c04,Cake,Cake,No title flag,6,chocolate_mousse,cake,keep,False,0.0,False,True,1,
+75,Calculator_054be0c3,Calculator,Calculator,No title flag,7,calculator,calculator,keep,False,0.0,False,True,24,
+76,Calculator_4fc9664b,Calculator,CURTA CALCULATOR MODEL I - Support Us,No title flag,5,,mechanical calculator,keep_fix_assembly,True,0.764,False,False,19,CURTA
+77,Calculator_85e43288,Calculator,Calculator,No title flag,2,,calculator,keep,False,0.0,False,True,21,
+78,Candle_04e4354b,Candle,Large Candle,No title flag,5 7,candle,candle,keep,False,0.0,False,True,1,
+79,Cigarettes_73663d0f,Cigarettes,Blonde Horse Cigarettes,No title flag,6,,cigarettes,keep,False,0.0,True,False,6,
+80,Cigarettes_7a890511,Cigarettes,Cigarettes,No title flag,2,cigarette_case,cigarettes,keep_fix_assembly,True,0.547,False,True,8,
+81,Colander_477068da,Colander,Colander,No title flag,0 3,,colander,keep,False,0.0,False,False,1,
+82,Colander_e650fec4,Colander,Catawba Earthenware Colander (2499p1714-1),No title flag,8,,colander fragment?,unresolved,False,0.0,False,False,9,"earthenware colander, partial"
+83,Controller_0a7d9f70,Controller,Nintendo NES Controller | High Quality,No title flag,9,,controller,keep,False,0.0,False,True,10,
+84,Controller_332c4b91,Controller,Snes PAL Controller,No title flag,8,,controller,keep_fix_assembly,True,1.411,False,True,18,
+85,Controller_78f6b344,Controller,3D Sketchbook 1- NES Controller #2,No title flag,0 7,,controller,keep,True,2.474,True,False,19,
+86,Cookie_00880e30,Cookie,Cookie,No title flag,6 7,truffle_(chocolate),cookie,keep,False,0.0,False,True,1,
+87,Cup_609aed8d,Cup,Golden Cup,No title flag,5,chalice,cup,keep,False,0.0,False,True,1,
+88,Cup_89938b8e,Cup,Low-Poly Plastic cup (Free Download),No title flag,2,,cup,keep,False,0.0,False,True,1,
+89,Cup_8a74ad02,Cup,Ancient Bronze Wine Cup (Qin Dynasty),No title flag,0 1,,ancient tripod cup,unresolved,False,0.0,False,True,1,bronze jue
+90,Cup_b829b92c,Cup,Coffee Cup,No title flag,3,,cup?,unresolved,False,0.0,False,True,39,flattened geometry
+91,Cutting_Board_8c8e0a8d,Cutting Board,Cutting Board,No title flag,1 3,,cutting board,keep_fix_assembly,True,1.101,False,True,233,
+92,Cutting_Board_a0216d3d,Cutting Board,Cutting Board,No title flag,8,platter,cutting board,keep_fix_assembly,True,0.952,False,False,152,
+93,Detergent_68a23aa7,Detergent,Dish Detergent,No title flag,2,detergent,detergent,keep,False,0.0,True,False,2,
+94,Detergent_811e2e25,Detergent,Detergent,No title flag,3 4 6,,detergent?,unresolved,False,0.0,False,True,3,unclear geometry
+95,Doughnut_1df7f3b3,Doughnut,Doughnut (HI-POLY) 1.6m Triangles,No title flag,4,,doughnut,keep_fix_assembly,True,13.006,True,False,28,render shows separated parts
+96,Doughnut_309c1d95,Doughnut,Doughnut,No title flag,6,beanbag,doughnut,keep,False,0.0,False,True,2,
+97,Drill_032b4472,Drill,DeWalt Cordless Drill (dirty),No title flag,1,drill,drill,keep,False,0.0,False,True,12,
+98,Eraser_c4e7f8a9,Eraser,Eraser from Poly by Google,No title flag,4,,eraser,keep,False,0.0,False,True,1,
+99,Fork_1332dcaf,Fork,Fork,No title flag,7,fork,fork,keep,False,0.0,False,True,2,
+100,Fork_39dd6225,Fork,Fork,No title flag,0,,fork,keep,False,0.0,True,False,1,
+101,Fork_c18cd11d,Fork,fork,No title flag,1 3 9,,fork,keep_fix_assembly,True,0.044,False,False,14,scattered parts
+102,Hammer_035efce4,Hammer,Hammer,No title flag,3 4 8 9,,hammer,keep,False,0.0,False,True,1,
+103,Hammer_3812462c,Hammer,Hammer UV Quiz,No title flag,2 5 7,,hammer,keep,False,0.0,False,True,1,
+104,Hammer_93ac3e24,Hammer,Hammer,No title flag,1,hammer,hammer,unresolved,False,0.0,False,True,4,head separated from handle
+105,Headphones_55716497,Headphones,Final Headphones Project,No title flag,5,,headphones,keep,False,0.0,False,True,4,
+106,Headphones_bb0a6552,Headphones,Final Headphones,No title flag,1,,headphones,keep,False,0.0,False,True,3,
+107,Knife_24ade829,Knife,Battle knife,No title flag,1 3 8,knife,knife,keep,False,0.0,False,False,3,
+108,Knife_94db219c,Knife,knife,No title flag,5 6,,knife,keep,False,0.0,False,True,3,
+109,Lemon_1fbade86,Lemon,Lemon from Poly by Google,No title flag,9,,lemon,keep,False,0.0,False,True,2,
+110,Lemon_558bab97,Lemon,Lemon,No title flag,0,,two lemons,keep,False,0.0,False,True,3,two lemons
+111,Lemon_5afaf3ae,Lemon,Lemon 1,No title flag,6 7 8,lemon,lemon,keep,False,0.0,False,False,2,
+112,Lemon_b2e5732d,Lemon,Just a lemon,No title flag,1 2 4,lemon,lemon,keep,False,0.0,False,True,1,
+113,Lighter_a14fe35b,Lighter,Lighter,No title flag,1 7,,lighter,keep_fix_assembly,True,2.855,True,False,9,
+114,Lighter_e58ee4e0,Lighter,Cigarette Lighter 02,No title flag,5,,lighter,keep,False,0.0,False,True,1,
+115,Medicine_0dad0475,Medicine,Packaging for the Pepticol medicine,No title flag,9,,medicine packaging,unresolved,False,0.0,False,True,10,mostly tiny parts
+116,Medicine_e1ef0cd1,Medicine,SM Medicine Box,No title flag,3 8,first-aid_kit,medicine box,keep,False,0.0,False,True,1,
+117,Mug_56e92fcf,Mug,Mug CE,No title flag,0 2 9,,mug,keep,False,0.0,False,True,1,
+118,Paint_Brush_5e68e46f,Paint Brush,Paint Brush,No title flag,6,,paint brush,keep,False,0.0,False,True,2,
+119,Paint_Brush_87952732,Paint Brush,Paint Brush,No title flag,0 2,,paint brush,keep,False,0.0,True,False,1,
+120,Paint_Brush_bb0132a6,Paint Brush,Paint Brush,No title flag,3,,paint brush,keep,False,0.0,False,True,47,
+121,Pan_3b897495,Pan,Pan,No title flag,7 9,,"plate, cup, disc",unresolved,False,0.0,False,True,6,"several objects, title 'Pan'"
+122,Pen_0e57a865,Pen,Pen,No title flag,3,,pen parts,unresolved,False,0.0,False,True,16,separated parts
+123,Pencil_04f0887d,Pencil,Pencil,No title flag,1,,pencil,keep,False,0.0,False,True,3,
+124,Pencil_44b6c784,Pencil,Pencil,No title flag,3,pen,pencil,keep,False,0.0,False,True,4,
+125,Pencil_5ada8b1b,Pencil,Pencil,No title flag,6,,pencil,keep,False,0.0,False,True,3,
+126,Pencil_e642950d,Pencil,Pencil,No title flag,5,pen,pencil,keep_fix_assembly,True,62.342,True,False,5,
+127,Perfume_c5d40270,Perfume,Perfume Vial,No title flag,2 9,,perfume,keep,False,0.0,True,False,1,
+128,Perfume_e3e705c0,Perfume,Perfume,No title flag,3,,perfume?,unresolved,False,0.0,False,True,3,flat round
+129,Phone_5c416044,Phone,Bell System Phone,No title flag,9,telephone,telephone,keep,False,0.0,False,True,1,wall telephone
+130,Pill_Bottle_a617998f,Pill Bottle,Pill Bottle,No title flag,4,,pill bottle,keep,False,0.0,False,True,1,
+131,Pill_Bottle_c5bfdf00,Pill Bottle,Pill Bottle,No title flag,8,medicine,pill bottle,keep_fix_assembly,True,0.944,False,True,71,
+132,Pill_Bottle_c9223261,Pill Bottle,Pill Bottle,No title flag,0,medicine,pill bottle,keep_fix_assembly,True,1.428,False,False,26,
+133,Pitcher_7b911df6,Pitcher,Golden Pitcher,No title flag,4,,pitcher,keep,False,0.0,False,True,1,
+134,Plate_d2219bd6,Plate,Plate,No title flag,0 1 5,,plate,keep,False,0.0,False,True,1,
+135,Pliers_0e6bc800,Pliers,Pliers,No title flag,5,pliers,pliers,keep,False,0.0,False,True,1,
+136,Pliers_3a5c7feb,Pliers,Rusted Pliers,No title flag,7,,pliers,keep_fix_assembly,True,0.016,False,True,2,
+137,Pliers_e3757fce,Pliers,Pliers,No title flag,0,,pliers,keep,False,0.0,False,True,1,
+138,Pot_16ebf152,Pot,Clay Pot,No title flag,0 1,,pot,keep,False,0.0,False,True,1,clay pot
+139,Pot_a27b5683,Pot,Pot,No title flag,8,,pot,keep,False,0.0,False,True,1,
+140,Ruler_0087a622,Ruler,Ruler - Cm,No title flag,6,,ruler,keep,False,0.0,False,True,3,
+141,Saw_00602ef5,Saw,Saw 2,No title flag,6 9,handsaw,saw,keep,False,0.0,False,True,1,
+142,Saw_04ad5288,Saw,Saw 1,No title flag,5,handsaw,saw,keep,False,0.0,False,True,1,
+143,Saw_a1274c87,Saw,Saw,No title flag,0 3 7,handsaw,saw,keep_fix_assembly,True,0.908,False,True,3,
+144,Saw_ed90d51a,Saw,medieval saw,No title flag,8,,saw,keep,False,0.0,False,True,3,
+145,Scissors_001d8f96,Scissors,Scissors by EvolveGames,No title flag,6,scissors,scissors,keep_fix_assembly,True,0.551,False,False,3,
+146,Scissors_0d26e1fd,Scissors,Open scissors,No title flag,2 9,scissors,scissors,keep,False,0.0,False,True,1,
+147,Scissors_3596c955,Scissors,Scissors,No title flag,4,,scissors,keep,False,0.0,False,True,1,
+148,Screwdriver_2f28edff,Screwdriver,Old rusty screwdriver,No title flag,7,,screwdriver,keep,False,0.0,False,True,2,
+149,Screwdriver_5cef5d36,Screwdriver,Screwdriver,No title flag,0 3 8 9,,screwdriver,keep,False,0.0,False,True,1,
+150,Screwdriver_fe627250,Screwdriver,RHINO 6: SCREWDRIVER,No title flag,4,,screwdriver,keep,False,0.0,False,True,51,
+151,Shampoo_2a4e2eba,Shampoo,botella shampoo,No title flag,5,,shampoo,keep,False,0.0,False,True,1,
+152,Shampoo_58a02d15,Shampoo,Bruno Banani Hair and Body Shower / Shampoo,No title flag,1,,shampoo,keep_fix_assembly,True,0.497,False,False,11,
+153,Soap_b53852c2,Soap,Famous Beauty Soap,No title flag,1 7,,soap,keep,False,0.0,False,False,1,
+154,Soccer_Ball_00ad7478,Soccer Ball,soccer ball,No title flag,0,soccer_ball,soccer ball,keep,False,0.0,False,True,3,
+155,Soccer_Ball_0a96f1f1,Soccer Ball,Soccer Ball,No title flag,8,ball,soccer ball,keep,False,0.0,False,True,1,
+156,Soccer_Ball_2f77a26a,Soccer Ball,Soccer Ball,No title flag,4,soccer_ball,soccer ball,keep,False,0.0,False,True,1,
+157,Soccer_Ball_607bca1f,Soccer Ball,Soccer ball,No title flag,1 2 3 5 9,soccer_ball,soccer ball,keep,False,0.0,False,True,2,
+158,Soccer_Ball_e393be9a,Soccer Ball,Soccer ball,No title flag,6,soccer_ball,soccer ball,keep,False,0.0,False,True,4,
+159,Spatula_7e5d8eb8,Spatula,Wooden Spatula,No title flag,7,,spatula,keep,False,0.0,False,True,1,
+160,Spatula_956a499a,Spatula,Bone Spatula,No title flag,3,,bone tool,unresolved,False,0.0,False,True,49,archaeological 'bone spatula'
+161,Spoon_02c0dd0a,Spoon,Spoon,No title flag,0 4,spoon,spoon,keep,False,0.0,False,True,1,
+162,Spoon_59086023,Spoon,old spoon low poly,No title flag,5,,spoon,keep,False,0.0,False,True,1,
+163,Spray_Bottle_889b89ea,Spray Bottle,spray bottle,No title flag,5 6 7,,spray bottle,keep,False,0.0,False,True,3,
+164,Spray_Bottle_ce1f5cfa,Spray Bottle,Spray Bottle,No title flag,0 8,,spray bottle,keep,False,0.0,False,True,1,
+165,Spray_Bottle_dbf5eb75,Spray Bottle,Spray Bottle,No title flag,4,,spray bottle?,unresolved,False,0.0,False,True,1,fragmented geometry
+166,Stapler_36c8998a,Stapler,Stapler,No title flag,2 4,latch,stapler,keep,False,0.0,False,True,2,
+167,Stapler_eb02cd20,Stapler,Stapler,No title flag,5,,stapler,keep,False,0.0,False,True,4,
+168,Stapler_fa49952c,Stapler,Town Hall clerk's stapler,No title flag,3,,stapler,keep,False,0.0,False,False,1,
+169,Sunglasses_00d1cb5a,Sunglasses,Aviator sunglasses,No title flag,4,sunglasses,sunglasses,keep,False,0.0,False,True,5,
+170,Sunglasses_1b895028,Sunglasses,Sunglasses Max&Co.,No title flag,3 8,spectacles,sunglasses,keep_fix_assembly,True,0.893,True,False,5,
+171,Sunglasses_69d530f7,Sunglasses,Dark sunglasses,No title flag,5,sunglasses,sunglasses,keep_fix_assembly,True,1.353,True,False,2,
+172,Sunglasses_7d9529af,Sunglasses,BOSE  FRAMES  ALTO  AUDIO SUNGLASSES,No title flag,7,sunglasses,sunglasses,keep_fix_assembly,True,0.513,False,True,11,
+173,Sunglasses_f8e2ff2b,Sunglasses,Polaroid Shades / Sunglasses,No title flag,1 2,,sunglasses,keep_fix_assembly,True,14.311,True,False,13,
+174,Tape_Measure_11307d06,Tape Measure,Tape Measure,No title flag,6,,tape measure,keep,False,0.0,False,False,2,
+175,Tape_Measure_e074099f,Tape Measure,Tape Measure,No title flag,4 7,tape_measure,tape measure,keep,False,0.0,False,True,5,
+176,Tape_c5c52334,Tape,Duct tape scan,No title flag,1 5,tinfoil,duct tape scan,unresolved,False,0.0,False,False,14,partial scan
+177,Teapot_15141904,Teapot,Celadon Teapot,No title flag,1,,teapot,keep,False,0.0,False,True,1,
+178,Teapot_917ca243,Teapot,Teapot,No title flag,2,,relief?,unresolved,False,0.0,False,True,1,flat relief surface
+179,Teapot_ae49e732,Teapot,Old Japanese Teapot,No title flag,7,,teapot,keep,False,0.0,False,True,1,
+180,Toothbrush_f3e2ea0d,Toothbrush,Toothbrush,No title flag,0 3,,toothbrush,keep_fix_assembly,True,44.543,True,False,390,
+181,Toothpaste_4fb86aec,Toothpaste,Toothpaste,No title flag,3 5,,toothpaste,keep,False,0.0,False,True,4,
+182,Toothpaste_b9b93c83,Toothpaste,Toothpaste,No title flag,2,,toothpaste,keep,False,0.0,False,True,1,
+183,Umbrella_123096fa,Umbrella,Dead by Daylight Inspired Fortnite Umbrella,No title flag,0,parasol,umbrella,keep,False,0.0,False,True,15,
+184,Umbrella_c3788fd6,Umbrella,Umbrella (half open),No title flag,2 6,,umbrella,keep,False,0.0,False,True,24,
+185,Vase_04bef8e5,Vase,"Low Poly, Old-style Flower Vase",No title flag,1 7,flowerpot,vase,keep,False,0.0,True,False,1,
+186,Vial_3d8de612,Vial,Vial Potion,No title flag,1,,vial,keep,False,0.0,False,True,4,
+187,Vial_c3a7aa8d,Vial,3D Potion Vial,No title flag,5,,vial,keep,False,0.0,False,True,2,
+188,Vial_e7a4a2bf,Vial,Hitman - Emetic Poision Vial MK2,No title flag,8,,vial,keep,False,0.0,False,True,1,
+189,Wallet_25e82e5c,Wallet,Ridge wallet,No title flag,4 5,,wallet,keep,False,0.0,False,True,2,
+190,Wallet_53ab0dbb,Wallet,Punched Leather Wallet,No title flag,0,,wallet,keep,False,0.0,False,True,3,
+191,Wallet_ccfcc4ae,Wallet,Wallet,No title flag,8,,wallet,keep,False,0.0,False,True,2,
+192,Wallet_dbb07d13,Wallet,wallet,No title flag,2,,wallet,keep,False,0.0,False,False,6,
+193,Watch_0c8cd630,Watch,3D Watch (no brand) made in Cinema 4D,No title flag,9,,watch,keep_fix_assembly,True,0.739,False,False,19,
+194,Watch_af31e837,Watch,Watch UV Mapped,No title flag,0 4,,watch?,unresolved,False,0.0,False,True,2,tall thin geometry
+195,Wine_Glass_018dab01,Wine Glass,Wine Glass,No title flag,4 5,wineglass,wine glass,keep_fix_assembly,True,0.484,False,True,2,
+196,Wine_Glass_03673365,Wine Glass,Wine Glass,No title flag,8,wineglass,wine glass,keep,False,0.0,False,True,1,
+197,Wine_Glass_0772bd24,Wine Glass,Wine glass,No title flag,7,wineglass,wine glass,keep,False,0.0,False,True,3,
+198,Wine_Glass_6a035d21,Wine Glass,Wine Glass,No title flag,1,wineglass,wine glass,keep,False,0.0,False,True,1,
+199,Wine_Glass_851aaf35,Wine Glass,Wine Glass,No title flag,2 6,wineglass,wine glass,keep_fix_assembly,True,0.738,False,True,8,includes a ground plane
+200,Wrench_04ac24f0,Wrench,Ice Scream 4: Wrench v1,No title flag,2 8,wrench,wrench,keep,False,0.0,False,True,1,game prop
+201,Wrench_242d37a1,Wrench,Wrench,No title flag,7,wrench,wrench,keep,False,0.0,False,True,1,

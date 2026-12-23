@@ -66,3 +66,50 @@ pair rows exceed half the smallest box extent of the solid they are supposed to 
 - `geometry_v2_pairs_s0_9.csv`: every pair with depth > 1 mm, with its ambiguous fraction and bound flag.
 - `geometry_v2_by_config.csv`: per scenario and configuration.
 - `geometry_v2_summary.csv`: the table above.
+
+## Addendum (23 Dec): per-pair details, stricter bound, threshold sensitivity
+
+`geometry_v2_pair_details.csv` is produced by `audit/phase2/geometry_v2_pair_details.py`, using the same meshes,
+sampling and GPU distance as the v2 audit. It has one row for each of the 1,440 pairs reported with depth > 1 mm.
+
+**Columns per direction** (AinB: points of A tested against target B; BinA the reverse):
+- target, tested points, points with w > 0.5, ambiguous points (0.2 < w < 0.8);
+- depth and coordinates of the winning (deepest) inside point, its winding number, and whether it lies in the target box;
+- the bound min over axes of min((u-l)/2, u-a, b-l), for target box [l,u] and source box [a,b]. This bound also
+  accounts for the relative position of the two boxes.
+
+**Ambiguity criterion.** Points are ambiguous when 0.2 < w < 0.8. The denominator is all tested points of both
+directions, i.e. vertices plus 20k samples of each surface lying in the shared box. The 1 % threshold follows
+`solid.reliable_solid`, which uses the same interval and 1 % on voxel centres.
+
+**Results.**
+- With the stricter, position-aware bound, 24 further pairs that the v2 summary classes as `ambiguous_penetration` become
+  `inconsistent_bound` (column `class_at_1pct` vs `v2_class`). Confirmed pairs are unchanged.
+- No winning point lies outside its target box.
+- `geometry_v2_threshold_sensitivity.csv`:
+
+| Scenario | Ambiguity threshold | Confirmed pairs | Episodes with confirmed | Max (mm) | Ambiguous | inconsistent_bound |
+|---|---|---|---|---|---|---|
+| Kitchen | 0 % / 1 % / 5 % | 3 | 3 | 2.37 | 0 | 0 |
+| OPA | 0 % | 25 | 21 | 7.43 | 54 | 35 |
+| OPA | 1 % | 30 | 25 | 7.43 | 49 | 35 |
+| OPA | 5 % | 30 | 25 | 7.43 | 49 | 35 |
+
+**Notebook_a5483e74, OPA s5.** All rows are `inconsistent_bound` in v2:
+- the five Saw rows;
+- the five rows listed by the authors: Stapler DBLF-L0, and Pliers FirstFit-L1, FirstFit-L2, HM-L0 and L3-LLM;
+- Plate FirstFit-L0.
+
+In HM-L0, the winning Pliers point has w = 0.853 with respect to the open notebook at 5.05 mm depth, against a 3.56 mm
+bound. This is a false inside classification on an open mesh.
+
+**Bleach_18bf5a07, OPA s7 HM-L1/HM-L2.**
+- At the accepted pose, the planner's voxel proxy gives Candle 4.00 mm and Soap 2.90 mm. Both are in the planner's grey
+  zone (0-8 mm), so the planner ran its exact check. That check used the same broken decimated Bleach mesh and returned
+  0.00 mm, so both placements were accepted.
+- v2 gives 5.76 mm and 2.95 mm.
+- Our message of 22 Dec ("0 mm for these pairs") referred to the four pairs that v2 reclassified as contact. It did
+  not apply to Candle and Soap.
+
+**Scope.** The cleaning and decimation checks are part of the audit only. Planner meshes, proxy caches and the archived
+decisions are unchanged. See `results/opa_identity_review/README.md` for what this implies for planning.

@@ -1,0 +1,343 @@
+class,uid,file,geometries,instances,non_identity_transforms,faces_naive,faces_proper,naive_extents,proper_extents,lvis,parts_misplaced,nonuniform_global,global_rot_axis_aligned,max_part_offset_rel
+knife,00613a37109548a992c8b81238f941ae,kitchen/knife/00613a37109548a992c8b81238f941ae.glb,2,2,2,514,514,"[28.9199, 6.5624, 3.2912]","[37.9406, 3.2912, 6.5624]",steak_knife,True,False,True,0.312
+knife,24ade8295ad54611a4344bbb4a8b5d32,kitchen/knife/24ade8295ad54611a4344bbb4a8b5d32.glb,3,3,3,1702,1702,"[0.4085, 2.0, 0.2185]","[1.3713, 1.0021, 1.3017]",knife,False,False,False,0.0
+knife,30e088cb487b47feb436a7439421a270,kitchen/knife/30e088cb487b47feb436a7439421a270.glb,1,1,1,2202,2202,"[12.7527, 1.7501, 0.3848]","[12.7527, 1.4476, 1.2392]",,False,False,False,0.0
+knife,7a974cb6f38c483e99087cb95e611d26,kitchen/knife/7a974cb6f38c483e99087cb95e611d26.glb,1,1,1,376,376,"[1.8819, 0.1723, 3.9172]","[1.8819, 3.9172, 0.1723]",,False,False,True,0.0
+knife,94db219c315742909fee67deeeacae15,kitchen/knife/94db219c315742909fee67deeeacae15.glb,3,3,3,1724,1724,"[1.9666, 9.1458, 1.0553]","[196.6612, 914.5781, 105.5265]",,False,False,True,0.0
+fork,047d421fa2044bdba0193c2222a2b8dd,kitchen/fork/047d421fa2044bdba0193c2222a2b8dd.glb,28,28,28,66970,66970,"[6.3013, 10.918, 6.4296]","[6.3013, 6.4296, 10.918]",forklift,False,False,True,0.0
+fork,1332dcafbe5448a697b27a49797bb1bf,kitchen/fork/1332dcafbe5448a697b27a49797bb1bf.glb,2,2,2,9024,9024,"[0.4383, 0.453, 4.481]","[43.8273, 448.1027, 45.3027]",fork,False,False,True,0.0
+fork,306cb51250224815b1800d8090c69e3d,kitchen/fork/306cb51250224815b1800d8090c69e3d.glb,3,3,0,264736,264736,"[16151.7549, 3328.0, 12140.3838]","[16151.7549, 3328.0, 12140.3838]",,False,False,True,0.0
+fork,39dd6225eae9439f8c8fe418a411e809,kitchen/fork/39dd6225eae9439f8c8fe418a411e809.glb,1,1,1,388,388,"[1.4774, 12.1406, 1.0032]","[1.4774, 1.3923, 11.166]",,False,True,False,0.0
+fork,c18cd11d917f40908b1e81a27b7199be,kitchen/fork/c18cd11d917f40908b1e81a27b7199be.glb,14,14,14,40990,40990,"[44.9949, 39.9704, 82.8967]","[79.0345, 40.5411, 50.8869]",,True,False,False,0.044
+spoon,02c0dd0a4a9f4e7f9017d549bfe2e124,kitchen/spoon/02c0dd0a4a9f4e7f9017d549bfe2e124.glb,1,1,1,5140,5140,"[7.7974, 1.9201, 0.9562]","[7.7974, 0.9562, 1.9201]",spoon,False,False,True,0.0
+spoon,4c7cd232cb7d4d75837cd2e67e1e1a00,kitchen/spoon/4c7cd232cb7d4d75837cd2e67e1e1a00.glb,1,1,1,21184,21184,"[1.9104, 7.6721, 1.2846]","[1.9104, 1.2846, 7.6721]",,False,False,True,0.0
+spoon,590860231989457a8a98e767b6d1218f,kitchen/spoon/590860231989457a8a98e767b6d1218f.glb,1,1,1,836,836,"[3.5871, 17.7586, 1.4774]","[0.0359, 0.0148, 0.1776]",,False,False,True,0.0
+spoon,e6823583dbca4d219ac303e96cd797fa,kitchen/spoon/e6823583dbca4d219ac303e96cd797fa.glb,2,2,2,59904,59904,"[2.0, 0.1819, 0.6608]","[2.0, 0.1819, 0.6608]",ladle,False,False,True,0.0
+mug,0166cd3012284d0cb89d0c6548f9680c,kitchen/mug/0166cd3012284d0cb89d0c6548f9680c.glb,1,1,1,108416,108416,"[2.4818, 1.9874, 1.9988]","[1321.6511, 1064.4517, 1058.386]",mug,False,False,True,0.0
+mug,22eba4ae92fd429bbba4046c9bcd34ae,kitchen/mug/22eba4ae92fd429bbba4046c9bcd34ae.glb,9,9,8,35200,35200,"[80.3859, 14.7419, 16.1662]","[46.6984, 19.2206, 19.7277]",,True,False,False,1.046
+mug,56e92fcf38dc45ba9638d249cec8c0f9,kitchen/mug/56e92fcf38dc45ba9638d249cec8c0f9.glb,1,1,1,38341,38341,"[7.6648, 10.6883, 8.4815]","[7.6648, 8.4815, 10.6883]",,False,False,True,0.0
+mug,8673add97f1144c6b24e4f3d50036612,kitchen/mug/8673add97f1144c6b24e4f3d50036612.glb,383,383,383,156371,156371,"[10.0096, 8.8995, 3.4495]","[9.7237, 4.4107, 9.7237]",,True,False,True,0.712
+mug,c363504df73f4120a81b02c530b477e1,kitchen/mug/c363504df73f4120a81b02c530b477e1.glb,1,1,1,1177,1177,"[1.9619, 2.7613, 1.4933]","[1.9619, 1.4933, 2.7613]",cappuccino,False,False,True,0.0
+bowl,0d82cbd4aa44404b8a033f33a178a4c4,kitchen/bowl/0d82cbd4aa44404b8a033f33a178a4c4.glb,3,3,0,226594,226594,"[0.3099, 0.1331, 0.2996]","[0.3099, 0.1331, 0.2996]",,False,False,True,0.0
+bowl,31cfa4047fbd4742994115a456cf3205,kitchen/bowl/31cfa4047fbd4742994115a456cf3205.glb,36,36,36,2873876,2873876,"[564.7252, 575.441, 40.0495]","[564.7252, 40.0495, 575.441]",,False,False,True,0.0
+bowl,3782337418fd48b28acad94451302b67,kitchen/bowl/3782337418fd48b28acad94451302b67.glb,1,1,1,3160,3160,"[100.085, 98.4252, 91.01]","[100.085, 91.01, 98.4252]",,False,False,True,0.0
+bowl,4800e31e40584ccb9652954e1a60ef7d,kitchen/bowl/4800e31e40584ccb9652954e1a60ef7d.glb,1,1,1,104403,104403,"[6.3485, 4.7396, 6.0736]","[0.4629, 0.2502, 0.4631]",,False,False,False,0.0
+bowl,4de5e01d5c46492bbc619a77e40409f6,kitchen/bowl/4de5e01d5c46492bbc619a77e40409f6.glb,2,2,2,165825,165825,"[4.2183, 3.0717, 4.2177]","[0.4697, 0.3229, 0.4696]",,False,False,False,0.0
+plate,0287751e95534929870bea1bed4a502d,kitchen/plate/0287751e95534929870bea1bed4a502d.glb,1,1,1,492,492,"[10.7785, 1.1367, 25.644]","[0.1143, 0.0121, 0.272]",cocoa_(beverage),False,False,True,0.0
+plate,052d76ff8adc4887b818bd06899458b8,kitchen/plate/052d76ff8adc4887b818bd06899458b8.glb,6,6,6,12171,12171,"[4.7837, 3.3, 7.8174]","[3.9482, 1.2556, 1.6507]",alcohol,True,False,True,1.575
+plate,351d724e9f054cd39e30a9a6716d174e,kitchen/plate/351d724e9f054cd39e30a9a6716d174e.glb,265,265,265,60726,60726,"[10.0459, 2.9512, 10.0459]","[29.8242, 9.798, 24.7846]",,True,False,True,1.781
+plate,d2219bd6937b4e06ab94e31a917f2424,kitchen/plate/d2219bd6937b4e06ab94e31a917f2424.glb,1,1,0,11008,11008,"[2.5728, 0.1488, 2.5728]","[2.5728, 0.1488, 2.5728]",,False,False,True,0.0
+plate,d5f9587e275d4bdea5730ea30425675c,kitchen/plate/d5f9587e275d4bdea5730ea30425675c.glb,1,1,1,840,840,"[199.4967, 183.1954, 45.6707]","[199.4967, 45.6707, 183.1954]",,False,False,True,0.0
+cup,40e14910f4614d9a92ad532e0895d29b,kitchen/cup/40e14910f4614d9a92ad532e0895d29b.glb,2,2,2,2760,2760,"[7.2782, 7.2994, 7.2782]","[0.161, 0.073, 0.0728]",,True,False,True,1.355
+cup,609aed8d9cb84df5a139f276725b9b53,kitchen/cup/609aed8d9cb84df5a139f276725b9b53.glb,1,1,1,9984,9984,"[1.5354, 2.0, 1.5354]","[1.5354, 2.0, 1.5354]",chalice,False,False,True,0.0
+cup,89938b8ecedf4ab89d78fd9f4b40b2a4,kitchen/cup/89938b8ecedf4ab89d78fd9f4b40b2a4.glb,1,1,1,864,864,"[1.5387, 1.54, 2.2853]","[1.5387, 2.2853, 1.54]",,False,False,True,0.0
+cup,8a74ad02a98b4e838f8504838badecf6,kitchen/cup/8a74ad02a98b4e838f8504838badecf6.glb,1,1,1,19576,19576,"[7.1852, 6.8895, 12.8823]","[7.1852, 12.8823, 6.8895]",,False,False,True,0.0
+cup,b829b92c917c498aa4deb48d0809a632,kitchen/cup/b829b92c917c498aa4deb48d0809a632.glb,39,39,39,1431552,1431552,"[186.3298, 225.6614, 218.6675]","[186.3298, 218.6675, 225.6614]",,False,False,True,0.0
+wine glass,018dab01b31949318128504332f649d9,kitchen/wine_glass/018dab01b31949318128504332f649d9.glb,2,2,2,10880,10880,"[672.0779, 1708.5786, 672.0779]","[672.0779, 1708.5786, 672.0779]",wineglass,True,False,True,0.484
+wine glass,0367336574904207b7386f39f631750f,kitchen/wine_glass/0367336574904207b7386f39f631750f.glb,1,1,1,18368,18368,"[1.6398, 1.6398, 4.2074]","[163.9826, 420.7373, 163.9826]",wineglass,False,False,True,0.0
+wine glass,0772bd240afb4595a6c61e8ebff4541d,kitchen/wine_glass/0772bd240afb4595a6c61e8ebff4541d.glb,3,3,3,4206,4206,"[2.8571, 2.86, 5.8495]","[2.8571, 5.8495, 2.86]",wineglass,False,False,True,0.0
+wine glass,6a035d2105c64cbe80970066ae36e058,kitchen/wine_glass/6a035d2105c64cbe80970066ae36e058.glb,1,1,0,11008,11008,"[3.3719, 7.1799, 3.3719]","[3.3719, 7.1799, 3.3719]",wineglass,False,False,True,0.0
+wine glass,851aaf35f79b457fb62cc693b6e08518,kitchen/wine_glass/851aaf35f79b457fb62cc693b6e08518.glb,8,8,8,3162,3162,"[2.6961, 5.3258, 2.6961]","[24.0, 24.0, 17.7983]",wineglass,True,False,True,0.738
+bottle,06db9266713247fab35fc073c0b1b4cb,kitchen/bottle/06db9266713247fab35fc073c0b1b4cb.glb,2,2,2,664,664,"[2.625, 5.7531, 2.625]","[0.0262, 0.0523, 0.0262]",,True,False,True,0.091
+bottle,0c101570f9b14d0fbe4c87203b42bb2c,kitchen/bottle/0c101570f9b14d0fbe4c87203b42bb2c.glb,6,6,6,1036,1036,"[0.554, 0.5522, 1.0455]","[55.4029, 144.5279, 55.2216]",padlock,True,False,True,0.383
+bottle,26733e519ffb4933ae8ba58272a1b31d,kitchen/bottle/26733e519ffb4933ae8ba58272a1b31d.glb,4,4,4,84096,84096,"[2.5928, 7.4142, 21.9367]","[0.2021, 0.3578, 0.1153]",,True,True,False,0.997
+bottle,c3de7f8b092e4092aef14d4ffc9fac7f,kitchen/bottle/c3de7f8b092e4092aef14d4ffc9fac7f.glb,5,5,0,6038,6038,"[12.7347, 47.3772, 12.7347]","[12.7347, 47.3772, 12.7347]",,False,False,True,0.0
+bottle,efbc8da1b1c2411d9162df959904e0bb,kitchen/bottle/efbc8da1b1c2411d9162df959904e0bb.glb,5,5,5,1250,1250,"[4.0027, 46.6498, 4.0027]","[0.08, 0.211, 0.08]",inhaler,True,False,True,0.852
+candle,04e4354b5c5048a69f03597c3e5872d2,kitchen/candle/04e4354b5c5048a69f03597c3e5872d2.glb,1,1,1,34048,34048,"[5.3291, 14.1345, 6.7059]","[5.3291, 14.1345, 6.7059]",candle,False,False,True,0.0
+candle,30256f207c5e4500befb371273ab6878,kitchen/candle/30256f207c5e4500befb371273ab6878.glb,5,5,5,466484,466484,"[10.2605, 2.5712, 6.6396]","[10.2605, 6.6396, 2.5712]",,False,False,True,0.0
+candle,847d5c24a19847f385468c163a367050,kitchen/candle/847d5c24a19847f385468c163a367050.glb,1,1,1,808,808,"[0.173, 0.1747, 0.0871]","[17.2964, 8.709, 17.4743]",,False,False,True,0.0
+candle,d9f66a5fd13945429f1a1896c1102e9f,kitchen/candle/d9f66a5fd13945429f1a1896c1102e9f.glb,3,3,0,4524,4524,"[17.4887, 20.7278, 17.54]","[17.4887, 20.7278, 17.54]",,False,False,True,0.0
+candle,fa6c823459404713b64f128766c1c12c,kitchen/candle/fa6c823459404713b64f128766c1c12c.glb,3,3,3,19056,19056,"[2.5405, 12.7193, 2.5405]","[2.5405, 15.747, 2.5405]",,True,True,False,0.567
+fig,8ec6c29fcfc34f5899418787039e9ead,kitchen/fig/8ec6c29fcfc34f5899418787039e9ead.glb,11,11,11,1104013,1104013,"[1088.8219, 1236.9075, 165.4773]","[1088.8219, 165.4773, 1236.9075]",,False,False,True,0.0
+fig,af8d7467c8264bc7bbd556253a88cdd5,kitchen/fig/af8d7467c8264bc7bbd556253a88cdd5.glb,25,25,25,2362200,2362200,"[1781.2786, 1211.7026, 491.8223]","[1781.2786, 491.8223, 1211.7026]",,False,False,True,0.0
+fig,b5b6f83f6c6442e9888949b724843408,kitchen/fig/b5b6f83f6c6442e9888949b724843408.glb,21,21,21,1991406,1991406,"[1504.5, 1094.9233, 316.0371]","[1504.5, 316.0371, 1094.9233]",,False,False,True,0.0
+fig,f7fadf43cedb4f83a7edb28e3aa595b4,kitchen/fig/f7fadf43cedb4f83a7edb28e3aa595b4.glb,2,2,2,177554,177554,"[0.9155, 0.9503, 1.0851]","[0.9155, 1.0851, 0.9503]",fig_(fruit),False,False,True,0.0
+fig,fde4ceab6eb645a2b42fdbf9c638c1a5,kitchen/fig/fde4ceab6eb645a2b42fdbf9c638c1a5.glb,5,5,5,397615,397615,"[996.0797, 1000.0, 996.337]","[996.0797, 1000.5622, 996.3292]",trunk,False,False,False,0.0
+apple,3ce1f25066bf497fb64f6384b62157fe,kitchen/apple/3ce1f25066bf497fb64f6384b62157fe.glb,23,23,22,19776,19776,"[10.0271, 7.4574, 5.6136]","[4.2078, 5.3019, 9.6199]",,True,False,True,0.626
+apple,4e05c41fd5c14f84bea8af99c10a9d9f,kitchen/apple/4e05c41fd5c14f84bea8af99c10a9d9f.glb,4,4,4,69842,69842,"[178.7286, 163.8137, 200.0866]","[178.7286, 200.0866, 163.8137]",,False,False,True,0.0
+apple,5948de6770a5491ea158cd9e921ebce9,kitchen/apple/5948de6770a5491ea158cd9e921ebce9.glb,3,3,3,297568,297568,"[2.0781, 2.2207, 2.0381]","[2.0781, 2.0381, 2.2207]",,False,False,True,0.0
+apple,5fcf38f9a98945e7bb714efad89a073f,kitchen/apple/5fcf38f9a98945e7bb714efad89a073f.glb,1,1,1,728,728,"[1.2, 0.3, 1.5]","[1.2, 1.5, 0.3]",,False,False,True,0.0
+apple,7b8302b818b742faaa0e34214bfe1ef6,kitchen/apple/7b8302b818b742faaa0e34214bfe1ef6.glb,1,1,1,52250,52250,"[129.8489, 90.0, 51.5]","[129.8489, 51.5, 90.0]",,False,False,True,0.0
+banana,0238adfcca3e4727b9c36eba3a9eb7cb,kitchen/banana/0238adfcca3e4727b9c36eba3a9eb7cb.glb,1,1,1,288,288,"[10.678, 4.6369, 1.9696]","[10.678, 4.6369, 1.9696]",banana,False,False,True,0.0
+banana,03c53bd7f7644377996e5b2437ff93cb,kitchen/banana/03c53bd7f7644377996e5b2437ff93cb.glb,1,1,1,864,864,"[0.3037, 0.1437, 0.0697]","[0.3037, 0.0697, 0.1437]",banana,False,False,True,0.0
+banana,49a9b8df2a364a42bbebbdec30e7fca5,kitchen/banana/49a9b8df2a364a42bbebbdec30e7fca5.glb,1,1,1,4736,4736,"[225.6765, 134.4927, 52.3539]","[225.6765, 52.3539, 134.4927]",,False,False,True,0.0
+banana,ade2b59ff37c44059433414f39c94abe,kitchen/banana/ade2b59ff37c44059433414f39c94abe.glb,1,1,1,128,128,"[1.732, 10.1339, 2.8474]","[1.732, 2.8474, 10.1339]",banana,False,False,True,0.0
+banana,ff9fb3fc5bfa4fa19a4e8f07141fa4df,kitchen/banana/ff9fb3fc5bfa4fa19a4e8f07141fa4df.glb,1,1,1,276,276,"[2.9654, 3.8333, 7.1055]","[2.9654, 7.1055, 3.8333]",sparkler_(fireworks),False,False,True,0.0
+orange,0318b84b37804cd2a9806d0947fa459b,kitchen/orange/0318b84b37804cd2a9806d0947fa459b.glb,3,3,0,1188,1188,"[1619686.0312, 1440540.125, 1404649.0625]","[1619686.0312, 1440540.125, 1404649.0625]",clementine,False,False,True,0.0
+orange,035c9c52469e476f9448b197e295f70d,kitchen/orange/035c9c52469e476f9448b197e295f70d.glb,12,12,12,532552,532552,"[2.3131, 2.3607, 4.6786]","[2.3131, 4.6786, 2.3607]",snowman,False,False,True,0.0
+orange,685241120ef4496d8fef824ade8de929,kitchen/orange/685241120ef4496d8fef824ade8de929.glb,1,1,1,24,24,"[11.811, 11.811, 1.9685]","[11.811, 1.9685, 11.811]",,False,False,True,0.0
+orange,c9925cafa26845069f58eb0ee90679ea,kitchen/orange/c9925cafa26845069f58eb0ee90679ea.glb,2,2,2,92895,92895,"[0.5823, 0.4569, 1.4292]","[0.5674, 1.4317, 0.4268]",,False,True,False,0.0
+orange,d4b6090d1e8e424792c683ccaf31f2a8,kitchen/orange/d4b6090d1e8e424792c683ccaf31f2a8.glb,1,1,1,3626,3626,"[1.843, 2.0, 1.7745]","[1.843, 2.0, 1.7745]",mandarin_orange,False,False,True,0.0
+strawberry,00380c3f5cf548c9846faf3c42dfd6db,kitchen/strawberry/00380c3f5cf548c9846faf3c42dfd6db.glb,1,1,1,948,948,"[0.0417, 0.0444, 0.0627]","[0.0417, 0.0627, 0.0444]",strawberry,False,False,True,0.0
+strawberry,06c6f236b7c74c85972b91bf9c522725,kitchen/strawberry/06c6f236b7c74c85972b91bf9c522725.glb,17,17,17,53414,53414,"[2.0, 0.06, 2.0]","[0.3183, 1.1734, 1.1738]",,True,False,False,1.039
+strawberry,1e81e965fbba41baa12be165f1410d65,kitchen/strawberry/1e81e965fbba41baa12be165f1410d65.glb,1,1,1,901,901,"[5.1881, 5.1782, 5.6228]","[518.8148, 562.2812, 517.8157]",,False,False,True,0.0
+strawberry,549897d7b43c490ea755ccef5d6f9100,kitchen/strawberry/549897d7b43c490ea755ccef5d6f9100.glb,1,1,0,33522,33522,"[0.1909, 0.052, 0.1881]","[0.1909, 0.052, 0.1881]",,False,False,True,0.0
+strawberry,b23047086bb54eb7a0b7ce5d61cadec2,kitchen/strawberry/b23047086bb54eb7a0b7ce5d61cadec2.glb,2,2,2,3944,3944,"[20.0, 30.247, 20.0]","[20.0, 20.0, 30.247]",,False,False,True,0.0
+lemon,1fbade868cbb40a698ad768f18a26303,kitchen/lemon/1fbade868cbb40a698ad768f18a26303.glb,2,2,0,230,230,"[317.6085, 245.0578, 245.0578]","[317.6085, 245.0578, 245.0578]",,False,False,True,0.0
+lemon,558bab97e1b4404a8222418ca9c3636c,kitchen/lemon/558bab97e1b4404a8222418ca9c3636c.glb,3,3,0,648,648,"[4.1428, 2.8765, 2.0]","[4.1428, 2.8765, 2.0]",,False,False,True,0.0
+lemon,5913807043744e2782fc841d52ae6e7b,kitchen/lemon/5913807043744e2782fc841d52ae6e7b.glb,1,1,1,352,352,"[307.5329, 199.8084, 199.8084]","[307.5329, 199.8084, 199.8084]",egg_yolk,False,False,True,0.0
+lemon,5afaf3ae0c6d496e94f9ba733e0042a7,kitchen/lemon/5afaf3ae0c6d496e94f9ba733e0042a7.glb,2,2,2,157696,157696,"[0.5496, 0.458, 0.457]","[0.5469, 0.458, 0.459]",lemon,False,False,False,0.0
+lemon,b2e5732dd9584e57ab9857d3a8b0350c,kitchen/lemon/b2e5732dd9584e57ab9857d3a8b0350c.glb,1,1,1,1350,1350,"[4.0088, 5.8019, 4.017]","[0.0401, 0.058, 0.0402]",lemon,False,False,True,0.0
+tomato,017e5dfc6d0d4c12b3f1196d85a16c9b,kitchen/tomato/017e5dfc6d0d4c12b3f1196d85a16c9b.glb,74,74,74,37354,37354,"[11.2467, 14.1479, 9.0079]","[10.3755, 15.5364, 15.8284]",,True,False,False,1.15
+tomato,017eaa0c64f749dfbf60e16c67ebd421,kitchen/tomato/017eaa0c64f749dfbf60e16c67ebd421.glb,3,3,3,852,852,"[11.2643, 11.2643, 10.7939]","[11.2643, 10.7939, 11.2643]",tomato,False,False,True,0.0
+tomato,0419bd8379344124bf29cf488da98528,kitchen/tomato/0419bd8379344124bf29cf488da98528.glb,15,15,14,24520,24520,"[22.5018, 5.7909, 21.1925]","[4.5506, 2.4561, 3.0887]",tomato,True,True,False,0.875
+tomato,a83251eb76fb44d59e5bd62bda3dffd8,kitchen/tomato/a83251eb76fb44d59e5bd62bda3dffd8.glb,1,1,1,112,112,"[200.0, 200.0, 200.0]","[82.2254, 82.2254, 82.2254]",,False,False,True,0.0
+tomato,e0b559690e384fc0a9f3a05913f609c4,kitchen/tomato/e0b559690e384fc0a9f3a05913f609c4.glb,1,1,1,3079,3079,"[207.5559, 176.405, 312.099]","[207.5559, 312.099, 176.405]",,False,False,True,0.0
+bread,0222b2e45aa64d2198af548ea107a64a,kitchen/bread/0222b2e45aa64d2198af548ea107a64a.glb,1,1,1,103206,103206,"[2.2771, 1.5658, 9.0537]","[9.1155, 1.3071, 1.9966]",baguet,False,False,False,0.0
+bread,03cc1e92bbdc4d448701ac8979a6a4f6,kitchen/bread/03cc1e92bbdc4d448701ac8979a6a4f6.glb,1,1,1,2552,2552,"[3.6393, 0.8282, 1.4333]","[363.932, 82.8201, 143.3304]",bread,False,False,True,0.0
+bread,3dc1e779dee34dc98bdbe06b51419ff6,kitchen/bread/3dc1e779dee34dc98bdbe06b51419ff6.glb,2,2,2,191430,191430,"[3.8326, 2.7005, 12.7747]","[3.8326, 2.6397, 12.7773]",baguet,False,False,False,0.0
+bread,c2f9b76e6b184138a23dfda89829fa8b,kitchen/bread/c2f9b76e6b184138a23dfda89829fa8b.glb,1,1,1,50000,50000,"[0.1306, 0.0407, 0.1237]","[0.1306, 0.0407, 0.1237]",bagel,False,False,True,0.0
+bread,c32ef4a9fc9d479cad4a8f488fb19313,kitchen/bread/c32ef4a9fc9d479cad4a8f488fb19313.glb,1,1,1,22797,22797,"[5.9022, 2.1412, 3.774]","[5.9022, 3.774, 2.1412]",,False,False,True,0.0
+cookie,00880e3095534192973a34ba730c45c9,kitchen/cookie/00880e3095534192973a34ba730c45c9.glb,1,1,1,32658,32658,"[1.9465, 1.131, 1.9632]","[1.9465, 1.9632, 1.131]",truffle_(chocolate),False,False,True,0.0
+cookie,04441342ab4247a8a6bcab1d96a927ee,kitchen/cookie/04441342ab4247a8a6bcab1d96a927ee.glb,1,1,1,5366,5366,"[109.9824, 20.0, 86.6364]","[109.9824, 86.6364, 20.0]",,False,False,True,0.0
+cookie,56cd6b67cb70411ca1e19f55ddeba4ab,kitchen/cookie/56cd6b67cb70411ca1e19f55ddeba4ab.glb,1,1,1,45614,45614,"[4.0341, 2.482, 4.4181]","[3.0566, 4.4181, 3.9669]",,False,False,False,0.0
+cookie,c2a7c16b8cdb483f8d47d628073979c2,kitchen/cookie/c2a7c16b8cdb483f8d47d628073979c2.glb,1,1,1,2708,2708,"[2.0, 2.0, 1.2942]","[2.0, 1.2942, 2.0]",,False,False,True,0.0
+cookie,e5c60c137592496888be9759d6a83a69,kitchen/cookie/e5c60c137592496888be9759d6a83a69.glb,1,1,1,8628,8628,"[80.1642, 73.0766, 20.0]","[80.1642, 20.0, 73.0766]",,False,False,True,0.0
+doughnut,1df7f3b3ce3c444c89f2e3b5660ca638,kitchen/doughnut/1df7f3b3ce3c444c89f2e3b5660ca638.glb,28,28,28,1581551,1581551,"[3.2376, 2.0, 4.4799]","[2.3083, 1.3458, 2.308]",,True,True,False,13.006
+doughnut,309c1d959ae84fd1b4c48ddecf6fbb8f,kitchen/doughnut/309c1d959ae84fd1b4c48ddecf6fbb8f.glb,2,2,2,11520,11520,"[3.2975, 1.3526, 3.3057]","[3.2975, 1.3526, 3.3057]",beanbag,False,False,True,0.0
+doughnut,33d98be6ffc84acb8aca4d15fb6c1755,kitchen/doughnut/33d98be6ffc84acb8aca4d15fb6c1755.glb,3,3,3,248588,248588,"[2.0953, 2.1309, 2.6987]","[2.0953, 2.6987, 2.1309]",muffin,False,False,True,0.0
+doughnut,b4d50597ef97453fbae92d276ba2de4a,kitchen/doughnut/b4d50597ef97453fbae92d276ba2de4a.glb,1,1,1,480,480,"[1.8198, 0.793, 2.0]","[1.8198, 0.793, 2.0]",doughnut,False,False,True,0.0
+doughnut,f454bca8383044f28e45f3b65a15c14f,kitchen/doughnut/f454bca8383044f28e45f3b65a15c14f.glb,6,6,6,672,672,"[1.8947, 2.0, 2.4935]","[2.0, 2.4933, 1.8947]",,False,False,False,0.0
+cake,0002c6eafa154e8bb08ebafb715a8d46,kitchen/cake/0002c6eafa154e8bb08ebafb715a8d46.glb,21,21,18,35015,35015,"[2.187, 2.2779, 2.1865]","[2.829, 1.2488, 2.829]",birthday_cake,True,False,True,0.862
+cake,01e6aa0666a64738994b8ffa8a1a6e15,kitchen/cake/01e6aa0666a64738994b8ffa8a1a6e15.glb,281,281,281,66288,66288,"[0.2346, 0.1032, 0.2351]","[0.2346, 0.1548, 0.2351]",birthday_cake,True,False,False,1.139
+cake,03e84c43e4994bfcb851013c7d7791ca,kitchen/cake/03e84c43e4994bfcb851013c7d7791ca.glb,1,1,1,16609,16609,"[3.0261, 3.0261, 1.6583]","[0.5165, 0.283, 0.5165]",cake,False,False,True,0.0
+cake,71ac952cbbc644c8b39265c124370885,kitchen/cake/71ac952cbbc644c8b39265c124370885.glb,3,3,3,108966,108966,"[4.6896, 8.464, 5.5872]","[1.5537, 3.1125, 1.9736]",,False,False,False,0.0
+cake,b51c7c0437bb4fb48619b7052dafba4c,kitchen/cake/b51c7c0437bb4fb48619b7052dafba4c.glb,1,1,1,33852,33852,"[0.1682, 0.1551, 0.1055]","[0.1682, 0.1055, 0.1551]",chocolate_mousse,False,False,True,0.0
+vase,04bef8e589524b8c9d7a3bb206b206a8,kitchen/vase/04bef8e589524b8c9d7a3bb206b206a8.glb,1,1,1,6120,6120,"[2.6351, 2.7667, 2.5518]","[0.6588, 1.1067, 0.6379]",flowerpot,False,True,False,0.0
+vase,057589dce19147cba5ed0ad4ad09212d,kitchen/vase/057589dce19147cba5ed0ad4ad09212d.glb,2,2,1,1680,1680,"[16.9714, 3.8316, 15.5733]","[10.0633, 3.8316, 9.0494]",basket,True,False,True,1.237
+vase,2509e00082b047c4809080ad835b3c60,kitchen/vase/2509e00082b047c4809080ad835b3c60.glb,10,10,0,739344,739344,"[0.1302, 0.2315, 0.1304]","[0.1302, 0.2315, 0.1304]",,False,False,True,0.0
+vase,5ae0508720f84273bb3e96dc58ef2368,kitchen/vase/5ae0508720f84273bb3e96dc58ef2368.glb,1,1,0,1084,1084,"[2.0, 2.5465, 2.0]","[2.0, 2.5465, 2.0]",,False,False,True,0.0
+vase,b70633c767274ae6a1bc0bbe2e400b13,kitchen/vase/b70633c767274ae6a1bc0bbe2e400b13.glb,15,15,15,1855569,1855569,"[2.7997, 2.0093, 2.2199]","[0.3183, 0.2657, 0.0668]",,False,False,False,0.0
+pot,01146261d288473f84208b818579e3c5,kitchen/pot/01146261d288473f84208b818579e3c5.glb,112,112,112,34314,34314,"[1.3981, 2.2911, 1.8057]","[1.7562, 2.5126, 2.0436]",flower_arrangement,True,False,False,1.046
+pot,057934f97c4042e09a9882543dd5341e,kitchen/pot/057934f97c4042e09a9882543dd5341e.glb,1,1,1,33408,33408,"[0.1884, 0.0784, 0.0791]","[0.1884, 0.0784, 0.0791]",saucepan,False,False,True,0.0
+pot,16ebf15281a34764bfd07a8f6bc362a3,kitchen/pot/16ebf15281a34764bfd07a8f6bc362a3.glb,1,1,1,54016,54016,"[3.8359, 3.6502, 3.8359]","[2.8799, 2.7404, 2.8799]",,False,False,True,0.0
+pot,a27b5683a13d4ead90d0cdfef9da6da0,kitchen/pot/a27b5683a13d4ead90d0cdfef9da6da0.glb,1,1,1,316,316,"[2.0, 1.273, 2.0]","[2.0, 1.273, 2.0]",,False,False,True,0.0
+pot,d75e06c3ff8f44f9a9b163399e43f0fd,kitchen/pot/d75e06c3ff8f44f9a9b163399e43f0fd.glb,7,7,7,46840,46840,"[14.6324, 10.253, 26.2692]","[14.6324, 26.2692, 10.253]",,False,False,True,0.0
+pan,3b8974956355439a8ebff8ed4036e588,kitchen/pan/3b8974956355439a8ebff8ed4036e588.glb,6,6,6,16603,16603,"[99.7367, 45.9107, 16.8932]","[99.7367, 16.8932, 45.9107]",,False,False,True,0.0
+pan,47c4277a3e414b9084da8ae51cc15c87,kitchen/pan/47c4277a3e414b9084da8ae51cc15c87.glb,8,8,8,733112,733112,"[1.461, 1.0028, 1.3313]","[1.4772, 0.5211, 1.4656]",bowl,False,False,False,0.0
+pan,ad93241454534401a44bc18597125e25,kitchen/pan/ad93241454534401a44bc18597125e25.glb,5,5,5,476,476,"[9.2947, 1.8956, 15.8761]","[15.8761, 1.8956, 9.2947]",racket,False,False,True,0.0
+pan,b5e7351d4615441196bb5121eab214de,kitchen/pan/b5e7351d4615441196bb5121eab214de.glb,4,4,4,394546,394546,"[40.1588, 24.1406, 4.1855]","[40.1588, 24.1406, 4.1855]",,False,False,True,0.0
+pan,e61a6257ad184791a7b807ce001ee443,kitchen/pan/e61a6257ad184791a7b807ce001ee443.glb,2,2,2,9228,9228,"[102.001, 20.002, 99.141]","[102.001, 20.002, 99.141]",,False,False,True,0.0
+spatula,5c63082ac660433587087affa86bc073,kitchen/spatula/5c63082ac660433587087affa86bc073.glb,1,1,1,1676,1676,"[0.145, 2.0, 0.6802]","[0.145, 2.0, 0.6802]",,False,False,True,0.0
+spatula,7e5d8eb8aa2943e19d067239bec39618,kitchen/spatula/7e5d8eb8aa2943e19d067239bec39618.glb,1,1,1,3708,3708,"[30.1583, 7.2438, 4.6495]","[30.1583, 4.6495, 7.2438]",,False,False,True,0.0
+spatula,947753cea4e64737a3b7023e216a70d9,kitchen/spatula/947753cea4e64737a3b7023e216a70d9.glb,1,1,0,970,970,"[2.2505, 0.2, 0.8073]","[2.2505, 0.2, 0.8073]",,False,False,True,0.0
+spatula,956a499a753c4a0eb4e6ac30a856f002,kitchen/spatula/956a499a753c4a0eb4e6ac30a856f002.glb,49,49,49,910694,910694,"[12.3441, 2.8286, 2.235]","[12.3441, 2.235, 2.8286]",,False,False,True,0.0
+spatula,c23d1553c62e4cf69ffee18830bcecb5,kitchen/spatula/c23d1553c62e4cf69ffee18830bcecb5.glb,2,2,2,1303,1303,"[128.8505, 290.9765, 176.9038]","[0.8102, 1.8297, 0.2631]",,True,True,False,0.813
+cutting board,8c8e0a8d0d344afbbae2912d16313d58,kitchen/cutting_board/8c8e0a8d0d344afbbae2912d16313d58.glb,233,233,233,470742,470742,"[335.3485, 252.5715, 20.2488]","[0.7877, 0.3006, 0.7877]",,True,False,True,1.101
+cutting board,8e7de830aa97442084c081aac6d25377,kitchen/cutting_board/8e7de830aa97442084c081aac6d25377.glb,1,1,1,49054,49054,"[209.5527, 158.8956, 59.4063]","[210.3305, 160.5537, 62.1842]",,False,False,False,0.0
+cutting board,a0216d3d531d4fe58fed2ef751000751,kitchen/cutting_board/a0216d3d531d4fe58fed2ef751000751.glb,152,152,152,16284,16284,"[9.4954, 5.0685, 5.8666]","[9.9018, 2.2033, 5.8673]",platter,True,False,False,0.952
+cutting board,c1e6ac573c37485f9e7acaaae418df30,kitchen/cutting_board/c1e6ac573c37485f9e7acaaae418df30.glb,1,1,1,3932,3932,"[0.9913, 1.0, 0.9947]","[0.4594, 0.0485, 0.7579]",tray,False,True,False,0.0
+cutting board,ce34c8bf389d4053aae98b9d2752a7b9,kitchen/cutting_board/ce34c8bf389d4053aae98b9d2752a7b9.glb,1,1,0,224,224,"[4.161, 0.2609, 5.9823]","[4.161, 0.2609, 5.9823]",,False,False,True,0.0
+pitcher,0e4c1aaba78242c4bcd2b2a240d91a35,kitchen/pitcher/0e4c1aaba78242c4bcd2b2a240d91a35.glb,5,5,5,467875,467875,"[6.0918, 6.5385, 6.3471]","[5.8348, 6.7805, 5.6589]",,False,False,False,0.0
+pitcher,7b911df6404546a5ab5589d1cbabb8f5,kitchen/pitcher/7b911df6404546a5ab5589d1cbabb8f5.glb,1,1,1,2372,2372,"[1.6136, 1.584, 2.3866]","[161.3571, 238.6627, 158.3977]",,False,False,True,0.0
+pitcher,ccf51a3783cb4889b2ff6211d2147dc6,kitchen/pitcher/ccf51a3783cb4889b2ff6211d2147dc6.glb,3,3,3,26230,26230,"[3.8434, 3.7621, 1.8349]","[17.8456, 15.107, 17.8456]",,True,False,True,0.98
+pitcher,dd1436c8136541438bcf131f0cd25d54,kitchen/pitcher/dd1436c8136541438bcf131f0cd25d54.glb,1,1,0,70096,70096,"[3.6003, 5.7355, 2.4838]","[3.6003, 5.7355, 2.4838]",pitcher_(vessel_for_liquid),False,False,True,0.0
+pitcher,f6680a5a9b5647a4816959e28c7789b0,kitchen/pitcher/f6680a5a9b5647a4816959e28c7789b0.glb,6,6,6,482531,482531,"[121.2202, 66.5939, 158.9024]","[121.2202, 158.9024, 66.5939]",,False,False,True,0.0
+teapot,15141904e5e7418eaf536d5c073bdc67,kitchen/teapot/15141904e5e7418eaf536d5c073bdc67.glb,1,1,1,41178,41178,"[5.5794, 3.7128, 3.8766]","[3.7128, 3.8765, 5.5794]",,False,False,True,0.0
+teapot,3abee9e4162b433c941698240cd2559d,kitchen/teapot/3abee9e4162b433c941698240cd2559d.glb,2,2,0,22646,22646,"[22.1731, 12.9731, 13.0723]","[22.1731, 12.9731, 13.0723]",,False,False,True,0.0
+teapot,73d7b6f9a0b7410b945205338b090566,kitchen/teapot/73d7b6f9a0b7410b945205338b090566.glb,2,2,2,9856,9856,"[4.9765, 3.9878, 2.3279]","[0.4683, 0.3753, 0.2191]",teakettle,False,False,True,0.0
+teapot,917ca2439b014fcb981e4040bf65cfab,kitchen/teapot/917ca2439b014fcb981e4040bf65cfab.glb,1,1,1,7920,7920,"[3.857, 3.857, 2.8154]","[3.857, 2.8154, 3.857]",,False,False,True,0.0
+teapot,ae49e732d4204f55b9b28fef53b05a89,kitchen/teapot/ae49e732d4204f55b9b28fef53b05a89.glb,1,1,1,15360,15360,"[8.9222, 9.6545, 7.5263]","[8.9222, 9.6545, 7.5263]",,False,False,True,0.0
+colander,477068da531c4c2cb5f5b49a062c7604,kitchen/colander/477068da531c4c2cb5f5b49a062c7604.glb,1,1,1,66342,66342,"[27.1873, 22.9705, 23.0948]","[29.2597, 12.7486, 29.2619]",,False,False,False,0.0
+colander,72b6d65decf04cc1af6ddec643099866,kitchen/colander/72b6d65decf04cc1af6ddec643099866.glb,4,4,4,300000,300000,"[0.1815, 0.1212, 0.1748]","[0.1816, 0.0958, 0.1823]",strainer,False,False,False,0.0
+colander,7f3cd0e0ad2e4727a6956a50d8058895,kitchen/colander/7f3cd0e0ad2e4727a6956a50d8058895.glb,1,1,1,4919,4919,"[0.1205, 0.2371, 0.0]","[6.0231, 11.8547, 0.0]",,False,False,True,0.0
+colander,e650fec43e474baba5f76c8c41b9aa59,kitchen/colander/e650fec43e474baba5f76c8c41b9aa59.glb,9,9,9,859920,859920,"[1.3097, 0.9275, 0.9488]","[1.2748, 0.6036, 1.0827]",,False,False,False,0.0
+drill,023c84c399814304b3f876103faccb98,hardware_and_stationery/drill/023c84c399814304b3f876103faccb98.glb,12,12,12,315204,315204,"[0.51, 2.0, 1.928]","[0.3986, 1.5631, 1.5068]",drill,False,False,True,0.0
+drill,032b4472d1364069bb58bf801b59dbff,hardware_and_stationery/drill/032b4472d1364069bb58bf801b59dbff.glb,12,12,12,318214,318214,"[0.51, 2.0, 2.55]","[0.51, 2.0, 2.55]",drill,False,False,True,0.0
+drill,18f788714b7c4fddb75a616523462304,hardware_and_stationery/drill/18f788714b7c4fddb75a616523462304.glb,2,2,2,119978,119978,"[22.745, 71.5897, 8.2908]","[8.9148, 22.6451, 71.5897]",,False,False,False,0.0
+drill,a2ed01473ab249ac9d91bb14fd2f1271,hardware_and_stationery/drill/a2ed01473ab249ac9d91bb14fd2f1271.glb,2,2,2,204609,204609,"[1.4459, 4.5865, 2.7622]","[1.4459, 2.7622, 4.5865]",,False,False,True,0.0
+drill,e8695a56e49b4ac0a602744755a6e72b,hardware_and_stationery/drill/e8695a56e49b4ac0a602744755a6e72b.glb,49,49,49,570959,570959,"[272.1252, 167.3768, 161.2422]","[439.4789, 194.8027, 210.8748]",,True,False,True,1.041
+hammer,035efce4fae546009802ce2199e86d58,hardware_and_stationery/hammer/035efce4fae546009802ce2199e86d58.glb,1,1,1,7879,7879,"[1.2153, 2.302, 0.347]","[1.2153, 0.347, 2.302]",,False,False,True,0.0
+hammer,3812462cf5424282a7256bb76365dd68,hardware_and_stationery/hammer/3812462cf5424282a7256bb76365dd68.glb,1,1,1,2024,2024,"[1.0498, 1.773, 5.5056]","[1.0498, 5.5056, 1.773]",,False,False,True,0.0
+hammer,4dfd32bbef3943b3959a6868227cf608,hardware_and_stationery/hammer/4dfd32bbef3943b3959a6868227cf608.glb,2,2,2,1808,1808,"[18.6232, 59.8085, 6.4709]","[3.3183, 10.6569, 1.153]",,False,False,True,0.0
+hammer,93ac3e247f77497e98235f77a2c24e95,hardware_and_stationery/hammer/93ac3e247f77497e98235f77a2c24e95.glb,4,4,4,103168,103168,"[2.0, 0.2488, 0.6823]","[2.0, 0.2488, 0.6823]",hammer,False,False,True,0.0
+hammer,976b4290ac7f4a6dab143572d457bbab,hardware_and_stationery/hammer/976b4290ac7f4a6dab143572d457bbab.glb,1,1,1,2576,2576,"[10.9596, 38.5262, 49.4768]","[1095.9646, 4947.6841, 3852.6159]",screwdriver,False,False,True,0.0
+screwdriver,2f28edffa22d4fd19bfd93a80d1581e8,hardware_and_stationery/screwdriver/2f28edffa22d4fd19bfd93a80d1581e8.glb,2,2,2,566,566,"[0.3724, 0.3724, 4.6545]","[0.3724, 4.6545, 0.3724]",,False,False,True,0.0
+screwdriver,4f129c89ec6a4864a07cc8fcb79e0167,hardware_and_stationery/screwdriver/4f129c89ec6a4864a07cc8fcb79e0167.glb,1,1,1,16618,16618,"[8.0001, 48.0, 8.0001]","[7.7501, 7.7501, 47.75]",,False,True,False,0.0
+screwdriver,5cef5d36107c43df94df547c54628a53,hardware_and_stationery/screwdriver/5cef5d36107c43df94df547c54628a53.glb,1,1,1,366,366,"[3.9456, 24.2458, 3.4482]","[3.9456, 3.4482, 24.2458]",,False,False,True,0.0
+screwdriver,c31402b4cfc1401e8e147243a3251578,hardware_and_stationery/screwdriver/c31402b4cfc1401e8e147243a3251578.glb,1,1,1,2600,2600,"[2.5015, 2.5096, 19.1703]","[2.5015, 19.1703, 2.5096]",,False,False,True,0.0
+screwdriver,fe62725079ff44109560598d5154cb34,hardware_and_stationery/screwdriver/fe62725079ff44109560598d5154cb34.glb,51,51,51,19196,19196,"[39.0707, 31.7158, 11.6882]","[0.0391, 0.0117, 0.0317]",,False,False,True,0.0
+scissors,001d8f96a18a49f2922d371afcca315e,hardware_and_stationery/scissors/001d8f96a18a49f2922d371afcca315e.glb,3,3,3,2912,2912,"[1.9969, 4.0927, 3.2752]","[0.2731, 1.7966, 4.3119]",scissors,True,False,False,0.551
+scissors,0d26e1fdc4c34f5686b7382871519435,hardware_and_stationery/scissors/0d26e1fdc4c34f5686b7382871519435.glb,1,1,1,2684,2684,"[14.2043, 0.4534, 10.6076]","[14.2043, 0.4534, 10.6076]",scissors,False,False,True,0.0
+scissors,3596c9550d1e4a19a7c910eefb36d1ed,hardware_and_stationery/scissors/3596c9550d1e4a19a7c910eefb36d1ed.glb,1,1,1,1342,1342,"[4.4132, 12.0, 0.6335]","[4.4132, 0.6335, 12.0]",,False,False,True,0.0
+scissors,7c483413eab340d9a5a838c89d503451,hardware_and_stationery/scissors/7c483413eab340d9a5a838c89d503451.glb,1,1,1,118400,118400,"[81.0224, 88.7432, 155.2584]","[81.2738, 174.3414, 15.2288]",shears,False,False,False,0.0
+scissors,83649af2f59d49d3854721a9ad2aa932,hardware_and_stationery/scissors/83649af2f59d49d3854721a9ad2aa932.glb,3,3,3,33284,33284,"[23.826, 16.926, 5.7217]","[23.826, 5.7217, 16.926]",,False,False,True,0.0
+wrench,04ac24f004a24df5ae10443a3d7d5070,hardware_and_stationery/wrench/04ac24f004a24df5ae10443a3d7d5070.glb,1,1,1,84,84,"[0.0857, 0.0241, 0.354]","[0.0857, 0.354, 0.0241]",wrench,False,False,True,0.0
+wrench,242d37a17a334d3cb1ab4fb978ae0ad9,hardware_and_stationery/wrench/242d37a17a334d3cb1ab4fb978ae0ad9.glb,1,1,1,4176,4176,"[2.0, 0.0779, 0.3572]","[2.0, 0.0779, 0.3572]",wrench,False,False,True,0.0
+wrench,35dda11c35ba4d77b4b9ea79f50accf5,hardware_and_stationery/wrench/35dda11c35ba4d77b4b9ea79f50accf5.glb,1,1,1,292,292,"[18.0, 6.0, 1.1205]","[18.0, 1.1205, 6.0]",,False,False,True,0.0
+wrench,4b3176e4258b4e0e8fb7f02f1f8d0515,hardware_and_stationery/wrench/4b3176e4258b4e0e8fb7f02f1f8d0515.glb,1,1,1,12928,12928,"[1.0231, 0.1782, 5.3828]","[0.0387, 0.2035, 0.0067]",,False,False,True,0.0
+wrench,c871c724955a46c1a50d4cae3ef3f1ee,hardware_and_stationery/wrench/c871c724955a46c1a50d4cae3ef3f1ee.glb,7,7,7,9652,9652,"[7.3014, 1.5121, 13.6687]","[7.3014, 13.6687, 1.5121]",,False,False,True,0.0
+pliers,0079418517784f2bbf0aec6fd8de3cde,hardware_and_stationery/pliers/0079418517784f2bbf0aec6fd8de3cde.glb,4,4,4,1388,1388,"[8.6988, 46.3161, 2.6877]","[11.7167, 46.3161, 2.8834]",pliers,True,False,True,0.254
+pliers,0e6bc80088714c04a94f823ac7517136,hardware_and_stationery/pliers/0e6bc80088714c04a94f823ac7517136.glb,1,1,1,1404,1404,"[0.1887, 1.8299, 4.2869]","[0.1887, 4.2869, 1.8299]",pliers,False,False,True,0.0
+pliers,3a5c7febda0c4a41b278cb2eda8bb193,hardware_and_stationery/pliers/3a5c7febda0c4a41b278cb2eda8bb193.glb,2,2,2,30080,30080,"[15.8988, 3.4055, 1.1004]","[1589.8823, 103.2978, 340.5487]",,True,False,True,0.016
+pliers,c98bd7685f2644eabb232de750b9c072,hardware_and_stationery/pliers/c98bd7685f2644eabb232de750b9c072.glb,1,1,1,2220,2220,"[0.5436, 0.1662, 3.1349]","[0.5436, 3.1349, 0.1662]",,False,False,True,0.0
+pliers,e3757fce61064938bddb229d43cd819a,hardware_and_stationery/pliers/e3757fce61064938bddb229d43cd819a.glb,1,1,1,3136,3136,"[469.2016, 147.8616, 69.4917]","[469.2016, 69.4917, 147.8616]",,False,False,True,0.0
+saw,00602ef508784e5384665aacaaf1f3a0,hardware_and_stationery/saw/00602ef508784e5384665aacaaf1f3a0.glb,1,1,1,152,152,"[0.2693, 0.0258, 0.8767]","[0.2693, 0.8767, 0.0258]",handsaw,False,False,True,0.0
+saw,04ad5288fef14bd4a332a30bab550dc3,hardware_and_stationery/saw/04ad5288fef14bd4a332a30bab550dc3.glb,1,1,1,164,164,"[0.4753, 0.028, 1.3815]","[0.4753, 1.3815, 0.028]",handsaw,False,False,True,0.0
+saw,4d987792c92842f08e3ea50674c3e23e,hardware_and_stationery/saw/4d987792c92842f08e3ea50674c3e23e.glb,8,8,8,18380,18380,"[25.7057, 24.0, 22.0375]","[25.7057, 22.0375, 24.0]",,False,False,True,0.0
+saw,a1274c875aa249c58c39d667683eb061,hardware_and_stationery/saw/a1274c875aa249c58c39d667683eb061.glb,3,3,3,4800,4800,"[92.7474, 58.7821, 9.5519]","[173.5518, 45.0278, 8.8305]",handsaw,True,False,True,0.908
+saw,ed90d51ae99546358e8301920a856834,hardware_and_stationery/saw/ed90d51ae99546358e8301920a856834.glb,3,3,3,43881,43881,"[93.9786, 4.9074, 57.6747]","[93.9786, 57.6747, 4.9074]",,False,False,True,0.0
+ruler,0087a62214cd41859e4e8c273c118a26,hardware_and_stationery/ruler/0087a62214cd41859e4e8c273c118a26.glb,3,3,3,11666,11666,"[61.263, 5.75, 23.0]","[61.263, 23.0, 5.75]",,False,False,True,0.0
+ruler,5657ebac36544373a1d1103302de27dd,hardware_and_stationery/ruler/5657ebac36544373a1d1103302de27dd.glb,1,1,0,800,800,"[17.6485, 0.0716, 1.5763]","[17.6485, 0.0716, 1.5763]",,False,False,True,0.0
+ruler,91e4a821c997459ba62b650c0f47c59f,hardware_and_stationery/ruler/91e4a821c997459ba62b650c0f47c59f.glb,20,20,20,2044608,2044608,"[44.918, 43.52, 130.0]","[44.918, 130.0, 43.52]",,False,False,True,0.0
+ruler,de691d14a054487e871f89d052c06a74,hardware_and_stationery/ruler/de691d14a054487e871f89d052c06a74.glb,3,3,3,916,916,"[21.6735, 95.7943, 63.3492]","[21.6735, 5.5078, 95.7943]",measuring_stick,True,False,False,0.834
+ruler,e16849830e4c4d1aa89be7a1ed77dc32,hardware_and_stationery/ruler/e16849830e4c4d1aa89be7a1ed77dc32.glb,2,2,2,12,12,"[0.6096, 0.6096, 0.6096]","[0.0077, 0.0006, 0.0007]",scale_(measuring_instrument),False,True,False,0.0
+stapler,0adcf1771a3c4b5c922c47dd09d149b0,hardware_and_stationery/stapler/0adcf1771a3c4b5c922c47dd09d149b0.glb,1,1,1,384,384,"[1.0166, 4.6966, 1.1163]","[0.0102, 0.0037, 0.0017]",stapler_(stapling_machine),False,True,False,0.0
+stapler,36c8998a6cd64895a75a14232bb6f434,hardware_and_stationery/stapler/36c8998a6cd64895a75a14232bb6f434.glb,2,2,2,4024,4024,"[33.7437, 10.7782, 56.8649]","[33.7437, 56.8649, 10.7782]",latch,False,False,True,0.0
+stapler,eb02cd20aafd4e21bc1a5f3252e8a914,hardware_and_stationery/stapler/eb02cd20aafd4e21bc1a5f3252e8a914.glb,4,4,4,459,459,"[0.3827, 0.5329, 2.0]","[0.3827, 0.5329, 2.0]",,False,False,True,0.0
+stapler,f4895029d3cb415ea1f4406d18c4b37e,hardware_and_stationery/stapler/f4895029d3cb415ea1f4406d18c4b37e.glb,24,24,24,91906,91906,"[611.7376, 473.4785, 290.6964]","[0.5602, 0.6647, 0.2438]",,True,True,False,0.849
+stapler,fa49952caaf147dca3fcfca12fa89d69,hardware_and_stationery/stapler/fa49952caaf147dca3fcfca12fa89d69.glb,1,1,1,74244,74244,"[44.1961, 77.5514, 62.2157]","[28.2295, 77.4567, 61.0953]",,False,False,False,0.0
+tape,2159e8b27b8647dd820145a128b9a887,hardware_and_stationery/tape/2159e8b27b8647dd820145a128b9a887.glb,1,1,1,812,812,"[9.4383, 5.9733, 1.1041]","[0.0944, 0.06, 0.0116]",cassette,False,False,False,0.0
+tape,9b8f22416e1d4f0691f194fac3533e5e,hardware_and_stationery/tape/9b8f22416e1d4f0691f194fac3533e5e.glb,20,20,20,56043,56043,"[1.3909, 2.3293, 2.4308]","[0.337, 0.5643, 0.5888]",,False,False,True,0.0
+tape,c5c52334712048a199ec3764ca8aa7bf,hardware_and_stationery/tape/c5c52334712048a199ec3764ca8aa7bf.glb,14,14,14,878064,878064,"[174.3165, 137.2894, 175.6605]","[0.6147, 0.6192, 0.487]",tinfoil,False,False,False,0.0
+tape,d3eaa3c222364b418e08a3e3d72d0485,hardware_and_stationery/tape/d3eaa3c222364b418e08a3e3d72d0485.glb,1,1,1,9996,9996,"[0.1182, 0.1172, 0.0505]","[0.1174, 0.118, 0.0505]",,False,False,False,0.0
+tape,d595b87c10d8405c96920dccbae45b17,hardware_and_stationery/tape/d595b87c10d8405c96920dccbae45b17.glb,1,1,1,2878,2878,"[0.5538, 3.7769, 2.4082]","[3.7769, 2.4082, 0.5538]",,False,False,True,0.0
+pen,03166e7f39484df6b60974792ad3da8d,hardware_and_stationery/pen/03166e7f39484df6b60974792ad3da8d.glb,1,1,1,952,952,"[0.2751, 0.1614, 0.1352]","[0.2751, 0.1352, 0.1614]",,False,False,True,0.0
+pen,0e57a865bdd149119026ad319f8b7787,hardware_and_stationery/pen/0e57a865bdd149119026ad319f8b7787.glb,16,16,0,206912,206912,"[80.5253, 4.1474, 13.2128]","[80.5253, 4.1474, 13.2128]",,False,False,True,0.0
+pen,151af3e845d9420287daa9c5320b9439,hardware_and_stationery/pen/151af3e845d9420287daa9c5320b9439.glb,2,2,2,200000,200000,"[0.3527, 0.7101, 0.237]","[0.3503, 0.1541, 0.7101]",,False,False,False,0.0
+pen,18e3dd35bbad47748a0bd546d520e83d,hardware_and_stationery/pen/18e3dd35bbad47748a0bd546d520e83d.glb,1,1,1,408,408,"[10.6917, 11.9648, 101.9895]","[101.9895, 10.6917, 11.9648]",,False,False,True,0.0
+pen,392270b6df534e7f84669a1dfaab459d,hardware_and_stationery/pen/392270b6df534e7f84669a1dfaab459d.glb,9,9,9,76286,76286,"[2.174, 19.5748, 2.0]","[8.3696, 0.923, 2.7933]",,True,False,True,1.262
+pencil,01e28caba4a64c408413e5f621a58365,hardware_and_stationery/pencil/01e28caba4a64c408413e5f621a58365.glb,4,4,0,71348,71348,"[744.5653, 1000.0, 684.7578]","[744.5653, 1000.0, 684.7578]",monitor_(computer_equipment) computer_monitor,False,False,True,0.0
+pencil,04f0887da3a443ee87d22830ddc7c6f1,hardware_and_stationery/pencil/04f0887da3a443ee87d22830ddc7c6f1.glb,3,3,3,282,282,"[2.0, 2.0, 38.013]","[2.0, 38.013, 2.0]",,False,False,True,0.0
+pencil,44b6c784e189434596f126df05b7dfe2,hardware_and_stationery/pencil/44b6c784e189434596f126df05b7dfe2.glb,4,4,0,1280,1280,"[0.0486, 0.7792, 0.0498]","[0.0486, 0.7792, 0.0498]",pen,False,False,True,0.0
+pencil,5ada8b1b8ca045d2abdcb9a0eaead81f,hardware_and_stationery/pencil/5ada8b1b8ca045d2abdcb9a0eaead81f.glb,3,3,3,100,100,"[1.5652, 1.2627, 9.5342]","[1.5652, 9.5342, 1.2627]",,False,False,True,0.0
+pencil,e642950d58964c7f88c9c25fd8c18072,hardware_and_stationery/pencil/e642950d58964c7f88c9c25fd8c18072.glb,5,5,5,692,692,"[2.0, 2.0, 2.0]","[0.1358, 2.9999, 0.1358]",pen,True,True,False,62.342
+eraser,4e08ec177cc9464f88e4c704eb08bd9c,hardware_and_stationery/eraser/4e08ec177cc9464f88e4c704eb08bd9c.glb,2,2,2,1100,1100,"[10.5353, 5.2726, 21.313]","[10.5353, 21.313, 5.2726]",,False,False,True,0.0
+eraser,5d9c4951abec46a6b453d6b8de697c86,hardware_and_stationery/eraser/5d9c4951abec46a6b453d6b8de697c86.glb,1,1,0,52,52,"[0.2277, 0.0531, 0.0815]","[0.2277, 0.0531, 0.0815]",,False,False,True,0.0
+eraser,92b7fe4f00444d22af701f37c8a509c1,hardware_and_stationery/eraser/92b7fe4f00444d22af701f37c8a509c1.glb,8,8,8,25247,25247,"[0.0334, 1.103, 0.7835]","[0.6907, 0.4352, 0.0209]",,True,False,True,0.563
+eraser,93b0b1db71574edd8bacc52ba2235841,hardware_and_stationery/eraser/93b0b1db71574edd8bacc52ba2235841.glb,9,9,9,20636,20636,"[256.7886, 330.2181, 342.5221]","[0.3613, 0.4978, 0.2001]",,True,True,False,1.688
+eraser,c4e7f8a99136452caaec666132ba29af,hardware_and_stationery/eraser/c4e7f8a99136452caaec666132ba29af.glb,1,1,0,44,44,"[33.3462, 71.5709, 16.6944]","[33.3462, 71.5709, 16.6944]",,False,False,True,0.0
+notebook,79f30cb4af5a40c482e487c8e7c3c58d,hardware_and_stationery/notebook/79f30cb4af5a40c482e487c8e7c3c58d.glb,1,1,1,4544,4544,"[18.2417, 3.2323, 20.3093]","[18.2417, 3.2323, 20.3093]",passport,False,False,True,0.0
+notebook,a5483e74a73143cdb3a453ebd167ce06,hardware_and_stationery/notebook/a5483e74a73143cdb3a453ebd167ce06.glb,4,4,4,9338,9338,"[0.6195, 0.5996, 0.0294]","[58.7044, 34.3403, 59.4313]",laptop_computer,True,False,False,0.819
+notebook,e35406e626264ef9ba988c8c8344f32c,hardware_and_stationery/notebook/e35406e626264ef9ba988c8c8344f32c.glb,1,1,0,10025,10025,"[0.2738, 0.0282, 0.1817]","[0.2738, 0.0282, 0.1817]",,False,False,True,0.0
+notebook,f4299cc43d0a48859ad4079ebd2a61ed,hardware_and_stationery/notebook/f4299cc43d0a48859ad4079ebd2a61ed.glb,2,2,2,39936,39936,"[30.48, 2.9421, 15.24]","[0.3048, 0.0294, 0.1524]",,False,False,True,0.0
+notebook,fccc83cc82484a7583fb3325431e5257,hardware_and_stationery/notebook/fccc83cc82484a7583fb3325431e5257.glb,30,30,30,3673,3673,"[110.0, 180.0, 12.4466]","[110.0, 12.4466, 180.0]",notebook,False,False,True,0.0
+book,02230deb5a8c4050824692b2ca4e9ba1,hardware_and_stationery/book/02230deb5a8c4050824692b2ca4e9ba1.glb,6,6,6,21788,21788,"[101.9629, 101.589, 61.9491]","[101.9629, 61.9491, 101.589]",tablecloth,False,False,True,0.0
+book,0283a4e6c0364efc812e11ac5473137c,hardware_and_stationery/book/0283a4e6c0364efc812e11ac5473137c.glb,1,1,1,70,70,"[0.1942, 0.3, 0.03]","[0.2386, 0.0369, 0.3686]",notebook,False,False,True,0.0
+book,0574df9de0884e7da4564f37fe37e439,hardware_and_stationery/book/0574df9de0884e7da4564f37fe37e439.glb,2,2,2,300,300,"[1.0477, 1.6, 0.19]","[104.7715, 19.0, 160.0]",notebook,False,False,True,0.0
+book,30dddadabd2a4115b4f16e4afb4c98ef,hardware_and_stationery/book/30dddadabd2a4115b4f16e4afb4c98ef.glb,2,2,2,3624,3624,"[137.8003, 45.3818, 48.1864]","[1.378, 0.4538, 0.4819]",,False,False,True,0.0
+book,a98eb89f0f2343fe96a1c8c8f78c1c0c,hardware_and_stationery/book/a98eb89f0f2343fe96a1c8c8f78c1c0c.glb,1,1,1,76,76,"[1.0921, 0.7939, 1.0921]","[2.5372, 0.4189, 1.8371]",,False,True,False,0.0
+soccer ball,00ad7478cf0447f3b3494c00e7037177,hardware_and_stationery/soccer_ball/00ad7478cf0447f3b3494c00e7037177.glb,3,3,3,92160,92160,"[1.7215, 1.7066, 1.7196]","[1.7215, 1.7196, 1.7066]",soccer_ball,False,False,True,0.0
+soccer ball,0a96f1f19afc432bb22c3d74da546338,hardware_and_stationery/soccer_ball/0a96f1f19afc432bb22c3d74da546338.glb,1,1,1,500,500,"[1.9884, 1.9849, 2.0]","[1.9884, 1.9849, 2.0]",ball,False,False,True,0.0
+soccer ball,2f77a26ab3ec4cbb9e8f0b17f2af2786,hardware_and_stationery/soccer_ball/2f77a26ab3ec4cbb9e8f0b17f2af2786.glb,1,1,1,18720,18720,"[129.0803, 128.4516, 128.1246]","[129.0803, 128.1246, 128.4516]",soccer_ball,False,False,True,0.0
+soccer ball,607bca1f9bb2447eaa67143515b73ca7,hardware_and_stationery/soccer_ball/607bca1f9bb2447eaa67143515b73ca7.glb,2,2,2,123840,123840,"[2.004, 1.9859, 2.0077]","[0.8665, 0.8587, 0.8681]",soccer_ball,False,False,True,0.0
+soccer ball,e393be9a47a24a7cae6142e13f5686d1,hardware_and_stationery/soccer_ball/e393be9a47a24a7cae6142e13f5686d1.glb,4,4,4,184320,184320,"[2.0014, 2.0013, 2.0056]","[0.2945, 0.2951, 0.2945]",soccer_ball,False,False,True,0.0
+tape measure,11307d06bb254318b95021d68c6fa12f,hardware_and_stationery/tape_measure/11307d06bb254318b95021d68c6fa12f.glb,2,2,2,196890,196890,"[73.1468, 69.3891, 75.7952]","[72.5829, 71.43, 50.5714]",,False,False,False,0.0
+tape measure,5737180a77a2417aa1997d9d823a0fe6,hardware_and_stationery/tape_measure/5737180a77a2417aa1997d9d823a0fe6.glb,2,2,2,187600,187600,"[89.6396, 80.9104, 50.5184]","[1340.3738, 1214.2971, 756.6802]",,False,False,False,0.0
+tape measure,95882cadeeef441ca38ce7b1c48d1705,hardware_and_stationery/tape_measure/95882cadeeef441ca38ce7b1c48d1705.glb,4,4,4,342528,342528,"[20.9541, 15.5607, 18.2173]","[20.9404, 10.7624, 20.9191]",,False,False,False,0.0
+tape measure,d1d1c4b27f5c45a29910830e268f7ee2,hardware_and_stationery/tape_measure/d1d1c4b27f5c45a29910830e268f7ee2.glb,40,40,10,10072,10072,"[3.3465, 12.0992, 9.9789]","[3.3465, 1.6272, 4.6059]",,True,False,True,0.809
+tape measure,e074099f0ce948acb1c7b875fec45edf,hardware_and_stationery/tape_measure/e074099f0ce948acb1c7b875fec45edf.glb,5,5,5,632,632,"[39.6911, 10.5779, 4.1953]","[15.6264, 4.1645, 1.6517]",tape_measure,False,False,True,0.0
+level,51c8e8de8010487783dfc2d361584aad,hardware_and_stationery/level/51c8e8de8010487783dfc2d361584aad.glb,12,12,12,5449,5449,"[41.7857, 33.4111, 30.4674]","[82.6324, 39.821, 51.5452]",,True,False,True,0.993
+level,5d48aad5e4b444119b4e91a24bf0f22a,hardware_and_stationery/level/5d48aad5e4b444119b4e91a24bf0f22a.glb,143,143,143,21782,21782,"[105.8395, 130.8083, 117.0651]","[205.1042, 139.1191, 205.1042]",,True,True,False,0.819
+level,6ab27cc4a57946a790e0df33169d2e02,hardware_and_stationery/level/6ab27cc4a57946a790e0df33169d2e02.glb,479,479,479,9866,9866,"[104.3969, 84.2555, 58.3163]","[0.9966, 0.8673, 1.001]",,True,False,True,0.708
+level,6b38d70f3d384e7cbf7a96e5a4afe2f8,hardware_and_stationery/level/6b38d70f3d384e7cbf7a96e5a4afe2f8.glb,6,6,6,22350,22350,"[23.8934, 17.4216, 20.4536]","[23.8934, 20.4536, 17.4216]",,False,False,True,0.0
+level,b6838aaff5c64b6ebbaa7b974fecf385,hardware_and_stationery/level/b6838aaff5c64b6ebbaa7b974fecf385.glb,18,18,18,1746,1746,"[6.5, 9.3943, 22.5]","[7.038, 2.3654, 45.9577]",,True,False,True,1.487
+paint brush,55ef65b7add44d6682aa0251e6ca0fb2,hardware_and_stationery/paint_brush/55ef65b7add44d6682aa0251e6ca0fb2.glb,3,3,3,19156,19156,"[4.2266, 4.1761, 34.2986]","[4.2266, 34.2986, 4.1761]",toothbrush,False,False,True,0.0
+paint brush,5e68e46fe7c146e298e81a31f6454ac8,hardware_and_stationery/paint_brush/5e68e46fe7c146e298e81a31f6454ac8.glb,2,2,2,428,428,"[20.1523, 1.124, 7.124]","[0.2015, 0.0112, 0.0712]",,False,False,True,0.0
+paint brush,87952732b2854a61a300062bc1eb95db,hardware_and_stationery/paint_brush/87952732b2854a61a300062bc1eb95db.glb,1,1,1,1234,1234,"[1.9875, 7.5926, 1.7954]","[0.4847, 7.3641, 1.8133]",,False,True,False,0.0
+paint brush,bb0132a6ec3d4af9ac7ad553bda92e2d,hardware_and_stationery/paint_brush/bb0132a6ec3d4af9ac7ad553bda92e2d.glb,47,47,47,15264,15264,"[1.2894, 7.8375, 3.9802]","[0.0129, 0.0784, 0.0398]",,False,False,True,0.0
+paint brush,f74bfe01ca1e459b8c730a8881ea88bb,hardware_and_stationery/paint_brush/f74bfe01ca1e459b8c730a8881ea88bb.glb,2,2,2,9052,9052,"[1.6475, 5.8268, 0.2516]","[1.3486, 0.0581, 0.5443]",,False,False,False,0.0
+calculator,054be0c3f09143f38c4d8038eb2588c6,hardware_and_stationery/calculator/054be0c3f09143f38c4d8038eb2588c6.glb,24,24,24,764,764,"[875.0, 1125.0, 70.0497]","[875.0, 1125.0, 70.0498]",calculator,False,False,True,0.0
+calculator,17be370cc3174514ada2efd217042525,hardware_and_stationery/calculator/17be370cc3174514ada2efd217042525.glb,1,1,1,168,168,"[0.7144, 1.8663, 0.7144]","[0.7144, 1.8663, 0.7144]",,False,False,True,0.0
+calculator,4517087c2557468dbc0b9adacbcfba1a,hardware_and_stationery/calculator/4517087c2557468dbc0b9adacbcfba1a.glb,1,1,0,2666,2666,"[190.804, 71.0849, 305.4373]","[190.804, 71.0849, 305.4373]",,False,False,True,0.0
+calculator,4fc9664b36f44f109f512e462d6a3c94,hardware_and_stationery/calculator/4fc9664b36f44f109f512e462d6a3c94.glb,19,19,19,7772,7772,"[416.4982, 681.1554, 412.2039]","[0.0789, 0.0766, 0.0623]",,True,False,False,0.764
+calculator,85e43288cd4f432cb1c6ade8423cc445,hardware_and_stationery/calculator/85e43288cd4f432cb1c6ade8423cc445.glb,21,21,21,53817,53817,"[5.2285, 11.8843, 0.8496]","[5.2285, 0.8496, 11.8843]",,False,False,True,0.0
+detergent,072fe13c7a0d40819579ebdf7eb3dbba,daily_necessities/detergent/072fe13c7a0d40819579ebdf7eb3dbba.glb,21,21,21,1999994,1999994,"[102.2062, 124.5046, 171.4905]","[89.3661, 176.9249, 60.8793]",gargle,False,False,False,0.0
+detergent,4401e6147cfa4c83887a2b7ff7079b40,daily_necessities/detergent/4401e6147cfa4c83887a2b7ff7079b40.glb,2,2,2,4808,4808,"[0.2081, 0.1037, 0.3391]","[20.8131, 33.9102, 10.3737]",,False,False,True,0.0
+detergent,68a23aa70dc84a9a8d27f902a9b3b5e4,daily_necessities/detergent/68a23aa70dc84a9a8d27f902a9b3b5e4.glb,2,2,2,1962,1962,"[2.1272, 2.8949, 3.144]","[1.6616, 2.8962, 0.736]",detergent,False,True,False,0.0
+detergent,811e2e25ca9144098222a5046238e17d,daily_necessities/detergent/811e2e25ca9144098222a5046238e17d.glb,3,3,3,293358,293358,"[4.8934, 7.4593, 4.6664]","[4.8934, 4.6664, 7.4593]",,False,False,True,0.0
+detergent,b75ebab85be94b6ca0d8ff66a948289d,daily_necessities/detergent/b75ebab85be94b6ca0d8ff66a948289d.glb,1,1,0,246,246,"[0.4304, 0.7153, 0.9016]","[0.4304, 0.7153, 0.9016]",,False,False,True,0.0
+shampoo,03b4dc538afb409e8847bb39b704d059,daily_necessities/shampoo/03b4dc538afb409e8847bb39b704d059.glb,3,3,3,10050,10050,"[54.0, 60.9229, 117.465]","[54.0, 153.2006, 54.0]",,True,True,False,1.378
+shampoo,2a4e2eba857a4cbdbd61fc780433f193,daily_necessities/shampoo/2a4e2eba857a4cbdbd61fc780433f193.glb,1,1,1,100348,100348,"[4.3961, 6.5666, 3.5314]","[4.3961, 3.5314, 6.5666]",,False,False,True,0.0
+shampoo,58a02d153ab347419a303b4421746baf,daily_necessities/shampoo/58a02d153ab347419a303b4421746baf.glb,11,11,11,3066,3066,"[7.372, 5.1509, 16.8404]","[1.5764, 4.2347, 0.9878]",,True,False,False,0.497
+shampoo,96a1f4716a6440fcb38c5dfffa3c72b0,daily_necessities/shampoo/96a1f4716a6440fcb38c5dfffa3c72b0.glb,1,1,1,27377,27377,"[1.4836, 0.4148, 0.7009]","[1.4836, 0.7009, 0.4148]",,False,False,True,0.0
+shampoo,c67fae2350d94e30aff6ca21e27fe92d,daily_necessities/shampoo/c67fae2350d94e30aff6ca21e27fe92d.glb,1,1,1,804,804,"[1.9721, 0.916, 1.9917]","[4.1124, 7.782, 1.6834]",,False,True,False,0.0
+soap,127148e2c75d459ba192d0e4a4c5b60a,daily_necessities/soap/127148e2c75d459ba192d0e4a4c5b60a.glb,5,5,5,128750,128750,"[86.8078, 6.8801, 86.8078]","[86.8078, 6.9386, 86.8078]",,True,False,True,0.056
+soap,4632433de0934b0584b488bcc1831d5c,daily_necessities/soap/4632433de0934b0584b488bcc1831d5c.glb,1,1,1,4832,4832,"[11.1041, 23.9357, 9.1963]","[11.1041, 9.1963, 23.9357]",,False,False,True,0.0
+soap,528f0249f5d148a2879d862b8d41fcbe,daily_necessities/soap/528f0249f5d148a2879d862b8d41fcbe.glb,1,1,1,44,44,"[35.0, 19.0, 16.5]","[35.0, 16.5, 19.0]",,False,False,True,0.0
+soap,a453b2a175ee405593b7fc29784ebaf0,daily_necessities/soap/a453b2a175ee405593b7fc29784ebaf0.glb,6,6,6,15946,15946,"[124.75, 107.41, 60.0]","[124.75, 60.0, 107.41]",saucer,False,False,True,0.0
+soap,b53852c259fd4a9898455bfe70d493bd,daily_necessities/soap/b53852c259fd4a9898455bfe70d493bd.glb,1,1,1,25182,25182,"[94.1173, 62.2222, 73.0932]","[55.0966, 30.029, 84.9632]",,False,False,False,0.0
+toothbrush,2ddde85e7c1740bf80bd6eef04c3db2a,daily_necessities/toothbrush/2ddde85e7c1740bf80bd6eef04c3db2a.glb,2,2,2,142140,142140,"[53.0891, 43.5685, 29.0595]","[53.0891, 39.8376, 34.7551]",,False,False,False,0.0
+toothbrush,7b9cb39ee5a946f5ad00eed0e3e6ee2c,daily_necessities/toothbrush/7b9cb39ee5a946f5ad00eed0e3e6ee2c.glb,3,3,3,19527,19527,"[1.2513, 6.632, 1.1991]","[1.2513, 1.1991, 6.632]",,False,False,True,0.0
+toothbrush,920597e8c86a4e9fa5f1085c91c41436,daily_necessities/toothbrush/920597e8c86a4e9fa5f1085c91c41436.glb,1,1,1,10422,10422,"[42.4553, 53.51, 51.0636]","[42.4553, 51.0636, 53.51]",,False,False,True,0.0
+toothbrush,c4d91f74196746739ee9016b2f70ad63,daily_necessities/toothbrush/c4d91f74196746739ee9016b2f70ad63.glb,3,3,3,40224,40224,"[1.5868, 1.9279, 20.0286]","[1.5868, 20.0286, 1.9279]",,False,False,True,0.0
+toothbrush,f3e2ea0d2794455b83941cd351922e80,daily_necessities/toothbrush/f3e2ea0d2794455b83941cd351922e80.glb,390,390,390,163408,163408,"[14.0109, 22.5423, 31.4498]","[219.5621, 2644.7312, 219.1091]",,True,True,False,44.543
+toothpaste,109c4312840843a092d17f03db1eff44,daily_necessities/toothpaste/109c4312840843a092d17f03db1eff44.glb,1,1,1,1078,1078,"[0.03, 0.03, 0.15]","[0.1436, 0.1032, 0.03]",,False,False,False,0.0
+toothpaste,2b198a4b95084f5e913a51f66c2be914,daily_necessities/toothpaste/2b198a4b95084f5e913a51f66c2be914.glb,2,2,2,199635,199635,"[2.0809, 0.773, 2.045]","[2.0809, 2.045, 0.773]",,False,False,True,0.0
+toothpaste,4fb86aec89ff44e0b1a82ebed9a7451b,daily_necessities/toothpaste/4fb86aec89ff44e0b1a82ebed9a7451b.glb,4,4,4,59724,59724,"[3.4438, 12.9153, 1.8646]","[3.4438, 1.8646, 12.9153]",,False,False,True,0.0
+toothpaste,b9b93c83af804889a10cde92337174e5,daily_necessities/toothpaste/b9b93c83af804889a10cde92337174e5.glb,1,1,1,2240,2240,"[9.5971, 4.4196, 2.1978]","[9.5971, 2.1978, 4.4196]",,False,False,True,0.0
+toothpaste,fca3e3840555487380e0c533b53a1d72,daily_necessities/toothpaste/fca3e3840555487380e0c533b53a1d72.glb,9,9,9,132,132,"[1.256, 0.4501, 0.3711]","[125.5997, 45.0068, 37.1101]",,False,False,True,0.0
+vial,29a888287df1449ea879db43c47fe7c5,daily_necessities/vial/29a888287df1449ea879db43c47fe7c5.glb,1,1,1,2448,2448,"[114.3533, 71.911, 85.5397]","[114.3533, 85.5397, 71.911]",,False,False,True,0.0
+vial,3d8de612d4e442d49629edc1c5304e39,daily_necessities/vial/3d8de612d4e442d49629edc1c5304e39.glb,4,4,4,381,381,"[3.7569, 3.7569, 4.2581]","[375.6909, 425.8069, 375.6909]",,False,False,True,0.0
+vial,c3a7aa8dbaac40cb85312291b30f8589,daily_necessities/vial/c3a7aa8dbaac40cb85312291b30f8589.glb,2,2,2,4222,4222,"[2.0, 2.0, 2.6743]","[284.3019, 380.1485, 284.302]",,False,False,True,0.0
+vial,e7a4a2bf00fc47979d9ba9e23d09a321,daily_necessities/vial/e7a4a2bf00fc47979d9ba9e23d09a321.glb,1,1,1,55296,55296,"[0.931, 1.9562, 0.931]","[0.931, 1.9562, 0.931]",,False,False,True,0.0
+medicine,0dad0475745c4ef5930811886743302f,daily_necessities/medicine/0dad0475745c4ef5930811886743302f.glb,10,10,10,963968,963968,"[9.2266, 23.1286, 6.3455]","[9.2266, 23.1286, 6.3455]",,False,False,True,0.0
+medicine,4bc52e02577c4c5794fa31cd3045a34e,daily_necessities/medicine/4bc52e02577c4c5794fa31cd3045a34e.glb,2,2,2,1436,1436,"[35.998, 15.0, 15.0]","[35.998, 15.0, 15.0]",,False,False,True,0.0
+medicine,6dfc256e90504f20be7896aa3b392540,daily_necessities/medicine/6dfc256e90504f20be7896aa3b392540.glb,5,5,5,7640,7640,"[1.551, 2.0, 1.2408]","[1.551, 2.0, 1.2408]",,False,False,True,0.0
+medicine,c5c360e292be4e8fb957991bbfff3a1a,daily_necessities/medicine/c5c360e292be4e8fb957991bbfff3a1a.glb,16,16,16,14198,14198,"[2.8229, 2.8229, 18.3626]","[1.4153, 1.5358, 1.408]",,True,True,False,8.753
+medicine,e1ef0cd124134ab9a2c75338c8a9b955,daily_necessities/medicine/e1ef0cd124134ab9a2c75338c8a9b955.glb,1,1,1,116,116,"[32.0, 30.0, 34.0]","[32.0, 30.0, 34.0]",first-aid_kit,False,False,True,0.0
+pill bottle,3075564ada9e4753bea1986e5f82811d,daily_necessities/pill_bottle/3075564ada9e4753bea1986e5f82811d.glb,2,2,2,35880,35880,"[2.0855, 2.1748, 2.0952]","[1.9934, 2.5913, 1.9934]",,True,True,False,3.727
+pill bottle,a617998f72574da0b20c0803d1db61a9,daily_necessities/pill_bottle/a617998f72574da0b20c0803d1db61a9.glb,1,1,1,7212,7212,"[5.1733, 3.9346, 3.9346]","[3.9346, 5.1733, 3.9346]",,False,False,True,0.0
+pill bottle,b4ac78873641461fa1b68453b3a9ac4b,daily_necessities/pill_bottle/b4ac78873641461fa1b68453b3a9ac4b.glb,5,5,5,1528,1528,"[82.805, 82.805, 166.9212]","[71.4718, 147.2595, 71.4718]",,False,True,False,0.0
+pill bottle,c5bfdf003ead4c4793f4e9b93a9b1b79,daily_necessities/pill_bottle/c5bfdf003ead4c4793f4e9b93a9b1b79.glb,71,71,71,34916,34916,"[0.9656, 0.8031, 1.4437]","[116.9307, 156.9292, 171.2394]",medicine,True,False,True,0.944
+pill bottle,c922326181b943ebbb6daa5376a247b8,daily_necessities/pill_bottle/c922326181b943ebbb6daa5376a247b8.glb,26,26,26,344780,344780,"[0.3274, 0.3762, 0.3326]","[0.1934, 0.0766, 0.2387]",medicine,True,False,False,1.428
+controller,043dc9a9464a4a09b6b1384777022a2d,daily_necessities/controller/043dc9a9464a4a09b6b1384777022a2d.glb,1,1,1,18218,18218,"[9.7361, 3.4154, 6.0113]","[7.9552, 2.7907, 4.9117]",control,False,False,True,0.0
+controller,0a7d9f70a6774519810c3cc027cb7740,daily_necessities/controller/0a7d9f70a6774519810c3cc027cb7740.glb,10,10,10,72839,72839,"[0.1933, 0.0288, 0.1943]","[6.63, 0.9878, 6.6631]",,False,False,True,0.0
+controller,332c4b913ca1421b8b6001dc0b7a214b,daily_necessities/controller/332c4b913ca1421b8b6001dc0b7a214b.glb,18,18,17,55001,55001,"[4.1622, 1.335, 1.0]","[0.1468, 0.0627, 0.0172]",,True,False,True,1.411
+controller,78f6b3449ed5463ea43b26e29bdaf198,daily_necessities/controller/78f6b3449ed5463ea43b26e29bdaf198.glb,19,19,19,2786,2786,"[7.1493, 2.0096, 5.0013]","[3.6027, 0.634, 1.4714]",,True,True,False,2.474
+controller,bd954304702f40018765b347636fcb36,daily_necessities/controller/bd954304702f40018765b347636fcb36.glb,20,20,20,11392,11392,"[7.4402, 2.8383, 7.4402]","[2.7715, 2.5894, 5.4664]",,True,False,True,0.999
+phone,2094c2498e9846ad849113a98f4b8eb9,daily_necessities/phone/2094c2498e9846ad849113a98f4b8eb9.glb,1,1,1,1070,1070,"[1.7131, 3.4163, 0.339]","[1.5213, 2.8944, 0.2174]",,False,True,False,0.0
+phone,5c416044a05241728e7b5b076e1065c3,daily_necessities/phone/5c416044a05241728e7b5b076e1065c3.glb,1,1,1,19884,19884,"[0.1857, 0.3014, 0.2354]","[18.574, 23.542, 30.1442]",telephone,False,False,True,0.0
+phone,e730b4ef77154496944270ec99431f9e,daily_necessities/phone/e730b4ef77154496944270ec99431f9e.glb,3,3,3,4868,4868,"[70.1556, 81.4175, 34.4794]","[1.782, 2.068, 0.8758]",,False,False,True,0.0
+phone,e8b5f720f70d4a7da0889aed0ed9731b,daily_necessities/phone/e8b5f720f70d4a7da0889aed0ed9731b.glb,9,9,9,13708,13708,"[3.616, 3.2197, 0.2864]","[23.5996, 361.6043, 201.1208]",,True,False,True,4.257
+phone,ea423c67f4db409dbb93803c59aaac74,daily_necessities/phone/ea423c67f4db409dbb93803c59aaac74.glb,12,12,12,17237,17237,"[63.3527, 24.4479, 48.5326]","[0.7006, 0.3939, 0.6017]",,True,False,True,0.854
+headphones,334a59d1a86f40aa9a710f02ff6fae47,daily_necessities/headphones/334a59d1a86f40aa9a710f02ff6fae47.glb,22,22,22,4180,4180,"[41.7069, 7.9698, 44.0986]","[41.7069, 7.9698, 44.0986]",,False,False,True,0.0
+headphones,4c7376288b05447c9d70acb84e93649a,daily_necessities/headphones/4c7376288b05447c9d70acb84e93649a.glb,37,37,37,57724,57724,"[167.6742, 53.9982, 160.4801]","[167.6742, 54.0501, 160.8821]",,False,False,False,0.0
+headphones,557164977dfc49f2903d77510a0ff502,daily_necessities/headphones/557164977dfc49f2903d77510a0ff502.glb,4,4,4,92168,92168,"[20.5259, 7.2444, 20.4226]","[20.5259, 20.4226, 7.2444]",,False,False,True,0.0
+headphones,7a093bca3275487a901149acc18509a5,daily_necessities/headphones/7a093bca3275487a901149acc18509a5.glb,14,14,0,10058,10058,"[45.808, 38.2747, 45.808]","[45.808, 38.2747, 45.808]",headset,False,False,True,0.0
+headphones,bb0a6552410e4485babe3dc34f3cf6f6,daily_necessities/headphones/bb0a6552410e4485babe3dc34f3cf6f6.glb,3,3,3,2064,2064,"[17.4793, 18.6777, 8.5518]","[0.1748, 0.1868, 0.0855]",,False,False,True,0.0
+wallet,25e82e5c50fd4a05a2259b1da4ee5db0,daily_necessities/wallet/25e82e5c50fd4a05a2259b1da4ee5db0.glb,2,2,2,38636,38636,"[8.6026, 1.9165, 5.1681]","[0.1838, 0.041, 0.1104]",,False,False,True,0.0
+wallet,25ea4bd81d58410485424c863bddf94c,daily_necessities/wallet/25ea4bd81d58410485424c863bddf94c.glb,1,1,1,16564,16564,"[805.7979, 793.5278, 54.7333]","[127.6777, 127.1794, 8.8408]",,False,False,False,0.0
+wallet,53ab0dbbc5784d4fb48c5b8d1db4d81c,daily_necessities/wallet/53ab0dbbc5784d4fb48c5b8d1db4d81c.glb,3,3,3,319346,319346,"[23.0645, 8.4623, 26.2519]","[23.0645, 8.4623, 26.2519]",,False,False,True,0.0
+wallet,ccfcc4ae6efa44a2ba34c4c479be7daf,daily_necessities/wallet/ccfcc4ae6efa44a2ba34c4c479be7daf.glb,2,2,2,928,928,"[6.2781, 8.6819, 0.9406]","[6.2781, 0.9406, 8.6819]",,False,False,True,0.0
+wallet,dbb07d13a33546f09ac8ca98b1ddef20,daily_necessities/wallet/dbb07d13a33546f09ac8ca98b1ddef20.glb,6,6,6,660644,660644,"[2.7861, 1.5912, 2.194]","[2.5102, 1.2446, 2.8779]",,False,False,False,0.0
+sunglasses,00d1cb5aa82745228a3b764c97f867de,daily_necessities/sunglasses/00d1cb5aa82745228a3b764c97f867de.glb,5,5,5,55168,55168,"[0.1396, 0.144, 0.0522]","[13.9642, 5.2242, 14.395]",sunglasses,False,False,True,0.0
+sunglasses,1b89502851754885934d3857e0cda3ae,daily_necessities/sunglasses/1b89502851754885934d3857e0cda3ae.glb,5,5,5,9690,9690,"[16.8083, 18.947, 5.9068]","[0.3515, 0.1193, 0.3114]",spectacles,True,True,False,0.893
+sunglasses,69d530f7e6bd45b9b3d9f16dae627348,daily_necessities/sunglasses/69d530f7e6bd45b9b3d9f16dae627348.glb,2,2,2,12716,12716,"[7.3648, 7.3516, 2.4003]","[1.2395, 0.404, 1.1079]",sunglasses,True,True,False,1.353
+sunglasses,7d9529afd2604bb991a00581d7d8770c,daily_necessities/sunglasses/7d9529afd2604bb991a00581d7d8770c.glb,11,11,11,307100,307100,"[58806.791, 60612.0703, 11299.6475]","[16.1422, 5.0351, 17.7077]",sunglasses,True,False,True,0.513
+sunglasses,f8e2ff2b17244f6a8a2d80111ead02cc,daily_necessities/sunglasses/f8e2ff2b17244f6a8a2d80111ead02cc.glb,13,13,13,31250,31250,"[34.8717, 16.4938, 34.0654]","[4.8872, 1.6541, 4.2121]",,True,True,False,14.311
+watch,000f88bb21164319ae797d315be6bc0e,daily_necessities/watch/000f88bb21164319ae797d315be6bc0e.glb,91,91,91,1313824,1313824,"[25.089, 41.373, 51.4643]","[25.089, 51.4643, 41.373]",watch,False,False,True,0.0
+watch,0c8cd63076de4f7f84fe0148cbcd25fd,daily_necessities/watch/0c8cd63076de4f7f84fe0148cbcd25fd.glb,19,19,19,76413,76413,"[415.8907, 707.9212, 795.4027]","[0.9138, 1.5622, 1.3422]",,True,False,False,0.739
+watch,7b8302b818b742faaa0e34214bfe1ef6,daily_necessities/watch/7b8302b818b742faaa0e34214bfe1ef6.glb,1,1,1,52250,52250,"[129.8489, 90.0, 51.5]","[129.8489, 51.5, 90.0]",,False,False,True,0.0
+watch,af31e83769ec495ab03d1a1b96754309,daily_necessities/watch/af31e83769ec495ab03d1a1b96754309.glb,2,2,2,3913,3913,"[8.8605, 48.6473, 2.3002]","[8.8605, 2.3002, 48.6473]",,False,False,True,0.0
+watch,b6838aaff5c64b6ebbaa7b974fecf385,daily_necessities/watch/b6838aaff5c64b6ebbaa7b974fecf385.glb,18,18,18,1746,1746,"[6.5, 9.3943, 22.5]","[7.038, 2.3654, 45.9577]",,True,False,True,1.487
+umbrella,123096fa63924cd9b7535816dc3f7ff3,daily_necessities/umbrella/123096fa63924cd9b7535816dc3f7ff3.glb,15,15,15,25434,25434,"[51.2897, 51.3002, 53.2345]","[1.0573, 1.0974, 1.0575]",parasol,False,False,True,0.0
+umbrella,6c4cdf271285434da113b02286747239,daily_necessities/umbrella/6c4cdf271285434da113b02286747239.glb,93,93,93,54008,54008,"[15.5677, 5.3745, 630.1382]","[1776.0901, 314.5209, 1035.9087]",,True,False,False,0.997
+umbrella,bac8486298ab41ab884fccb867f1527b,daily_necessities/umbrella/bac8486298ab41ab884fccb867f1527b.glb,4,4,4,872,872,"[4.4856, 4.435, 3.3909]","[9.8066, 3.4261, 4.435]",,True,False,True,1.186
+umbrella,c3788fd68cc0423b92f3faa9f7fd0ac6,daily_necessities/umbrella/c3788fd68cc0423b92f3faa9f7fd0ac6.glb,24,24,24,29184,29184,"[4.6575, 6.8656, 4.6575]","[46.5754, 68.6557, 46.5754]",,False,False,True,0.0
+umbrella,f21a2fe135c14509a7a50ca98b50fc84,daily_necessities/umbrella/f21a2fe135c14509a7a50ca98b50fc84.glb,2,2,2,904,904,"[5.9657, 6.1685, 6.8543]","[2.3487, 2.4285, 2.6985]",umbrella,False,False,True,0.0
+lighter,2661cf97b7c84197a3c4a6e66769692c,daily_necessities/lighter/2661cf97b7c84197a3c4a6e66769692c.glb,6,6,6,46716,46716,"[0.0505, 0.0475, 0.0175]","[0.0636, 0.015, 0.035]",,True,False,True,0.38
+lighter,a14fe35b864b401aa7a6ae1595db622a,daily_necessities/lighter/a14fe35b864b401aa7a6ae1595db622a.glb,9,9,9,3906,3906,"[6.7279, 11.7737, 2.0]","[0.1476, 0.1487, 0.0211]",,True,True,False,2.855
+lighter,b8ef7ff0581648abbc4447fb5f86dcea,daily_necessities/lighter/b8ef7ff0581648abbc4447fb5f86dcea.glb,4,4,4,11776,11776,"[14.6575, 0.6796, 1.4998]","[11.094, 10.3831, 2.2372]",thermometer,False,False,False,0.0
+lighter,e58ee4e0ae04416e8cdc028aa2ebfde7,daily_necessities/lighter/e58ee4e0ae04416e8cdc028aa2ebfde7.glb,1,1,1,48960,48960,"[25.5124, 10.4009, 82.5983]","[25.5124, 82.5983, 10.4009]",,False,False,True,0.0
+lighter,faca79d0e96442e0b329b205628238dc,daily_necessities/lighter/faca79d0e96442e0b329b205628238dc.glb,5,5,5,426016,426016,"[20.0, 106.9961, 87.0072]","[20.0, 87.0072, 106.9961]",,False,False,True,0.0
+cigarettes,0b5d6a9919bd438e83ea0e665fcac456,daily_necessities/cigarettes/0b5d6a9919bd438e83ea0e665fcac456.glb,23,23,23,620,620,"[100.0, 153.5754, 77.7295]","[100.0, 169.5769, 74.4414]",,True,False,True,0.328
+cigarettes,73663d0f60334992bfc3860e8b1f0416,daily_necessities/cigarettes/73663d0f60334992bfc3860e8b1f0416.glb,6,6,6,12,12,"[2.0, 2.0, 2.0]","[1.2936, 2.3073, 0.7639]",,False,True,False,0.0
+cigarettes,7a89051127924a2ba793a72d092abe74,daily_necessities/cigarettes/7a89051127924a2ba793a72d092abe74.glb,8,8,8,236,236,"[505.8199, 256.4185, 138.7417]","[5.4692, 2.5711, 1.5208]",cigarette_case,True,False,True,0.547
+cigarettes,9df990ed741349c5b0aa4cb7d0e6570f,daily_necessities/cigarettes/9df990ed741349c5b0aa4cb7d0e6570f.glb,1,1,1,19890,19890,"[40.0, 40.0, 82.0]","[40.0, 82.0, 40.0]",,False,False,True,0.0
+cigarettes,a20b66a6cc9a4a65b61039a2fce4eee6,daily_necessities/cigarettes/a20b66a6cc9a4a65b61039a2fce4eee6.glb,2,2,2,204800,204800,"[36.0678, 36.0678, 1.6167]","[36.0678, 1.6167, 36.0678]",,False,False,True,0.0
+spray bottle,821d73fb6ff2472b813025aa82ddc385,daily_necessities/spray_bottle/821d73fb6ff2472b813025aa82ddc385.glb,2,2,2,9216,9216,"[0.9831, 0.9831, 3.6772]","[0.9831, 3.6772, 0.9831]",,False,False,True,0.0
+spray bottle,889b89ea393245958bdfde3cb444968c,daily_necessities/spray_bottle/889b89ea393245958bdfde3cb444968c.glb,3,3,3,60552,60552,"[0.9193, 0.9623, 3.2968]","[0.9193, 3.2968, 0.9623]",,False,False,True,0.0
+spray bottle,ce1f5cfa69a74e0a93432da4bf8fcb94,daily_necessities/spray_bottle/ce1f5cfa69a74e0a93432da4bf8fcb94.glb,1,1,1,368,368,"[2.6246, 1.471, 4.9]","[2.6246, 4.9, 1.471]",,False,False,True,0.0
+spray bottle,dbf5eb754bed4d269047bc67f08d4701,daily_necessities/spray_bottle/dbf5eb754bed4d269047bc67f08d4701.glb,1,1,1,28016,28016,"[78.8112, 87.9734, 145.9344]","[78.8112, 145.9344, 87.9734]",,False,False,True,0.0
+spray bottle,efbc8da1b1c2411d9162df959904e0bb,daily_necessities/spray_bottle/efbc8da1b1c2411d9162df959904e0bb.glb,5,5,5,1250,1250,"[4.0027, 46.6498, 4.0027]","[0.08, 0.211, 0.08]",inhaler,True,False,True,0.852
+bleach,18bf5a0776bf4742bd587d035fec1cec,daily_necessities/bleach/18bf5a0776bf4742bd587d035fec1cec.glb,5810,5810,5810,4763300,4763300,"[26.9554, 20.0, 12.2367]","[37.1534, 1186.9112, 31.7543]",,True,False,False,43.287
+bleach,204f94859eba43c2aa680c3cbbbb05d2,daily_necessities/bleach/204f94859eba43c2aa680c3cbbbb05d2.glb,1,1,1,65790,65790,"[5.089, 3.4317, 30.625]","[5.089, 3.4317, 30.625]",,False,False,True,0.0
+bleach,5c7b859d166542c3a342b314b8ad559f,daily_necessities/bleach/5c7b859d166542c3a342b314b8ad559f.glb,4,4,4,3186,3186,"[38.9884, 126.2301, 13.1771]","[1.7179, 8.088, 12.5581]",,True,False,False,0.776
+bleach,8cb58515c55943fa8549610124186414,daily_necessities/bleach/8cb58515c55943fa8549610124186414.glb,1,1,1,22064,22064,"[27.1687, 193.6199, 2.8042]","[27.1687, 193.6199, 2.8042]",,False,False,True,0.0
+bleach,c9511b4305c24c779d059f1cc212f05c,daily_necessities/bleach/c9511b4305c24c779d059f1cc212f05c.glb,11,11,11,6012,6012,"[119.6272, 163.8534, 43.2771]","[119.6272, 156.138, 118.9719]",,True,False,True,0.994
+perfume,17aad172171a4a6db610b54741a47d70,daily_necessities/perfume/17aad172171a4a6db610b54741a47d70.glb,4,4,4,419960,419960,"[3.0353, 2.965, 2.2156]","[3.0353, 2.2156, 2.965]",,False,False,True,0.0
+perfume,7953e463523641afaa48cc841a1b2eed,daily_necessities/perfume/7953e463523641afaa48cc841a1b2eed.glb,27,27,27,141602,141602,"[49.0134, 50.25, 63.1628]","[2.3999, 6.9065, 2.3999]",,True,False,False,1.294
+perfume,8a9782ade2764984a792f3fb553e27e5,daily_necessities/perfume/8a9782ade2764984a792f3fb553e27e5.glb,2,2,2,132728,132728,"[50.9685, 40.3797, 114.5651]","[50.9685, 114.5651, 40.3797]",,False,False,True,0.0
+perfume,c5d4027044a740eb8ffcc17a20b9fce7,daily_necessities/perfume/c5d4027044a740eb8ffcc17a20b9fce7.glb,1,1,1,2776,2776,"[2.4465, 3.624, 2.4465]","[1.0499, 3.0926, 1.0559]",,False,True,False,0.0
+perfume,e3e705c0e4d943958e2dc27104951d1a,daily_necessities/perfume/e3e705c0e4d943958e2dc27104951d1a.glb,3,3,3,4374,4374,"[8.7, 4.6, 8.35]","[8.7, 8.35, 4.6]",,False,False,True,0.0
