@@ -37,7 +37,8 @@ from scipy import ndimage
 
 PITCH = 0.002                    # 2 mm voxels
 GWN_MAX_FACES = 200_000          # meshes above this are decimated for the GWN field only
-PROXY_VERSION = "solid_v2"
+MESH_FIX = os.getenv("SEMPACK_MESH_FIX", "") == "1"
+PROXY_VERSION = "solid_v2_meshfix" if MESH_FIX else "solid_v2"
 CP_CHUNK = 128           # points per closest_point call: trimesh allocates ~3 MB per point on 160k-face meshes
 
 
@@ -173,11 +174,25 @@ def reliable_solid(meta: dict) -> bool:
     return not meta["shell_only"] and (meta.get("gwn_ambiguous_frac") or 0) <= 0.01
 
 
+DECIMATION_LOG: list = []
+DECIM_TOL_M = 0.001              # SEMPACK_MESH_FIX: a decimation must keep the box within 1 mm
+
+
 def _decimate(m: trimesh.Trimesh, target: int) -> trimesh.Trimesh:
     import open3d as o3d
     om = o3d.geometry.TriangleMesh(o3d.utility.Vector3dVector(m.vertices), o3d.utility.Vector3iVector(m.faces))
     om = om.simplify_quadric_decimation(target)
-    return trimesh.Trimesh(np.asarray(om.vertices), np.asarray(om.triangles), process=False)
+    d = trimesh.Trimesh(np.asarray(om.vertices), np.asarray(om.triangles), process=False)
+    if MESH_FIX:
+        # reject a decimation that does not keep the object's box (Bleach_18bf5a07: a 57 x 18 x 22 mm
+        # fragment of a 270 x 200 x 122 mm object); the full cleaned mesh is used instead
+        dev = float(np.abs(d.bounds - m.bounds).max())
+        ok = dev <= DECIM_TOL_M
+        DECIMATION_LOG.append({"faces_in": int(len(m.faces)), "faces_out": int(len(d.faces)),
+                               "bounds_dev_mm": round(dev * 1000, 3), "accepted": bool(ok)})
+        if not ok:
+            return m
+    return d
 
 
 def _cache_dir() -> Path:

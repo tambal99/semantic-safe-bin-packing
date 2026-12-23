@@ -153,7 +153,8 @@ def _vhacd_parts(mesh_path, centred_mesh):
     import hashlib
     import pybullet as p
     import trimesh
-    root = os.path.join(os.getenv("SEMPACK_CACHE", "cache"), "vhacd_v1")
+    root = os.path.join(os.getenv("SEMPACK_CACHE", "cache"),
+                        "vhacd_v1_meshfix" if os.getenv("SEMPACK_MESH_FIX", "") == "1" else "vhacd_v1")
     os.makedirs(root, exist_ok=True)
     key = hashlib.sha256(open(mesh_path, "rb").read()).hexdigest()[:16]
     out = os.path.join(root, key + ".obj")

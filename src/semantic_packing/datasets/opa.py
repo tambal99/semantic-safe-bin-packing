@@ -60,6 +60,35 @@ ROLLABLE_CLASSES = {
 }
 
 
+# SEMPACK_OPA_PREP=v2 (OPA rerun, 24 Dec 2026). The original loader concatenated the GLB
+# geometries without their scene-graph transforms, so the parts of 75 of the 342 GLBs were misplaced,
+# 33 lost their proportions, and the up axis depended on the exporter. v2 assembles the scene with its
+# node transforms (trimesh Scene.dump). It turns the glTF Y-up frame into the planner's Z-up frame,
+# drops texture data and cleans the mesh (geometry.mesh.clean_mesh). Without the variable the loader
+# is unchanged.
+OPA_PREP = os.getenv("SEMPACK_OPA_PREP", "")
+Y_UP_TO_Z_UP = np.array([[1, 0, 0, 0], [0, 0, -1, 0], [0, 1, 0, 0], [0, 0, 0, 1]], dtype=float)
+
+
+def load_glb_v2(path: str):
+    import trimesh as _trimesh
+    from ..geometry.mesh import clean_mesh
+    sc = _trimesh.load(path, force="scene")
+    parts = []
+    for node in sc.graph.nodes_geometry:
+        T, gname = sc.graph[node]
+        g = sc.geometry[gname]
+        if isinstance(g, _trimesh.Trimesh) and len(g.faces):
+            parts.append(_trimesh.Trimesh(_trimesh.transform_points(g.vertices, T), g.faces, process=False))
+    if not parts:
+        raise ValueError(f"{path}: no triangle geometry")
+    m = _trimesh.util.concatenate(parts)
+    m.apply_transform(Y_UP_TO_Z_UP)
+    m = clean_mesh(m)
+    m.apply_translation(-m.bounds.mean(axis=0))
+    return m
+
+
 class OPALoader:
     """
     OPA-Pack Dataset loader.
@@ -241,7 +270,10 @@ class OPALoader:
         density_kg_m3 = DENSITY_MAP.get(density_level, 400)
 
         # Load raw mesh (no scaling yet) to detect units from bounding box
-        raw = GeometryExtractor.load_mesh(str(glb_path), smart_scale=False)
+        if OPA_PREP == "v2":
+            raw = load_glb_v2(str(glb_path))
+        else:
+            raw = GeometryExtractor.load_mesh(str(glb_path), smart_scale=False)
         max_dim_native = raw.extents.max()
 
         scale_factor, unit = self._detect_unit_scale(max_dim_native)
@@ -251,6 +283,9 @@ class OPALoader:
             raw.apply_scale(scale_factor)
             raw.apply_translation(-raw.bounds[0])
             mesh = raw
+        elif OPA_PREP == "v2":
+            mesh = GeometryExtractor._apply_smart_scaling(raw)
+            mesh.apply_translation(-mesh.bounds[0])
         else:
             # Fallback: smart_scale to 0.3m max
             mesh = GeometryExtractor.load_mesh(str(glb_path), smart_scale=True)

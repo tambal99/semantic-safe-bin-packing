@@ -102,7 +102,7 @@ def main(argv=None):
             done.add((r["seed"], r["config"]))
 
     for seed in seeds:
-        batch = ex.sample_batch(pool, seed)
+        batch = ex.sample_batch(pool, seed, dataset)
         oversized = ex.oversized_ids(batch)
         for name in configs:
             if (seed, name) in done:

@@ -217,9 +217,25 @@ def freeze_labels(pool, cfg):
 STRESS = os.getenv("SEMPACK_STRESS", "standard")   # "hard": datasets.sampling.biased_sample_hard
 
 
-def sample_batch(pool, seed):
+# SEMPACK_BATCH_FILE (OPA rerun, 24 Dec 2026): JSON {dataset: {seed: [object ids in order]}}. It
+# fixes the ordered batch of a seed, which is the original batch with replaced objects substituted
+# slot by slot. Replacement meshes have other masses, so the biased sampler would otherwise draw
+# different class slots.
+BATCH_FILE = os.getenv("SEMPACK_BATCH_FILE", "")
+
+
+def sample_batch(pool, seed, dataset=None):
     random.seed(seed)
     np.random.seed(seed)
+    if BATCH_FILE and dataset is not None:
+        fixed = json.loads(Path(BATCH_FILE).read_text()).get(dataset, {})
+        if str(seed) in fixed:
+            by_id = {it.id: it for it in (([it for v in pool.values() for it in v])
+                                          if isinstance(pool, dict) else pool)}
+            missing = [i for i in fixed[str(seed)] if i not in by_id]
+            if missing:
+                raise KeyError(f"fixed batch of seed {seed}: ids not in the pool: {missing}")
+            return [by_id[i] for i in fixed[str(seed)]]
     sampler = biased_sample_hard if STRESS == "hard" else biased_sample
     if isinstance(pool, dict):
         one = [random.choice(v) for v in pool.values()]
@@ -360,6 +376,10 @@ def run_metadata(dataset, seeds, configs, llm_mode, model, freeze):
             "dataset_variant": dataset_variant(dataset),
             "gate_all_side_neighbours": bool(up.ALL_SIDE_NEIGHBOURS), "floor_clamp": bool(up.FLOOR_CLAMP),
             "diagnostics": DIAG_ENABLED,
+            "opa_prep": os.getenv("SEMPACK_OPA_PREP") or None,
+            "mesh_fix": os.getenv("SEMPACK_MESH_FIX") == "1",
+            "batch_file": BATCH_FILE or None,
+            "data_root": str(DATA_ROOT),
             "class_labels": (json.loads(CLASS_LABELS.read_text())["model"]
                              if PROTOCOL == "v2" and CLASS_LABELS.exists() else None),
             "relabel_report": getattr(load_pool, "last_report", None) if PROTOCOL == "v2" else None}
