@@ -1,0 +1,5536 @@
+{
+ "Apple": [
+  {
+   "uid": "0176be079c2449e7aaebfb652910a854",
+   "src": "lvis:apple",
+   "name": "",
+   "faces": 800,
+   "ext": [
+    0.634,
+    0.6257,
+    0.7295
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 2.0
+  },
+  {
+   "uid": "03e4ffa802654cea865fc8ebfc0d27ed",
+   "src": "lvis:apple",
+   "name": "",
+   "faces": 131310,
+   "ext": [
+    19.9395,
+    20.0625,
+    19.0248
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 4.7
+  },
+  {
+   "uid": "043526cbc9d24c48a0614e07df838f5f",
+   "src": "lvis:apple",
+   "name": "",
+   "faces": 322689,
+   "ext": [
+    0.3391,
+    0.3487,
+    0.353
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 10.7
+  },
+  {
+   "uid": "096eb5fd9b044b7688a026eb7f6c892b",
+   "src": "lvis:apple",
+   "name": "",
+   "faces": 2162,
+   "ext": [
+    0.214,
+    0.1857,
+    0.1727
+   ],
+   "bodies": 9,
+   "big_bodies": 2,
+   "mb": 0.2
+  },
+  {
+   "uid": "0b9a44cb896d4076913e85b3782b81b1",
+   "src": "lvis:apple",
+   "name": "",
+   "faces": 100000,
+   "ext": [
+    0.0704,
+    0.0709,
+    0.0767
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 4.3
+  },
+  {
+   "uid": "0bfc697c50f447668b6f831a16f1f7a0",
+   "src": "lvis:apple",
+   "name": "",
+   "faces": 7236,
+   "ext": [
+    304.8576,
+    264.359,
+    402.1168
+   ],
+   "bodies": 19,
+   "big_bodies": 4,
+   "mb": 1.4
+  },
+  {
+   "uid": "0e89da693a494bf98c717fba30a3676e",
+   "src": "lvis:apple",
+   "name": "",
+   "faces": 1724,
+   "ext": [
+    2.0248,
+    2.0863,
+    2.2168
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 0.7
+  },
+  {
+   "uid": "0ea33b6617174530b97d6b7a92c275fb",
+   "src": "lvis:apple",
+   "name": "",
+   "faces": 416,
+   "ext": [
+    56.1087,
+    45.7781,
+    37.8282
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 0.5
+  },
+  {
+   "uid": "0ec03fdacb62498c83cf4f644ef1a253",
+   "src": "lvis:apple",
+   "name": "",
+   "faces": 1558,
+   "ext": [
+    76.3399,
+    82.1359,
+    79.5038
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.6
+  },
+  {
+   "uid": "14bd0d858839450d9bebc359c07779e5",
+   "src": "lvis:apple",
+   "name": "",
+   "faces": 640,
+   "ext": [
+    1.6846,
+    1.7039,
+    2.108
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.2
+  }
+ ],
+ "Banana": [
+  {
+   "uid": "028021b978664a108c8e1f2fe7d4bf4e",
+   "src": "lvis:banana",
+   "name": "",
+   "faces": 3064,
+   "ext": [
+    9.2544,
+    19.324,
+    39.5412
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 1.1
+  },
+  {
+   "uid": "07b934766bd84c8788ebc1b36d4ee5d1",
+   "src": "lvis:banana",
+   "name": "",
+   "faces": 72320,
+   "ext": [
+    0.1414,
+    0.2065,
+    0.2055
+   ],
+   "bodies": 8,
+   "big_bodies": 8,
+   "mb": 7.1
+  },
+  {
+   "uid": "088c1883e07e4946956488171e3a06bf",
+   "src": "lvis:banana",
+   "name": "",
+   "faces": 384,
+   "ext": [
+    0.3237,
+    1.5566,
+    0.5164
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.1
+  },
+  {
+   "uid": "0ac2e7f320d44e84a2647cd81f250107",
+   "src": "lvis:banana",
+   "name": "",
+   "faces": 21392,
+   "ext": [
+    203.1201,
+    39.381,
+    91.58
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.8
+  },
+  {
+   "uid": "1787fb8e12f14318899702ae6c502de5",
+   "src": "lvis:banana",
+   "name": "",
+   "faces": 2672,
+   "ext": [
+    12.2466,
+    2.1339,
+    8.6744
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.7
+  },
+  {
+   "uid": "19e6236a1f334717a06128e5c892be2f",
+   "src": "lvis:banana",
+   "name": "",
+   "faces": 384,
+   "ext": [
+    46.903,
+    38.2239,
+    12.6676
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.0
+  },
+  {
+   "uid": "1de9ac4b1a4e46279c271747becbf0eb",
+   "src": "lvis:banana",
+   "name": "",
+   "faces": 3392,
+   "ext": [
+    0.8783,
+    0.2157,
+    0.501
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.6
+  },
+  {
+   "uid": "1e23afcaf076420786d8078b479b0424",
+   "src": "lvis:banana",
+   "name": "",
+   "faces": 105258,
+   "ext": [
+    113.6155,
+    73.0611,
+    123.9943
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 3.5
+  }
+ ],
+ "Bleach": [
+  {
+   "uid": "522de1d948004544b07cd36a078f49a6",
+   "src": "sketchfab:Bleach Bottle",
+   "name": "Bleach Bottle",
+   "faces": 8716,
+   "ext": [
+    20.221,
+    19.365,
+    37.8
+   ],
+   "bodies": 10,
+   "big_bodies": 1,
+   "mb": 2.0
+  },
+  {
+   "uid": "9e4d17a3c19d4e7cb2ca5c5f07db4ab2",
+   "src": "sketchfab:First Person View Animation (Bleach Bottle)",
+   "name": "First Person View Animation (Bleach Bottle)",
+   "faces": 105724,
+   "ext": [
+    0.1865,
+    0.2658,
+    0.2061
+   ],
+   "bodies": 8,
+   "big_bodies": 5,
+   "mb": 12.4
+  },
+  {
+   "uid": "0d37ff5ba90e460da90066adb4228b53",
+   "src": "sketchfab:Bleach Bottle WIP",
+   "name": "Bleach Bottle WIP",
+   "faces": 3094,
+   "ext": [
+    17.1381,
+    17.1381,
+    31.7901
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 0.1
+  },
+  {
+   "uid": "65a044e767934d56bd21f0afbcc5b0af",
+   "src": "sketchfab:JOY BELACH",
+   "name": "JOY BELACH",
+   "faces": 40332,
+   "ext": [
+    766.1564,
+    281.6876,
+    897.4164
+   ],
+   "bodies": 608,
+   "big_bodies": 6,
+   "mb": 1.5
+  },
+  {
+   "uid": "f569b3bf68d54aebb8ed86bd0d71f8cd",
+   "src": "sketchfab:Enameled Coffee Percolator",
+   "name": "Enameled Coffee Percolator",
+   "faces": 1685038,
+   "ext": [
+    6.9532,
+    6.3396,
+    7.4765
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 73.2
+  },
+  {
+   "uid": "2b50177dd24d49c99c12cd180a458052",
+   "src": "sketchfab:Bleach - Zabimaru",
+   "name": "Bleach - Zabimaru",
+   "faces": 1719421,
+   "ext": [
+    16.0025,
+    16.257,
+    18.538
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 117.8
+  },
+  {
+   "uid": "8421e595741f46bf8cc123dba409caa9",
+   "src": "sketchfab:KON - Bleach",
+   "name": "KON - Bleach",
+   "faces": 3444,
+   "ext": [
+    374.1911,
+    348.3218,
+    627.4075
+   ],
+   "bodies": 15,
+   "big_bodies": 10,
+   "mb": 0.1
+  },
+  {
+   "uid": "ba6ffa9072834fc09bb9f208382c14a0",
+   "src": "sketchfab:Bleach Soul reaper bagde",
+   "name": "Bleach Soul reaper bagde",
+   "faces": 157736,
+   "ext": [
+    0.0476,
+    0.0054,
+    0.0398
+   ],
+   "bodies": 354,
+   "big_bodies": 5,
+   "mb": 12.2
+  },
+  {
+   "uid": "eb07676528fc4c2a9f1cdabb7f7386eb",
+   "src": "sketchfab:Lowpoly Zangetsu 'Bleach'",
+   "name": "Lowpoly Zangetsu 'Bleach'",
+   "faces": 180,
+   "ext": [
+    0.9858,
+    3.9983,
+    1.4447
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 0.3
+  },
+  {
+   "uid": "f1e29377b6f748ad86a5b07ea7c8e94c",
+   "src": "sketchfab:Hollow Ichigo - Bleach (Sculpt)",
+   "name": "Hollow Ichigo - Bleach (Sculpt)",
+   "faces": 3666076,
+   "ext": [
+    15.2327,
+    5.0613,
+    15.2322
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 125.1
+  },
+  {
+   "uid": "22fc6742f1f344f187d28d4cc0cb1842",
+   "src": "sketchfab:Fully Hollowfied Ichigo",
+   "name": "Fully Hollowfied Ichigo",
+   "faces": 4193,
+   "ext": [
+    26839.9978,
+    15807.9971,
+    34041.9972
+   ],
+   "bodies": 175,
+   "big_bodies": 6,
+   "mb": 0.4
+  },
+  {
+   "uid": "f5510c91f0ec4df5b2e5ac1a0422c68f",
+   "src": "sketchfab:Zangetsu (Bleach)",
+   "name": "Zangetsu (Bleach)",
+   "faces": 440,
+   "ext": [
+    1.0,
+    29.1387,
+    172.0698
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 0.1
+  },
+  {
+   "uid": "794497143fe04541936b6edece6b986d",
+   "src": "sketchfab:Bleach - Ethereal Variation (7/7)",
+   "name": "Bleach - Ethereal Variation (7/7)",
+   "faces": 47236,
+   "ext": [
+    58.581,
+    7.7566,
+    117.6275
+   ],
+   "bodies": 11,
+   "big_bodies": 9,
+   "mb": 9.9
+  },
+  {
+   "uid": "e1b90d2950ce49de8a5a9d47cea5ee17",
+   "src": "sketchfab:BLEACH \u73ed\u76ee\u4e00\u89d2 \u534d\u89e3 \u9f8d\u7d0b\u9b3c\u706f\u4e38 Ikkaku BANKAI",
+   "name": "BLEACH \u73ed\u76ee\u4e00\u89d2 \u534d\u89e3 \u9f8d\u7d0b\u9b3c\u706f\u4e38 Ikkaku BANKAI",
+   "faces": 1096991,
+   "ext": [
+    4.1172,
+    3.023,
+    2.6574
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 35.7
+  }
+ ],
+ "Book": [
+  {
+   "uid": "00c86cb620a743cc81d9cb87ad4d8696",
+   "src": "lvis:book",
+   "name": "",
+   "faces": 240,
+   "ext": [
+    14.5964,
+    16.7611,
+    16.0
+   ],
+   "bodies": 20,
+   "big_bodies": 15,
+   "mb": 0.0
+  },
+  {
+   "uid": "045b91b6257141d285c74a6bf1fceb9c",
+   "src": "lvis:book",
+   "name": "",
+   "faces": 75,
+   "ext": [
+    0.1,
+    0.2,
+    0.3
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.0
+  },
+  {
+   "uid": "07c4feb4845d40459bb9bba3fd439e79",
+   "src": "lvis:book",
+   "name": "",
+   "faces": 2304,
+   "ext": [
+    3.3136,
+    3.0558,
+    2.4782
+   ],
+   "bodies": 4,
+   "big_bodies": 4,
+   "mb": 1.7
+  },
+  {
+   "uid": "0cae68e893dc4d94bf2013a02789efe6",
+   "src": "lvis:book",
+   "name": "",
+   "faces": 184,
+   "ext": [
+    2.0292,
+    1.6833,
+    0.1788
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 5.1
+  },
+  {
+   "uid": "0d3086601c914ca19404ad30a3fce593",
+   "src": "lvis:book",
+   "name": "",
+   "faces": 148,
+   "ext": [
+    4.8385,
+    0.8578,
+    6.835
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.7
+  },
+  {
+   "uid": "0f2ec471c84949d681ac443a458afec8",
+   "src": "lvis:book",
+   "name": "",
+   "faces": 284,
+   "ext": [
+    0.739,
+    0.8265,
+    0.3951
+   ],
+   "bodies": 11,
+   "big_bodies": 6,
+   "mb": 0.6
+  },
+  {
+   "uid": "0f788280acd84006831b13b08c0f8bf8",
+   "src": "lvis:book",
+   "name": "",
+   "faces": 983,
+   "ext": [
+    1.44,
+    0.4126,
+    2.0
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.0
+  },
+  {
+   "uid": "1883273bf37f48218e7f5c1d8f6609ea",
+   "src": "lvis:book",
+   "name": "",
+   "faces": 12508,
+   "ext": [
+    0.5141,
+    0.3746,
+    0.1979
+   ],
+   "bodies": 7,
+   "big_bodies": 4,
+   "mb": 1.0
+  },
+  {
+   "uid": "1c77a05af556408dbfa04ad1999a8a32",
+   "src": "lvis:book",
+   "name": "",
+   "faces": 964,
+   "ext": [
+    23.9883,
+    16.8846,
+    26.9475
+   ],
+   "bodies": 67,
+   "big_bodies": 21,
+   "mb": 0.1
+  },
+  {
+   "uid": "202f3448f68c44ceaa5f7f8e28807341",
+   "src": "lvis:book",
+   "name": "",
+   "faces": 240,
+   "ext": [
+    0.485,
+    0.3319,
+    0.3483
+   ],
+   "bodies": 4,
+   "big_bodies": 4,
+   "mb": 0.0
+  }
+ ],
+ "Bottle": [
+  {
+   "uid": "0db165441e2f4994aebb90ceb4fbfab9",
+   "src": "lvis:bottle",
+   "name": "",
+   "faces": 11573,
+   "ext": [
+    1.9087,
+    2.5701,
+    2.724
+   ],
+   "bodies": 8,
+   "big_bodies": 1,
+   "mb": 0.3
+  },
+  {
+   "uid": "0e8acc8ad98f4d1794985e4579ce18eb",
+   "src": "lvis:bottle",
+   "name": "",
+   "faces": 56640,
+   "ext": [
+    0.4228,
+    0.4228,
+    1.0138
+   ],
+   "bodies": 6,
+   "big_bodies": 2,
+   "mb": 2.9
+  },
+  {
+   "uid": "1018cd118d4f476bb8051a121485d27b",
+   "src": "lvis:bottle",
+   "name": "",
+   "faces": 28578,
+   "ext": [
+    54.7926,
+    54.7862,
+    124.019
+   ],
+   "bodies": 4,
+   "big_bodies": 3,
+   "mb": 1.5
+  },
+  {
+   "uid": "13ef8c3671204fd3924b0db9a05b21aa",
+   "src": "lvis:bottle",
+   "name": "",
+   "faces": 15536,
+   "ext": [
+    0.9256,
+    0.9256,
+    3.0195
+   ],
+   "bodies": 5,
+   "big_bodies": 3,
+   "mb": 1.0
+  },
+  {
+   "uid": "1450ccf286f64ca4882422d0751334ae",
+   "src": "lvis:bottle",
+   "name": "",
+   "faces": 154268,
+   "ext": [
+    92.8794,
+    92.8908,
+    298.8222
+   ],
+   "bodies": 31,
+   "big_bodies": 1,
+   "mb": 5.0
+  },
+  {
+   "uid": "1bc2987dfc054796b5ab09f1bff1e569",
+   "src": "lvis:bottle",
+   "name": "",
+   "faces": 2240,
+   "ext": [
+    7.7638,
+    7.8501,
+    16.6356
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 0.1
+  },
+  {
+   "uid": "1c2a9a7e360b4d2892654f3f8998ef85",
+   "src": "lvis:bottle",
+   "name": "",
+   "faces": 90400,
+   "ext": [
+    245.484,
+    243.703,
+    798.9401
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 2.6
+  },
+  {
+   "uid": "2f6f4c5799c84ce1b05f6de2e04d5a21",
+   "src": "lvis:bottle",
+   "name": "",
+   "faces": 698,
+   "ext": [
+    2.1976,
+    1.4432,
+    3.484
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.0
+  }
+ ],
+ "Bowl": [
+  {
+   "uid": "01bbfc3091bf4daf9f60264787726cde",
+   "src": "lvis:bowl",
+   "name": "",
+   "faces": 500000,
+   "ext": [
+    0.2042,
+    0.2,
+    0.0503
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 19.8
+  },
+  {
+   "uid": "05485469a7a840c1b91aa1b213e658ae",
+   "src": "lvis:bowl",
+   "name": "",
+   "faces": 7232,
+   "ext": [
+    0.8227,
+    0.8227,
+    0.2927
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.3
+  },
+  {
+   "uid": "062943f3da5d45eca2ee3d40a1b876ff",
+   "src": "lvis:bowl",
+   "name": "",
+   "faces": 790796,
+   "ext": [
+    0.3764,
+    0.3752,
+    0.2227
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 25.8
+  },
+  {
+   "uid": "098db6acfad0452285ce77781932fd24",
+   "src": "lvis:bowl",
+   "name": "",
+   "faces": 81802,
+   "ext": [
+    81.731,
+    81.5695,
+    31.0484
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 2.6
+  },
+  {
+   "uid": "0aaf8989743c4cf587710648ef6ed05f",
+   "src": "lvis:bowl",
+   "name": "",
+   "faces": 9728,
+   "ext": [
+    9.5038,
+    9.5038,
+    5.0992
+   ],
+   "bodies": 3,
+   "big_bodies": 2,
+   "mb": 1.1
+  },
+  {
+   "uid": "0c5f7031737b4f14a3855930f02226a4",
+   "src": "lvis:bowl",
+   "name": "",
+   "faces": 514761,
+   "ext": [
+    10.9866,
+    7.3974,
+    2.4789
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 18.8
+  },
+  {
+   "uid": "111fc5314dc64506b0a058fd48d67637",
+   "src": "lvis:bowl",
+   "name": "",
+   "faces": 18684,
+   "ext": [
+    80.5924,
+    41.6826,
+    83.9209
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 3.2
+  },
+  {
+   "uid": "11a459d53cd04ff69da21d96ce848aec",
+   "src": "lvis:bowl",
+   "name": "",
+   "faces": 3078,
+   "ext": [
+    4.6035,
+    4.6331,
+    2.2169
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 2.4
+  },
+  {
+   "uid": "159c37f74abc4d5e856d505e315c7765",
+   "src": "lvis:bowl",
+   "name": "",
+   "faces": 3146542,
+   "ext": [
+    0.4863,
+    0.4708,
+    0.2492
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 99.4
+  },
+  {
+   "uid": "15b103f822ef4d92a386e95746a9aebe",
+   "src": "lvis:bowl",
+   "name": "",
+   "faces": 90342,
+   "ext": [
+    7.5197,
+    7.8482,
+    3.433
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 2.9
+  }
+ ],
+ "Calculator": [
+  {
+   "uid": "22ac8280c1434e5f8b41e2fdec45abd6",
+   "src": "lvis:calculator",
+   "name": "",
+   "faces": 11423,
+   "ext": [
+    4.5904,
+    9.8268,
+    0.5203
+   ],
+   "bodies": 61,
+   "big_bodies": 4,
+   "mb": 1.5
+  },
+  {
+   "uid": "2596a7c6006e4a8c8bb71037a039cb9f",
+   "src": "lvis:calculator",
+   "name": "",
+   "faces": 12665,
+   "ext": [
+    9.9614,
+    20.4422,
+    1.6133
+   ],
+   "bodies": 193,
+   "big_bodies": 3,
+   "mb": 0.7
+  },
+  {
+   "uid": "29ae40571cc449d488b281b609ac3827",
+   "src": "lvis:calculator",
+   "name": "",
+   "faces": 615236,
+   "ext": [
+    9.7955,
+    8.7731,
+    1.2641
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 19.0
+  },
+  {
+   "uid": "29d6ff48918a49e4822bed668499dcde",
+   "src": "lvis:calculator",
+   "name": "",
+   "faces": 14688,
+   "ext": [
+    0.8814,
+    1.171,
+    0.1296
+   ],
+   "bodies": 17,
+   "big_bodies": 2,
+   "mb": 0.4
+  },
+  {
+   "uid": "2bbbfdb7e7f54b64a70c860f7356aa52",
+   "src": "lvis:calculator",
+   "name": "",
+   "faces": 4275,
+   "ext": [
+    251.6665,
+    200.0,
+    34.3777
+   ],
+   "bodies": 19,
+   "big_bodies": 1,
+   "mb": 0.4
+  },
+  {
+   "uid": "2d85ffeffe9b47619caf1822ff736487",
+   "src": "lvis:calculator",
+   "name": "",
+   "faces": 23630,
+   "ext": [
+    10.0067,
+    10.0067,
+    2.1356
+   ],
+   "bodies": 39,
+   "big_bodies": 3,
+   "mb": 1.6
+  },
+  {
+   "uid": "33b8a04b72484302a1a1739677658675",
+   "src": "lvis:calculator",
+   "name": "",
+   "faces": 214804,
+   "ext": [
+    2.7995,
+    2.8264,
+    2.1253
+   ],
+   "bodies": 188,
+   "big_bodies": 4,
+   "mb": 6.4
+  },
+  {
+   "uid": "49b13505943f4c97a12b797772458ecf",
+   "src": "lvis:calculator",
+   "name": "",
+   "faces": 12083,
+   "ext": [
+    6.967,
+    9.8663,
+    2.0749
+   ],
+   "bodies": 44,
+   "big_bodies": 6,
+   "mb": 1.3
+  }
+ ],
+ "Candle": [
+  {
+   "uid": "034ddb9bc4544023989f3433a613917c",
+   "src": "lvis:candle",
+   "name": "",
+   "faces": 274,
+   "ext": [
+    1.4917,
+    1.2696,
+    3.1515
+   ],
+   "bodies": 9,
+   "big_bodies": 5,
+   "mb": 0.4
+  },
+  {
+   "uid": "0906b4391bc2490098dbb009e783a699",
+   "src": "lvis:candle",
+   "name": "",
+   "faces": 666,
+   "ext": [
+    0.5124,
+    0.0811,
+    0.4
+   ],
+   "bodies": 6,
+   "big_bodies": 3,
+   "mb": 0.1
+  },
+  {
+   "uid": "0b36571a18594f9d910188c261f7dd79",
+   "src": "lvis:candle",
+   "name": "",
+   "faces": 5120,
+   "ext": [
+    2.8732,
+    1.6758,
+    1.4489
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 0.1
+  },
+  {
+   "uid": "1ac8fa7a38fb45bdb74261b63696ecad",
+   "src": "lvis:candle",
+   "name": "",
+   "faces": 474,
+   "ext": [
+    31.3832,
+    33.333,
+    41.0096
+   ],
+   "bodies": 3,
+   "big_bodies": 2,
+   "mb": 0.0
+  },
+  {
+   "uid": "222643de666b4dad9924bcf03fc7260a",
+   "src": "lvis:candle",
+   "name": "",
+   "faces": 7776,
+   "ext": [
+    653.9763,
+    653.9763,
+    2148.5021
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 3.9
+  },
+  {
+   "uid": "32760dd5ef044579938634e68eede737",
+   "src": "lvis:candle",
+   "name": "",
+   "faces": 114,
+   "ext": [
+    0.3467,
+    0.3467,
+    0.4
+   ],
+   "bodies": 7,
+   "big_bodies": 5,
+   "mb": 0.0
+  },
+  {
+   "uid": "3a59856dddf04843bcf56d6dac2b8759",
+   "src": "lvis:candle",
+   "name": "",
+   "faces": 308,
+   "ext": [
+    209.9471,
+    209.9471,
+    249.4624
+   ],
+   "bodies": 4,
+   "big_bodies": 3,
+   "mb": 0.4
+  },
+  {
+   "uid": "3a8d707c2536440d8f89649626ea9df6",
+   "src": "lvis:candle",
+   "name": "",
+   "faces": 2544,
+   "ext": [
+    65.0963,
+    53.9302,
+    89.4506
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 0.9
+  }
+ ],
+ "Cigarettes": [
+  {
+   "uid": "2869abac687e444b844cf04a671b2e76",
+   "src": "sketchfab:Cigarettes with Cigarette Pack",
+   "name": "Cigarettes with Cigarette Pack",
+   "faces": 1467568,
+   "ext": [
+    322.8248,
+    234.7798,
+    243.9092
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 71.5
+  },
+  {
+   "uid": "9bd8adc4cf074a0e85277acd3d6333e9",
+   "src": "sketchfab:Cigarette packs",
+   "name": "Cigarette packs",
+   "faces": 17058,
+   "ext": [
+    5.6123,
+    4.4479,
+    2.418
+   ],
+   "bodies": 69,
+   "big_bodies": 4,
+   "mb": 3.5
+  },
+  {
+   "uid": "a6a4885cf5f441ebb70ca90537fbb057",
+   "src": "sketchfab:Cigarette pack",
+   "name": "Cigarette pack",
+   "faces": 174522,
+   "ext": [
+    5.0006,
+    3.3638,
+    9.1522
+   ],
+   "bodies": 62,
+   "big_bodies": 24,
+   "mb": 7.1
+  },
+  {
+   "uid": "98b1da4020c54f91ade327a9de2a3cd1",
+   "src": "sketchfab:Cigarette Pack Low Poly",
+   "name": "Cigarette Pack Low Poly",
+   "faces": 56,
+   "ext": [
+    245.6975,
+    389.0583,
+    273.9095
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 0.0
+  },
+  {
+   "uid": "b00217a150a84a06aa2eaea89be7ae88",
+   "src": "sketchfab:Prop - Cigarette Pack",
+   "name": "Prop - Cigarette Pack",
+   "faces": 12,
+   "ext": [
+    0.2546,
+    0.2407,
+    0.0553
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 2.5
+  },
+  {
+   "uid": "74eebc4240ff4cb4927eae2d02f8f15e",
+   "src": "sketchfab:Pack Of Smokes",
+   "name": "Pack Of Smokes",
+   "faces": 12,
+   "ext": [
+    1.549,
+    0.8227,
+    2.057
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.6
+  },
+  {
+   "uid": "0839fe50b05c41c18414fba8445b0cc8",
+   "src": "sketchfab:Marlboro Pack",
+   "name": "Marlboro Pack",
+   "faces": 840,
+   "ext": [
+    5.5,
+    2.2589,
+    8.7077
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 0.2
+  },
+  {
+   "uid": "007ee720b1494bdcbb59afbb13c34762",
+   "src": "sketchfab:BelomorKanal | LastLine game",
+   "name": "BelomorKanal | LastLine game",
+   "faces": 36,
+   "ext": [
+    0.2928,
+    0.4235,
+    0.1928
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 0.8
+  }
+ ],
+ "Colander": [
+  {
+   "uid": "0ba23e1b5ca346eea78fb885dd1a59d3",
+   "src": "lvis:colander",
+   "name": "",
+   "faces": 114252,
+   "ext": [
+    0.2648,
+    0.0915,
+    0.2648
+   ],
+   "bodies": 58,
+   "big_bodies": 1,
+   "mb": 4.3
+  },
+  {
+   "uid": "0f77425d282c403e9cb8f4dc85bcee7c",
+   "src": "lvis:colander",
+   "name": "",
+   "faces": 260088,
+   "ext": [
+    74.5506,
+    73.7193,
+    29.631
+   ],
+   "bodies": 752,
+   "big_bodies": 3,
+   "mb": 19.9
+  },
+  {
+   "uid": "0ff4d737b9a84618b2af76910cc1faba",
+   "src": "lvis:colander",
+   "name": "",
+   "faces": 1742116,
+   "ext": [
+    67.5101,
+    67.4336,
+    34.4295
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 132.8
+  },
+  {
+   "uid": "150efcc7ea554a3eae8616d790f99045",
+   "src": "lvis:colander",
+   "name": "",
+   "faces": 258070,
+   "ext": [
+    2.4722,
+    2.4444,
+    1.0
+   ],
+   "bodies": 22335,
+   "big_bodies": 4,
+   "mb": 20.1
+  },
+  {
+   "uid": "5a1593091e5d40d19ac3b842bd4aaefe",
+   "src": "lvis:colander",
+   "name": "",
+   "faces": 29420,
+   "ext": [
+    0.2046,
+    0.2048,
+    0.1421
+   ],
+   "bodies": 399,
+   "big_bodies": 5,
+   "mb": 2.3
+  },
+  {
+   "uid": "7053ae6629d041d190dc1289f2f4db76",
+   "src": "lvis:colander",
+   "name": "",
+   "faces": 1022710,
+   "ext": [
+    136.9736,
+    76.5532,
+    32.4581
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 35.7
+  },
+  {
+   "uid": "7104c04a427b43c99bccd1fa383b8f71",
+   "src": "lvis:colander",
+   "name": "",
+   "faces": 304820,
+   "ext": [
+    54.3656,
+    54.469,
+    15.8354
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 23.3
+  },
+  {
+   "uid": "757b47717f1b42f1a00b7262f4cf646c",
+   "src": "lvis:colander",
+   "name": "",
+   "faces": 8300,
+   "ext": [
+    68.3079,
+    12.0136,
+    68.2962
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.2
+  }
+ ],
+ "Cookie": [
+  {
+   "uid": "089826e5091b4d9cb6ab884639bb4f92",
+   "src": "lvis:cookie",
+   "name": "",
+   "faces": 1790,
+   "ext": [
+    0.0929,
+    0.0157,
+    0.0845
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.7
+  },
+  {
+   "uid": "196aa60cdc034cdbbc2c9d6dd6517872",
+   "src": "lvis:cookie",
+   "name": "",
+   "faces": 31116,
+   "ext": [
+    2.6446,
+    2.7393,
+    0.5897
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 2.4
+  },
+  {
+   "uid": "1bbcdb1d6dd34bfe8c9176ccfb7d5c3c",
+   "src": "lvis:cookie",
+   "name": "",
+   "faces": 9203,
+   "ext": [
+    0.0868,
+    0.0855,
+    0.019
+   ],
+   "bodies": 4,
+   "big_bodies": 1,
+   "mb": 0.8
+  },
+  {
+   "uid": "1e75f224cd604cd89803fceeca8b0d12",
+   "src": "lvis:cookie",
+   "name": "",
+   "faces": 762150,
+   "ext": [
+    0.0645,
+    0.0594,
+    0.0116
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 22.8
+  },
+  {
+   "uid": "1f75786d2bf047a38f3971d7758aa990",
+   "src": "lvis:cookie",
+   "name": "",
+   "faces": 778816,
+   "ext": [
+    1.9446,
+    0.71,
+    1.9763
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 22.9
+  },
+  {
+   "uid": "2fa4665a57db4575a6b4a0208fd5fd42",
+   "src": "lvis:cookie",
+   "name": "",
+   "faces": 2426,
+   "ext": [
+    1190.7181,
+    1188.0403,
+    403.4855
+   ],
+   "bodies": 12,
+   "big_bodies": 4,
+   "mb": 0.3
+  },
+  {
+   "uid": "434b04afb75d4525ae5eb272282d736d",
+   "src": "lvis:cookie",
+   "name": "",
+   "faces": 280,
+   "ext": [
+    1.7259,
+    1.7375,
+    0.2703
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.7
+  },
+  {
+   "uid": "4a3d504cdaee4cd2aafb617e9da5f259",
+   "src": "lvis:cookie",
+   "name": "",
+   "faces": 352,
+   "ext": [
+    0.05,
+    0.05,
+    0.0063
+   ],
+   "bodies": 7,
+   "big_bodies": 1,
+   "mb": 0.6
+  }
+ ],
+ "Cup": [
+  {
+   "uid": "07aa5f57ff324d4e8785ded90d2e5c52",
+   "src": "lvis:cup",
+   "name": "",
+   "faces": 228544,
+   "ext": [
+    390.3474,
+    390.3475,
+    175.9837
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 5.5
+  },
+  {
+   "uid": "0c770364d18042148f398a0dcc722d9e",
+   "src": "lvis:cup",
+   "name": "",
+   "faces": 58112,
+   "ext": [
+    363.1006,
+    298.9347,
+    318.8979
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.9
+  },
+  {
+   "uid": "0ccda97a90b14151ac2051373d8a0275",
+   "src": "lvis:cup",
+   "name": "",
+   "faces": 1712,
+   "ext": [
+    1.5724,
+    2.276,
+    2.3368
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.2
+  },
+  {
+   "uid": "12aecefa782c4e15b94920cab9f4243e",
+   "src": "lvis:cup",
+   "name": "",
+   "faces": 8064,
+   "ext": [
+    5.5154,
+    3.553,
+    5.7994
+   ],
+   "bodies": 22,
+   "big_bodies": 5,
+   "mb": 0.9
+  },
+  {
+   "uid": "145cb0b388384ff48845320486129a03",
+   "src": "lvis:cup",
+   "name": "",
+   "faces": 377020,
+   "ext": [
+    0.16,
+    0.2418,
+    0.16
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 28.7
+  },
+  {
+   "uid": "14bbbafffa7f4e578dbbcba1941f7a62",
+   "src": "lvis:cup",
+   "name": "",
+   "faces": 307520,
+   "ext": [
+    5.337,
+    4.419,
+    2.3868
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 14.5
+  },
+  {
+   "uid": "1a9951a5da9d453db978eb01fe08e4ab",
+   "src": "lvis:cup",
+   "name": "",
+   "faces": 22144,
+   "ext": [
+    7.74,
+    11.9874,
+    10.0
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.7
+  },
+  {
+   "uid": "1f9e92f742564f28abea906b07a13db5",
+   "src": "lvis:cup",
+   "name": "",
+   "faces": 14148,
+   "ext": [
+    5.1565,
+    5.1645,
+    5.3575
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.1
+  },
+  {
+   "uid": "1f9eb125fafd48a98635b12454466880",
+   "src": "lvis:cup",
+   "name": "",
+   "faces": 1024,
+   "ext": [
+    146.1682,
+    146.1682,
+    256.7297
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.9
+  },
+  {
+   "uid": "1fb985a5d5974bdcb412e91293d817f7",
+   "src": "lvis:cup",
+   "name": "",
+   "faces": 10112,
+   "ext": [
+    4.4294,
+    6.3489,
+    7.466
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.3
+  }
+ ],
+ "Detergent": [
+  {
+   "uid": "12b314f125f24e5cbff44efc2f111d00",
+   "src": "lvis:detergent",
+   "name": "",
+   "faces": 6468256,
+   "ext": [
+    4.9176,
+    3.3297,
+    9.9815
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 236.3
+  },
+  {
+   "uid": "1be92918ba3541eb89c8e9bc0759394b",
+   "src": "lvis:detergent",
+   "name": "",
+   "faces": 17535,
+   "ext": [
+    12.2205,
+    18.7071,
+    9.2582
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.0
+  },
+  {
+   "uid": "21bb3c10fec94d1083bcbbdaa704747f",
+   "src": "lvis:detergent",
+   "name": "",
+   "faces": 56162,
+   "ext": [
+    0.1214,
+    0.0646,
+    0.2401
+   ],
+   "bodies": 4,
+   "big_bodies": 4,
+   "mb": 2.5
+  },
+  {
+   "uid": "269e62bfe6124fa1911a541a845f86c1",
+   "src": "lvis:detergent",
+   "name": "",
+   "faces": 200000,
+   "ext": [
+    189.5499,
+    95.3034,
+    350.7523
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 5.3
+  },
+  {
+   "uid": "2afe5f4bb73343a5aaefae178c8efa8a",
+   "src": "lvis:detergent",
+   "name": "",
+   "faces": 178091,
+   "ext": [
+    1.6156,
+    0.8823,
+    3.8965
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 6.1
+  },
+  {
+   "uid": "2e97657e4fd849529e6184558f9670cd",
+   "src": "lvis:detergent",
+   "name": "",
+   "faces": 10257,
+   "ext": [
+    0.0027,
+    0.0014,
+    0.0051
+   ],
+   "bodies": 5,
+   "big_bodies": 5,
+   "mb": 3.7
+  },
+  {
+   "uid": "465edfa6bdf546789bc26fa87c885049",
+   "src": "lvis:detergent",
+   "name": "",
+   "faces": 1136,
+   "ext": [
+    192.3989,
+    64.4022,
+    151.2724
+   ],
+   "bodies": 35,
+   "big_bodies": 13,
+   "mb": 1.1
+  },
+  {
+   "uid": "474b643c890346f6bb0de67d510a2dc8",
+   "src": "lvis:detergent",
+   "name": "",
+   "faces": 837029,
+   "ext": [
+    5.7254,
+    4.4133,
+    9.6978
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 32.0
+  }
+ ],
+ "Doughnut": [
+  {
+   "uid": "0064add4992b426cb2f862e5875ebf6d",
+   "src": "lvis:doughnut",
+   "name": "",
+   "faces": 457536,
+   "ext": [
+    0.154,
+    0.1531,
+    0.0597
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 19.2
+  },
+  {
+   "uid": "033e55f0466b4f8eb268afbbc264fb28",
+   "src": "lvis:doughnut",
+   "name": "",
+   "faces": 18432,
+   "ext": [
+    0.28,
+    0.2863,
+    0.1011
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.6
+  },
+  {
+   "uid": "047be21efa814473a477aeac79bbb6cd",
+   "src": "lvis:doughnut",
+   "name": "",
+   "faces": 175888,
+   "ext": [
+    0.1485,
+    0.1517,
+    0.06
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 5.1
+  },
+  {
+   "uid": "04a319096cd1428a9c5af4dde414a7d7",
+   "src": "lvis:doughnut",
+   "name": "",
+   "faces": 128880,
+   "ext": [
+    387.3914,
+    389.2718,
+    125.8124
+   ],
+   "bodies": 202,
+   "big_bodies": 2,
+   "mb": 4.4
+  },
+  {
+   "uid": "054ec33d5357467da187f012e43f06db",
+   "src": "lvis:doughnut",
+   "name": "",
+   "faces": 4066,
+   "ext": [
+    25.0,
+    25.0,
+    0.5
+   ],
+   "bodies": 4,
+   "big_bodies": 1,
+   "mb": 0.2
+  },
+  {
+   "uid": "0638011881db4a2e95235b63e70cf416",
+   "src": "lvis:doughnut",
+   "name": "",
+   "faces": 2469,
+   "ext": [
+    350.0,
+    87.0,
+    350.0
+   ],
+   "bodies": 3,
+   "big_bodies": 2,
+   "mb": 0.1
+  },
+  {
+   "uid": "08534edf650d48c68fc19bbc5ce4157a",
+   "src": "lvis:doughnut",
+   "name": "",
+   "faces": 263012,
+   "ext": [
+    0.512,
+    0.4972,
+    0.2197
+   ],
+   "bodies": 329,
+   "big_bodies": 2,
+   "mb": 11.2
+  },
+  {
+   "uid": "0bc473ee934f44c6bd124717cdf58c93",
+   "src": "lvis:doughnut",
+   "name": "",
+   "faces": 101784,
+   "ext": [
+    1.9304,
+    1.952,
+    0.7362
+   ],
+   "bodies": 20,
+   "big_bodies": 2,
+   "mb": 3.3
+  }
+ ],
+ "Drill": [
+  {
+   "uid": "04db9a96f52c4290a0b6bb1aa441ccf7",
+   "src": "lvis:drill",
+   "name": "",
+   "faces": 536,
+   "ext": [
+    467497.2812,
+    256224.9688,
+    527576.5625
+   ],
+   "bodies": 16,
+   "big_bodies": 11,
+   "mb": 0.0
+  },
+  {
+   "uid": "08f0fc1d37d74831912c7b9c59c84d5a",
+   "src": "lvis:drill",
+   "name": "",
+   "faces": 15876,
+   "ext": [
+    9.4853,
+    6.7616,
+    5.8409
+   ],
+   "bodies": 673,
+   "big_bodies": 4,
+   "mb": 0.8
+  },
+  {
+   "uid": "0da5a950ebd34a9bb76408a625f076af",
+   "src": "lvis:drill",
+   "name": "",
+   "faces": 1872152,
+   "ext": [
+    210.0196,
+    79.2481,
+    246.9386
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 57.9
+  },
+  {
+   "uid": "2aa050ea66254bcb811a00f13da64cef",
+   "src": "lvis:drill",
+   "name": "",
+   "faces": 244264,
+   "ext": [
+    5.9989,
+    2.6638,
+    4.1304
+   ],
+   "bodies": 125,
+   "big_bodies": 11,
+   "mb": 6.9
+  },
+  {
+   "uid": "2b82c7206188491bba8306650782f6fe",
+   "src": "lvis:drill",
+   "name": "",
+   "faces": 75000,
+   "ext": [
+    210.1712,
+    79.8998,
+    245.3034
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 4.3
+  },
+  {
+   "uid": "38a1e60b8c3348da883608e3b3d85df8",
+   "src": "lvis:drill",
+   "name": "",
+   "faces": 499916,
+   "ext": [
+    35.9981,
+    24.7614,
+    33.8949
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 18.6
+  },
+  {
+   "uid": "3a39f00e440148efb8b8d08730758ab1",
+   "src": "lvis:drill",
+   "name": "",
+   "faces": 10865,
+   "ext": [
+    20.2078,
+    103.4813,
+    89.6764
+   ],
+   "bodies": 23,
+   "big_bodies": 10,
+   "mb": 7.4
+  },
+  {
+   "uid": "40141581e7154d65937ba4ae75284e38",
+   "src": "lvis:drill",
+   "name": "",
+   "faces": 4202,
+   "ext": [
+    2.0944,
+    1.5,
+    1.6298
+   ],
+   "bodies": 94,
+   "big_bodies": 13,
+   "mb": 0.8
+  },
+  {
+   "uid": "506d8417acd643a68e30b453a36dbc22",
+   "src": "lvis:drill",
+   "name": "",
+   "faces": 438,
+   "ext": [
+    6.8152,
+    6.8134,
+    3.2389
+   ],
+   "bodies": 23,
+   "big_bodies": 9,
+   "mb": 0.4
+  },
+  {
+   "uid": "528e34393482454baa45e0e9a09c7e51",
+   "src": "lvis:drill",
+   "name": "",
+   "faces": 56975,
+   "ext": [
+    282.102,
+    627.5024,
+    773.321
+   ],
+   "bodies": 163,
+   "big_bodies": 11,
+   "mb": 3.1
+  }
+ ],
+ "Fig": [
+  {
+   "uid": "0e013d2807034a60bb434ec7706f415a",
+   "src": "lvis:fig_(fruit)",
+   "name": "",
+   "faces": 38848,
+   "ext": [
+    0.2008,
+    0.1997,
+    0.0558
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 2.9
+  },
+  {
+   "uid": "105da0b01b414fceb2feac631b0f64e8",
+   "src": "lvis:fig_(fruit)",
+   "name": "",
+   "faces": 17096,
+   "ext": [
+    0.5911,
+    0.511,
+    0.2494
+   ],
+   "bodies": 12,
+   "big_bodies": 11,
+   "mb": 19.5
+  },
+  {
+   "uid": "1d4afb668a714188935966d3ee9b2e33",
+   "src": "lvis:fig_(fruit)",
+   "name": "",
+   "faces": 126788,
+   "ext": [
+    27.9283,
+    27.7329,
+    32.4552
+   ],
+   "bodies": 4,
+   "big_bodies": 2,
+   "mb": 4.3
+  },
+  {
+   "uid": "39f4611db5fc494a85cd62906629bd0b",
+   "src": "lvis:fig_(fruit)",
+   "name": "",
+   "faces": 83678,
+   "ext": [
+    0.0656,
+    0.0738,
+    0.0677
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 4.7
+  },
+  {
+   "uid": "72a394cdac1545e29100509a83a3e0c8",
+   "src": "lvis:fig_(fruit)",
+   "name": "",
+   "faces": 39380,
+   "ext": [
+    0.1041,
+    0.1059,
+    0.0344
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.7
+  },
+  {
+   "uid": "7c485a579cd54b9280787f3769c799e9",
+   "src": "lvis:fig_(fruit)",
+   "name": "",
+   "faces": 506406,
+   "ext": [
+    6.5646,
+    2.8285,
+    3.5431
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 22.6
+  },
+  {
+   "uid": "888de04c27a2480ea720f2a914e7052c",
+   "src": "lvis:fig_(fruit)",
+   "name": "",
+   "faces": 88892,
+   "ext": [
+    0.0519,
+    0.051,
+    0.062
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 9.8
+  },
+  {
+   "uid": "9a96cb9e351c460b9ecb10088be7d0cc",
+   "src": "lvis:fig_(fruit)",
+   "name": "",
+   "faces": 2244,
+   "ext": [
+    36.9422,
+    66.6676,
+    37.5086
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.7
+  },
+  {
+   "uid": "9df8a6e0ccd546eaae9bed25fdcd70db",
+   "src": "lvis:fig_(fruit)",
+   "name": "",
+   "faces": 3644,
+   "ext": [
+    3.7421,
+    8.8971,
+    3.7269
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.7
+  },
+  {
+   "uid": "aaa548686dfd4cfe956d13e4468770b0",
+   "src": "lvis:fig_(fruit)",
+   "name": "",
+   "faces": 33184,
+   "ext": [
+    159.4382,
+    76.1194,
+    84.1705
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 6.7
+  },
+  {
+   "uid": "cb7c881d8cb149ba86bd7ee3f3a800d9",
+   "src": "lvis:fig_(fruit)",
+   "name": "",
+   "faces": 137057,
+   "ext": [
+    0.3856,
+    0.3643,
+    0.6511
+   ],
+   "bodies": 3,
+   "big_bodies": 1,
+   "mb": 4.7
+  },
+  {
+   "uid": "cea016cbfb8f490593d737ede5fec8b1",
+   "src": "lvis:fig_(fruit)",
+   "name": "",
+   "faces": 297982,
+   "ext": [
+    1.9775,
+    2.0461,
+    3.5484
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 9.8
+  }
+ ],
+ "Fork": [
+  {
+   "uid": "12eea4405f164c569b883e4c2e61f782",
+   "src": "lvis:fork",
+   "name": "",
+   "faces": 4260,
+   "ext": [
+    0.254,
+    0.254,
+    0.5868
+   ],
+   "bodies": 89,
+   "big_bodies": 7,
+   "mb": 0.6
+  },
+  {
+   "uid": "1c5728e970b84df9b418c2821da5bd41",
+   "src": "lvis:fork",
+   "name": "",
+   "faces": 499,
+   "ext": [
+    15.971,
+    2.4556,
+    0.9123
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 0.0
+  },
+  {
+   "uid": "21680d97668f4c49a5458d14f8b1cb3e",
+   "src": "lvis:fork",
+   "name": "",
+   "faces": 1844,
+   "ext": [
+    39.3189,
+    188.054,
+    21.6412
+   ],
+   "bodies": 41,
+   "big_bodies": 5,
+   "mb": 0.2
+  },
+  {
+   "uid": "2e138fb06d494f80b64d8dd5d665988b",
+   "src": "lvis:fork",
+   "name": "",
+   "faces": 1948,
+   "ext": [
+    0.9215,
+    0.2063,
+    1.4793
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.1
+  },
+  {
+   "uid": "304dcd388de74daa8c4024acc3a4127c",
+   "src": "lvis:fork",
+   "name": "",
+   "faces": 470,
+   "ext": [
+    3.0658,
+    20.874,
+    1.6842
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.0
+  },
+  {
+   "uid": "337164386e0448219a79d1fd7a5a7ab5",
+   "src": "lvis:fork",
+   "name": "",
+   "faces": 52424,
+   "ext": [
+    256.0,
+    47.4012,
+    20.232
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.3
+  },
+  {
+   "uid": "34c052f5182d40d9b204c0dc83d1f44b",
+   "src": "lvis:fork",
+   "name": "",
+   "faces": 908,
+   "ext": [
+    2430.1863,
+    305.8671,
+    124.7842
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.8
+  },
+  {
+   "uid": "3549ea6d6446428da7e4caa73a7ff2c1",
+   "src": "lvis:fork",
+   "name": "",
+   "faces": 389001,
+   "ext": [
+    32.7632,
+    204.7325,
+    48.3652
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 9.9
+  },
+  {
+   "uid": "3d784231c6f64ec3b3ded0db7e3746bf",
+   "src": "lvis:fork",
+   "name": "",
+   "faces": 114690,
+   "ext": [
+    41.1277,
+    41.1277,
+    1.111
+   ],
+   "bodies": 2,
+   "big_bodies": 1,
+   "mb": 4.0
+  },
+  {
+   "uid": "3f34a6c9231943c1bf187d34d3f21a0c",
+   "src": "lvis:fork",
+   "name": "",
+   "faces": 4252,
+   "ext": [
+    576.5901,
+    4092.8579,
+    518.3453
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.1
+  }
+ ],
+ "Level": [
+  {
+   "uid": "e17c9934c850433ebf8668b9dfd79c06",
+   "src": "sketchfab:Spirit Level",
+   "name": "Spirit Level",
+   "faces": 15633,
+   "ext": [
+    281.0687,
+    13.3525,
+    30.1041
+   ],
+   "bodies": 19,
+   "big_bodies": 10,
+   "mb": 4.2
+  },
+  {
+   "uid": "033a7dbe043f4b5b9be2cfafb3fb66a0",
+   "src": "sketchfab:Spirit level",
+   "name": "Spirit level",
+   "faces": 205632,
+   "ext": [
+    0.7133,
+    0.0311,
+    0.0841
+   ],
+   "bodies": 21,
+   "big_bodies": 6,
+   "mb": 10.4
+  },
+  {
+   "uid": "548a913b89b647c7b3bad581172cd16b",
+   "src": "sketchfab:Outnumbered Project | Spirit Level",
+   "name": "Outnumbered Project | Spirit Level",
+   "faces": 1896,
+   "ext": [
+    0.0844,
+    2.0,
+    0.201
+   ],
+   "bodies": 10,
+   "big_bodies": 1,
+   "mb": 6.5
+  },
+  {
+   "uid": "963a3881f7524eadb8b08711269bfd39",
+   "src": "sketchfab:Spirit level",
+   "name": "Spirit level",
+   "faces": 571639,
+   "ext": [
+    8.087,
+    8.679,
+    2.949
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 18.3
+  },
+  {
+   "uid": "3c5e69f9009f4c28935b2bed1f75e6c1",
+   "src": "sketchfab:Haunted Ghost House",
+   "name": "Haunted Ghost House",
+   "faces": 6094,
+   "ext": [
+    4.2518,
+    4.8805,
+    5.3511
+   ],
+   "bodies": 70,
+   "big_bodies": 5,
+   "mb": 2.6
+  },
+  {
+   "uid": "f6b0a121e2194d76b3a17a3d76f9fac1",
+   "src": "sketchfab:Owl sword",
+   "name": "Owl sword",
+   "faces": 31836,
+   "ext": [
+    1.5846,
+    1.5846,
+    1.17
+   ],
+   "bodies": 149,
+   "big_bodies": 5,
+   "mb": 4.0
+  },
+  {
+   "uid": "00d063f1724b4695baaa4431dde24031",
+   "src": "sketchfab:Gerlach leveller",
+   "name": "Gerlach leveller",
+   "faces": 78812,
+   "ext": [
+    20.6893,
+    10.7969,
+    12.0956
+   ],
+   "bodies": 64,
+   "big_bodies": 12,
+   "mb": 8.0
+  },
+  {
+   "uid": "8126807d282947d496a7090bcef5dd55",
+   "src": "sketchfab:Carnival Ferris Wheel \ud83c\udfa1",
+   "name": "Carnival Ferris Wheel \ud83c\udfa1",
+   "faces": 98652,
+   "ext": [
+    8.2361,
+    22.8863,
+    23.9129
+   ],
+   "bodies": 288,
+   "big_bodies": 20,
+   "mb": 43.1
+  },
+  {
+   "uid": "7ee75493d8f24d2db00ef0a9a9aafee6",
+   "src": "sketchfab:Fish Relief in Gda\u0144sk",
+   "name": "Fish Relief in Gda\u0144sk",
+   "faces": 54385,
+   "ext": [
+    17.0415,
+    2.2668,
+    22.9482
+   ],
+   "bodies": 2,
+   "big_bodies": 1,
+   "mb": 6.4
+  },
+  {
+   "uid": "f53d884cf9764219a366fa6b89d73944",
+   "src": "sketchfab:Haitian pak\u00e8t kongo: healing & initiatory bundle",
+   "name": "Haitian pak\u00e8t kongo: healing & initiatory bundle",
+   "faces": 566936,
+   "ext": [
+    1.707,
+    1.5812,
+    4.4111
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 23.6
+  },
+  {
+   "uid": "3c9d37880b0f4b82bb7d9b3d8a6bcfe4",
+   "src": "sketchfab:19th century Clinometer",
+   "name": "19th century Clinometer",
+   "faces": 59748,
+   "ext": [
+    31.7692,
+    150.3,
+    111.2934
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 1.5
+  },
+  {
+   "uid": "7ebb38ed38f44da9985e4a128f771a6b",
+   "src": "sketchfab:Crude Wooden Pickaxe",
+   "name": "Crude Wooden Pickaxe",
+   "faces": 732,
+   "ext": [
+    0.1172,
+    1.2453,
+    1.2849
+   ],
+   "bodies": 61,
+   "big_bodies": 7,
+   "mb": 0.1
+  }
+ ],
+ "Notebook": [
+  {
+   "uid": "00642d469eaa4b8f9a86abd68e1cc769",
+   "src": "lvis:notebook",
+   "name": "",
+   "faces": 2175,
+   "ext": [
+    301.2274,
+    213.897,
+    31.2577
+   ],
+   "bodies": 19,
+   "big_bodies": 3,
+   "mb": 3.3
+  },
+  {
+   "uid": "09751dc6d60c4e0680b4942e9ac4fd36",
+   "src": "lvis:notebook",
+   "name": "",
+   "faces": 417,
+   "ext": [
+    1.4216,
+    2.0,
+    0.2904
+   ],
+   "bodies": 15,
+   "big_bodies": 3,
+   "mb": 2.7
+  },
+  {
+   "uid": "0c2ec0a278fc4ce6b5ad63a3aa0280ad",
+   "src": "lvis:notebook",
+   "name": "",
+   "faces": 24998,
+   "ext": [
+    2.2417,
+    3.292,
+    0.3744
+   ],
+   "bodies": 36,
+   "big_bodies": 1,
+   "mb": 2.3
+  },
+  {
+   "uid": "0c9957338432477bb6eb6f0609bc3062",
+   "src": "lvis:notebook",
+   "name": "",
+   "faces": 331,
+   "ext": [
+    1.9357,
+    1.4712,
+    0.242
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.8
+  },
+  {
+   "uid": "0f213ea073e745e6b014cb7c6a26880c",
+   "src": "lvis:notebook",
+   "name": "",
+   "faces": 76,
+   "ext": [
+    5.9505,
+    7.5095,
+    1.6382
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 2.8
+  },
+  {
+   "uid": "1bd2933b309943febc7e3e2b63a89205",
+   "src": "lvis:notebook",
+   "name": "",
+   "faces": 12806,
+   "ext": [
+    28.9561,
+    16.6568,
+    42.598
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 0.7
+  },
+  {
+   "uid": "1c8e0c944d7242448d40b6cbb1f4901c",
+   "src": "lvis:notebook",
+   "name": "",
+   "faces": 3078,
+   "ext": [
+    15.1377,
+    7.8602,
+    10.0381
+   ],
+   "bodies": 12,
+   "big_bodies": 2,
+   "mb": 2.4
+  },
+  {
+   "uid": "1e1cf17d40d947deaa25bfc48effd1b0",
+   "src": "lvis:notebook",
+   "name": "",
+   "faces": 225758,
+   "ext": [
+    5.9814,
+    2.9386,
+    7.2643
+   ],
+   "bodies": 12,
+   "big_bodies": 1,
+   "mb": 7.6
+  }
+ ],
+ "Orange": [
+  {
+   "uid": "0896dc31d5154c97aa3f24e8ec1277aa",
+   "src": "lvis:orange_(fruit)",
+   "name": "",
+   "faces": 1588,
+   "ext": [
+    12.4575,
+    12.8197,
+    12.4283
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 2.9
+  },
+  {
+   "uid": "1315415fe2c7459aba9555c31fd68b31",
+   "src": "lvis:orange_(fruit)",
+   "name": "",
+   "faces": 134304,
+   "ext": [
+    0.1589,
+    0.1714,
+    0.162
+   ],
+   "bodies": 5,
+   "big_bodies": 4,
+   "mb": 7.6
+  },
+  {
+   "uid": "148cee97600c4356b82dc72ac0a25054",
+   "src": "lvis:orange_(fruit)",
+   "name": "",
+   "faces": 96867,
+   "ext": [
+    1.4908,
+    1.4908,
+    1.1568
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 3.6
+  },
+  {
+   "uid": "190ca827015445d8b4eb980b47c0462f",
+   "src": "lvis:orange_(fruit)",
+   "name": "",
+   "faces": 672,
+   "ext": [
+    7.0265,
+    2.0,
+    1.0
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 5.0
+  },
+  {
+   "uid": "1c85f15fa094415d854cb167784ed122",
+   "src": "lvis:orange_(fruit)",
+   "name": "",
+   "faces": 1940,
+   "ext": [
+    7.2662,
+    2.0,
+    2.3839
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 1.2
+  },
+  {
+   "uid": "261e3990dfab43f5be3f65ee197af603",
+   "src": "lvis:orange_(fruit)",
+   "name": "",
+   "faces": 13368,
+   "ext": [
+    91.0374,
+    82.9578,
+    142.4561
+   ],
+   "bodies": 67,
+   "big_bodies": 12,
+   "mb": 2.2
+  },
+  {
+   "uid": "2f75b87607704d1cb3848623d5ce6fa6",
+   "src": "lvis:orange_(fruit)",
+   "name": "",
+   "faces": 394163,
+   "ext": [
+    1.2099,
+    1.1772,
+    1.2978
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 16.0
+  },
+  {
+   "uid": "342ec63a644c4d13a80086457881fb7c",
+   "src": "lvis:orange_(fruit)",
+   "name": "",
+   "faces": 135104,
+   "ext": [
+    38.8196,
+    42.143,
+    18.2485
+   ],
+   "bodies": 5,
+   "big_bodies": 3,
+   "mb": 4.4
+  }
+ ],
+ "Pan": [
+  {
+   "uid": "09c0e8587a1148548a85014c34ee76c7",
+   "src": "lvis:frying_pan",
+   "name": "",
+   "faces": 1302,
+   "ext": [
+    4.5866,
+    2.2976,
+    0.5293
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 1.5
+  },
+  {
+   "uid": "0e8fde91fdb5413494e878b0fef85cda",
+   "src": "lvis:frying_pan",
+   "name": "",
+   "faces": 22970,
+   "ext": [
+    3.7125,
+    1.9283,
+    0.8968
+   ],
+   "bodies": 246,
+   "big_bodies": 7,
+   "mb": 1.8
+  },
+  {
+   "uid": "11931f4dd90f45c7b05bd0694bb6e747",
+   "src": "lvis:frying_pan",
+   "name": "",
+   "faces": 8908,
+   "ext": [
+    2.4818,
+    3.6085,
+    0.362
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 0.5
+  },
+  {
+   "uid": "127e434667c54313b9a9300404f7f8bd",
+   "src": "lvis:frying_pan",
+   "name": "",
+   "faces": 946,
+   "ext": [
+    28.0,
+    48.9112,
+    5.9814
+   ],
+   "bodies": 5,
+   "big_bodies": 1,
+   "mb": 0.4
+  },
+  {
+   "uid": "1fdc84a7be2c4348b281490c89d76062",
+   "src": "lvis:frying_pan",
+   "name": "",
+   "faces": 16224,
+   "ext": [
+    40.4215,
+    21.3333,
+    6.2412
+   ],
+   "bodies": 4,
+   "big_bodies": 2,
+   "mb": 2.9
+  },
+  {
+   "uid": "2517b867250643c482e0e316151ed758",
+   "src": "lvis:frying_pan",
+   "name": "",
+   "faces": 159929,
+   "ext": [
+    0.0596,
+    0.1645,
+    0.0387
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 22.9
+  },
+  {
+   "uid": "2c2ee6ce1deb42c2adc2e422d779b7e9",
+   "src": "lvis:frying_pan",
+   "name": "",
+   "faces": 350,
+   "ext": [
+    46.1728,
+    78.4494,
+    12.916
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 2.0
+  },
+  {
+   "uid": "38dd2481ebbe4ed6b9d494cd2d1cfe30",
+   "src": "lvis:frying_pan",
+   "name": "",
+   "faces": 3700,
+   "ext": [
+    110.6014,
+    187.881,
+    21.9816
+   ],
+   "bodies": 7,
+   "big_bodies": 3,
+   "mb": 4.1
+  },
+  {
+   "uid": "4cbfd7400aa6477daa518b79712f1c43",
+   "src": "lvis:frying_pan",
+   "name": "",
+   "faces": 1352,
+   "ext": [
+    2.4206,
+    1.392,
+    0.1756
+   ],
+   "bodies": 4,
+   "big_bodies": 2,
+   "mb": 0.5
+  },
+  {
+   "uid": "62a1514120e545068daddcfa37924eb3",
+   "src": "lvis:frying_pan",
+   "name": "",
+   "faces": 14384,
+   "ext": [
+    45.7284,
+    81.5427,
+    4.5389
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 2.2
+  },
+  {
+   "uid": "7ed6400f0ed34108b07acbfe38428e9e",
+   "src": "lvis:frying_pan",
+   "name": "",
+   "faces": 213386,
+   "ext": [
+    23.4372,
+    13.3179,
+    4.9397
+   ],
+   "bodies": 10,
+   "big_bodies": 5,
+   "mb": 14.8
+  },
+  {
+   "uid": "85b9942d170a48cda257991821dc1175",
+   "src": "lvis:frying_pan",
+   "name": "",
+   "faces": 4738,
+   "ext": [
+    5.5535,
+    9.9655,
+    0.8366
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 1.9
+  }
+ ],
+ "Pen": [
+  {
+   "uid": "0b34aa1a0d8a4188b9ea723d16b9785c",
+   "src": "lvis:pen",
+   "name": "",
+   "faces": 7634,
+   "ext": [
+    5.2147,
+    0.9146,
+    0.9146
+   ],
+   "bodies": 6,
+   "big_bodies": 3,
+   "mb": 0.3
+  },
+  {
+   "uid": "0e8155b9bf94494f9754901c53764942",
+   "src": "lvis:pen",
+   "name": "",
+   "faces": 3460,
+   "ext": [
+    2.014,
+    3.8384,
+    10.2555
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 0.2
+  },
+  {
+   "uid": "0f89f0e00beb4b57a587c4d01fabb61e",
+   "src": "lvis:pen",
+   "name": "",
+   "faces": 1902,
+   "ext": [
+    0.5,
+    4.9174,
+    5.8295
+   ],
+   "bodies": 7,
+   "big_bodies": 4,
+   "mb": 0.1
+  },
+  {
+   "uid": "13c4fb410e6641018efae8119449c0fc",
+   "src": "lvis:pen",
+   "name": "",
+   "faces": 960,
+   "ext": [
+    0.0044,
+    0.0044,
+    0.0881
+   ],
+   "bodies": 2,
+   "big_bodies": 1,
+   "mb": 0.5
+  },
+  {
+   "uid": "14d12b29e7fe4c889908704e48c4e318",
+   "src": "lvis:pen",
+   "name": "",
+   "faces": 784,
+   "ext": [
+    216997.8906,
+    190717.6562,
+    156512.75
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 0.1
+  },
+  {
+   "uid": "152ca1fe63be46248483e2d7e1d590ff",
+   "src": "lvis:pen",
+   "name": "",
+   "faces": 388,
+   "ext": [
+    160.7243,
+    138.5181,
+    2106.7569
+   ],
+   "bodies": 6,
+   "big_bodies": 4,
+   "mb": 0.0
+  },
+  {
+   "uid": "19df2283be8c4a229ba6d94c336cb72f",
+   "src": "lvis:pen",
+   "name": "",
+   "faces": 52,
+   "ext": [
+    0.0126,
+    0.0089,
+    0.1472
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 0.0
+  },
+  {
+   "uid": "1d8a0247db4548858fcf8e27fb5de07f",
+   "src": "lvis:pen",
+   "name": "",
+   "faces": 1275,
+   "ext": [
+    50.0,
+    120.0,
+    340.0
+   ],
+   "bodies": 2,
+   "big_bodies": 1,
+   "mb": 0.0
+  },
+  {
+   "uid": "1e5bdfc4b4cc4957add70e0626254cd9",
+   "src": "lvis:pen",
+   "name": "",
+   "faces": 14570,
+   "ext": [
+    1.1495,
+    1.7946,
+    4.0806
+   ],
+   "bodies": 2,
+   "big_bodies": 1,
+   "mb": 0.5
+  },
+  {
+   "uid": "1f8da717e0b3428dab9c465af9f79191",
+   "src": "lvis:pen",
+   "name": "",
+   "faces": 6990,
+   "ext": [
+    2.3035,
+    23.974,
+    2.23
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 2.2
+  }
+ ],
+ "Phone": [
+  {
+   "uid": "15c2adf9af7a46fd8eb059ff053bec6a",
+   "src": "lvis:cellular_telephone",
+   "name": "",
+   "faces": 5074,
+   "ext": [
+    0.1491,
+    0.0661,
+    0.5139
+   ],
+   "bodies": 4,
+   "big_bodies": 3,
+   "mb": 0.4
+  },
+  {
+   "uid": "19a1d4c33c094fa2ae7aea81c47db225",
+   "src": "lvis:cellular_telephone",
+   "name": "",
+   "faces": 38663,
+   "ext": [
+    5.5639,
+    6.7704,
+    32.3449
+   ],
+   "bodies": 83,
+   "big_bodies": 3,
+   "mb": 3.3
+  },
+  {
+   "uid": "1eae55cd80e146be8993d31015804219",
+   "src": "lvis:cellular_telephone",
+   "name": "",
+   "faces": 30502,
+   "ext": [
+    10.5553,
+    6.0529,
+    42.0988
+   ],
+   "bodies": 23,
+   "big_bodies": 1,
+   "mb": 1.1
+  },
+  {
+   "uid": "223b376823b54d56a783f7b733aabe29",
+   "src": "lvis:cellular_telephone",
+   "name": "",
+   "faces": 6044,
+   "ext": [
+    5.2348,
+    3.1666,
+    15.7783
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.2
+  },
+  {
+   "uid": "22c0fa4190db425ca8f6b5318f9e162f",
+   "src": "lvis:cellular_telephone",
+   "name": "",
+   "faces": 322,
+   "ext": [
+    8.1849,
+    11.6714,
+    40.5675
+   ],
+   "bodies": 16,
+   "big_bodies": 2,
+   "mb": 0.3
+  },
+  {
+   "uid": "233c4548c26d4b66a54d69db0ea18da4",
+   "src": "lvis:cellular_telephone",
+   "name": "",
+   "faces": 144,
+   "ext": [
+    159.6416,
+    74.8413,
+    379.8613
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.0
+  },
+  {
+   "uid": "2e5f007e3e1547598c75f0c399e9970a",
+   "src": "lvis:cellular_telephone",
+   "name": "",
+   "faces": 63944,
+   "ext": [
+    3.3093,
+    1.5567,
+    4.608
+   ],
+   "bodies": 109,
+   "big_bodies": 10,
+   "mb": 2.9
+  },
+  {
+   "uid": "3132aef4f917454ea9c9c2caa688e841",
+   "src": "lvis:cellular_telephone",
+   "name": "",
+   "faces": 23780,
+   "ext": [
+    0.04,
+    0.0403,
+    0.0658
+   ],
+   "bodies": 134,
+   "big_bodies": 6,
+   "mb": 1.0
+  }
+ ],
+ "Pitcher": [
+  {
+   "uid": "04eebb0543df40bda1034ddefe0047f8",
+   "src": "lvis:pitcher_(vessel_for_liquid)",
+   "name": "",
+   "faces": 15200,
+   "ext": [
+    1.8332,
+    1.3512,
+    2.0
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.8
+  },
+  {
+   "uid": "0723d6edc23d496e871e417ecc0e0aef",
+   "src": "lvis:pitcher_(vessel_for_liquid)",
+   "name": "",
+   "faces": 47921,
+   "ext": [
+    12.2608,
+    12.1678,
+    15.2201
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 2.0
+  },
+  {
+   "uid": "07bf31bcaadd47359b30a6a00b618a35",
+   "src": "lvis:pitcher_(vessel_for_liquid)",
+   "name": "",
+   "faces": 20012,
+   "ext": [
+    0.9229,
+    0.9221,
+    2.3401
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 0.5
+  },
+  {
+   "uid": "07f3c0290fb040bc9e31ec894e50b1dc",
+   "src": "lvis:pitcher_(vessel_for_liquid)",
+   "name": "",
+   "faces": 14314,
+   "ext": [
+    2.0194,
+    2.2546,
+    1.4982
+   ],
+   "bodies": 9,
+   "big_bodies": 9,
+   "mb": 0.8
+  },
+  {
+   "uid": "0a122f8d1a954276bda739ea64b1d9c3",
+   "src": "lvis:pitcher_(vessel_for_liquid)",
+   "name": "",
+   "faces": 1524,
+   "ext": [
+    3.0679,
+    2.4042,
+    2.9057
+   ],
+   "bodies": 4,
+   "big_bodies": 2,
+   "mb": 0.1
+  },
+  {
+   "uid": "0a3fa07a6c244500941b2a747d290046",
+   "src": "lvis:pitcher_(vessel_for_liquid)",
+   "name": "",
+   "faces": 24320,
+   "ext": [
+    11.8387,
+    9.7427,
+    11.7417
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.7
+  },
+  {
+   "uid": "0bcf19caea0d40f9903929300887a59e",
+   "src": "lvis:pitcher_(vessel_for_liquid)",
+   "name": "",
+   "faces": 2811292,
+   "ext": [
+    82.643,
+    89.529,
+    131.3852
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 96.2
+  },
+  {
+   "uid": "1804b2bf872e4b998a9a08732a83a05f",
+   "src": "lvis:pitcher_(vessel_for_liquid)",
+   "name": "",
+   "faces": 25114,
+   "ext": [
+    15.249,
+    24.8085,
+    25.923
+   ],
+   "bodies": 83,
+   "big_bodies": 8,
+   "mb": 1.4
+  }
+ ],
+ "Pot": [
+  {
+   "uid": "0002064ef02e46f9a10b4bff10bae805",
+   "src": "lvis:pot",
+   "name": "",
+   "faces": 159972,
+   "ext": [
+    3.7865,
+    3.5219,
+    3.3365
+   ],
+   "bodies": 6,
+   "big_bodies": 1,
+   "mb": 6.4
+  },
+  {
+   "uid": "05ab63c372f94b4686b20c8930ffd4c4",
+   "src": "lvis:pot",
+   "name": "",
+   "faces": 3506,
+   "ext": [
+    5.8145,
+    7.2626,
+    5.2988
+   ],
+   "bodies": 21,
+   "big_bodies": 1,
+   "mb": 2.2
+  },
+  {
+   "uid": "062f7cf613304d4db0d130b601619a4f",
+   "src": "lvis:pot",
+   "name": "",
+   "faces": 5102,
+   "ext": [
+    2.1399,
+    1.5757,
+    1.4633
+   ],
+   "bodies": 6,
+   "big_bodies": 6,
+   "mb": 0.1
+  },
+  {
+   "uid": "0bef0065fbea496ca1caf3539c42e166",
+   "src": "lvis:pot",
+   "name": "",
+   "faces": 361712,
+   "ext": [
+    0.3869,
+    0.3932,
+    0.6277
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 17.4
+  },
+  {
+   "uid": "11e0c6453f3a4881aa8d118a92787505",
+   "src": "lvis:pot",
+   "name": "",
+   "faces": 464,
+   "ext": [
+    636.1019,
+    626.4383,
+    477.5786
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.1
+  },
+  {
+   "uid": "2df1b91b08d24a44921b9bb01692af73",
+   "src": "lvis:pot",
+   "name": "",
+   "faces": 16666,
+   "ext": [
+    22.4485,
+    16.764,
+    17.3736
+   ],
+   "bodies": 4,
+   "big_bodies": 4,
+   "mb": 0.4
+  },
+  {
+   "uid": "2df864207ad248589dcaa149e445d7d8",
+   "src": "lvis:pot",
+   "name": "",
+   "faces": 68504,
+   "ext": [
+    0.3013,
+    0.2467,
+    0.0815
+   ],
+   "bodies": 139,
+   "big_bodies": 1,
+   "mb": 5.9
+  },
+  {
+   "uid": "3bcf2e379f0b48bab7969c6aa4f038f0",
+   "src": "lvis:pot",
+   "name": "",
+   "faces": 8752,
+   "ext": [
+    2.7593,
+    2.5498,
+    1.4982
+   ],
+   "bodies": 9,
+   "big_bodies": 9,
+   "mb": 0.5
+  }
+ ],
+ "Ruler": [
+  {
+   "uid": "6ef95979598942cd8aa91922f35dc28f",
+   "src": "sketchfab:Ruler",
+   "name": "Ruler",
+   "faces": 20,
+   "ext": [
+    0.1549,
+    0.0249,
+    0.0027
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.4
+  },
+  {
+   "uid": "ab7ec42dd8ae4112bf3118e64a979789",
+   "src": "sketchfab:Metal Ruler",
+   "name": "Metal Ruler",
+   "faces": 128,
+   "ext": [
+    3.1937,
+    35.0,
+    0.3899
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.5
+  },
+  {
+   "uid": "db1883e2b2e04edfba72fa35751a7694",
+   "src": "sketchfab:Ruler",
+   "name": "Ruler",
+   "faces": 720,
+   "ext": [
+    304.7201,
+    28.366,
+    2.3445
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.4
+  },
+  {
+   "uid": "313926d631cc4702a7e69a13e6290243",
+   "src": "sketchfab:The room for Ruler Of The World",
+   "name": "The room for Ruler Of The World",
+   "faces": 114298,
+   "ext": [
+    5.699,
+    5.5712,
+    2.6525
+   ],
+   "bodies": 534,
+   "big_bodies": 8,
+   "mb": 81.4
+  },
+  {
+   "uid": "7e0339babfdf4ebf9ac7a05d82737166",
+   "src": "sketchfab:Photo scales & rulers (low poly)",
+   "name": "Photo scales & rulers (low poly)",
+   "faces": 868,
+   "ext": [
+    0.1986,
+    0.0017,
+    0.2131
+   ],
+   "bodies": 27,
+   "big_bodies": 9,
+   "mb": 1.9
+  },
+  {
+   "uid": "2e82fdebaf8f449e979b56b260543ffb",
+   "src": "sketchfab:JDi-Ruler",
+   "name": "JDi-Ruler",
+   "faces": 160,
+   "ext": [
+    152.0,
+    0.6436,
+    19.0
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.1
+  },
+  {
+   "uid": "3ea2d33bbe264ea0be0dcdf166406e8c",
+   "src": "sketchfab:Ruler",
+   "name": "Ruler",
+   "faces": 12,
+   "ext": [
+    1471.5657,
+    43.2586,
+    229.58
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.0
+  },
+  {
+   "uid": "d41b051ecd764d1db24ad8c2d88f4819",
+   "src": "sketchfab:100mm Ruler",
+   "name": "100mm Ruler",
+   "faces": 6596,
+   "ext": [
+    99.9996,
+    0.9996,
+    9.9996
+   ],
+   "bodies": 110,
+   "big_bodies": 0,
+   "mb": 0.3
+  }
+ ],
+ "Saw": [
+  {
+   "uid": "cc70df2b8dca4c52983d1c249d6d9f95",
+   "src": "sketchfab:Stylized Hand Painted Streetfighter Bike",
+   "name": "Stylized Hand Painted Streetfighter Bike",
+   "faces": 15676,
+   "ext": [
+    1.9361,
+    0.7222,
+    1.0552
+   ],
+   "bodies": 72,
+   "big_bodies": 8,
+   "mb": 2.3
+  },
+  {
+   "uid": "0c82ef4457134ac88fa52cb6a4984350",
+   "src": "sketchfab:Hand Saw",
+   "name": "Hand Saw",
+   "faces": 38294,
+   "ext": [
+    1.8324,
+    0.3128,
+    0.5251
+   ],
+   "bodies": 248,
+   "big_bodies": 4,
+   "mb": 15.1
+  },
+  {
+   "uid": "04fdd6f1e448464ab0caf839c703b971",
+   "src": "sketchfab:Hand Saw",
+   "name": "Hand Saw",
+   "faces": 2004,
+   "ext": [
+    22.345,
+    62.8186,
+    4.712
+   ],
+   "bodies": 5,
+   "big_bodies": 3,
+   "mb": 1.8
+  },
+  {
+   "uid": "28cc1d2dd792490a8c372d97de82bdf3",
+   "src": "sketchfab:Saw Bidenh\u00e4nder Sword",
+   "name": "Saw Bidenh\u00e4nder Sword",
+   "faces": 6324,
+   "ext": [
+    50.2492,
+    19.7089,
+    3.1263
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 2.9
+  },
+  {
+   "uid": "3bcba334be7b4b359d3bc629359ba756",
+   "src": "sketchfab:Saw",
+   "name": "Saw",
+   "faces": 1820,
+   "ext": [
+    0.1775,
+    1.1288,
+    0.0222
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 2.5
+  },
+  {
+   "uid": "b6b2419359d0462088f2bdf59ed401a0",
+   "src": "sketchfab:Saw",
+   "name": "Saw",
+   "faces": 7956,
+   "ext": [
+    3.8258,
+    2.0421,
+    1.6672
+   ],
+   "bodies": 7,
+   "big_bodies": 3,
+   "mb": 4.3
+  },
+  {
+   "uid": "9734b19c0e1d422f9048c5222665afea",
+   "src": "sketchfab:Saw Cut Sword",
+   "name": "Saw Cut Sword",
+   "faces": 2664,
+   "ext": [
+    0.3581,
+    2.0,
+    0.0496
+   ],
+   "bodies": 4,
+   "big_bodies": 4,
+   "mb": 1.8
+  },
+  {
+   "uid": "a179555d4b3248cda156e4d07d6cbbcc",
+   "src": "sketchfab:Saw-sword",
+   "name": "Saw-sword",
+   "faces": 51266,
+   "ext": [
+    1.007,
+    1.4704,
+    1.7875
+   ],
+   "bodies": 9,
+   "big_bodies": 3,
+   "mb": 5.4
+  }
+ ],
+ "Scissors": [
+  {
+   "uid": "0019c537f5884ce08907a07e72bd3b64",
+   "src": "lvis:scissors",
+   "name": "",
+   "faces": 44776,
+   "ext": [
+    37.6608,
+    3.8352,
+    57.5904
+   ],
+   "bodies": 12,
+   "big_bodies": 8,
+   "mb": 9.3
+  },
+  {
+   "uid": "23ea6a70cc87421c84a8e005e069116d",
+   "src": "lvis:scissors",
+   "name": "",
+   "faces": 3408,
+   "ext": [
+    0.0592,
+    0.0153,
+    0.1028
+   ],
+   "bodies": 7,
+   "big_bodies": 6,
+   "mb": 1.5
+  },
+  {
+   "uid": "2971a44d334b45ff926792e92a6bcee7",
+   "src": "lvis:scissors",
+   "name": "",
+   "faces": 11726,
+   "ext": [
+    0.4249,
+    0.0101,
+    0.2286
+   ],
+   "bodies": 11,
+   "big_bodies": 11,
+   "mb": 1.0
+  },
+  {
+   "uid": "2b1120c4b517409184413ed709c57a66",
+   "src": "lvis:scissors",
+   "name": "",
+   "faces": 3008,
+   "ext": [
+    5.6966,
+    0.7425,
+    16.9577
+   ],
+   "bodies": 6,
+   "big_bodies": 4,
+   "mb": 1.4
+  },
+  {
+   "uid": "3e6831cb4f2344efbcdb829cd34518d5",
+   "src": "lvis:scissors",
+   "name": "",
+   "faces": 5718,
+   "ext": [
+    1.6114,
+    8.2108,
+    12.4404
+   ],
+   "bodies": 15,
+   "big_bodies": 5,
+   "mb": 2.5
+  },
+  {
+   "uid": "43a3123b79d5445b9a1fc78718c4bb48",
+   "src": "lvis:scissors",
+   "name": "",
+   "faces": 3408,
+   "ext": [
+    0.1785,
+    0.0461,
+    0.3102
+   ],
+   "bodies": 7,
+   "big_bodies": 6,
+   "mb": 1.3
+  },
+  {
+   "uid": "9399c720c9ed4664b1a9b0e217359313",
+   "src": "lvis:scissors",
+   "name": "",
+   "faces": 256,
+   "ext": [
+    0.2888,
+    0.1088,
+    0.0178
+   ],
+   "bodies": 5,
+   "big_bodies": 4,
+   "mb": 0.1
+  },
+  {
+   "uid": "96a561e75cd040e7a5b9e1ded8fbfeac",
+   "src": "lvis:scissors",
+   "name": "",
+   "faces": 726,
+   "ext": [
+    24.2034,
+    5.321,
+    7.3104
+   ],
+   "bodies": 5,
+   "big_bodies": 3,
+   "mb": 1.2
+  }
+ ],
+ "Screwdriver": [
+  {
+   "uid": "0a154cfc51c4417485ddd19637982b33",
+   "src": "lvis:screwdriver",
+   "name": "",
+   "faces": 364,
+   "ext": [
+    1.9492,
+    1.7364,
+    16.9628
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 0.3
+  },
+  {
+   "uid": "1261cc9d7c8b4bbb895b14bfefc5ab58",
+   "src": "lvis:screwdriver",
+   "name": "",
+   "faces": 34615,
+   "ext": [
+    86.6408,
+    15.3632,
+    15.3614
+   ],
+   "bodies": 150,
+   "big_bodies": 2,
+   "mb": 1.3
+  },
+  {
+   "uid": "1e2a0fa38d004822a25846762d655358",
+   "src": "lvis:screwdriver",
+   "name": "",
+   "faces": 4352,
+   "ext": [
+    1.4636,
+    1.3669,
+    9.9929
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.4
+  },
+  {
+   "uid": "29134606bdeb469594d653c676d495c2",
+   "src": "lvis:screwdriver",
+   "name": "",
+   "faces": 486,
+   "ext": [
+    221.5672,
+    543.9837,
+    2501.5696
+   ],
+   "bodies": 2,
+   "big_bodies": 1,
+   "mb": 0.0
+  },
+  {
+   "uid": "2a3bc6ddaee84bdeb64b1ccadf497e5f",
+   "src": "lvis:screwdriver",
+   "name": "",
+   "faces": 680,
+   "ext": [
+    5.0632,
+    5.0632,
+    43.8826
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.0
+  },
+  {
+   "uid": "341a510879c74e52b23c5204ce6f94a6",
+   "src": "lvis:screwdriver",
+   "name": "",
+   "faces": 21096,
+   "ext": [
+    2.6923,
+    2.6425,
+    18.8835
+   ],
+   "bodies": 8,
+   "big_bodies": 8,
+   "mb": 0.6
+  },
+  {
+   "uid": "34c8ff48374c4b56884811868e5b43ca",
+   "src": "lvis:screwdriver",
+   "name": "",
+   "faces": 216,
+   "ext": [
+    45.0924,
+    106.3338,
+    101.576
+   ],
+   "bodies": 5,
+   "big_bodies": 5,
+   "mb": 0.1
+  },
+  {
+   "uid": "4cefe2f12a684cc4bf25c0e9f39b3d16",
+   "src": "lvis:screwdriver",
+   "name": "",
+   "faces": 1268,
+   "ext": [
+    0.8849,
+    0.1408,
+    0.0894
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.4
+  }
+ ],
+ "Spatula": [
+  {
+   "uid": "0bf235f788a34ff4a8dfb12229248d3c",
+   "src": "lvis:spatula",
+   "name": "",
+   "faces": 584,
+   "ext": [
+    0.141,
+    0.0447,
+    1.607
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 1.0
+  },
+  {
+   "uid": "3a9c6080b7404f2e9aee0f9459b30e7c",
+   "src": "lvis:spatula",
+   "name": "",
+   "faces": 2596,
+   "ext": [
+    1.8016,
+    0.3013,
+    3.2715
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 0.1
+  },
+  {
+   "uid": "411d1075691141fbb52f644602c6d5d3",
+   "src": "lvis:spatula",
+   "name": "",
+   "faces": 1414,
+   "ext": [
+    43.9782,
+    29.4746,
+    48.6581
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.1
+  },
+  {
+   "uid": "479c09fc6d434937bc293073cf316675",
+   "src": "lvis:spatula",
+   "name": "",
+   "faces": 780,
+   "ext": [
+    17.6564,
+    8.1487,
+    144.0461
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 2.3
+  },
+  {
+   "uid": "80870db1713949d5a750f510a6dbce54",
+   "src": "lvis:spatula",
+   "name": "",
+   "faces": 960,
+   "ext": [
+    233.408,
+    41.7885,
+    766.2324
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 0.4
+  },
+  {
+   "uid": "81b129ecf5724f63b5b044702a3140c2",
+   "src": "lvis:spatula",
+   "name": "",
+   "faces": 901,
+   "ext": [
+    0.0778,
+    0.0699,
+    0.2623
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.1
+  },
+  {
+   "uid": "81d93967f1194bc09596040665bc3e20",
+   "src": "lvis:spatula",
+   "name": "",
+   "faces": 286,
+   "ext": [
+    3.3686,
+    1.3629,
+    3.2997
+   ],
+   "bodies": 4,
+   "big_bodies": 4,
+   "mb": 0.0
+  },
+  {
+   "uid": "8899c8a210494d9180b3fe18ed478282",
+   "src": "lvis:spatula",
+   "name": "",
+   "faces": 3868,
+   "ext": [
+    1.9145,
+    1.1865,
+    4.8
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.1
+  }
+ ],
+ "Spray Bottle": [
+  {
+   "uid": "1611833f3eaa41bbba2b6944269429ab",
+   "src": "sketchfab:Spray Bottle",
+   "name": "Spray Bottle",
+   "faces": 4786,
+   "ext": [
+    1.5619,
+    1.1709,
+    4.2617
+   ],
+   "bodies": 5,
+   "big_bodies": 3,
+   "mb": 0.2
+  },
+  {
+   "uid": "49a16e4143524c1088261e672089c046",
+   "src": "sketchfab:Spray Bottle",
+   "name": "Spray Bottle",
+   "faces": 31548,
+   "ext": [
+    7.3814,
+    7.3814,
+    24.467
+   ],
+   "bodies": 17,
+   "big_bodies": 7,
+   "mb": 0.8
+  },
+  {
+   "uid": "10c34066f248473a83ad65da2afad23c",
+   "src": "sketchfab:spray bottle 1",
+   "name": "spray bottle 1",
+   "faces": 10826,
+   "ext": [
+    39.981,
+    39.9621,
+    145.6651
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 0.5
+  },
+  {
+   "uid": "7441b159f92e469d96401bbe1756f8b9",
+   "src": "sketchfab:Sprayer bottle",
+   "name": "Sprayer bottle",
+   "faces": 1722,
+   "ext": [
+    200.0,
+    451.5194,
+    997.5596
+   ],
+   "bodies": 7,
+   "big_bodies": 4,
+   "mb": 0.4
+  },
+  {
+   "uid": "8ce45fd1b78d4215afd08799bec0b495",
+   "src": "sketchfab:SO1: Spray bottle",
+   "name": "SO1: Spray bottle",
+   "faces": 1425,
+   "ext": [
+    2.0,
+    2.5258,
+    7.1455
+   ],
+   "bodies": 6,
+   "big_bodies": 6,
+   "mb": 0.1
+  },
+  {
+   "uid": "ce24cbe06bd14df190698f68a7046862",
+   "src": "sketchfab:Spray Bottle.",
+   "name": "Spray Bottle.",
+   "faces": 276,
+   "ext": [
+    36.2349,
+    34.4615,
+    115.4664
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.3
+  },
+  {
+   "uid": "ba95d85ee65c41ea90bc01f46162b234",
+   "src": "sketchfab:Spray Bottle",
+   "name": "Spray Bottle",
+   "faces": 276,
+   "ext": [
+    36.2349,
+    34.4615,
+    115.4664
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.3
+  },
+  {
+   "uid": "1d0c965ea0124bf0acf426de59034364",
+   "src": "sketchfab:Spray Bottle mdi",
+   "name": "Spray Bottle mdi",
+   "faces": 28398,
+   "ext": [
+    12.0001,
+    11.8244,
+    30.4344
+   ],
+   "bodies": 11,
+   "big_bodies": 5,
+   "mb": 1.3
+  }
+ ],
+ "Strawberry": [
+  {
+   "uid": "088819f8ded444479348733c5207a1cc",
+   "src": "lvis:strawberry",
+   "name": "",
+   "faces": 32960,
+   "ext": [
+    143.6083,
+    143.6083,
+    161.0089
+   ],
+   "bodies": 281,
+   "big_bodies": 1,
+   "mb": 3.6
+  },
+  {
+   "uid": "0b9867d98c154737b422fa5afacfc178",
+   "src": "lvis:strawberry",
+   "name": "",
+   "faces": 67454,
+   "ext": [
+    0.0946,
+    0.1149,
+    0.1336
+   ],
+   "bodies": 433,
+   "big_bodies": 2,
+   "mb": 5.7
+  },
+  {
+   "uid": "0cbb98225b814aadafdffba55bd6c9fd",
+   "src": "lvis:strawberry",
+   "name": "",
+   "faces": 297198,
+   "ext": [
+    1.5451,
+    1.5406,
+    2.0
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 14.6
+  },
+  {
+   "uid": "1bc5925b6a9c46bdb979a62c93cffbfc",
+   "src": "lvis:strawberry",
+   "name": "",
+   "faces": 14962,
+   "ext": [
+    17.7312,
+    18.1592,
+    13.8483
+   ],
+   "bodies": 56,
+   "big_bodies": 5,
+   "mb": 6.1
+  },
+  {
+   "uid": "203d6f3e9a2a4218aa9627aff948cce3",
+   "src": "lvis:strawberry",
+   "name": "",
+   "faces": 141957,
+   "ext": [
+    87.0686,
+    81.3005,
+    114.993
+   ],
+   "bodies": 184,
+   "big_bodies": 1,
+   "mb": 3.3
+  },
+  {
+   "uid": "214e634cf57d479098bd012bf124bc8a",
+   "src": "lvis:strawberry",
+   "name": "",
+   "faces": 3793,
+   "ext": [
+    5.9766,
+    5.9035,
+    9.3307
+   ],
+   "bodies": 60,
+   "big_bodies": 5,
+   "mb": 0.7
+  },
+  {
+   "uid": "2da38cd8ce744d729f97b6db277a1934",
+   "src": "lvis:strawberry",
+   "name": "",
+   "faces": 1059116,
+   "ext": [
+    99.3753,
+    79.201,
+    88.086
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 41.5
+  },
+  {
+   "uid": "36aca88f62ef4b60ade3ee360947fd53",
+   "src": "lvis:strawberry",
+   "name": "",
+   "faces": 341635,
+   "ext": [
+    1.8185,
+    1.8874,
+    2.0
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 17.2
+  },
+  {
+   "uid": "38f4a786031240589bad0bbcc9ad949e",
+   "src": "lvis:strawberry",
+   "name": "",
+   "faces": 3514,
+   "ext": [
+    2.7585,
+    0.8188,
+    3.5502
+   ],
+   "bodies": 201,
+   "big_bodies": 10,
+   "mb": 3.1
+  },
+  {
+   "uid": "3d10d36fcf8d4baaa30d00be23106115",
+   "src": "lvis:strawberry",
+   "name": "",
+   "faces": 75468,
+   "ext": [
+    64.7879,
+    60.6723,
+    56.0301
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 3.8
+  }
+ ],
+ "Tape": [
+  {
+   "uid": "16a24d859a7b4dacb5d9b65c1ae43da9",
+   "src": "lvis:tape_(sticky_cloth_or_paper)",
+   "name": "",
+   "faces": 7812,
+   "ext": [
+    230.3086,
+    322.062,
+    131.8906
+   ],
+   "bodies": 1414,
+   "big_bodies": 0,
+   "mb": 0.5
+  },
+  {
+   "uid": "186dac18822a4d92881111880441de9c",
+   "src": "lvis:tape_(sticky_cloth_or_paper)",
+   "name": "",
+   "faces": 999999,
+   "ext": [
+    719.443,
+    45.6135,
+    461.859
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 40.6
+  },
+  {
+   "uid": "25265877c669464786ce5d7688bd7fb9",
+   "src": "lvis:tape_(sticky_cloth_or_paper)",
+   "name": "",
+   "faces": 800,
+   "ext": [
+    0.065,
+    0.0374,
+    0.0275
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 0.0
+  },
+  {
+   "uid": "7a5b5943ed76400d9f2400f06775e20c",
+   "src": "lvis:tape_(sticky_cloth_or_paper)",
+   "name": "",
+   "faces": 852,
+   "ext": [
+    22.2096,
+    22.2096,
+    4.9063
+   ],
+   "bodies": 14,
+   "big_bodies": 4,
+   "mb": 0.0
+  },
+  {
+   "uid": "82a1431a18d44f4591225a6c706cc456",
+   "src": "lvis:tape_(sticky_cloth_or_paper)",
+   "name": "",
+   "faces": 284,
+   "ext": [
+    11.0,
+    11.0,
+    1.9
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.0
+  },
+  {
+   "uid": "bc0a622924c54731aed507c6d907fe6d",
+   "src": "lvis:tape_(sticky_cloth_or_paper)",
+   "name": "",
+   "faces": 724,
+   "ext": [
+    0.0849,
+    0.0498,
+    0.03
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.0
+  },
+  {
+   "uid": "e831aa5fdaca45e2b63352714833dc55",
+   "src": "lvis:tape_(sticky_cloth_or_paper)",
+   "name": "",
+   "faces": 1200000,
+   "ext": [
+    120.3435,
+    129.7144,
+    116.0951
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 38.2
+  },
+  {
+   "uid": "ef8346241b284676807af0335a12c405",
+   "src": "lvis:tape_(sticky_cloth_or_paper)",
+   "name": "",
+   "faces": 22717,
+   "ext": [
+    1.1299,
+    1.2783,
+    0.7929
+   ],
+   "bodies": 82,
+   "big_bodies": 3,
+   "mb": 4.7
+  },
+  {
+   "uid": "f119a138add7447aafc27029d9594c81",
+   "src": "lvis:tape_(sticky_cloth_or_paper)",
+   "name": "",
+   "faces": 2188,
+   "ext": [
+    2800.0,
+    1000.0,
+    2802.5
+   ],
+   "bodies": 10,
+   "big_bodies": 4,
+   "mb": 0.2
+  },
+  {
+   "uid": "f1bd324be33042fcbed45b764c9a238b",
+   "src": "lvis:tape_(sticky_cloth_or_paper)",
+   "name": "",
+   "faces": 13140,
+   "ext": [
+    21.0755,
+    21.0755,
+    14.6093
+   ],
+   "bodies": 4,
+   "big_bodies": 4,
+   "mb": 0.4
+  }
+ ],
+ "Teapot": [
+  {
+   "uid": "00f5c2a117cf4adebc6428b7fa972ceb",
+   "src": "lvis:teapot",
+   "name": "",
+   "faces": 9368,
+   "ext": [
+    2.503,
+    2.17,
+    1.3894
+   ],
+   "bodies": 9,
+   "big_bodies": 5,
+   "mb": 0.5
+  },
+  {
+   "uid": "0351104bf3bc4f91b2a6955a2a23d7a4",
+   "src": "lvis:teapot",
+   "name": "",
+   "faces": 10606,
+   "ext": [
+    2.3966,
+    2.6737,
+    1.4982
+   ],
+   "bodies": 9,
+   "big_bodies": 9,
+   "mb": 0.6
+  },
+  {
+   "uid": "03c5cc9626e1456eb247ea7dcca8e133",
+   "src": "lvis:teapot",
+   "name": "",
+   "faces": 8494,
+   "ext": [
+    2.3892,
+    1.2091,
+    1.4982
+   ],
+   "bodies": 7,
+   "big_bodies": 7,
+   "mb": 0.4
+  },
+  {
+   "uid": "03d34765519a4121ac645f35ad742340",
+   "src": "lvis:teapot",
+   "name": "",
+   "faces": 7852,
+   "ext": [
+    2.4959,
+    2.6737,
+    1.3113
+   ],
+   "bodies": 9,
+   "big_bodies": 5,
+   "mb": 0.4
+  },
+  {
+   "uid": "0540daec5ee54e7bacb3e346776be39c",
+   "src": "lvis:teapot",
+   "name": "",
+   "faces": 6158,
+   "ext": [
+    2.6713,
+    1.3699,
+    1.4982
+   ],
+   "bodies": 7,
+   "big_bodies": 7,
+   "mb": 0.2
+  },
+  {
+   "uid": "0567ae8c25954f43b03fc5b5264c3fcf",
+   "src": "lvis:teapot",
+   "name": "",
+   "faces": 12460,
+   "ext": [
+    2.1818,
+    2.6737,
+    1.3565
+   ],
+   "bodies": 9,
+   "big_bodies": 5,
+   "mb": 0.7
+  },
+  {
+   "uid": "0916c6ada1de431184bed899f37162e8",
+   "src": "lvis:teapot",
+   "name": "",
+   "faces": 14314,
+   "ext": [
+    2.383,
+    2.0904,
+    1.3113
+   ],
+   "bodies": 9,
+   "big_bodies": 5,
+   "mb": 0.9
+  },
+  {
+   "uid": "0afbd92ceee74327b2613284f6dcfaa7",
+   "src": "lvis:teapot",
+   "name": "",
+   "faces": 7984,
+   "ext": [
+    0.0993,
+    0.1094,
+    0.0713
+   ],
+   "bodies": 8,
+   "big_bodies": 8,
+   "mb": 0.4
+  }
+ ],
+ "Tomato": [
+  {
+   "uid": "135964cd764e46ff8ce737fa0c160bde",
+   "src": "lvis:tomato",
+   "name": "",
+   "faces": 58696,
+   "ext": [
+    5.9116,
+    5.365,
+    4.5796
+   ],
+   "bodies": 26,
+   "big_bodies": 1,
+   "mb": 1.9
+  },
+  {
+   "uid": "1ac3f2e941fc43478298292404623c8d",
+   "src": "lvis:tomato",
+   "name": "",
+   "faces": 225456,
+   "ext": [
+    9.6713,
+    8.6371,
+    15.0243
+   ],
+   "bodies": 31,
+   "big_bodies": 6,
+   "mb": 7.6
+  },
+  {
+   "uid": "201d42a9e5e54f1b836eff39a892ed88",
+   "src": "lvis:tomato",
+   "name": "",
+   "faces": 390848,
+   "ext": [
+    2.2779,
+    2.2855,
+    2.9797
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 14.0
+  },
+  {
+   "uid": "2cdcce5cff3d4aca9cb8d939137f0539",
+   "src": "lvis:tomato",
+   "name": "",
+   "faces": 974,
+   "ext": [
+    1221.5377,
+    1221.5377,
+    1007.3942
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.1
+  },
+  {
+   "uid": "301a6b7a8bc2487fa5e10465b46b3184",
+   "src": "lvis:tomato",
+   "name": "",
+   "faces": 152784,
+   "ext": [
+    2.3746,
+    3.0313,
+    4.1386
+   ],
+   "bodies": 59,
+   "big_bodies": 4,
+   "mb": 6.1
+  },
+  {
+   "uid": "305e813b40a04102a608e556aec6b73a",
+   "src": "lvis:tomato",
+   "name": "",
+   "faces": 94180,
+   "ext": [
+    5.9203,
+    12.0169,
+    8.0815
+   ],
+   "bodies": 35,
+   "big_bodies": 4,
+   "mb": 2.8
+  },
+  {
+   "uid": "346d0b5a95c94c2890dbff3b38984719",
+   "src": "lvis:tomato",
+   "name": "",
+   "faces": 326,
+   "ext": [
+    0.25,
+    0.0985,
+    0.0776
+   ],
+   "bodies": 5,
+   "big_bodies": 4,
+   "mb": 0.7
+  },
+  {
+   "uid": "358b781386de465caf543959d83fa956",
+   "src": "lvis:tomato",
+   "name": "",
+   "faces": 1040,
+   "ext": [
+    454729.875,
+    371413.6875,
+    242231.2188
+   ],
+   "bodies": 14,
+   "big_bodies": 2,
+   "mb": 0.1
+  },
+  {
+   "uid": "3ea782225cee46269006d9b85838ef54",
+   "src": "lvis:tomato",
+   "name": "",
+   "faces": 268,
+   "ext": [
+    2.0,
+    1.9765,
+    1.8437
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.2
+  },
+  {
+   "uid": "507590be54d44703819bcddcc061213e",
+   "src": "lvis:tomato",
+   "name": "",
+   "faces": 58702,
+   "ext": [
+    6.01,
+    12.7912,
+    5.703
+   ],
+   "bodies": 29,
+   "big_bodies": 1,
+   "mb": 1.9
+  },
+  {
+   "uid": "50df941d234045bb801dc30f0c41c41c",
+   "src": "lvis:tomato",
+   "name": "",
+   "faces": 137472,
+   "ext": [
+    10.0439,
+    11.0652,
+    8.432
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 3.3
+  },
+  {
+   "uid": "526463de7cc4491c8bc3cd158811ab4e",
+   "src": "lvis:tomato",
+   "name": "",
+   "faces": 832,
+   "ext": [
+    0.0213,
+    0.0209,
+    0.0155
+   ],
+   "bodies": 2,
+   "big_bodies": 1,
+   "mb": 0.0
+  },
+  {
+   "uid": "534da3d37c284d6980fd967acf2047d4",
+   "src": "lvis:tomato",
+   "name": "",
+   "faces": 657,
+   "ext": [
+    0.2645,
+    0.2676,
+    0.2686
+   ],
+   "bodies": 3,
+   "big_bodies": 1,
+   "mb": 0.0
+  },
+  {
+   "uid": "5670e755313d46fca5f4db1293228921",
+   "src": "lvis:tomato",
+   "name": "",
+   "faces": 6656,
+   "ext": [
+    157.9458,
+    157.9458,
+    141.279
+   ],
+   "bodies": 16,
+   "big_bodies": 2,
+   "mb": 0.2
+  }
+ ],
+ "Toothbrush": [
+  {
+   "uid": "096aa09a18214ff78281a9769d032582",
+   "src": "lvis:toothbrush",
+   "name": "",
+   "faces": 8906,
+   "ext": [
+    23.9947,
+    23.9925,
+    181.7393
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 0.4
+  },
+  {
+   "uid": "0c1dd562535f4ef48d9e040332f12a9c",
+   "src": "lvis:toothbrush",
+   "name": "",
+   "faces": 8404,
+   "ext": [
+    264453.7969,
+    26250.0195,
+    30446.0
+   ],
+   "bodies": 647,
+   "big_bodies": 1,
+   "mb": 0.6
+  },
+  {
+   "uid": "2af765328e814637b04203cf2c18865e",
+   "src": "lvis:toothbrush",
+   "name": "",
+   "faces": 500,
+   "ext": [
+    0.0033,
+    0.0967,
+    0.0188
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.0
+  },
+  {
+   "uid": "2f4bd3002b2e456c99abee54b488967d",
+   "src": "lvis:toothbrush",
+   "name": "",
+   "faces": 1156,
+   "ext": [
+    12.6841,
+    16.1737,
+    184.5561
+   ],
+   "bodies": 36,
+   "big_bodies": 1,
+   "mb": 1.7
+  },
+  {
+   "uid": "2fdaaa37deb142c289405997e004c061",
+   "src": "lvis:toothbrush",
+   "name": "",
+   "faces": 136,
+   "ext": [
+    0.1745,
+    2.4685,
+    2.9639
+   ],
+   "bodies": 7,
+   "big_bodies": 7,
+   "mb": 0.0
+  },
+  {
+   "uid": "3d03c10c89d642a4a7b4d41e1346e1d4",
+   "src": "lvis:toothbrush",
+   "name": "",
+   "faces": 42624,
+   "ext": [
+    34.7517,
+    899.9485,
+    382.7126
+   ],
+   "bodies": 148,
+   "big_bodies": 0,
+   "mb": 1.3
+  },
+  {
+   "uid": "3d334e0398ce44a598573a819e0daa79",
+   "src": "lvis:toothbrush",
+   "name": "",
+   "faces": 84084,
+   "ext": [
+    14.331,
+    172.8655,
+    14.831
+   ],
+   "bodies": 68,
+   "big_bodies": 1,
+   "mb": 2.8
+  },
+  {
+   "uid": "3e205ffaa5914fccb7f3d8106a87f89a",
+   "src": "lvis:toothbrush",
+   "name": "",
+   "faces": 192,
+   "ext": [
+    4.3683,
+    0.4164,
+    0.4568
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 0.0
+  }
+ ],
+ "Toothpaste": [
+  {
+   "uid": "16f957c7a1d54858956b5ce167c71129",
+   "src": "lvis:toothpaste",
+   "name": "",
+   "faces": 151034,
+   "ext": [
+    0.27,
+    2.164,
+    0.27
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 6.9
+  },
+  {
+   "uid": "3a77c506eaea4e08a10f1d288d2ce45d",
+   "src": "lvis:toothpaste",
+   "name": "",
+   "faces": 12304,
+   "ext": [
+    198.0593,
+    639.676,
+    134.3258
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 0.4
+  },
+  {
+   "uid": "3eccf8cdd75a41a19496680dac87b847",
+   "src": "lvis:toothpaste",
+   "name": "",
+   "faces": 309016,
+   "ext": [
+    8.5303,
+    8.2469,
+    24.4213
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 9.6
+  },
+  {
+   "uid": "7aa9002b63e9405e81d9985790acde36",
+   "src": "lvis:toothpaste",
+   "name": "",
+   "faces": 12,
+   "ext": [
+    114.9833,
+    26.7949,
+    20.6765
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.8
+  },
+  {
+   "uid": "9db9943054454fa19fcb2ed29cf26a68",
+   "src": "lvis:toothpaste",
+   "name": "",
+   "faces": 198,
+   "ext": [
+    1170.0011,
+    365.5243,
+    233.8112
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 1.7
+  },
+  {
+   "uid": "c5367c078bd6468191d80efb041768ac",
+   "src": "lvis:toothpaste",
+   "name": "",
+   "faces": 52876,
+   "ext": [
+    0.046,
+    0.0596,
+    0.1339
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 2.3
+  },
+  {
+   "uid": "f4bcc7b47a8a4285a1066a7ac8a3dd2a",
+   "src": "lvis:toothpaste",
+   "name": "",
+   "faces": 11178,
+   "ext": [
+    13.0,
+    13.0,
+    51.999
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.4
+  }
+ ],
+ "Umbrella": [
+  {
+   "uid": "0f5bf2fab1eb425dae1b58dcacba6267",
+   "src": "lvis:umbrella",
+   "name": "",
+   "faces": 13336,
+   "ext": [
+    44.9659,
+    45.858,
+    41.2621
+   ],
+   "bodies": 34,
+   "big_bodies": 2,
+   "mb": 0.4
+  },
+  {
+   "uid": "1014ad7c8a4c4aa8ba5e88fc6151aa4f",
+   "src": "lvis:umbrella",
+   "name": "",
+   "faces": 3832,
+   "ext": [
+    254.0429,
+    292.4054,
+    324.5471
+   ],
+   "bodies": 19,
+   "big_bodies": 3,
+   "mb": 0.1
+  },
+  {
+   "uid": "1195673235ac45f2aaafd62b3f823e94",
+   "src": "lvis:umbrella",
+   "name": "",
+   "faces": 16339,
+   "ext": [
+    1.2133,
+    1.2524,
+    1.2133
+   ],
+   "bodies": 23,
+   "big_bodies": 4,
+   "mb": 0.5
+  },
+  {
+   "uid": "2050ae5eb02a447887972d77ae6e31cf",
+   "src": "lvis:umbrella",
+   "name": "",
+   "faces": 2135,
+   "ext": [
+    14.0669,
+    14.0669,
+    3.7173
+   ],
+   "bodies": 4,
+   "big_bodies": 2,
+   "mb": 0.1
+  },
+  {
+   "uid": "2c8c7cc2aa154388a5c321c284211236",
+   "src": "lvis:umbrella",
+   "name": "",
+   "faces": 150,
+   "ext": [
+    1.6089,
+    1.5707,
+    1.2757
+   ],
+   "bodies": 2,
+   "big_bodies": 2,
+   "mb": 0.2
+  },
+  {
+   "uid": "33e63cc6647c42b7a53c5cb1001bff87",
+   "src": "lvis:umbrella",
+   "name": "",
+   "faces": 1212,
+   "ext": [
+    2.0,
+    18.1832,
+    21.7443
+   ],
+   "bodies": 101,
+   "big_bodies": 15,
+   "mb": 0.1
+  },
+  {
+   "uid": "40d7491a077a4b4caa91794844f8d0b5",
+   "src": "lvis:umbrella",
+   "name": "",
+   "faces": 10592,
+   "ext": [
+    319.8183,
+    283.1347,
+    204.8252
+   ],
+   "bodies": 21,
+   "big_bodies": 8,
+   "mb": 0.3
+  },
+  {
+   "uid": "4481d9e392ab4175bc5d1508efce6038",
+   "src": "lvis:umbrella",
+   "name": "",
+   "faces": 5289,
+   "ext": [
+    642.9561,
+    643.0061,
+    584.0735
+   ],
+   "bodies": 7,
+   "big_bodies": 2,
+   "mb": 2.6
+  }
+ ],
+ "Vase": [
+  {
+   "uid": "017e924d8918468a8c0def1a895b8f37",
+   "src": "lvis:vase",
+   "name": "",
+   "faces": 2872,
+   "ext": [
+    46.518,
+    46.518,
+    56.7045
+   ],
+   "bodies": 5,
+   "big_bodies": 1,
+   "mb": 0.2
+  },
+  {
+   "uid": "03f6de03a15e4e398987ea88f53a1af0",
+   "src": "lvis:vase",
+   "name": "",
+   "faces": 305,
+   "ext": [
+    0.1713,
+    0.1714,
+    0.3654
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.7
+  },
+  {
+   "uid": "06afd2b44b0f4523a85a5824b91a965b",
+   "src": "lvis:vase",
+   "name": "",
+   "faces": 87416,
+   "ext": [
+    10.4004,
+    10.2399,
+    7.9325
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 2.5
+  },
+  {
+   "uid": "073534d7bb5d4b90a86c44316c0f112d",
+   "src": "lvis:vase",
+   "name": "",
+   "faces": 100000,
+   "ext": [
+    0.2074,
+    0.2055,
+    0.2129
+   ],
+   "bodies": 2,
+   "big_bodies": 1,
+   "mb": 4.1
+  },
+  {
+   "uid": "07ad1f1137f6426eb2d66f6418cab2e5",
+   "src": "lvis:vase",
+   "name": "",
+   "faces": 160,
+   "ext": [
+    41.8364,
+    41.8364,
+    59.4657
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.5
+  },
+  {
+   "uid": "07f8d7482f1e44149acf81c8fbbfdc0d",
+   "src": "lvis:vase",
+   "name": "",
+   "faces": 115228,
+   "ext": [
+    0.2721,
+    0.2622,
+    0.7522
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 11.6
+  },
+  {
+   "uid": "09d2b3a69ba04e849169a00b5fb8d298",
+   "src": "lvis:vase",
+   "name": "",
+   "faces": 302090,
+   "ext": [
+    1.9638,
+    1.9637,
+    3.3114
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 7.6
+  },
+  {
+   "uid": "0d40f712496c44bba4b008b74d5e1764",
+   "src": "lvis:vase",
+   "name": "",
+   "faces": 18028,
+   "ext": [
+    0.9229,
+    1.2749,
+    2.2533
+   ],
+   "bodies": 3,
+   "big_bodies": 3,
+   "mb": 0.4
+  }
+ ],
+ "Bleach:14": [
+  {
+   "uid": "12b314f125f24e5cbff44efc2f111d00",
+   "src": "lvis:detergent",
+   "name": "",
+   "idx": 14,
+   "faces": 6468256,
+   "ext": [
+    4.9176,
+    3.3297,
+    9.9815
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 236.3
+  },
+  {
+   "uid": "1be92918ba3541eb89c8e9bc0759394b",
+   "src": "lvis:detergent",
+   "name": "",
+   "idx": 15,
+   "faces": 17535,
+   "ext": [
+    12.2205,
+    18.7071,
+    9.2582
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.0
+  },
+  {
+   "uid": "21bb3c10fec94d1083bcbbdaa704747f",
+   "src": "lvis:detergent",
+   "name": "",
+   "idx": 16,
+   "faces": 56162,
+   "ext": [
+    0.1214,
+    0.0646,
+    0.2401
+   ],
+   "bodies": 4,
+   "big_bodies": 4,
+   "mb": 2.5
+  },
+  {
+   "uid": "269e62bfe6124fa1911a541a845f86c1",
+   "src": "lvis:detergent",
+   "name": "",
+   "idx": 17,
+   "faces": 200000,
+   "ext": [
+    189.5499,
+    95.3034,
+    350.7523
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 5.3
+  },
+  {
+   "uid": "2afe5f4bb73343a5aaefae178c8efa8a",
+   "src": "lvis:detergent",
+   "name": "",
+   "idx": 18,
+   "faces": 178091,
+   "ext": [
+    1.6156,
+    0.8823,
+    3.8965
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 6.1
+  },
+  {
+   "uid": "2e97657e4fd849529e6184558f9670cd",
+   "src": "lvis:detergent",
+   "name": "",
+   "idx": 19,
+   "faces": 10257,
+   "ext": [
+    0.0027,
+    0.0014,
+    0.0051
+   ],
+   "bodies": 5,
+   "big_bodies": 5,
+   "mb": 3.7
+  },
+  {
+   "uid": "465edfa6bdf546789bc26fa87c885049",
+   "src": "lvis:detergent",
+   "name": "",
+   "idx": 20,
+   "faces": 1136,
+   "ext": [
+    192.3989,
+    64.4022,
+    151.2724
+   ],
+   "bodies": 35,
+   "big_bodies": 13,
+   "mb": 1.1
+  },
+  {
+   "uid": "474b643c890346f6bb0de67d510a2dc8",
+   "src": "lvis:detergent",
+   "name": "",
+   "idx": 21,
+   "faces": 837029,
+   "ext": [
+    5.7254,
+    4.4133,
+    9.6978
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 32.0
+  },
+  {
+   "uid": "5d01b889bc324e439a01bc99be1515e4",
+   "src": "lvis:detergent",
+   "name": "",
+   "idx": 22,
+   "faces": 3308,
+   "ext": [
+    34.3709,
+    14.7247,
+    54.1069
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.2
+  },
+  {
+   "uid": "7189f8017bfa42caae56cfe1b1d5d193",
+   "src": "lvis:detergent",
+   "name": "",
+   "idx": 23,
+   "faces": 145322,
+   "ext": [
+    8.8828,
+    3.5944,
+    6.3729
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 4.8
+  },
+  {
+   "uid": "79e0499328ca420783c8c98695732930",
+   "src": "lvis:detergent",
+   "name": "",
+   "idx": 24,
+   "faces": 10257,
+   "ext": [
+    17.5739,
+    7.0,
+    33.3296
+   ],
+   "bodies": 8,
+   "big_bodies": 7,
+   "mb": 0.5
+  },
+  {
+   "uid": "a16f7c6675044342b3e07693f287fa6d",
+   "src": "lvis:detergent",
+   "name": "",
+   "idx": 25,
+   "faces": 6050,
+   "ext": [
+    0.1338,
+    0.1125,
+    0.2434
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 1.2
+  },
+  {
+   "uid": "a286ecb0a5b649088ab1e14a35c82f87",
+   "src": "lvis:detergent",
+   "name": "",
+   "idx": 26,
+   "faces": 81480,
+   "ext": [
+    16.8266,
+    9.673,
+    32.8958
+   ],
+   "bodies": 5,
+   "big_bodies": 4,
+   "mb": 2.6
+  },
+  {
+   "uid": "a932b7b42f554473a37db4e619aada48",
+   "src": "lvis:detergent",
+   "name": "",
+   "idx": 27,
+   "faces": 24486,
+   "ext": [
+    382.3939,
+    187.3969,
+    576.0045
+   ],
+   "bodies": 13,
+   "big_bodies": 1,
+   "mb": 0.7
+  },
+  {
+   "uid": "c1f73d85752749be8252622ae03bd3d6",
+   "src": "lvis:detergent",
+   "name": "",
+   "idx": 28,
+   "faces": 100000,
+   "ext": [
+    1.1624,
+    1.1849,
+    2.2924
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 3.4
+  },
+  {
+   "uid": "f4053c234ce442d7b1d29d50f1824a60",
+   "src": "lvis:detergent",
+   "name": "",
+   "idx": 29,
+   "faces": 384,
+   "ext": [
+    24.4472,
+    69.2212,
+    40.5253
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.8
+  }
+ ],
+ "Candle:8": [
+  {
+   "uid": "3b4ad34125c346158b00c2123a2c4ebb",
+   "src": "lvis:candle",
+   "name": "",
+   "idx": 8,
+   "faces": 1734,
+   "ext": [
+    21.657,
+    49.6319,
+    37.9557
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.0
+  },
+  {
+   "uid": "3ea434f4d29c4fca9b0ca4c0879e6edb",
+   "src": "lvis:candle",
+   "name": "",
+   "idx": 9,
+   "faces": 90,
+   "ext": [
+    0.1247,
+    0.144,
+    0.5092
+   ],
+   "bodies": 5,
+   "big_bodies": 4,
+   "mb": 0.0
+  },
+  {
+   "uid": "4058a3ed739e4f9f89f49323c7db4b4c",
+   "src": "lvis:candle",
+   "name": "",
+   "idx": 10,
+   "faces": 8104,
+   "ext": [
+    45.928,
+    10.0027,
+    13.6406
+   ],
+   "bodies": 16,
+   "big_bodies": 8,
+   "mb": 0.4
+  },
+  {
+   "uid": "4805080f141143388f100aeef8b2efb5",
+   "src": "lvis:candle",
+   "name": "",
+   "idx": 11,
+   "faces": 26212,
+   "ext": [
+    1.4519,
+    1.484,
+    2.0
+   ],
+   "bodies": 4,
+   "big_bodies": 2,
+   "mb": 2.4
+  },
+  {
+   "uid": "48a602e8671a4534a3db78e715c6ab9b",
+   "src": "lvis:candle",
+   "name": "",
+   "idx": 12,
+   "faces": 1266,
+   "ext": [
+    200.0,
+    200.0,
+    187.7123
+   ],
+   "bodies": 4,
+   "big_bodies": 3,
+   "mb": 8.7
+  },
+  {
+   "uid": "48c03ba452f24951bbe763dc03104551",
+   "src": "lvis:candle",
+   "name": "",
+   "idx": 13,
+   "faces": 9080,
+   "ext": [
+    0.7068,
+    0.7068,
+    0.3817
+   ],
+   "bodies": 5,
+   "big_bodies": 4,
+   "mb": 0.3
+  },
+  {
+   "uid": "497251bd38464483b93ac9e7cde0dd05",
+   "src": "lvis:candle",
+   "name": "",
+   "idx": 14,
+   "faces": 822,
+   "ext": [
+    61.4087,
+    58.9634,
+    110.3984
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.1
+  },
+  {
+   "uid": "4d095bf20fd4484d87beb41692c3b347",
+   "src": "lvis:candle",
+   "name": "",
+   "idx": 15,
+   "faces": 795474,
+   "ext": [
+    9.3302,
+    9.3302,
+    1.7628
+   ],
+   "bodies": 0,
+   "big_bodies": 0,
+   "mb": 26.1
+  },
+  {
+   "uid": "56aaf0d0ea924f2a986a550d78cd3cd2",
+   "src": "lvis:candle",
+   "name": "",
+   "idx": 16,
+   "faces": 262,
+   "ext": [
+    0.2652,
+    0.2563,
+    0.8079
+   ],
+   "bodies": 3,
+   "big_bodies": 1,
+   "mb": 0.1
+  },
+  {
+   "uid": "57e2176e3b2b473db69c39a05b2ad732",
+   "src": "lvis:candle",
+   "name": "",
+   "idx": 17,
+   "faces": 563,
+   "ext": [
+    291.6885,
+    329.0328,
+    303.6427
+   ],
+   "bodies": 8,
+   "big_bodies": 8,
+   "mb": 0.5
+  },
+  {
+   "uid": "61a47d09116b49d680cb466f26e402f9",
+   "src": "lvis:candle",
+   "name": "",
+   "idx": 18,
+   "faces": 4874,
+   "ext": [
+    909.6126,
+    737.2836,
+    960.7768
+   ],
+   "bodies": 5,
+   "big_bodies": 2,
+   "mb": 2.2
+  },
+  {
+   "uid": "658ecf9f837246509b0b1c4aa81e9e5b",
+   "src": "lvis:candle",
+   "name": "",
+   "idx": 19,
+   "faces": 1194,
+   "ext": [
+    51.8227,
+    51.2912,
+    49.5843
+   ],
+   "bodies": 13,
+   "big_bodies": 4,
+   "mb": 0.9
+  },
+  {
+   "uid": "668b4362c7ca4f07a7e8740c886ef322",
+   "src": "lvis:candle",
+   "name": "",
+   "idx": 20,
+   "faces": 332,
+   "ext": [
+    11.7972,
+    11.8838,
+    20.6701
+   ],
+   "bodies": 3,
+   "big_bodies": 2,
+   "mb": 1.1
+  },
+  {
+   "uid": "68ec5021d347475d93e0ed5835280fc5",
+   "src": "lvis:candle",
+   "name": "",
+   "idx": 21,
+   "faces": 6404,
+   "ext": [
+    1.9866,
+    1.9866,
+    4.693
+   ],
+   "bodies": 10,
+   "big_bodies": 8,
+   "mb": 0.2
+  },
+  {
+   "uid": "695534e6f1de49a783ff1343449e3ba3",
+   "src": "lvis:candle",
+   "name": "",
+   "idx": 22,
+   "faces": 5552,
+   "ext": [
+    0.0296,
+    0.0329,
+    0.0783
+   ],
+   "bodies": 3,
+   "big_bodies": 1,
+   "mb": 0.2
+  },
+  {
+   "uid": "77fd9b44d011439db767c9c24b99f187",
+   "src": "lvis:candle",
+   "name": "",
+   "idx": 23,
+   "faces": 4690,
+   "ext": [
+    55.172,
+    55.172,
+    198.6983
+   ],
+   "bodies": 1,
+   "big_bodies": 1,
+   "mb": 0.1
+  },
+  {
+   "uid": "7816316002f1426c94d4c9b4c59e5696",
+   "src": "lvis:candle",
+   "name": "",
+   "idx": 24,
+   "faces": 2148,
+   "ext": [
+    2.028,
+    2.4768,
+    4.0319
+   ],
+   "bodies": 3,
+   "big_bodies": 2,
+   "mb": 2.1
+  },
+  {
+   "uid": "7b10478f3f234381992b821991f64bbf",
+   "src": "lvis:candle",
+   "name": "",
+   "idx": 25,
+   "faces": 320,
+   "ext": [
+    11.0107,
+    11.0107,
+    18.0926
+   ],
+   "bodies": 3,
+   "big_bodies": 2,
+   "mb": 0.1
+  }
+ ]
+}

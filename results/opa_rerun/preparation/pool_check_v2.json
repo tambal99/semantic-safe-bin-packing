@@ -1,0 +1,5537 @@
+[
+{
+"seed": 0,
+"id": "Tomato_2cdcce5c",
+"replaced": true,
+"ext_cm": [
+9.0,
+9.0,
+7.4
+],
+"faces": 974,
+"mass": 0.105,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.3,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Mug_56e92fcf",
+"replaced": false,
+"ext_cm": [
+7.7,
+10.7,
+8.5
+],
+"faces": 38335,
+"mass": 0.5,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Cup_1a9951a5",
+"replaced": true,
+"ext_cm": [
+7.7,
+12.0,
+10.0
+],
+"faces": 22144,
+"mass": 0.15,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Fig_888de04c",
+"replaced": true,
+"ext_cm": [
+5.2,
+5.1,
+6.2
+],
+"faces": 88892,
+"mass": 0.03,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Spoon_02c0dd0a",
+"replaced": false,
+"ext_cm": [
+14.0,
+3.4,
+1.7
+],
+"faces": 5117,
+"mass": 0.1,
+"tags": [
+"kitchen"
+],
+"scale": 1.795,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Watch_af31e837",
+"replaced": false,
+"ext_cm": [
+4.4,
+24.0,
+1.1
+],
+"faces": 3913,
+"mass": 0.07,
+"tags": [
+"daily_necessity"
+],
+"scale": 0.493,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Soccer_Ball_00ad7478",
+"replaced": false,
+"ext_cm": [
+17.2,
+17.1,
+17.2
+],
+"faces": 92160,
+"mass": 0.45,
+"tags": [
+"hardware",
+"rollable",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Toothbrush_f3e2ea0d",
+"replaced": false,
+"ext_cm": [
+2.5,
+2.5,
+30.0
+],
+"faces": 163408,
+"mass": 0.035,
+"tags": [
+"daily_necessity",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Umbrella_123096fa",
+"replaced": false,
+"ext_cm": [
+19.9,
+19.9,
+20.7
+],
+"faces": 25434,
+"mass": 0.6,
+"tags": [
+"daily_necessity",
+"soft"
+],
+"scale": 1.882,
+"shrunk": true
+},
+{
+"seed": 0,
+"id": "Strawberry_088819f8",
+"replaced": true,
+"ext_cm": [
+4.9,
+4.9,
+5.5
+],
+"faces": 32960,
+"mass": 0.023,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 0.342,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Plate_d2219bd6",
+"replaced": false,
+"ext_cm": [
+25.7,
+25.7,
+1.5
+],
+"faces": 11008,
+"mass": 0.3,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Spray_Bottle_ce1f5cfa",
+"replaced": false,
+"ext_cm": [
+16.1,
+9.0,
+30.0
+],
+"faces": 368,
+"mass": 0.466,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 0.612,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Apple_4e05c41f",
+"replaced": false,
+"ext_cm": [
+8.5,
+7.8,
+9.5
+],
+"faces": 69842,
+"mass": 0.14,
+"tags": [
+"edible",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.475,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Fork_39dd6225",
+"replaced": false,
+"ext_cm": [
+1.5,
+11.2,
+1.4
+],
+"faces": 388,
+"mass": 0.03,
+"tags": [
+"kitchen",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Paint_Brush_87952732",
+"replaced": false,
+"ext_cm": [
+1.0,
+3.7,
+15.0
+],
+"faces": 1234,
+"mass": 0.042,
+"tags": [
+"hardware",
+"soft"
+],
+"scale": 2.037,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Orange_0896dc31",
+"replaced": true,
+"ext_cm": [
+12.5,
+12.8,
+12.4
+],
+"faces": 1588,
+"mass": 0.28,
+"tags": [
+"edible",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Pill_Bottle_c9223261",
+"replaced": false,
+"ext_cm": [
+10.5,
+13.0,
+4.2
+],
+"faces": 344779,
+"mass": 0.03,
+"tags": [
+"daily_necessity",
+"medicine"
+],
+"scale": 0.545,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Saw_a1274c87",
+"replaced": false,
+"ext_cm": [
+30.0,
+1.5,
+7.8
+],
+"faces": 4800,
+"mass": 0.3,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 1.729,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Pot_16ebf152",
+"replaced": false,
+"ext_cm": [
+20.9,
+20.9,
+19.9
+],
+"faces": 54016,
+"mass": 1.915,
+"tags": [
+"kitchen"
+],
+"scale": 0.726,
+"shrunk": true
+},
+{
+"seed": 0,
+"id": "Book_045b91b6",
+"replaced": true,
+"ext_cm": [
+10.0,
+20.0,
+30.0
+],
+"faces": 75,
+"mass": 1.194,
+"tags": [
+"flammable_item",
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Banana_028021b9",
+"replaced": true,
+"ext_cm": [
+5.1,
+10.8,
+22.0
+],
+"faces": 3064,
+"mass": 0.18,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 0.556,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Level_548a913b",
+"replaced": true,
+"ext_cm": [
+0.8,
+20.0,
+2.0
+],
+"faces": 1896,
+"mass": 0.15,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Screwdriver_5cef5d36",
+"replaced": false,
+"ext_cm": [
+3.9,
+24.2,
+3.4
+],
+"faces": 356,
+"mass": 0.214,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Doughnut_033e55f0",
+"replaced": true,
+"ext_cm": [
+11.7,
+12.0,
+4.2
+],
+"faces": 18432,
+"mass": 0.064,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 0.419,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Pliers_e3757fce",
+"replaced": false,
+"ext_cm": [
+25.0,
+7.9,
+3.7
+],
+"faces": 3136,
+"mass": 0.45,
+"tags": [
+"hardware"
+],
+"scale": 0.533,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Vase_057589dc",
+"replaced": false,
+"ext_cm": [
+10.1,
+9.0,
+3.8
+],
+"faces": 1680,
+"mass": 0.3,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Lemon_558bab97",
+"replaced": false,
+"ext_cm": [
+10.0,
+4.8,
+6.9
+],
+"faces": 648,
+"mass": 0.08,
+"tags": [
+"edible",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.241,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Colander_477068da",
+"replaced": false,
+"ext_cm": [
+29.3,
+29.3,
+12.7
+],
+"faces": 66342,
+"mass": 0.7,
+"tags": [
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Controller_78f6b344",
+"replaced": false,
+"ext_cm": [
+18.0,
+7.4,
+3.2
+],
+"faces": 2786,
+"mass": 0.275,
+"tags": [
+"daily_necessity"
+],
+"scale": 0.5,
+"shrunk": false
+},
+{
+"seed": 0,
+"id": "Wallet_53ab0dbb",
+"replaced": false,
+"ext_cm": [
+23.1,
+26.3,
+8.5
+],
+"faces": 319346,
+"mass": 0.2,
+"tags": [
+"daily_necessity",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Hammer_93ac3e24",
+"replaced": false,
+"ext_cm": [
+20.0,
+6.8,
+2.5
+],
+"faces": 103168,
+"mass": 0.4,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Pitcher_04eebb05",
+"replaced": true,
+"ext_cm": [
+18.3,
+13.5,
+20.0
+],
+"faces": 15200,
+"mass": 1.5,
+"tags": [
+"fragile",
+"glass",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Tomato_2cdcce5c",
+"replaced": true,
+"ext_cm": [
+9.0,
+9.0,
+7.4
+],
+"faces": 974,
+"mass": 0.105,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.3,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Bread_c2f9b76e",
+"replaced": false,
+"ext_cm": [
+13.1,
+12.4,
+4.1
+],
+"faces": 50000,
+"mass": 0.3,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Apple_03e4ffa8",
+"replaced": true,
+"ext_cm": [
+9.4,
+9.5,
+9.0
+],
+"faces": 131310,
+"mass": 0.167,
+"tags": [
+"edible",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.474,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Vase_04bef8e5",
+"replaced": false,
+"ext_cm": [
+6.6,
+6.4,
+11.1
+],
+"faces": 6120,
+"mass": 0.3,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Bottle_c3de7f8b",
+"replaced": false,
+"ext_cm": [
+8.6,
+8.6,
+31.8
+],
+"faces": 6038,
+"mass": 0.959,
+"tags": [
+"fragile",
+"glass",
+"kitchen"
+],
+"scale": 0.672,
+"shrunk": true
+},
+{
+"seed": 1,
+"id": "Headphones_bb0a6552",
+"replaced": false,
+"ext_cm": [
+17.5,
+8.6,
+18.7
+],
+"faces": 2064,
+"mass": 0.157,
+"tags": [
+"daily_necessity",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Lighter_a14fe35b",
+"replaced": false,
+"ext_cm": [
+8.9,
+1.3,
+9.0
+],
+"faces": 3906,
+"mass": 0.028,
+"tags": [
+"daily_necessity",
+"flammable_item",
+"ignition_item"
+],
+"scale": 0.605,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Strawberry_0b9867d9",
+"replaced": true,
+"ext_cm": [
+3.9,
+4.7,
+5.5
+],
+"faces": 67454,
+"mass": 0.016,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 0.412,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Wine_Glass_6a035d21",
+"replaced": false,
+"ext_cm": [
+8.5,
+8.5,
+18.0
+],
+"faces": 11008,
+"mass": 0.3,
+"tags": [
+"fragile",
+"glass",
+"kitchen"
+],
+"scale": 2.507,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Plate_d2219bd6",
+"replaced": false,
+"ext_cm": [
+25.7,
+25.7,
+1.5
+],
+"faces": 11008,
+"mass": 0.3,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Fork_c18cd11d",
+"replaced": false,
+"ext_cm": [
+16.0,
+10.3,
+8.2
+],
+"faces": 37198,
+"mass": 0.08,
+"tags": [
+"kitchen",
+"sharp"
+],
+"scale": 2.024,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Knife_24ade829",
+"replaced": false,
+"ext_cm": [
+13.7,
+13.0,
+10.0
+],
+"faces": 1702,
+"mass": 0.35,
+"tags": [
+"kitchen",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Pot_16ebf152",
+"replaced": false,
+"ext_cm": [
+20.9,
+20.9,
+19.9
+],
+"faces": 54016,
+"mass": 1.915,
+"tags": [
+"kitchen"
+],
+"scale": 0.726,
+"shrunk": true
+},
+{
+"seed": 1,
+"id": "Bowl_0d82cbd4",
+"replaced": false,
+"ext_cm": [
+31.0,
+30.0,
+13.3
+],
+"faces": 226594,
+"mass": 1.0,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Banana_0238adfc",
+"replaced": false,
+"ext_cm": [
+10.7,
+2.0,
+4.6
+],
+"faces": 288,
+"mass": 0.1,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Cup_1a9951a5",
+"replaced": true,
+"ext_cm": [
+7.7,
+12.0,
+10.0
+],
+"faces": 22144,
+"mass": 0.15,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Drill_032b4472",
+"replaced": false,
+"ext_cm": [
+5.1,
+25.5,
+20.0
+],
+"faces": 318024,
+"mass": 2.5,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Shampoo_58a02d15",
+"replaced": false,
+"ext_cm": [
+10.4,
+6.5,
+28.0
+],
+"faces": 3066,
+"mass": 0.823,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 0.661,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Lemon_b2e5732d",
+"replaced": false,
+"ext_cm": [
+4.0,
+4.0,
+5.8
+],
+"faces": 1350,
+"mass": 0.08,
+"tags": [
+"edible",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Pencil_04f0887d",
+"replaced": false,
+"ext_cm": [
+1.0,
+1.0,
+19.0
+],
+"faces": 282,
+"mass": 0.005,
+"tags": [
+"flammable_item",
+"hardware"
+],
+"scale": 0.5,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Cutting_Board_8c8e0a8d",
+"replaced": false,
+"ext_cm": [
+25.0,
+25.0,
+9.5
+],
+"faces": 470171,
+"mass": 0.445,
+"tags": [
+"flammable_item",
+"kitchen"
+],
+"scale": 3.174,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Scissors_23ea6a70",
+"replaced": true,
+"ext_cm": [
+5.9,
+1.5,
+10.3
+],
+"faces": 3408,
+"mass": 0.05,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Vial_3d8de612",
+"replaced": false,
+"ext_cm": [
+8.8,
+8.8,
+10.0
+],
+"faces": 374,
+"mass": 0.065,
+"tags": [
+"daily_necessity",
+"flammable_item",
+"fragile",
+"glass",
+"medicine"
+],
+"scale": 0.235,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Soccer_Ball_607bca1f",
+"replaced": false,
+"ext_cm": [
+20.0,
+20.0,
+19.8
+],
+"faces": 123840,
+"mass": 0.45,
+"tags": [
+"hardware",
+"rollable",
+"soft"
+],
+"scale": 2.304,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Teapot_15141904",
+"replaced": false,
+"ext_cm": [
+17.3,
+26.0,
+18.1
+],
+"faces": 41178,
+"mass": 0.506,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 0.466,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Tape_82a1431a",
+"replaced": true,
+"ext_cm": [
+11.0,
+11.0,
+1.9
+],
+"faces": 284,
+"mass": 0.053,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Soap_b53852c2",
+"replaced": false,
+"ext_cm": [
+5.5,
+8.5,
+3.0
+],
+"faces": 25182,
+"mass": 0.08,
+"tags": [
+"daily_necessity",
+"household_chemicals",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 1,
+"id": "Sunglasses_f8e2ff2b",
+"replaced": false,
+"ext_cm": [
+16.0,
+13.8,
+5.4
+],
+"faces": 31250,
+"mass": 0.06,
+"tags": [
+"daily_necessity",
+"fragile"
+],
+"scale": 0.327,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Wine_Glass_851aaf35",
+"replaced": false,
+"ext_cm": [
+24.0,
+17.8,
+24.0
+],
+"faces": 2724,
+"mass": 0.3,
+"tags": [
+"fragile",
+"glass",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Umbrella_c3788fd6",
+"replaced": false,
+"ext_cm": [
+17.0,
+17.0,
+25.0
+],
+"faces": 29152,
+"mass": 0.6,
+"tags": [
+"daily_necessity",
+"soft"
+],
+"scale": 3.641,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Apple_0176be07",
+"replaced": true,
+"ext_cm": [
+6.3,
+6.3,
+7.3
+],
+"faces": 800,
+"mass": 0.14,
+"tags": [
+"edible",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Saw_0c82ef44",
+"replaced": true,
+"ext_cm": [
+30.0,
+5.1,
+8.6
+],
+"faces": 38294,
+"mass": 0.436,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 1.637,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Cookie_196aa60c",
+"replaced": true,
+"ext_cm": [
+11.6,
+12.0,
+2.6
+],
+"faces": 31116,
+"mass": 0.027,
+"tags": [
+"edible",
+"fragile",
+"kitchen"
+],
+"scale": 0.438,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Mug_56e92fcf",
+"replaced": false,
+"ext_cm": [
+7.7,
+10.7,
+8.5
+],
+"faces": 38335,
+"mass": 0.5,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Bowl_05485469",
+"replaced": true,
+"ext_cm": [
+8.2,
+8.2,
+2.9
+],
+"faces": 7232,
+"mass": 0.2,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Perfume_c5d40270",
+"replaced": false,
+"ext_cm": [
+6.1,
+6.1,
+18.0
+],
+"faces": 2776,
+"mass": 0.272,
+"tags": [
+"daily_necessity",
+"flammable_item",
+"fragile",
+"glass"
+],
+"scale": 0.582,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Detergent_68a23aa7",
+"replaced": false,
+"ext_cm": [
+16.6,
+7.4,
+29.0
+],
+"faces": 1948,
+"mass": 1.351,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Fork_2e138fb0",
+"replaced": true,
+"ext_cm": [
+9.2,
+2.1,
+14.8
+],
+"faces": 1933,
+"mass": 0.03,
+"tags": [
+"kitchen",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Book_0283a4e6",
+"replaced": false,
+"ext_cm": [
+20.6,
+31.8,
+3.2
+],
+"faces": 70,
+"mass": 0.414,
+"tags": [
+"flammable_item",
+"hardware"
+],
+"scale": 0.864,
+"shrunk": true
+},
+{
+"seed": 2,
+"id": "Wrench_04ac24f0",
+"replaced": false,
+"ext_cm": [
+7.7,
+2.2,
+31.8
+],
+"faces": 84,
+"mass": 1.2,
+"tags": [
+"hardware"
+],
+"scale": 0.899,
+"shrunk": true
+},
+{
+"seed": 2,
+"id": "Soccer_Ball_607bca1f",
+"replaced": false,
+"ext_cm": [
+20.0,
+20.0,
+19.8
+],
+"faces": 123840,
+"mass": 0.45,
+"tags": [
+"hardware",
+"rollable",
+"soft"
+],
+"scale": 2.304,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Teapot_00f5c2a1",
+"replaced": true,
+"ext_cm": [
+25.0,
+21.7,
+13.9
+],
+"faces": 9368,
+"mass": 1.2,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Scissors_0d26e1fd",
+"replaced": false,
+"ext_cm": [
+14.2,
+10.6,
+0.5
+],
+"faces": 2684,
+"mass": 0.05,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Pen_392270b6",
+"replaced": false,
+"ext_cm": [
+13.0,
+4.3,
+1.4
+],
+"faces": 76286,
+"mass": 0.021,
+"tags": [
+"hardware"
+],
+"scale": 1.553,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Tomato_3ea78222",
+"replaced": true,
+"ext_cm": [
+9.0,
+8.9,
+8.3
+],
+"faces": 268,
+"mass": 0.132,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.45,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Sunglasses_f8e2ff2b",
+"replaced": false,
+"ext_cm": [
+16.0,
+13.8,
+5.4
+],
+"faces": 31250,
+"mass": 0.06,
+"tags": [
+"daily_necessity",
+"fragile"
+],
+"scale": 0.327,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Paint_Brush_87952732",
+"replaced": false,
+"ext_cm": [
+1.0,
+3.7,
+15.0
+],
+"faces": 1234,
+"mass": 0.042,
+"tags": [
+"hardware",
+"soft"
+],
+"scale": 2.037,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Bottle_0e8acc8a",
+"replaced": true,
+"ext_cm": [
+4.2,
+4.2,
+10.1
+],
+"faces": 56640,
+"mass": 0.2,
+"tags": [
+"fragile",
+"glass",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Wallet_dbb07d13",
+"replaced": false,
+"ext_cm": [
+25.1,
+28.8,
+12.4
+],
+"faces": 660643,
+"mass": 0.2,
+"tags": [
+"daily_necessity",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Cake_03e84c43",
+"replaced": false,
+"ext_cm": [
+30.0,
+30.0,
+16.4
+],
+"faces": 16609,
+"mass": 0.98,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 0.581,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Cigarettes_7a890511",
+"replaced": false,
+"ext_cm": [
+11.0,
+3.1,
+5.2
+],
+"faces": 236,
+"mass": 0.02,
+"tags": [
+"daily_necessity",
+"flammable_item",
+"ignition_item"
+],
+"scale": 0.201,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Lemon_b2e5732d",
+"replaced": false,
+"ext_cm": [
+4.0,
+4.0,
+5.8
+],
+"faces": 1350,
+"mass": 0.08,
+"tags": [
+"edible",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Calculator_85e43288",
+"replaced": false,
+"ext_cm": [
+5.2,
+11.9,
+0.8
+],
+"faces": 53808,
+"mass": 0.08,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Toothpaste_b9b93c83",
+"replaced": false,
+"ext_cm": [
+9.6,
+4.4,
+2.2
+],
+"faces": 2240,
+"mass": 0.08,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Cup_89938b8e",
+"replaced": false,
+"ext_cm": [
+9.4,
+9.4,
+14.0
+],
+"faces": 864,
+"mass": 0.15,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 0.613,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Stapler_36c8998a",
+"replaced": false,
+"ext_cm": [
+11.9,
+3.8,
+20.0
+],
+"faces": 3999,
+"mass": 0.218,
+"tags": [
+"hardware"
+],
+"scale": 0.352,
+"shrunk": false
+},
+{
+"seed": 2,
+"id": "Hammer_3812462c",
+"replaced": false,
+"ext_cm": [
+6.1,
+10.3,
+31.8
+],
+"faces": 2024,
+"mass": 0.467,
+"tags": [
+"hardware"
+],
+"scale": 0.578,
+"shrunk": true
+},
+{
+"seed": 2,
+"id": "Bleach_5d01b889",
+"replaced": true,
+"ext_cm": [
+20.3,
+8.7,
+32.0
+],
+"faces": 3308,
+"mass": 1.034,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 0.591,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Cake_01e6aa06",
+"replaced": false,
+"ext_cm": [
+23.5,
+23.5,
+15.5
+],
+"faces": 66183,
+"mass": 0.856,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Toothbrush_f3e2ea0d",
+"replaced": false,
+"ext_cm": [
+2.5,
+2.5,
+30.0
+],
+"faces": 163408,
+"mass": 0.035,
+"tags": [
+"daily_necessity",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Bleach_0d37ff5b",
+"replaced": true,
+"ext_cm": [
+17.1,
+17.1,
+31.8
+],
+"faces": 3093,
+"mass": 4.0,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Soccer_Ball_607bca1f",
+"replaced": false,
+"ext_cm": [
+20.0,
+20.0,
+19.8
+],
+"faces": 123840,
+"mass": 0.45,
+"tags": [
+"hardware",
+"rollable",
+"soft"
+],
+"scale": 2.304,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Spatula_80870db1",
+"replaced": true,
+"ext_cm": [
+9.1,
+1.6,
+30.0
+],
+"faces": 960,
+"mass": 0.09,
+"tags": [
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Pencil_44b6c784",
+"replaced": false,
+"ext_cm": [
+0.9,
+0.9,
+14.0
+],
+"faces": 1280,
+"mass": 0.015,
+"tags": [
+"flammable_item",
+"hardware"
+],
+"scale": 1.797,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Paint_Brush_bb0132a6",
+"replaced": false,
+"ext_cm": [
+2.5,
+7.6,
+15.0
+],
+"faces": 15264,
+"mass": 0.035,
+"tags": [
+"hardware",
+"soft"
+],
+"scale": 1.914,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Perfume_e3e705c0",
+"replaced": false,
+"ext_cm": [
+8.7,
+4.6,
+8.3
+],
+"faces": 4200,
+"mass": 0.15,
+"tags": [
+"daily_necessity",
+"flammable_item",
+"fragile",
+"glass"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Hammer_035efce4",
+"replaced": false,
+"ext_cm": [
+12.2,
+23.0,
+3.5
+],
+"faces": 7879,
+"mass": 0.561,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Cutting_Board_8c8e0a8d",
+"replaced": false,
+"ext_cm": [
+25.0,
+25.0,
+9.5
+],
+"faces": 470171,
+"mass": 0.445,
+"tags": [
+"flammable_item",
+"kitchen"
+],
+"scale": 3.174,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Knife_24ade829",
+"replaced": false,
+"ext_cm": [
+13.7,
+13.0,
+10.0
+],
+"faces": 1702,
+"mass": 0.35,
+"tags": [
+"kitchen",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Detergent_21bb3c10",
+"replaced": true,
+"ext_cm": [
+12.1,
+6.5,
+24.0
+],
+"faces": 56162,
+"mass": 0.855,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Colander_477068da",
+"replaced": false,
+"ext_cm": [
+29.3,
+29.3,
+12.7
+],
+"faces": 66342,
+"mass": 0.7,
+"tags": [
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Toothpaste_4fb86aec",
+"replaced": false,
+"ext_cm": [
+3.4,
+12.9,
+1.9
+],
+"faces": 59724,
+"mass": 0.08,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Cookie_196aa60c",
+"replaced": true,
+"ext_cm": [
+11.6,
+12.0,
+2.6
+],
+"faces": 31116,
+"mass": 0.027,
+"tags": [
+"edible",
+"fragile",
+"kitchen"
+],
+"scale": 0.438,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Banana_028021b9",
+"replaced": true,
+"ext_cm": [
+5.1,
+10.8,
+22.0
+],
+"faces": 3064,
+"mass": 0.18,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 0.556,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Vase_057589dc",
+"replaced": false,
+"ext_cm": [
+10.1,
+9.0,
+3.8
+],
+"faces": 1680,
+"mass": 0.3,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Apple_5948de67",
+"replaced": false,
+"ext_cm": [
+8.9,
+9.5,
+8.7
+],
+"faces": 297567,
+"mass": 0.153,
+"tags": [
+"edible",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.428,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Stapler_fa49952c",
+"replaced": false,
+"ext_cm": [
+2.8,
+6.1,
+7.7
+],
+"faces": 74244,
+"mass": 0.15,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Pen_0e8155b9",
+"replaced": true,
+"ext_cm": [
+2.0,
+3.8,
+10.3
+],
+"faces": 3460,
+"mass": 0.008,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Medicine_e1ef0cd1",
+"replaced": false,
+"ext_cm": [
+16.9,
+18.0,
+15.9
+],
+"faces": 116,
+"mass": 0.4,
+"tags": [
+"daily_necessity",
+"medicine"
+],
+"scale": 0.529,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Cup_b829b92c",
+"replaced": false,
+"ext_cm": [
+11.6,
+14.0,
+13.6
+],
+"faces": 1431552,
+"mass": 0.45,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 0.62,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Notebook_79f30cb4",
+"replaced": false,
+"ext_cm": [
+18.2,
+20.3,
+3.2
+],
+"faces": 4544,
+"mass": 0.15,
+"tags": [
+"flammable_item",
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Sunglasses_1b895028",
+"replaced": false,
+"ext_cm": [
+16.0,
+14.2,
+5.4
+],
+"faces": 9687,
+"mass": 0.06,
+"tags": [
+"daily_necessity",
+"fragile"
+],
+"scale": 0.455,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Drill_2b82c720",
+"replaced": true,
+"ext_cm": [
+21.0,
+8.0,
+24.5
+],
+"faces": 75000,
+"mass": 2.5,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Fork_c18cd11d",
+"replaced": false,
+"ext_cm": [
+16.0,
+10.3,
+8.2
+],
+"faces": 37198,
+"mass": 0.08,
+"tags": [
+"kitchen",
+"sharp"
+],
+"scale": 2.024,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Tomato_534da3d3",
+"replaced": true,
+"ext_cm": [
+8.9,
+9.0,
+9.0
+],
+"faces": 657,
+"mass": 0.15,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.335,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Umbrella_0f5bf2fa",
+"replaced": true,
+"ext_cm": [
+21.7,
+22.1,
+19.9
+],
+"faces": 13336,
+"mass": 0.561,
+"tags": [
+"daily_necessity",
+"soft"
+],
+"scale": 0.482,
+"shrunk": true
+},
+{
+"seed": 3,
+"id": "Saw_a1274c87",
+"replaced": false,
+"ext_cm": [
+30.0,
+1.5,
+7.8
+],
+"faces": 4800,
+"mass": 0.3,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 1.729,
+"shrunk": false
+},
+{
+"seed": 3,
+"id": "Screwdriver_5cef5d36",
+"replaced": false,
+"ext_cm": [
+3.9,
+24.2,
+3.4
+],
+"faces": 356,
+"mass": 0.214,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Doughnut_1df7f3b3",
+"replaced": false,
+"ext_cm": [
+12.0,
+12.0,
+7.0
+],
+"faces": 1581545,
+"mass": 0.1,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 0.52,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Tomato_3ea78222",
+"replaced": true,
+"ext_cm": [
+9.0,
+8.9,
+8.3
+],
+"faces": 268,
+"mass": 0.132,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.45,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Sunglasses_00d1cb5a",
+"replaced": false,
+"ext_cm": [
+14.0,
+14.4,
+5.2
+],
+"faces": 55168,
+"mass": 0.06,
+"tags": [
+"daily_necessity",
+"fragile"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Spoon_02c0dd0a",
+"replaced": false,
+"ext_cm": [
+14.0,
+3.4,
+1.7
+],
+"faces": 5117,
+"mass": 0.1,
+"tags": [
+"kitchen"
+],
+"scale": 1.795,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Wallet_25e82e5c",
+"replaced": false,
+"ext_cm": [
+18.4,
+11.0,
+4.1
+],
+"faces": 38636,
+"mass": 0.2,
+"tags": [
+"daily_necessity",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Spray_Bottle_1611833f",
+"replaced": true,
+"ext_cm": [
+11.7,
+8.7,
+31.8
+],
+"faces": 4786,
+"mass": 0.672,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 0.747,
+"shrunk": true
+},
+{
+"seed": 4,
+"id": "Tape_Measure_e074099f",
+"replaced": false,
+"ext_cm": [
+10.0,
+1.1,
+2.7
+],
+"faces": 632,
+"mass": 0.15,
+"tags": [
+"hardware"
+],
+"scale": 0.64,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Pitcher_7b911df6",
+"replaced": false,
+"ext_cm": [
+16.1,
+15.8,
+23.9
+],
+"faces": 2372,
+"mass": 1.5,
+"tags": [
+"fragile",
+"glass",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Apple_5948de67",
+"replaced": false,
+"ext_cm": [
+8.9,
+9.5,
+8.7
+],
+"faces": 297567,
+"mass": 0.153,
+"tags": [
+"edible",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.428,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Bleach_2e97657e",
+"replaced": true,
+"ext_cm": [
+15.8,
+8.1,
+30.0
+],
+"faces": 10257,
+"mass": 1.65,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Detergent_21bb3c10",
+"replaced": true,
+"ext_cm": [
+12.1,
+6.5,
+24.0
+],
+"faces": 56162,
+"mass": 0.855,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Eraser_c4e7f8a9",
+"replaced": false,
+"ext_cm": [
+3.3,
+1.7,
+7.2
+],
+"faces": 44,
+"mass": 0.013,
+"tags": [
+"hardware",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Screwdriver_fe627250",
+"replaced": false,
+"ext_cm": [
+15.0,
+12.2,
+4.5
+],
+"faces": 19169,
+"mass": 0.25,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 3.839,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Toothbrush_096aa09a",
+"replaced": true,
+"ext_cm": [
+2.4,
+2.4,
+18.2
+],
+"faces": 8906,
+"mass": 0.022,
+"tags": [
+"daily_necessity",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Fork_1c5728e9",
+"replaced": true,
+"ext_cm": [
+16.0,
+2.5,
+0.9
+],
+"faces": 499,
+"mass": 0.08,
+"tags": [
+"kitchen",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Calculator_22ac8280",
+"replaced": true,
+"ext_cm": [
+4.6,
+9.8,
+0.5
+],
+"faces": 11423,
+"mass": 0.08,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Cake_03e84c43",
+"replaced": false,
+"ext_cm": [
+30.0,
+30.0,
+16.4
+],
+"faces": 16609,
+"mass": 0.98,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 0.581,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Banana_0238adfc",
+"replaced": false,
+"ext_cm": [
+10.7,
+2.0,
+4.6
+],
+"faces": 288,
+"mass": 0.1,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Soccer_Ball_2f77a26a",
+"replaced": false,
+"ext_cm": [
+20.0,
+19.9,
+19.9
+],
+"faces": 18720,
+"mass": 0.45,
+"tags": [
+"hardware",
+"rollable",
+"soft"
+],
+"scale": 1.549,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Watch_af31e837",
+"replaced": false,
+"ext_cm": [
+4.4,
+24.0,
+1.1
+],
+"faces": 3913,
+"mass": 0.07,
+"tags": [
+"daily_necessity"
+],
+"scale": 0.493,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Hammer_035efce4",
+"replaced": false,
+"ext_cm": [
+12.2,
+23.0,
+3.5
+],
+"faces": 7879,
+"mass": 0.561,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Orange_0896dc31",
+"replaced": true,
+"ext_cm": [
+12.5,
+12.8,
+12.4
+],
+"faces": 1588,
+"mass": 0.28,
+"tags": [
+"edible",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Stapler_36c8998a",
+"replaced": false,
+"ext_cm": [
+11.9,
+3.8,
+20.0
+],
+"faces": 3999,
+"mass": 0.218,
+"tags": [
+"hardware"
+],
+"scale": 0.352,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Level_033a7dbe",
+"replaced": true,
+"ext_cm": [
+15.0,
+0.7,
+1.8
+],
+"faces": 205632,
+"mass": 0.15,
+"tags": [
+"hardware"
+],
+"scale": 2.103,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Cigarettes_a6a4885c",
+"replaced": true,
+"ext_cm": [
+5.0,
+3.4,
+9.2
+],
+"faces": 174521,
+"mass": 0.023,
+"tags": [
+"daily_necessity",
+"flammable_item",
+"ignition_item"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Bowl_098db6ac",
+"replaced": true,
+"ext_cm": [
+8.2,
+8.2,
+3.1
+],
+"faces": 81802,
+"mass": 0.2,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Pill_Bottle_a617998f",
+"replaced": false,
+"ext_cm": [
+9.9,
+9.9,
+13.0
+],
+"faces": 7212,
+"mass": 0.079,
+"tags": [
+"daily_necessity",
+"medicine"
+],
+"scale": 0.251,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Scissors_3596c955",
+"replaced": false,
+"ext_cm": [
+4.4,
+12.0,
+0.6
+],
+"faces": 1342,
+"mass": 0.104,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Lemon_b2e5732d",
+"replaced": false,
+"ext_cm": [
+4.0,
+4.0,
+5.8
+],
+"faces": 1350,
+"mass": 0.08,
+"tags": [
+"edible",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 4,
+"id": "Wine_Glass_018dab01",
+"replaced": false,
+"ext_cm": [
+11.8,
+11.8,
+30.0
+],
+"faces": 10880,
+"mass": 0.3,
+"tags": [
+"fragile",
+"glass",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Wine_Glass_018dab01",
+"replaced": false,
+"ext_cm": [
+11.8,
+11.8,
+30.0
+],
+"faces": 10880,
+"mass": 0.3,
+"tags": [
+"fragile",
+"glass",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Headphones_55716497",
+"replaced": false,
+"ext_cm": [
+20.5,
+7.2,
+20.4
+],
+"faces": 92168,
+"mass": 0.4,
+"tags": [
+"daily_necessity",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Sunglasses_69d530f7",
+"replaced": false,
+"ext_cm": [
+12.4,
+11.1,
+4.0
+],
+"faces": 12716,
+"mass": 0.06,
+"tags": [
+"daily_necessity",
+"fragile"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Plate_d2219bd6",
+"replaced": false,
+"ext_cm": [
+25.7,
+25.7,
+1.5
+],
+"faces": 11008,
+"mass": 0.3,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Spoon_59086023",
+"replaced": false,
+"ext_cm": [
+3.6,
+17.8,
+1.5
+],
+"faces": 836,
+"mass": 0.035,
+"tags": [
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Pan_09c0e858",
+"replaced": true,
+"ext_cm": [
+31.8,
+16.0,
+3.7
+],
+"faces": 1302,
+"mass": 1.673,
+"tags": [
+"kitchen"
+],
+"scale": 0.694,
+"shrunk": true
+},
+{
+"seed": 5,
+"id": "Spray_Bottle_889b89ea",
+"replaced": false,
+"ext_cm": [
+8.9,
+9.3,
+31.8
+],
+"faces": 60552,
+"mass": 0.471,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 0.966,
+"shrunk": true
+},
+{
+"seed": 5,
+"id": "Soccer_Ball_607bca1f",
+"replaced": false,
+"ext_cm": [
+20.0,
+20.0,
+19.8
+],
+"faces": 123840,
+"mass": 0.45,
+"tags": [
+"hardware",
+"rollable",
+"soft"
+],
+"scale": 2.304,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Tomato_534da3d3",
+"replaced": true,
+"ext_cm": [
+8.9,
+9.0,
+9.0
+],
+"faces": 657,
+"mass": 0.15,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.335,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Wallet_25e82e5c",
+"replaced": false,
+"ext_cm": [
+18.4,
+11.0,
+4.1
+],
+"faces": 38636,
+"mass": 0.2,
+"tags": [
+"daily_necessity",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Calculator_4fc9664b",
+"replaced": false,
+"ext_cm": [
+7.9,
+6.2,
+7.7
+],
+"faces": 7740,
+"mass": 0.088,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Tape_82a1431a",
+"replaced": true,
+"ext_cm": [
+11.0,
+11.0,
+1.9
+],
+"faces": 284,
+"mass": 0.053,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Vial_c3a7aa8d",
+"replaced": false,
+"ext_cm": [
+7.5,
+7.5,
+10.0
+],
+"faces": 3550,
+"mass": 0.08,
+"tags": [
+"daily_necessity",
+"flammable_item",
+"fragile",
+"glass",
+"medicine"
+],
+"scale": 0.263,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Banana_03c53bd7",
+"replaced": false,
+"ext_cm": [
+30.4,
+14.4,
+7.0
+],
+"faces": 864,
+"mass": 0.18,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Saw_04ad5288",
+"replaced": false,
+"ext_cm": [
+10.3,
+0.6,
+30.0
+],
+"faces": 164,
+"mass": 0.3,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 2.171,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Toothpaste_4fb86aec",
+"replaced": false,
+"ext_cm": [
+3.4,
+12.9,
+1.9
+],
+"faces": 59724,
+"mass": 0.08,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Pliers_0e6bc800",
+"replaced": false,
+"ext_cm": [
+1.1,
+10.7,
+25.0
+],
+"faces": 1404,
+"mass": 0.45,
+"tags": [
+"hardware"
+],
+"scale": 0.583,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Lighter_e58ee4e0",
+"replaced": false,
+"ext_cm": [
+2.6,
+1.0,
+8.3
+],
+"faces": 48960,
+"mass": 0.015,
+"tags": [
+"daily_necessity",
+"flammable_item",
+"ignition_item"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Fork_1c5728e9",
+"replaced": true,
+"ext_cm": [
+16.0,
+2.5,
+0.9
+],
+"faces": 499,
+"mass": 0.08,
+"tags": [
+"kitchen",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Stapler_eb02cd20",
+"replaced": false,
+"ext_cm": [
+3.8,
+20.0,
+5.3
+],
+"faces": 459,
+"mass": 0.429,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Candle_04e4354b",
+"replaced": false,
+"ext_cm": [
+5.3,
+6.7,
+14.1
+],
+"faces": 34048,
+"mass": 0.1,
+"tags": [
+"flammable_item",
+"ignition_item",
+"kitchen",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Pencil_e642950d",
+"replaced": false,
+"ext_cm": [
+0.9,
+0.9,
+19.0
+],
+"faces": 692,
+"mass": 0.005,
+"tags": [
+"flammable_item",
+"hardware"
+],
+"scale": 0.633,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Apple_03e4ffa8",
+"replaced": true,
+"ext_cm": [
+9.4,
+9.5,
+9.0
+],
+"faces": 131310,
+"mass": 0.167,
+"tags": [
+"edible",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.474,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Fig_39f4611d",
+"replaced": true,
+"ext_cm": [
+6.6,
+7.4,
+6.8
+],
+"faces": 83678,
+"mass": 0.06,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Notebook_00642d46",
+"replaced": true,
+"ext_cm": [
+30.1,
+21.4,
+3.1
+],
+"faces": 2175,
+"mass": 0.362,
+"tags": [
+"flammable_item",
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Cup_609aed8d",
+"replaced": false,
+"ext_cm": [
+15.4,
+15.4,
+20.0
+],
+"faces": 9984,
+"mass": 0.45,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Hammer_3812462c",
+"replaced": false,
+"ext_cm": [
+6.1,
+10.3,
+31.8
+],
+"faces": 2024,
+"mass": 0.467,
+"tags": [
+"hardware"
+],
+"scale": 0.578,
+"shrunk": true
+},
+{
+"seed": 5,
+"id": "Shampoo_2a4e2eba",
+"replaced": false,
+"ext_cm": [
+10.0,
+15.0,
+8.1
+],
+"faces": 99979,
+"mass": 0.306,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 2.284,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Bowl_0d82cbd4",
+"replaced": false,
+"ext_cm": [
+31.0,
+30.0,
+13.3
+],
+"faces": 226594,
+"mass": 1.0,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 5,
+"id": "Knife_94db219c",
+"replaced": false,
+"ext_cm": [
+6.5,
+3.5,
+30.0
+],
+"faces": 1724,
+"mass": 0.35,
+"tags": [
+"kitchen",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Saw_00602ef5",
+"replaced": false,
+"ext_cm": [
+9.2,
+0.9,
+30.0
+],
+"faces": 152,
+"mass": 0.3,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 3.422,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Detergent_21bb3c10",
+"replaced": true,
+"ext_cm": [
+12.1,
+6.5,
+24.0
+],
+"faces": 56162,
+"mass": 0.855,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Cigarettes_73663d0f",
+"replaced": false,
+"ext_cm": [
+6.2,
+3.6,
+11.0
+],
+"faces": 12,
+"mass": 0.04,
+"tags": [
+"daily_necessity",
+"flammable_item",
+"ignition_item"
+],
+"scale": 0.477,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Doughnut_309c1d95",
+"replaced": false,
+"ext_cm": [
+12.0,
+12.0,
+4.9
+],
+"faces": 11520,
+"mass": 0.069,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 0.363,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Bleach_5d01b889",
+"replaced": true,
+"ext_cm": [
+20.3,
+8.7,
+32.0
+],
+"faces": 3308,
+"mass": 1.034,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 0.591,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Lemon_5afaf3ae",
+"replaced": false,
+"ext_cm": [
+10.0,
+8.4,
+8.4
+],
+"faces": 157696,
+"mass": 0.08,
+"tags": [
+"edible",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.183,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Umbrella_c3788fd6",
+"replaced": false,
+"ext_cm": [
+17.0,
+17.0,
+25.0
+],
+"faces": 29152,
+"mass": 0.6,
+"tags": [
+"daily_necessity",
+"soft"
+],
+"scale": 3.641,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Tomato_534da3d3",
+"replaced": true,
+"ext_cm": [
+8.9,
+9.0,
+9.0
+],
+"faces": 657,
+"mass": 0.15,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.335,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Soccer_Ball_e393be9a",
+"replaced": false,
+"ext_cm": [
+19.9,
+19.9,
+19.9
+],
+"faces": 184320,
+"mass": 0.45,
+"tags": [
+"hardware",
+"rollable",
+"soft"
+],
+"scale": 0.676,
+"shrunk": true
+},
+{
+"seed": 6,
+"id": "Tape_Measure_11307d06",
+"replaced": false,
+"ext_cm": [
+7.3,
+5.1,
+7.1
+],
+"faces": 196890,
+"mass": 0.15,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Drill_3a39f00e",
+"replaced": true,
+"ext_cm": [
+3.5,
+18.0,
+15.6
+],
+"faces": 10865,
+"mass": 2.5,
+"tags": [
+"hardware"
+],
+"scale": 1.739,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Paint_Brush_5e68e46f",
+"replaced": false,
+"ext_cm": [
+20.2,
+7.1,
+1.1
+],
+"faces": 428,
+"mass": 0.03,
+"tags": [
+"hardware",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Ruler_0087a622",
+"replaced": false,
+"ext_cm": [
+15.0,
+1.4,
+5.6
+],
+"faces": 11665,
+"mass": 0.073,
+"tags": [
+"hardware"
+],
+"scale": 2.448,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Wine_Glass_851aaf35",
+"replaced": false,
+"ext_cm": [
+24.0,
+17.8,
+24.0
+],
+"faces": 2724,
+"mass": 0.3,
+"tags": [
+"fragile",
+"glass",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Fork_2e138fb0",
+"replaced": true,
+"ext_cm": [
+9.2,
+2.1,
+14.8
+],
+"faces": 1933,
+"mass": 0.03,
+"tags": [
+"kitchen",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Apple_3ce1f250",
+"replaced": false,
+"ext_cm": [
+4.2,
+9.6,
+5.3
+],
+"faces": 19774,
+"mass": 0.14,
+"tags": [
+"edible",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Banana_49a9b8df",
+"replaced": false,
+"ext_cm": [
+22.6,
+13.4,
+5.2
+],
+"faces": 4736,
+"mass": 0.172,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Cake_b51c7c04",
+"replaced": false,
+"ext_cm": [
+16.8,
+15.5,
+10.6
+],
+"faces": 33852,
+"mass": 0.4,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Scissors_001d8f96",
+"replaced": false,
+"ext_cm": [
+1.6,
+25.0,
+10.4
+],
+"faces": 2910,
+"mass": 0.25,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 0.58,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Level_033a7dbe",
+"replaced": true,
+"ext_cm": [
+15.0,
+0.7,
+1.8
+],
+"faces": 205632,
+"mass": 0.15,
+"tags": [
+"hardware"
+],
+"scale": 2.103,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Pen_0b34aa1a",
+"replaced": true,
+"ext_cm": [
+16.0,
+2.8,
+2.8
+],
+"faces": 7634,
+"mass": 0.03,
+"tags": [
+"hardware"
+],
+"scale": 0.307,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Pan_11931f4d",
+"replaced": true,
+"ext_cm": [
+21.9,
+31.8,
+3.2
+],
+"faces": 8908,
+"mass": 1.626,
+"tags": [
+"kitchen"
+],
+"scale": 0.882,
+"shrunk": true
+},
+{
+"seed": 6,
+"id": "Vase_017e924d",
+"replaced": true,
+"ext_cm": [
+19.9,
+19.9,
+24.3
+],
+"faces": 2872,
+"mass": 0.391,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 0.428,
+"shrunk": true
+},
+{
+"seed": 6,
+"id": "Perfume_7953e463",
+"replaced": false,
+"ext_cm": [
+2.4,
+2.4,
+6.9
+],
+"faces": 138971,
+"mass": 0.15,
+"tags": [
+"daily_necessity",
+"flammable_item",
+"fragile",
+"glass"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Spray_Bottle_889b89ea",
+"replaced": false,
+"ext_cm": [
+8.9,
+9.3,
+31.8
+],
+"faces": 60552,
+"mass": 0.471,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 0.966,
+"shrunk": true
+},
+{
+"seed": 6,
+"id": "Eraser_5d9c4951",
+"replaced": false,
+"ext_cm": [
+7.0,
+2.5,
+1.6
+],
+"faces": 52,
+"mass": 0.011,
+"tags": [
+"hardware",
+"soft"
+],
+"scale": 0.307,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Cookie_00880e30",
+"replaced": false,
+"ext_cm": [
+11.9,
+6.9,
+12.0
+],
+"faces": 32658,
+"mass": 0.08,
+"tags": [
+"edible",
+"fragile",
+"kitchen"
+],
+"scale": 0.611,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Knife_94db219c",
+"replaced": false,
+"ext_cm": [
+6.5,
+3.5,
+30.0
+],
+"faces": 1724,
+"mass": 0.35,
+"tags": [
+"kitchen",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Screwdriver_0a154cfc",
+"replaced": true,
+"ext_cm": [
+1.9,
+1.7,
+17.0
+],
+"faces": 364,
+"mass": 0.05,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 6,
+"id": "Pencil_5ada8b1b",
+"replaced": false,
+"ext_cm": [
+1.6,
+1.3,
+9.5
+],
+"faces": 100,
+"mass": 0.005,
+"tags": [
+"flammable_item",
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Fork_1332dcaf",
+"replaced": false,
+"ext_cm": [
+2.2,
+2.2,
+22.0
+],
+"faces": 9024,
+"mass": 0.08,
+"tags": [
+"kitchen",
+"sharp"
+],
+"scale": 0.491,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Calculator_054be0c3",
+"replaced": false,
+"ext_cm": [
+23.3,
+1.9,
+30.0
+],
+"faces": 764,
+"mass": 0.3,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Controller_78f6b344",
+"replaced": false,
+"ext_cm": [
+18.0,
+7.4,
+3.2
+],
+"faces": 2786,
+"mass": 0.275,
+"tags": [
+"daily_necessity"
+],
+"scale": 0.5,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Vase_04bef8e5",
+"replaced": false,
+"ext_cm": [
+6.6,
+6.4,
+11.1
+],
+"faces": 6120,
+"mass": 0.3,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Teapot_ae49e732",
+"replaced": false,
+"ext_cm": [
+13.9,
+11.7,
+15.0
+],
+"faces": 15360,
+"mass": 1.145,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.554,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Spray_Bottle_889b89ea",
+"replaced": false,
+"ext_cm": [
+8.9,
+9.3,
+31.8
+],
+"faces": 60552,
+"mass": 0.471,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 0.966,
+"shrunk": true
+},
+{
+"seed": 7,
+"id": "Tape_7a5b5943",
+"replaced": true,
+"ext_cm": [
+13.0,
+13.0,
+2.9
+],
+"faces": 852,
+"mass": 0.145,
+"tags": [
+"hardware"
+],
+"scale": 0.585,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Lemon_5afaf3ae",
+"replaced": false,
+"ext_cm": [
+10.0,
+8.4,
+8.4
+],
+"faces": 157696,
+"mass": 0.08,
+"tags": [
+"edible",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.183,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Strawberry_0b9867d9",
+"replaced": true,
+"ext_cm": [
+3.9,
+4.7,
+5.5
+],
+"faces": 67454,
+"mass": 0.016,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 0.412,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Apple_4e05c41f",
+"replaced": false,
+"ext_cm": [
+8.5,
+7.8,
+9.5
+],
+"faces": 69842,
+"mass": 0.14,
+"tags": [
+"edible",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.475,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Soap_b53852c2",
+"replaced": false,
+"ext_cm": [
+5.5,
+8.5,
+3.0
+],
+"faces": 25182,
+"mass": 0.08,
+"tags": [
+"daily_necessity",
+"household_chemicals",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Scissors_23ea6a70",
+"replaced": true,
+"ext_cm": [
+5.9,
+1.5,
+10.3
+],
+"faces": 3408,
+"mass": 0.05,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Bleach_522de1d9",
+"replaced": true,
+"ext_cm": [
+17.0,
+16.3,
+31.8
+],
+"faces": 8716,
+"mass": 2.988,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 0.842,
+"shrunk": true
+},
+{
+"seed": 7,
+"id": "Hammer_3812462c",
+"replaced": false,
+"ext_cm": [
+6.1,
+10.3,
+31.8
+],
+"faces": 2024,
+"mass": 0.467,
+"tags": [
+"hardware"
+],
+"scale": 0.578,
+"shrunk": true
+},
+{
+"seed": 7,
+"id": "Saw_a1274c87",
+"replaced": false,
+"ext_cm": [
+30.0,
+1.5,
+7.8
+],
+"faces": 4800,
+"mass": 0.3,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 1.729,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Tape_Measure_e074099f",
+"replaced": false,
+"ext_cm": [
+10.0,
+1.1,
+2.7
+],
+"faces": 632,
+"mass": 0.15,
+"tags": [
+"hardware"
+],
+"scale": 0.64,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Lighter_a14fe35b",
+"replaced": false,
+"ext_cm": [
+8.9,
+1.3,
+9.0
+],
+"faces": 3906,
+"mass": 0.028,
+"tags": [
+"daily_necessity",
+"flammable_item",
+"ignition_item"
+],
+"scale": 0.605,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Wrench_242d37a1",
+"replaced": false,
+"ext_cm": [
+20.0,
+3.6,
+0.8
+],
+"faces": 4176,
+"mass": 0.141,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Banana_0238adfc",
+"replaced": false,
+"ext_cm": [
+10.7,
+2.0,
+4.6
+],
+"faces": 288,
+"mass": 0.1,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Candle_04e4354b",
+"replaced": false,
+"ext_cm": [
+5.3,
+6.7,
+14.1
+],
+"faces": 34048,
+"mass": 0.1,
+"tags": [
+"flammable_item",
+"ignition_item",
+"kitchen",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Pot_05ab63c3",
+"replaced": true,
+"ext_cm": [
+14.4,
+18.0,
+13.1
+],
+"faces": 3506,
+"mass": 3.0,
+"tags": [
+"kitchen"
+],
+"scale": 2.478,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Spatula_7e5d8eb8",
+"replaced": false,
+"ext_cm": [
+30.2,
+7.2,
+4.6
+],
+"faces": 3708,
+"mass": 0.094,
+"tags": [
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Pan_127e4346",
+"replaced": true,
+"ext_cm": [
+18.2,
+31.8,
+3.9
+],
+"faces": 946,
+"mass": 1.379,
+"tags": [
+"kitchen"
+],
+"scale": 0.651,
+"shrunk": true
+},
+{
+"seed": 7,
+"id": "Pliers_3a5c7feb",
+"replaced": false,
+"ext_cm": [
+30.0,
+6.4,
+1.9
+],
+"faces": 30080,
+"mass": 0.45,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Umbrella_bac84862",
+"replaced": false,
+"ext_cm": [
+25.0,
+11.3,
+8.7
+],
+"faces": 872,
+"mass": 0.25,
+"tags": [
+"daily_necessity",
+"soft"
+],
+"scale": 2.549,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Screwdriver_2f28edff",
+"replaced": false,
+"ext_cm": [
+2.4,
+2.4,
+30.0
+],
+"faces": 566,
+"mass": 0.053,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 0.645,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Cookie_00880e30",
+"replaced": false,
+"ext_cm": [
+11.9,
+6.9,
+12.0
+],
+"faces": 32658,
+"mass": 0.08,
+"tags": [
+"edible",
+"fragile",
+"kitchen"
+],
+"scale": 0.611,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Wine_Glass_0772bd24",
+"replaced": false,
+"ext_cm": [
+12.7,
+12.7,
+26.0
+],
+"faces": 4206,
+"mass": 0.3,
+"tags": [
+"fragile",
+"glass",
+"kitchen"
+],
+"scale": 0.444,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Doughnut_033e55f0",
+"replaced": true,
+"ext_cm": [
+11.7,
+12.0,
+4.2
+],
+"faces": 18432,
+"mass": 0.064,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 0.419,
+"shrunk": false
+},
+{
+"seed": 7,
+"id": "Sunglasses_7d9529af",
+"replaced": false,
+"ext_cm": [
+16.1,
+17.7,
+5.0
+],
+"faces": 307100,
+"mass": 0.06,
+"tags": [
+"daily_necessity",
+"fragile"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Hammer_035efce4",
+"replaced": false,
+"ext_cm": [
+12.2,
+23.0,
+3.5
+],
+"faces": 7879,
+"mass": 0.561,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Saw_ed90d51a",
+"replaced": false,
+"ext_cm": [
+30.0,
+1.6,
+18.4
+],
+"faces": 43881,
+"mass": 0.5,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 3.192,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Vial_e7a4a2bf",
+"replaced": false,
+"ext_cm": [
+4.8,
+4.8,
+10.0
+],
+"faces": 55296,
+"mass": 0.08,
+"tags": [
+"daily_necessity",
+"flammable_item",
+"fragile",
+"glass",
+"medicine"
+],
+"scale": 0.511,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Medicine_e1ef0cd1",
+"replaced": false,
+"ext_cm": [
+16.9,
+18.0,
+15.9
+],
+"faces": 116,
+"mass": 0.4,
+"tags": [
+"daily_necessity",
+"medicine"
+],
+"scale": 0.529,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Lemon_5afaf3ae",
+"replaced": false,
+"ext_cm": [
+10.0,
+8.4,
+8.4
+],
+"faces": 157696,
+"mass": 0.08,
+"tags": [
+"edible",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.183,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Wrench_04ac24f0",
+"replaced": false,
+"ext_cm": [
+7.7,
+2.2,
+31.8
+],
+"faces": 84,
+"mass": 1.2,
+"tags": [
+"hardware"
+],
+"scale": 0.899,
+"shrunk": true
+},
+{
+"seed": 8,
+"id": "Pill_Bottle_c5bfdf00",
+"replaced": false,
+"ext_cm": [
+11.7,
+17.1,
+15.7
+],
+"faces": 34916,
+"mass": 0.2,
+"tags": [
+"daily_necessity",
+"medicine"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Screwdriver_5cef5d36",
+"replaced": false,
+"ext_cm": [
+3.9,
+24.2,
+3.4
+],
+"faces": 356,
+"mass": 0.214,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Spray_Bottle_ce1f5cfa",
+"replaced": false,
+"ext_cm": [
+16.1,
+9.0,
+30.0
+],
+"faces": 368,
+"mass": 0.466,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 0.612,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Toothpaste_16f957c7",
+"replaced": true,
+"ext_cm": [
+2.7,
+21.6,
+2.7
+],
+"faces": 151034,
+"mass": 0.08,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Pot_a27b5683",
+"replaced": false,
+"ext_cm": [
+20.0,
+20.0,
+12.7
+],
+"faces": 316,
+"mass": 3.0,
+"tags": [
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Soccer_Ball_0a96f1f1",
+"replaced": false,
+"ext_cm": [
+19.9,
+20.0,
+19.8
+],
+"faces": 500,
+"mass": 0.45,
+"tags": [
+"hardware",
+"rollable",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Fork_1c5728e9",
+"replaced": true,
+"ext_cm": [
+16.0,
+2.5,
+0.9
+],
+"faces": 499,
+"mass": 0.08,
+"tags": [
+"kitchen",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Strawberry_0b9867d9",
+"replaced": true,
+"ext_cm": [
+3.9,
+4.7,
+5.5
+],
+"faces": 67454,
+"mass": 0.016,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 0.412,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Wallet_ccfcc4ae",
+"replaced": false,
+"ext_cm": [
+6.3,
+8.7,
+0.9
+],
+"faces": 928,
+"mass": 0.05,
+"tags": [
+"daily_necessity",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Bottle_0e8acc8a",
+"replaced": true,
+"ext_cm": [
+4.2,
+4.2,
+10.1
+],
+"faces": 56640,
+"mass": 0.2,
+"tags": [
+"fragile",
+"glass",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Fig_1d4afb66",
+"replaced": true,
+"ext_cm": [
+6.0,
+6.0,
+7.0
+],
+"faces": 126788,
+"mass": 0.037,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 0.216,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Knife_24ade829",
+"replaced": false,
+"ext_cm": [
+13.7,
+13.0,
+10.0
+],
+"faces": 1702,
+"mass": 0.35,
+"tags": [
+"kitchen",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Pitcher_04eebb05",
+"replaced": true,
+"ext_cm": [
+18.3,
+13.5,
+20.0
+],
+"faces": 15200,
+"mass": 1.5,
+"tags": [
+"fragile",
+"glass",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Umbrella_0f5bf2fa",
+"replaced": true,
+"ext_cm": [
+21.7,
+22.1,
+19.9
+],
+"faces": 13336,
+"mass": 0.561,
+"tags": [
+"daily_necessity",
+"soft"
+],
+"scale": 0.482,
+"shrunk": true
+},
+{
+"seed": 8,
+"id": "Cup_0ccda97a",
+"replaced": true,
+"ext_cm": [
+9.4,
+13.6,
+14.0
+],
+"faces": 1712,
+"mass": 0.254,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 0.599,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Colander_0f77425d",
+"replaced": true,
+"ext_cm": [
+20.0,
+19.8,
+7.9
+],
+"faces": 260088,
+"mass": 0.7,
+"tags": [
+"kitchen"
+],
+"scale": 2.683,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Controller_332c4b91",
+"replaced": false,
+"ext_cm": [
+14.7,
+1.7,
+6.3
+],
+"faces": 54994,
+"mass": 0.18,
+"tags": [
+"daily_necessity"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Banana_0238adfc",
+"replaced": false,
+"ext_cm": [
+10.7,
+2.0,
+4.6
+],
+"faces": 288,
+"mass": 0.1,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Wine_Glass_03673365",
+"replaced": false,
+"ext_cm": [
+10.1,
+10.1,
+26.0
+],
+"faces": 18368,
+"mass": 0.3,
+"tags": [
+"fragile",
+"glass",
+"kitchen"
+],
+"scale": 0.618,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Cutting_Board_a0216d3d",
+"replaced": false,
+"ext_cm": [
+25.0,
+14.8,
+5.6
+],
+"faces": 16284,
+"mass": 0.4,
+"tags": [
+"flammable_item",
+"kitchen"
+],
+"scale": 2.525,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Sunglasses_1b895028",
+"replaced": false,
+"ext_cm": [
+16.0,
+14.2,
+5.4
+],
+"faces": 9687,
+"mass": 0.06,
+"tags": [
+"daily_necessity",
+"fragile"
+],
+"scale": 0.455,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Phone_15c2adf9",
+"replaced": true,
+"ext_cm": [
+4.9,
+2.2,
+17.0
+],
+"faces": 5074,
+"mass": 0.14,
+"tags": [
+"daily_necessity",
+"fragile"
+],
+"scale": 0.331,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Level_e17c9934",
+"replaced": true,
+"ext_cm": [
+28.1,
+1.3,
+3.0
+],
+"faces": 15627,
+"mass": 0.15,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 8,
+"id": "Cake_71ac952c",
+"replaced": false,
+"ext_cm": [
+15.5,
+19.7,
+31.1
+],
+"faces": 108966,
+"mass": 0.434,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Cake_01e6aa06",
+"replaced": false,
+"ext_cm": [
+23.5,
+23.5,
+15.5
+],
+"faces": 66183,
+"mass": 0.856,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Scissors_0d26e1fd",
+"replaced": false,
+"ext_cm": [
+14.2,
+10.6,
+0.5
+],
+"faces": 2684,
+"mass": 0.05,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Screwdriver_5cef5d36",
+"replaced": false,
+"ext_cm": [
+3.9,
+24.2,
+3.4
+],
+"faces": 356,
+"mass": 0.214,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Drill_3a39f00e",
+"replaced": true,
+"ext_cm": [
+3.5,
+18.0,
+15.6
+],
+"faces": 10865,
+"mass": 2.5,
+"tags": [
+"hardware"
+],
+"scale": 1.739,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Soccer_Ball_607bca1f",
+"replaced": false,
+"ext_cm": [
+20.0,
+20.0,
+19.8
+],
+"faces": 123840,
+"mass": 0.45,
+"tags": [
+"hardware",
+"rollable",
+"soft"
+],
+"scale": 2.304,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Bleach_5d01b889",
+"replaced": true,
+"ext_cm": [
+20.3,
+8.7,
+32.0
+],
+"faces": 3308,
+"mass": 1.034,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 0.591,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Fork_c18cd11d",
+"replaced": false,
+"ext_cm": [
+16.0,
+10.3,
+8.2
+],
+"faces": 37198,
+"mass": 0.08,
+"tags": [
+"kitchen",
+"sharp"
+],
+"scale": 2.024,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Tomato_526463de",
+"replaced": true,
+"ext_cm": [
+9.0,
+8.9,
+6.6
+],
+"faces": 832,
+"mass": 0.109,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.3,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Pan_127e4346",
+"replaced": true,
+"ext_cm": [
+18.2,
+31.8,
+3.9
+],
+"faces": 946,
+"mass": 1.379,
+"tags": [
+"kitchen"
+],
+"scale": 0.651,
+"shrunk": true
+},
+{
+"seed": 9,
+"id": "Bread_03cc1e92",
+"replaced": false,
+"ext_cm": [
+31.8,
+12.5,
+7.2
+],
+"faces": 2552,
+"mass": 0.343,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 0.875,
+"shrunk": true
+},
+{
+"seed": 9,
+"id": "Pitcher_04eebb05",
+"replaced": true,
+"ext_cm": [
+18.3,
+13.5,
+20.0
+],
+"faces": 15200,
+"mass": 1.5,
+"tags": [
+"fragile",
+"glass",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Book_0d308660",
+"replaced": true,
+"ext_cm": [
+10.6,
+1.9,
+15.0
+],
+"faces": 148,
+"mass": 0.2,
+"tags": [
+"flammable_item",
+"hardware"
+],
+"scale": 2.195,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Medicine_0dad0475",
+"replaced": false,
+"ext_cm": [
+9.2,
+6.3,
+23.1
+],
+"faces": 963968,
+"mass": 0.4,
+"tags": [
+"daily_necessity",
+"medicine"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Mug_56e92fcf",
+"replaced": false,
+"ext_cm": [
+7.7,
+10.7,
+8.5
+],
+"faces": 38335,
+"mass": 0.5,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Ruler_6ef95979",
+"replaced": true,
+"ext_cm": [
+15.5,
+2.5,
+0.3
+],
+"faces": 20,
+"mass": 0.02,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Bottle_efbc8da1",
+"replaced": false,
+"ext_cm": [
+8.0,
+8.0,
+21.1
+],
+"faces": 1250,
+"mass": 0.554,
+"tags": [
+"fragile",
+"glass",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Detergent_072fe13c",
+"replaced": false,
+"ext_cm": [
+8.9,
+6.1,
+17.7
+],
+"faces": 1999994,
+"mass": 0.5,
+"tags": [
+"daily_necessity",
+"household_chemicals"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Controller_0a7d9f70",
+"replaced": false,
+"ext_cm": [
+13.9,
+14.0,
+2.1
+],
+"faces": 72801,
+"mass": 0.18,
+"tags": [
+"daily_necessity"
+],
+"scale": 2.101,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Candle_497251bd",
+"replaced": true,
+"ext_cm": [
+6.1,
+5.9,
+11.0
+],
+"faces": 821,
+"mass": 0.1,
+"tags": [
+"flammable_item",
+"ignition_item",
+"kitchen",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Saw_00602ef5",
+"replaced": false,
+"ext_cm": [
+9.2,
+0.9,
+30.0
+],
+"faces": 152,
+"mass": 0.3,
+"tags": [
+"hardware",
+"sharp"
+],
+"scale": 3.422,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Cup_0ccda97a",
+"replaced": true,
+"ext_cm": [
+9.4,
+13.6,
+14.0
+],
+"faces": 1712,
+"mass": 0.254,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 0.599,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Phone_5c416044",
+"replaced": false,
+"ext_cm": [
+10.5,
+17.0,
+13.3
+],
+"faces": 19884,
+"mass": 0.25,
+"tags": [
+"daily_necessity",
+"fragile"
+],
+"scale": 0.564,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Pen_0b34aa1a",
+"replaced": true,
+"ext_cm": [
+16.0,
+2.8,
+2.8
+],
+"faces": 7634,
+"mass": 0.03,
+"tags": [
+"hardware"
+],
+"scale": 0.307,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Hammer_035efce4",
+"replaced": false,
+"ext_cm": [
+12.2,
+23.0,
+3.5
+],
+"faces": 7879,
+"mass": 0.561,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Level_548a913b",
+"replaced": true,
+"ext_cm": [
+0.8,
+20.0,
+2.0
+],
+"faces": 1896,
+"mass": 0.15,
+"tags": [
+"hardware"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Watch_0c8cd630",
+"replaced": false,
+"ext_cm": [
+9.1,
+13.4,
+15.6
+],
+"faces": 75773,
+"mass": 0.2,
+"tags": [
+"daily_necessity"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Perfume_c5d40270",
+"replaced": false,
+"ext_cm": [
+6.1,
+6.1,
+18.0
+],
+"faces": 2776,
+"mass": 0.272,
+"tags": [
+"daily_necessity",
+"flammable_item",
+"fragile",
+"glass"
+],
+"scale": 0.582,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Lemon_1fbade86",
+"replaced": false,
+"ext_cm": [
+10.0,
+7.7,
+7.7
+],
+"faces": 230,
+"mass": 0.106,
+"tags": [
+"edible",
+"kitchen",
+"rollable",
+"soft"
+],
+"scale": 0.315,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Fig_888de04c",
+"replaced": true,
+"ext_cm": [
+5.2,
+5.1,
+6.2
+],
+"faces": 88892,
+"mass": 0.03,
+"tags": [
+"edible",
+"fragile",
+"kitchen",
+"soft"
+],
+"scale": 1.0,
+"shrunk": false
+},
+{
+"seed": 9,
+"id": "Bowl_05485469",
+"replaced": true,
+"ext_cm": [
+8.2,
+8.2,
+2.9
+],
+"faces": 7232,
+"mass": 0.2,
+"tags": [
+"ceramic",
+"fragile",
+"kitchen"
+],
+"scale": 1.0,
+"shrunk": false
+}
+]

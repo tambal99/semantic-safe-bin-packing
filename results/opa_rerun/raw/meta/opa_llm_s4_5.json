@@ -1,0 +1,4510 @@
+{
+  "command": "python experiments/run_benchmark.py --dataset opa --configs DBLF_L2_CTX_LLM,FIRSTFIT_L2_CTX_LLM,HM_L2_CTX_LLM,META_L3_CTX_LLM,META_L4_CTX_LLM,REF5_CTX_LLM --seeds 4,5 --llm live --llm-model gemini-4-neon --out /home/gis_lab/sempack/work/runs_v2/opa_llm_s4_5",
+  "started": "2026-12-24T11:25:23",
+  "dataset": "OPA-Full-Stress",
+  "seeds": [
+    4,
+    5
+  ],
+  "configs": [
+    "DBLF_L2_CTX_LLM",
+    "FIRSTFIT_L2_CTX_LLM",
+    "HM_L2_CTX_LLM",
+    "META_L3_CTX_LLM",
+    "META_L4_CTX_LLM",
+    "REF5_CTX_LLM"
+  ],
+  "container": [
+    0.32,
+    0.32,
+    0.2
+  ],
+  "num_items": 30,
+  "llm_mode": "live",
+  "llm_model": "gemini-4-neon",
+  "llm_temperature": "API default (not set)",
+  "enforce_fit": true,
+  "python": "3.11.15",
+  "platform": "Linux-6.8.0-65-generic-x86_64-with-glibc2.35",
+  "freeze": {
+    "n_objects": 342,
+    "n_uncached_before": 0,
+    "n_uncached_after": 0,
+    "enrich_calls": 0
+  },
+  "protocol": "v2",
+  "stress": "standard",
+  "kitchen_sharp": null,
+  "dataset_variant": "OPA-Full-Stress",
+  "gate_all_side_neighbours": true,
+  "floor_clamp": true,
+  "diagnostics": true,
+  "opa_prep": "v2",
+  "mesh_fix": true,
+  "batch_file": "/home/gis_lab/sempack/work/opa_rerun/fixed_batches_opa_v2.json",
+  "data_root": "/home/gis_lab/sempack/work/data_v2",
+  "class_labels": "gemini-4-neon",
+  "relabel_report": [
+    {
+      "id": "Knife_00613a37",
+      "class": "Knife",
+      "scale": 0.8392070579211276,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 37.9,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 3.5986,
+      "mass_after": 0.35,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Knife_24ade829",
+      "class": "Knife",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 13.7,
+      "max_dim_cm_after": 13.7,
+      "mass_before": 0.4609,
+      "mass_after": 0.35,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Knife_30e088cb",
+      "class": "Knife",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 12.8,
+      "max_dim_cm_after": 12.8,
+      "mass_before": 0.0167,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Knife_7a974cb6",
+      "class": "Knife",
+      "scale": 0.8128329784720011,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 39.2,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 1.666,
+      "mass_after": 0.35,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Knife_94db219c",
+      "class": "Knife",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 1.6354,
+      "mass_after": 0.35,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Fork_1332dcaf",
+      "class": "Fork",
+      "scale": 0.4909588915879974,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 44.8,
+      "max_dim_cm_after": 22.0,
+      "mass_before": 3.726,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Fork_1c5728e9",
+      "class": "Fork",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.0,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.1163,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Fork_2e138fb0",
+      "class": "Fork",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.8,
+      "max_dim_cm_after": 14.8,
+      "mass_before": 0.0162,
+      "mass_after": 0.03,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Fork_39dd6225",
+      "class": "Fork",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.2,
+      "max_dim_cm_after": 11.2,
+      "mass_before": 0.0078,
+      "mass_after": 0.03,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Fork_c18cd11d",
+      "class": "Fork",
+      "scale": 2.024432111997658,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.9,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.1873,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Spoon_02c0dd0a",
+      "class": "Spoon",
+      "scale": 1.7954815680350933,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.8,
+      "max_dim_cm_after": 14.0,
+      "mass_before": 0.0422,
+      "mass_after": 0.1,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Spoon_4c7cd232",
+      "class": "Spoon",
+      "scale": 1.8247904032708588,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.7,
+      "max_dim_cm_after": 14.0,
+      "mass_before": 0.024,
+      "mass_after": 0.1,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Spoon_59086023",
+      "class": "Spoon",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 17.8,
+      "max_dim_cm_after": 17.8,
+      "mass_before": 0.0345,
+      "mass_after": 0.0345,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Spoon_e6823583",
+      "class": "Spoon",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.0,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 0.0969,
+      "mass_after": 0.0969,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Mug_0166cd30",
+      "class": "Mug",
+      "scale": 0.46666666666666673,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 14.0,
+      "mass_before": 5.0,
+      "mass_after": 0.5,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Mug_22eba4ae",
+      "class": "Mug",
+      "scale": 0.2997959331910759,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 46.7,
+      "max_dim_cm_after": 14.0,
+      "mass_before": 5.0,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Mug_56e92fcf",
+      "class": "Mug",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.7,
+      "max_dim_cm_after": 10.7,
+      "mass_before": 0.5279,
+      "mass_after": 0.5,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Mug_8673add9",
+      "class": "Mug",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.7,
+      "max_dim_cm_after": 9.7,
+      "mass_before": 0.2465,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Mug_c363504d",
+      "class": "Mug",
+      "scale": 0.5070151889075217,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 27.6,
+      "max_dim_cm_after": 14.0,
+      "mass_before": 5.0,
+      "mass_after": 0.5,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Bowl_05485469",
+      "class": "Bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.2,
+      "max_dim_cm_after": 8.2,
+      "mass_before": 0.0273,
+      "mass_after": 0.2,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Bowl_098db6ac",
+      "class": "Bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.2,
+      "max_dim_cm_after": 8.2,
+      "mass_before": 0.0268,
+      "mass_after": 0.2,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Bowl_0d82cbd4",
+      "class": "Bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 31.0,
+      "max_dim_cm_after": 31.0,
+      "mass_before": 1.539,
+      "mass_after": 1.0,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Bowl_37823374",
+      "class": "Bowl",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.0,
+      "max_dim_cm_after": 10.0,
+      "mass_before": 0.0494,
+      "mass_after": 0.2,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Bowl_4de5e01d",
+      "class": "Bowl",
+      "scale": 0.5960921518443422,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 47.0,
+      "max_dim_cm_after": 28.0,
+      "mass_before": 5.0,
+      "mass_after": 1.0,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Plate_0287751e",
+      "class": "Plate",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 27.2,
+      "max_dim_cm_after": 27.2,
+      "mass_before": 0.3676,
+      "mass_after": 0.3676,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Plate_052d76ff",
+      "class": "Plate",
+      "scale": 0.8064492230669704,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 39.5,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 5.0,
+      "mass_after": 0.8,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Plate_351d724e",
+      "class": "Plate",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 29.8,
+      "max_dim_cm_after": 29.8,
+      "mass_before": 3.642,
+      "mass_after": 0.8,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Plate_d2219bd6",
+      "class": "Plate",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 25.7,
+      "max_dim_cm_after": 25.7,
+      "mass_before": 0.0644,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Plate_d5f9587e",
+      "class": "Plate",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 19.9,
+      "max_dim_cm_after": 19.9,
+      "mass_before": 0.9382,
+      "mass_after": 0.8,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Cup_0ccda97a",
+      "class": "Cup",
+      "scale": 0.5991093041974498,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 23.4,
+      "max_dim_cm_after": 14.0,
+      "mass_before": 1.1807,
+      "mass_after": 0.2539,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Cup_1a9951a5",
+      "class": "Cup",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 12.0,
+      "max_dim_cm_after": 12.0,
+      "mass_before": 0.1239,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Cup_609aed8d",
+      "class": "Cup",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.0,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 2.1161,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Cup_89938b8e",
+      "class": "Cup",
+      "scale": 0.612616397115452,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 22.9,
+      "max_dim_cm_after": 14.0,
+      "mass_before": 0.3573,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Cup_b829b92c",
+      "class": "Cup",
+      "scale": 0.620398498795164,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 22.6,
+      "max_dim_cm_after": 14.0,
+      "mass_before": 4.1648,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Wine_Glass_018dab01",
+      "class": "Wine Glass",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 0.5713,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Wine_Glass_03673365",
+      "class": "Wine Glass",
+      "scale": 0.6179627853778882,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 42.1,
+      "max_dim_cm_after": 26.0,
+      "mass_before": 5.0,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Wine_Glass_0772bd24",
+      "class": "Wine Glass",
+      "scale": 0.444484486038315,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 58.5,
+      "max_dim_cm_after": 26.0,
+      "mass_before": 3.808,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Wine_Glass_6a035d21",
+      "class": "Wine Glass",
+      "scale": 2.5070014980726727,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.2,
+      "max_dim_cm_after": 18.0,
+      "mass_before": 0.036,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Wine_Glass_851aaf35",
+      "class": "Wine Glass",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 24.0,
+      "max_dim_cm_after": 24.0,
+      "mass_before": 4.2649,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Bottle_06db9266",
+      "class": "Bottle",
+      "scale": 2.867893360253292,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 5.2,
+      "max_dim_cm_after": 15.0,
+      "mass_before": 0.0144,
+      "mass_after": 0.3406,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Bottle_0e8acc8a",
+      "class": "Bottle",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.1,
+      "max_dim_cm_after": 10.1,
+      "mass_before": 0.0857,
+      "mass_after": 0.2,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Bottle_26733e51",
+      "class": "Bottle",
+      "scale": 0.890005968127332,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 35.8,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 2.1321,
+      "mass_after": 1.2,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Bottle_c3de7f8b",
+      "class": "Bottle",
+      "scale": 0.6720534934317852,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 47.4,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 3.159,
+      "mass_after": 0.9589,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Bottle_efbc8da1",
+      "class": "Bottle",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 21.1,
+      "max_dim_cm_after": 21.1,
+      "mass_before": 0.5539,
+      "mass_after": 0.5539,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Candle_04e4354b",
+      "class": "Candle",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.1,
+      "max_dim_cm_after": 14.1,
+      "mass_before": 0.0518,
+      "mass_after": 0.1,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Candle_30256f20",
+      "class": "Candle",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.3,
+      "max_dim_cm_after": 10.3,
+      "mass_before": 0.0272,
+      "mass_after": 0.1,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Candle_497251bd",
+      "class": "Candle",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.0,
+      "max_dim_cm_after": 11.0,
+      "mass_before": 0.0749,
+      "mass_after": 0.1,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Candle_847d5c24",
+      "class": "Candle",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 17.5,
+      "max_dim_cm_after": 17.5,
+      "mass_before": 0.3495,
+      "mass_after": 0.3495,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Candle_fa6c8234",
+      "class": "Candle",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.7,
+      "max_dim_cm_after": 15.7,
+      "mass_before": 0.0268,
+      "mass_after": 0.1,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Fig_1d4afb66",
+      "class": "Fig",
+      "scale": 0.21568193791330437,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 32.5,
+      "max_dim_cm_after": 7.0,
+      "mass_before": 3.6916,
+      "mass_after": 0.037,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Fig_39f4611d",
+      "class": "Fig",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.4,
+      "max_dim_cm_after": 7.4,
+      "mass_before": 0.06,
+      "mass_after": 0.06,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Fig_888de04c",
+      "class": "Fig",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.2,
+      "max_dim_cm_after": 6.2,
+      "mass_before": 0.026,
+      "mass_after": 0.03,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Fig_8ec6c29f",
+      "class": "Fig",
+      "scale": 0.23333333333333336,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 7.0,
+      "mass_before": 0.053,
+      "mass_after": 0.03,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Fig_f7fadf43",
+      "class": "Fig",
+      "scale": 0.6451000504099611,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.9,
+      "max_dim_cm_after": 7.0,
+      "mass_before": 0.1643,
+      "mass_after": 0.0441,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Apple_0176be07",
+      "class": "Apple",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.3,
+      "max_dim_cm_after": 7.3,
+      "mass_before": 0.0549,
+      "mass_after": 0.14,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Apple_03e4ffa8",
+      "class": "Apple",
+      "scale": 0.4735202492211838,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.1,
+      "max_dim_cm_after": 9.5,
+      "mass_before": 1.5726,
+      "mass_after": 0.167,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Apple_3ce1f250",
+      "class": "Apple",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.6,
+      "max_dim_cm_after": 9.6,
+      "mass_before": 0.0146,
+      "mass_after": 0.14,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Apple_4e05c41f",
+      "class": "Apple",
+      "scale": 0.4747943191009654,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.0,
+      "max_dim_cm_after": 9.5,
+      "mass_before": 1.0697,
+      "mass_after": 0.14,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Apple_5948de67",
+      "class": "Apple",
+      "scale": 0.4277847356589783,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 22.2,
+      "max_dim_cm_after": 9.5,
+      "mass_before": 1.9489,
+      "mass_after": 0.1526,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Banana_0238adfc",
+      "class": "Banana",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.7,
+      "max_dim_cm_after": 10.7,
+      "mass_before": 0.0084,
+      "mass_after": 0.1,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Banana_028021b9",
+      "class": "Banana",
+      "scale": 0.5563810648855391,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 39.5,
+      "max_dim_cm_after": 22.0,
+      "mass_before": 1.1007,
+      "mass_after": 0.18,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Banana_03c53bd7",
+      "class": "Banana",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.4,
+      "max_dim_cm_after": 30.4,
+      "mass_before": 0.3523,
+      "mass_after": 0.18,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Banana_49a9b8df",
+      "class": "Banana",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 22.6,
+      "max_dim_cm_after": 22.6,
+      "mass_before": 0.1722,
+      "mass_after": 0.1722,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Banana_ade2b59f",
+      "class": "Banana",
+      "scale": 1.5788593885590718,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.1,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.0066,
+      "mass_after": 0.1,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Orange_0318b84b",
+      "class": "Orange",
+      "scale": 0.33333333333333337,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 10.0,
+      "mass_before": 3.5664,
+      "mass_after": 0.1321,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Orange_0896dc31",
+      "class": "Orange",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 12.8,
+      "max_dim_cm_after": 12.8,
+      "mass_before": 0.411,
+      "mass_after": 0.28,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Orange_68524112",
+      "class": "Orange",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.8,
+      "max_dim_cm_after": 11.8,
+      "mass_before": 0.1098,
+      "mass_after": 0.13,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Orange_c9925caf",
+      "class": "Orange",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.3,
+      "max_dim_cm_after": 14.3,
+      "mass_before": 0.0598,
+      "mass_after": 0.13,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Orange_d4b6090d",
+      "class": "Orange",
+      "scale": 0.5,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.0,
+      "max_dim_cm_after": 10.0,
+      "mass_before": 1.3148,
+      "mass_after": 0.1643,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Strawberry_00380c3f",
+      "class": "Strawberry",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.3,
+      "max_dim_cm_after": 6.3,
+      "mass_before": 0.0179,
+      "mass_after": 0.0179,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Strawberry_06c6f236",
+      "class": "Strawberry",
+      "scale": 0.4685610846899455,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.7,
+      "max_dim_cm_after": 5.5,
+      "mass_before": 0.0572,
+      "mass_after": 0.01,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Strawberry_088819f8",
+      "class": "Strawberry",
+      "scale": 0.3415959599259495,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.1,
+      "max_dim_cm_after": 5.5,
+      "mass_before": 0.5697,
+      "mass_after": 0.0227,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Strawberry_0b9867d9",
+      "class": "Strawberry",
+      "scale": 0.4116242693669218,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 13.4,
+      "max_dim_cm_after": 5.5,
+      "mass_before": 0.2294,
+      "mass_after": 0.016,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Strawberry_b2304708",
+      "class": "Strawberry",
+      "scale": 0.1818362031384135,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.2,
+      "max_dim_cm_after": 5.5,
+      "mass_before": 2.0054,
+      "mass_after": 0.0121,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Lemon_1fbade86",
+      "class": "Lemon",
+      "scale": 0.3148530642145659,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 31.8,
+      "max_dim_cm_after": 10.0,
+      "mass_before": 3.3961,
+      "mass_after": 0.106,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Lemon_558bab97",
+      "class": "Lemon",
+      "scale": 0.2413844401803615,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 41.4,
+      "max_dim_cm_after": 10.0,
+      "mass_before": 3.0765,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Lemon_59138070",
+      "class": "Lemon",
+      "scale": 0.32516842993041434,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.8,
+      "max_dim_cm_after": 10.0,
+      "mass_before": 2.2469,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Lemon_5afaf3ae",
+      "class": "Lemon",
+      "scale": 0.18286517805756108,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 54.7,
+      "max_dim_cm_after": 10.0,
+      "mass_before": 5.0,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Lemon_b2e5732d",
+      "class": "Lemon",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 5.8,
+      "max_dim_cm_after": 5.8,
+      "mass_before": 0.0179,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Tomato_017eaa0c",
+      "class": "Tomato",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.3,
+      "max_dim_cm_after": 11.3,
+      "mass_before": 0.2824,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "rollable"
+      ]
+    },
+    {
+      "id": "Tomato_2cdcce5c",
+      "class": "Tomato",
+      "scale": 0.3,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 9.0,
+      "mass_before": 3.897,
+      "mass_after": 0.1052,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "rollable"
+      ]
+    },
+    {
+      "id": "Tomato_3ea78222",
+      "class": "Tomato",
+      "scale": 0.44999999999999996,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.0,
+      "max_dim_cm_after": 9.0,
+      "mass_before": 1.4479,
+      "mass_after": 0.1319,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "rollable"
+      ]
+    },
+    {
+      "id": "Tomato_526463de",
+      "class": "Tomato",
+      "scale": 0.3,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 9.0,
+      "mass_before": 4.0375,
+      "mass_after": 0.109,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "rollable"
+      ]
+    },
+    {
+      "id": "Tomato_534da3d3",
+      "class": "Tomato",
+      "scale": 0.3350275926864072,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 26.9,
+      "max_dim_cm_after": 9.0,
+      "mass_before": 3.9892,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "rollable"
+      ]
+    },
+    {
+      "id": "Bread_0222b2e4",
+      "class": "Bread",
+      "scale": 1.645546624259833,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.1,
+      "max_dim_cm_after": 15.0,
+      "mass_before": 0.005,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Bread_03cc1e92",
+      "class": "Bread",
+      "scale": 0.8748887395142153,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 36.4,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 0.5119,
+      "mass_after": 0.3428,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Bread_3dc1e779",
+      "class": "Bread",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 12.8,
+      "max_dim_cm_after": 12.8,
+      "mass_before": 0.0121,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Bread_c2f9b76e",
+      "class": "Bread",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 13.1,
+      "max_dim_cm_after": 13.1,
+      "mass_before": 0.0693,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Bread_c32ef4a9",
+      "class": "Bread",
+      "scale": 0.5394604839434941,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 59.0,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 3.1908,
+      "mass_after": 0.5009,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Cookie_00880e30",
+      "class": "Cookie",
+      "scale": 0.6112357352860278,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 19.6,
+      "max_dim_cm_after": 12.0,
+      "mass_before": 0.417,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Cookie_04441342",
+      "class": "Cookie",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.0,
+      "max_dim_cm_after": 11.0,
+      "mass_before": 0.005,
+      "mass_after": 0.015,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Cookie_196aa60c",
+      "class": "Cookie",
+      "scale": 0.4380705184016997,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 27.4,
+      "max_dim_cm_after": 12.0,
+      "mass_before": 0.3191,
+      "mass_after": 0.0268,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Cookie_56cd6b67",
+      "class": "Cookie",
+      "scale": 0.27161057055829235,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 44.2,
+      "max_dim_cm_after": 12.0,
+      "mass_before": 4.7508,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Cookie_e5c60c13",
+      "class": "Cookie",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.0,
+      "max_dim_cm_after": 8.0,
+      "mass_before": 0.005,
+      "mass_after": 0.015,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Doughnut_033e55f0",
+      "class": "Doughnut",
+      "scale": 0.4190801170476797,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 28.6,
+      "max_dim_cm_after": 12.0,
+      "mass_before": 0.8668,
+      "mass_after": 0.0638,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Doughnut_1df7f3b3",
+      "class": "Doughnut",
+      "scale": 0.5198601073779716,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 23.1,
+      "max_dim_cm_after": 12.0,
+      "mass_before": 0.8565,
+      "mass_after": 0.1,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Doughnut_309c1d95",
+      "class": "Doughnut",
+      "scale": 0.3630142781683425,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 33.1,
+      "max_dim_cm_after": 12.0,
+      "mass_before": 1.445,
+      "mass_after": 0.0691,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Doughnut_33d98be6",
+      "class": "Doughnut",
+      "scale": 0.44465100954121023,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 27.0,
+      "max_dim_cm_after": 12.0,
+      "mass_before": 1.1514,
+      "mass_after": 0.1,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Doughnut_b4d50597",
+      "class": "Doughnut",
+      "scale": 0.6,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.0,
+      "max_dim_cm_after": 12.0,
+      "mass_before": 0.3426,
+      "mass_after": 0.074,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Cake_0002c6ea",
+      "class": "Cake",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 28.3,
+      "max_dim_cm_after": 28.3,
+      "mass_before": 1.0189,
+      "mass_after": 1.0189,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Cake_01e6aa06",
+      "class": "Cake",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 23.5,
+      "max_dim_cm_after": 23.5,
+      "mass_before": 0.8564,
+      "mass_after": 0.8564,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Cake_03e84c43",
+      "class": "Cake",
+      "scale": 0.5808394764529806,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 51.6,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 5.0,
+      "mass_after": 0.9798,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Cake_71ac952c",
+      "class": "Cake",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 31.1,
+      "max_dim_cm_after": 31.1,
+      "mass_before": 0.4339,
+      "mass_after": 0.4339,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Cake_b51c7c04",
+      "class": "Cake",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.8,
+      "max_dim_cm_after": 16.8,
+      "mass_before": 0.2799,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Vase_017e924d",
+      "class": "Vase",
+      "scale": 0.4277913741867073,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 56.7,
+      "max_dim_cm_after": 24.3,
+      "mass_before": 5.0,
+      "mass_after": 0.3914,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Vase_04bef8e5",
+      "class": "Vase",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.1,
+      "max_dim_cm_after": 11.1,
+      "mass_before": 0.0674,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Vase_057589dc",
+      "class": "Vase",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.1,
+      "max_dim_cm_after": 10.1,
+      "mass_before": 0.1409,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Vase_2509e000",
+      "class": "Vase",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 23.2,
+      "max_dim_cm_after": 23.2,
+      "mass_before": 1.094,
+      "mass_after": 1.094,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Vase_5ae05087",
+      "class": "Vase",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 25.5,
+      "max_dim_cm_after": 25.5,
+      "mass_before": 3.9584,
+      "mass_after": 2.0,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Pot_01146261",
+      "class": "Pot",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 25.1,
+      "max_dim_cm_after": 25.1,
+      "mass_before": 5.0,
+      "mass_after": 3.0,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pot_057934f9",
+      "class": "Pot",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 18.8,
+      "max_dim_cm_after": 18.8,
+      "mass_before": 3.8704,
+      "mass_after": 3.0,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pot_05ab63c3",
+      "class": "Pot",
+      "scale": 2.478465917720164,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.3,
+      "max_dim_cm_after": 18.0,
+      "mass_before": 0.9727,
+      "mass_after": 3.0,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pot_16ebf152",
+      "class": "Pot",
+      "scale": 0.7261581392164842,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 28.8,
+      "max_dim_cm_after": 20.9,
+      "mass_before": 5.0,
+      "mass_after": 1.9145,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pot_a27b5683",
+      "class": "Pot",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.0,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 3.8262,
+      "mass_after": 3.0,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pan_09c0e858",
+      "class": "Pan",
+      "scale": 0.6942000566392246,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 45.9,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 5.0,
+      "mass_after": 1.6727,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pan_11931f4d",
+      "class": "Pan",
+      "scale": 0.8823614097463855,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 36.1,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 2.3668,
+      "mass_after": 1.6259,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pan_127e4346",
+      "class": "Pan",
+      "scale": 0.6509752863079882,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 48.9,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 5.0,
+      "mass_after": 1.3793,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pan_47c4277a",
+      "class": "Pan",
+      "scale": 1.6923743978954986,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.8,
+      "max_dim_cm_after": 25.0,
+      "mass_before": 1.1816,
+      "mass_after": 2.5,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pan_ad932414",
+      "class": "Pan",
+      "scale": 1.5746898711286408,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.9,
+      "max_dim_cm_after": 25.0,
+      "mass_before": 0.0985,
+      "mass_after": 0.6,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Spatula_5c63082a",
+      "class": "Spatula",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.0,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 0.0395,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Spatula_7e5d8eb8",
+      "class": "Spatula",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.2,
+      "max_dim_cm_after": 30.2,
+      "mass_before": 0.0939,
+      "mass_after": 0.0939,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Spatula_80870db1",
+      "class": "Spatula",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 0.0896,
+      "mass_after": 0.0896,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Spatula_947753ce",
+      "class": "Spatula",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 22.5,
+      "max_dim_cm_after": 22.5,
+      "mass_before": 0.1414,
+      "mass_after": 0.1414,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Spatula_c23d1553",
+      "class": "Spatula",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 18.3,
+      "max_dim_cm_after": 18.3,
+      "mass_before": 0.1249,
+      "mass_after": 0.1249,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Cutting_Board_8c8e0a8d",
+      "class": "Cutting Board",
+      "scale": 3.1738370204221176,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.9,
+      "max_dim_cm_after": 25.0,
+      "mass_before": 0.0139,
+      "mass_after": 0.4452,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Cutting_Board_8e7de830",
+      "class": "Cutting Board",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 21.0,
+      "max_dim_cm_after": 21.0,
+      "mass_before": 0.0518,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Cutting_Board_a0216d3d",
+      "class": "Cutting Board",
+      "scale": 2.5247858224186843,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.9,
+      "max_dim_cm_after": 25.0,
+      "mass_before": 0.005,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Cutting_Board_c1e6ac57",
+      "class": "Cutting Board",
+      "scale": 3.298739235059317,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.6,
+      "max_dim_cm_after": 25.0,
+      "mass_before": 0.005,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Cutting_Board_ce34c8bf",
+      "class": "Cutting Board",
+      "scale": 0.5322364893213116,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 59.8,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 1.246,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pitcher_04eebb05",
+      "class": "Pitcher",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.0,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 2.0918,
+      "mass_after": 1.5,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Pitcher_0e4c1aab",
+      "class": "Pitcher",
+      "scale": 2.6546804892930096,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.8,
+      "max_dim_cm_after": 18.0,
+      "mass_before": 0.0705,
+      "mass_after": 1.3198,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Pitcher_7b911df6",
+      "class": "Pitcher",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 23.9,
+      "max_dim_cm_after": 23.9,
+      "mass_before": 2.2127,
+      "mass_after": 1.5,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Pitcher_ccf51a37",
+      "class": "Pitcher",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 17.8,
+      "max_dim_cm_after": 17.8,
+      "mass_before": 2.8053,
+      "mass_after": 1.5,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Pitcher_dd1436c8",
+      "class": "Pitcher",
+      "scale": 0.48818796952458715,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 57.4,
+      "max_dim_cm_after": 28.0,
+      "mass_before": 1.6109,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Teapot_00f5c2a1",
+      "class": "Teapot",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 25.0,
+      "max_dim_cm_after": 25.0,
+      "mass_before": 2.5159,
+      "mass_after": 1.2,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Teapot_15141904",
+      "class": "Teapot",
+      "scale": 0.4659985167984131,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 55.8,
+      "max_dim_cm_after": 26.0,
+      "mass_before": 5.0,
+      "mass_after": 0.506,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Teapot_3abee9e4",
+      "class": "Teapot",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 22.2,
+      "max_dim_cm_after": 22.2,
+      "mass_before": 1.7692,
+      "mass_after": 1.2,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Teapot_73d7b6f9",
+      "class": "Teapot",
+      "scale": 0.5551908497373189,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 46.8,
+      "max_dim_cm_after": 26.0,
+      "mass_before": 5.0,
+      "mass_after": 0.8557,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Teapot_ae49e732",
+      "class": "Teapot",
+      "scale": 1.553677378270931,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.7,
+      "max_dim_cm_after": 15.0,
+      "mass_before": 0.3052,
+      "mass_after": 1.1447,
+      "label_corrected": false,
+      "tags": [
+        "ceramic",
+        "fragile"
+      ]
+    },
+    {
+      "id": "Colander_0f77425d",
+      "class": "Colander",
+      "scale": 2.6827420145165854,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.5,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 0.474,
+      "mass_after": 0.7,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Colander_477068da",
+      "class": "Colander",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 29.3,
+      "max_dim_cm_after": 29.3,
+      "mass_before": 5.0,
+      "mass_after": 0.7,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Colander_72b6d65d",
+      "class": "Colander",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 18.2,
+      "max_dim_cm_after": 18.2,
+      "mass_before": 2.5275,
+      "mass_after": 0.7,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Colander_7f3cd0e0",
+      "class": "Colander",
+      "scale": 1.6870890198426132,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.9,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 0.0078,
+      "mass_after": 0.2,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Drill_023c84c3",
+      "class": "Drill",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.6,
+      "max_dim_cm_after": 15.6,
+      "mass_before": 4.8692,
+      "mass_after": 2.5,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Drill_032b4472",
+      "class": "Drill",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 25.5,
+      "max_dim_cm_after": 25.5,
+      "mass_before": 5.0,
+      "mass_after": 2.5,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Drill_2b82c720",
+      "class": "Drill",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 24.5,
+      "max_dim_cm_after": 24.5,
+      "mass_before": 5.0,
+      "mass_after": 2.5,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Drill_3a39f00e",
+      "class": "Drill",
+      "scale": 1.7394438708037727,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.3,
+      "max_dim_cm_after": 18.0,
+      "mass_before": 0.8698,
+      "mass_after": 2.5,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Drill_e8695a56",
+      "class": "Drill",
+      "scale": 0.6371181580222324,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 43.9,
+      "max_dim_cm_after": 28.0,
+      "mass_before": 5.0,
+      "mass_after": 1.2931,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Hammer_035efce4",
+      "class": "Hammer",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 23.0,
+      "max_dim_cm_after": 23.0,
+      "mass_before": 0.5614,
+      "mass_after": 0.5614,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Hammer_3812462c",
+      "class": "Hammer",
+      "scale": 0.578315623416341,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 55.1,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 2.4126,
+      "mass_after": 0.4666,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Hammer_4dfd32bb",
+      "class": "Hammer",
+      "scale": 2.627412868186169,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.7,
+      "max_dim_cm_after": 28.0,
+      "mass_before": 0.0182,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Hammer_93ac3e24",
+      "class": "Hammer",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.0,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 0.0788,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Hammer_976b4290",
+      "class": "Hammer",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 1.6772,
+      "mass_after": 1.2,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Screwdriver_0a154cfc",
+      "class": "Screwdriver",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 17.0,
+      "max_dim_cm_after": 17.0,
+      "mass_before": 0.0342,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Screwdriver_2f28edff",
+      "class": "Screwdriver",
+      "scale": 0.6445426956683379,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 46.5,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 0.1974,
+      "mass_after": 0.0528,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Screwdriver_4f129c89",
+      "class": "Screwdriver",
+      "scale": 0.6282719881583295,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 47.8,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 2.056,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Screwdriver_5cef5d36",
+      "class": "Screwdriver",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 24.2,
+      "max_dim_cm_after": 24.2,
+      "mass_before": 0.2142,
+      "mass_after": 0.2142,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Screwdriver_fe627250",
+      "class": "Screwdriver",
+      "scale": 3.839193093752327,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 3.9,
+      "max_dim_cm_after": 15.0,
+      "mass_before": 0.005,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Scissors_001d8f96",
+      "class": "Scissors",
+      "scale": 0.5797856750358806,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 43.1,
+      "max_dim_cm_after": 25.0,
+      "mass_before": 5.0,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Scissors_0d26e1fd",
+      "class": "Scissors",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.2,
+      "max_dim_cm_after": 14.2,
+      "mass_before": 0.0211,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Scissors_23ea6a70",
+      "class": "Scissors",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.3,
+      "max_dim_cm_after": 10.3,
+      "mass_before": 0.0294,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Scissors_3596c955",
+      "class": "Scissors",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 12.0,
+      "max_dim_cm_after": 12.0,
+      "mass_before": 0.1043,
+      "mass_after": 0.1043,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Scissors_7c483413",
+      "class": "Scissors",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 17.4,
+      "max_dim_cm_after": 17.4,
+      "mass_before": 0.2597,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Wrench_04ac24f0",
+      "class": "Wrench",
+      "scale": 0.8994858466580032,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 35.4,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 2.0566,
+      "mass_after": 1.2,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Wrench_242d37a1",
+      "class": "Wrench",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.0,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 0.1408,
+      "mass_after": 0.1408,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Wrench_35dda11c",
+      "class": "Wrench",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 18.0,
+      "max_dim_cm_after": 18.0,
+      "mass_before": 0.4086,
+      "mass_after": 0.4086,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Wrench_4b3176e4",
+      "class": "Wrench",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.3,
+      "max_dim_cm_after": 20.3,
+      "mass_before": 0.1368,
+      "mass_after": 0.1368,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Wrench_c871c724",
+      "class": "Wrench",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 13.7,
+      "max_dim_cm_after": 13.7,
+      "mass_before": 0.6287,
+      "mass_after": 0.6287,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pliers_00794185",
+      "class": "Pliers",
+      "scale": 0.5397687121295573,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 46.3,
+      "max_dim_cm_after": 25.0,
+      "mass_before": 2.7651,
+      "mass_after": 0.4349,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pliers_0e6bc800",
+      "class": "Pliers",
+      "scale": 0.5831710912479409,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 42.9,
+      "max_dim_cm_after": 25.0,
+      "mass_before": 5.0,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pliers_3a5c7feb",
+      "class": "Pliers",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 1.3498,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pliers_c98bd768",
+      "class": "Pliers",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 31.3,
+      "max_dim_cm_after": 31.3,
+      "mass_before": 0.2111,
+      "mass_after": 0.2111,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pliers_e3757fce",
+      "class": "Pliers",
+      "scale": 0.5328200415015661,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 46.9,
+      "max_dim_cm_after": 25.0,
+      "mass_before": 5.0,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Saw_00602ef5",
+      "class": "Saw",
+      "scale": 3.4219465400698534,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.8,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 0.005,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Saw_04ad5288",
+      "class": "Saw",
+      "scale": 2.1714992175364483,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 13.8,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 0.0058,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Saw_0c82ef44",
+      "class": "Saw",
+      "scale": 1.6371748713958207,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 18.3,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 0.0993,
+      "mass_after": 0.4357,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Saw_a1274c87",
+      "class": "Saw",
+      "scale": 1.728590840646569,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 17.4,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 0.0124,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Saw_ed90d51a",
+      "class": "Saw",
+      "scale": 3.192216100261123,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.4,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 0.0154,
+      "mass_after": 0.5002,
+      "label_corrected": false,
+      "tags": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "Ruler_0087a622",
+      "class": "Ruler",
+      "scale": 2.448459918711131,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.1,
+      "max_dim_cm_after": 15.0,
+      "mass_before": 0.005,
+      "mass_after": 0.0734,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Ruler_5657ebac",
+      "class": "Ruler",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 17.6,
+      "max_dim_cm_after": 17.6,
+      "mass_before": 0.005,
+      "mass_after": 0.02,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Ruler_6ef95979",
+      "class": "Ruler",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.5,
+      "max_dim_cm_after": 15.5,
+      "mass_before": 0.005,
+      "mass_after": 0.02,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Ruler_de691d14",
+      "class": "Ruler",
+      "scale": 1.5658554978439214,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.6,
+      "max_dim_cm_after": 15.0,
+      "mass_before": 0.005,
+      "mass_after": 0.02,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Ruler_e1684983",
+      "class": "Ruler",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 0.078,
+      "mass_after": 0.078,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Stapler_0adcf177",
+      "class": "Stapler",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 1.3302,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Stapler_36c8998a",
+      "class": "Stapler",
+      "scale": 0.35171081548918254,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 56.9,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 5.0,
+      "mass_after": 0.2175,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Stapler_eb02cd20",
+      "class": "Stapler",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.0,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 0.4292,
+      "mass_after": 0.4292,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Stapler_f4895029",
+      "class": "Stapler",
+      "scale": 1.5044383187059303,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.6,
+      "max_dim_cm_after": 10.0,
+      "mass_before": 0.0345,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Stapler_fa49952c",
+      "class": "Stapler",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.7,
+      "max_dim_cm_after": 7.7,
+      "mass_before": 0.0166,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Tape_7a5b5943",
+      "class": "Tape",
+      "scale": 0.5853332067812923,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 22.2,
+      "max_dim_cm_after": 13.0,
+      "mass_before": 0.7223,
+      "mass_after": 0.1449,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Tape_82a1431a",
+      "class": "Tape",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.0,
+      "max_dim_cm_after": 11.0,
+      "mass_before": 0.0533,
+      "mass_after": 0.0533,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Tape_9b8f2241",
+      "class": "Tape",
+      "scale": 0.22077050332176396,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 58.9,
+      "max_dim_cm_after": 13.0,
+      "mass_before": 5.0,
+      "mass_after": 0.0538,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Tape_d3eaa3c2",
+      "class": "Tape",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.8,
+      "max_dim_cm_after": 11.8,
+      "mass_before": 0.1255,
+      "mass_after": 0.1255,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Tape_d595b87c",
+      "class": "Tape",
+      "scale": 0.34419865218691775,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 37.8,
+      "max_dim_cm_after": 13.0,
+      "mass_before": 1.8611,
+      "mass_after": 0.0759,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pen_03166e7f",
+      "class": "Pen",
+      "scale": 0.5815728426709881,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 27.5,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.0857,
+      "mass_after": 0.0169,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pen_0b34aa1a",
+      "class": "Pen",
+      "scale": 0.30682237186119754,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 52.1,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 1.0398,
+      "mass_after": 0.03,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pen_0e8155b9",
+      "class": "Pen",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.3,
+      "max_dim_cm_after": 10.3,
+      "mass_before": 0.005,
+      "mass_after": 0.008,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pen_18e3dd35",
+      "class": "Pen",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.2,
+      "max_dim_cm_after": 10.2,
+      "mass_before": 0.005,
+      "mass_after": 0.008,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pen_392270b6",
+      "class": "Pen",
+      "scale": 1.5532399270598531,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.4,
+      "max_dim_cm_after": 13.0,
+      "mass_before": 0.0056,
+      "mass_after": 0.0211,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pencil_01e28cab",
+      "class": "Pencil",
+      "scale": 0.6333333333333334,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 19.0,
+      "mass_before": 1.4264,
+      "mass_after": 0.015,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pencil_04f0887d",
+      "class": "Pencil",
+      "scale": 0.49982849305997346,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 38.0,
+      "max_dim_cm_after": 19.0,
+      "mass_before": 0.0194,
+      "mass_after": 0.005,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pencil_44b6c784",
+      "class": "Pencil",
+      "scale": 1.7966009080790961,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.8,
+      "max_dim_cm_after": 14.0,
+      "mass_before": 0.005,
+      "mass_after": 0.015,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pencil_5ada8b1b",
+      "class": "Pencil",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.5,
+      "max_dim_cm_after": 9.5,
+      "mass_before": 0.005,
+      "mass_after": 0.005,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pencil_e642950d",
+      "class": "Pencil",
+      "scale": 0.6333625313460284,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 19.0,
+      "mass_before": 0.0077,
+      "mass_after": 0.005,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Eraser_4e08ec17",
+      "class": "Eraser",
+      "scale": 0.3284378267663129,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 21.3,
+      "max_dim_cm_after": 7.0,
+      "mass_before": 0.4326,
+      "mass_after": 0.0153,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Eraser_5d9c4951",
+      "class": "Eraser",
+      "scale": 0.30746255545306805,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 22.8,
+      "max_dim_cm_after": 7.0,
+      "mass_before": 0.3808,
+      "mass_after": 0.0111,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Eraser_92b7fe4f",
+      "class": "Eraser",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.9,
+      "max_dim_cm_after": 6.9,
+      "mass_before": 0.005,
+      "mass_after": 0.01,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Eraser_93b0b1db",
+      "class": "Eraser",
+      "scale": 0.1406114234648808,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 49.8,
+      "max_dim_cm_after": 7.0,
+      "mass_before": 3.6479,
+      "mass_after": 0.0101,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Eraser_c4e7f8a9",
+      "class": "Eraser",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.2,
+      "max_dim_cm_after": 7.2,
+      "mass_before": 0.0126,
+      "mass_after": 0.0126,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Notebook_00642d46",
+      "class": "Notebook",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.1,
+      "max_dim_cm_after": 30.1,
+      "mass_before": 0.3622,
+      "mass_after": 0.3622,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Notebook_79f30cb4",
+      "class": "Notebook",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.3,
+      "max_dim_cm_after": 20.3,
+      "mass_before": 0.1474,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Notebook_e35406e6",
+      "class": "Notebook",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 27.4,
+      "max_dim_cm_after": 27.4,
+      "mass_before": 0.1886,
+      "mass_after": 0.1886,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Notebook_f4299cc4",
+      "class": "Notebook",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.5,
+      "max_dim_cm_after": 30.5,
+      "mass_before": 0.2,
+      "mass_after": 0.2,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Notebook_fccc83cc",
+      "class": "Notebook",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 18.0,
+      "max_dim_cm_after": 18.0,
+      "mass_before": 0.0483,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Book_0283a4e6",
+      "class": "Book",
+      "scale": 0.8638294427366812,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 36.9,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 0.6427,
+      "mass_after": 0.4143,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Book_045b91b6",
+      "class": "Book",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 1.194,
+      "mass_after": 1.194,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Book_0574df9d",
+      "class": "Book",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.0,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.0589,
+      "mass_after": 0.2,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Book_0d308660",
+      "class": "Book",
+      "scale": 2.194599529477861,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.8,
+      "max_dim_cm_after": 15.0,
+      "mass_before": 0.005,
+      "mass_after": 0.2,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Book_a98eb89f",
+      "class": "Book",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 25.4,
+      "max_dim_cm_after": 25.4,
+      "mass_before": 0.3531,
+      "mass_after": 0.3531,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Soccer_Ball_00ad7478",
+      "class": "Soccer Ball",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 17.2,
+      "max_dim_cm_after": 17.2,
+      "mass_before": 0.5257,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Soccer_Ball_0a96f1f1",
+      "class": "Soccer Ball",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.0,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 0.8194,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Soccer_Ball_2f77a26a",
+      "class": "Soccer Ball",
+      "scale": 1.5494229910045925,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 12.9,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 0.2221,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Soccer_Ball_607bca1f",
+      "class": "Soccer Ball",
+      "scale": 2.303877794949347,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.7,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 0.0657,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Soccer_Ball_e393be9a",
+      "class": "Soccer Ball",
+      "scale": 0.6758212943750544,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 29.5,
+      "max_dim_cm_after": 19.9,
+      "mass_before": 2.6759,
+      "mass_after": 0.45,
+      "label_corrected": false,
+      "tags": [
+        "rollable"
+      ]
+    },
+    {
+      "id": "Tape_Measure_11307d06",
+      "class": "Tape Measure",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.3,
+      "max_dim_cm_after": 7.3,
+      "mass_before": 0.1115,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Tape_Measure_5737180a",
+      "class": "Tape Measure",
+      "scale": 0.33333333333333337,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 10.0,
+      "mass_before": 5.0,
+      "mass_after": 0.1852,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Tape_Measure_95882cad",
+      "class": "Tape Measure",
+      "scale": 0.47754581944689783,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.9,
+      "max_dim_cm_after": 10.0,
+      "mass_before": 0.9342,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Tape_Measure_d1d1c4b2",
+      "class": "Tape Measure",
+      "scale": 0.2171119002115495,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 46.1,
+      "max_dim_cm_after": 10.0,
+      "mass_before": 5.0,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Tape_Measure_e074099f",
+      "class": "Tape Measure",
+      "scale": 0.6399424973269603,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.6,
+      "max_dim_cm_after": 10.0,
+      "mass_before": 0.0257,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Level_033a7dbe",
+      "class": "Level",
+      "scale": 2.1030228850950357,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.1,
+      "max_dim_cm_after": 15.0,
+      "mass_before": 0.005,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Level_51c8e8de",
+      "class": "Level",
+      "scale": 1.8152674887408033,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.3,
+      "max_dim_cm_after": 15.0,
+      "mass_before": 0.0223,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Level_548a913b",
+      "class": "Level",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.0,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 0.0131,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Level_b6838aaf",
+      "class": "Level",
+      "scale": 0.6928117366137795,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 46.0,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 0.1371,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Level_e17c9934",
+      "class": "Level",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 28.1,
+      "max_dim_cm_after": 28.1,
+      "mass_before": 0.0417,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Paint_Brush_55ef65b7",
+      "class": "Paint Brush",
+      "scale": 0.9283178551006037,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 34.3,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 0.0658,
+      "mass_after": 0.0527,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Paint_Brush_5e68e46f",
+      "class": "Paint Brush",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.2,
+      "max_dim_cm_after": 20.2,
+      "mass_before": 0.0228,
+      "mass_after": 0.03,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Paint_Brush_87952732",
+      "class": "Paint Brush",
+      "scale": 2.036910446824823,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.4,
+      "max_dim_cm_after": 15.0,
+      "mass_before": 0.005,
+      "mass_after": 0.0423,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Paint_Brush_bb0132a6",
+      "class": "Paint Brush",
+      "scale": 1.913869737432383,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.8,
+      "max_dim_cm_after": 15.0,
+      "mass_before": 0.005,
+      "mass_after": 0.0351,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Paint_Brush_f74bfe01",
+      "class": "Paint Brush",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 13.5,
+      "max_dim_cm_after": 13.5,
+      "mass_before": 0.005,
+      "mass_after": 0.03,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Calculator_054be0c3",
+      "class": "Calculator",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 0.8686,
+      "mass_after": 0.3,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Calculator_22ac8280",
+      "class": "Calculator",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.8,
+      "max_dim_cm_after": 9.8,
+      "mass_before": 0.0136,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Calculator_4517087c",
+      "class": "Calculator",
+      "scale": 0.6547988736149776,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.5,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 0.903,
+      "mass_after": 0.2535,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Calculator_4fc9664b",
+      "class": "Calculator",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.9,
+      "max_dim_cm_after": 7.9,
+      "mass_before": 0.0879,
+      "mass_after": 0.0879,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Calculator_85e43288",
+      "class": "Calculator",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.9,
+      "max_dim_cm_after": 11.9,
+      "mass_before": 0.0324,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Detergent_072fe13c",
+      "class": "Detergent",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 17.7,
+      "max_dim_cm_after": 17.7,
+      "mass_before": 0.4079,
+      "mass_after": 0.5,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Detergent_21bb3c10",
+      "class": "Detergent",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 24.0,
+      "max_dim_cm_after": 24.0,
+      "mass_before": 0.8547,
+      "mass_after": 0.8547,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Detergent_4401e614",
+      "class": "Detergent",
+      "scale": 0.9389505499510633,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 33.9,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 3.1812,
+      "mass_after": 2.6334,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Detergent_68a23aa7",
+      "class": "Detergent",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 29.0,
+      "max_dim_cm_after": 29.0,
+      "mass_before": 1.3508,
+      "mass_after": 1.3508,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Detergent_b75ebab8",
+      "class": "Detergent",
+      "scale": 2.218350953325231,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.0,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 0.0937,
+      "mass_after": 1.0234,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Shampoo_03b4dc53",
+      "class": "Shampoo",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.3,
+      "max_dim_cm_after": 15.3,
+      "mass_before": 0.311,
+      "mass_after": 0.311,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Shampoo_2a4e2eba",
+      "class": "Shampoo",
+      "scale": 2.2842843672105904,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.6,
+      "max_dim_cm_after": 15.0,
+      "mass_before": 0.0257,
+      "mass_after": 0.3064,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Shampoo_58a02d15",
+      "class": "Shampoo",
+      "scale": 0.6612075638461434,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 42.3,
+      "max_dim_cm_after": 28.0,
+      "mass_before": 2.848,
+      "mass_after": 0.8233,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Shampoo_96a1f471",
+      "class": "Shampoo",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.8,
+      "max_dim_cm_after": 14.8,
+      "mass_before": 0.2393,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Shampoo_c67fae23",
+      "class": "Shampoo",
+      "scale": 1.9275317454840821,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 7.8,
+      "max_dim_cm_after": 15.0,
+      "mass_before": 0.0194,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Soap_127148e2",
+      "class": "Soap",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.7,
+      "max_dim_cm_after": 8.7,
+      "mass_before": 0.007,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Soap_4632433d",
+      "class": "Soap",
+      "scale": 0.6266776945229497,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 23.9,
+      "max_dim_cm_after": 15.0,
+      "mass_before": 0.4325,
+      "mass_after": 0.1064,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Soap_528f0249",
+      "class": "Soap",
+      "scale": 0.4285714285714286,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 35.0,
+      "max_dim_cm_after": 15.0,
+      "mass_before": 4.388,
+      "mass_after": 0.3454,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Soap_a453b2a1",
+      "class": "Soap",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 12.5,
+      "max_dim_cm_after": 12.5,
+      "mass_before": 0.1455,
+      "mass_after": 0.1455,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Soap_b53852c2",
+      "class": "Soap",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.5,
+      "max_dim_cm_after": 8.5,
+      "mass_before": 0.0469,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Toothbrush_096aa09a",
+      "class": "Toothbrush",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 18.2,
+      "max_dim_cm_after": 18.2,
+      "mass_before": 0.0222,
+      "mass_after": 0.0222,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Toothbrush_2ddde85e",
+      "class": "Toothbrush",
+      "scale": 0.37672485357835117,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 53.1,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 1.521,
+      "mass_after": 0.035,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Toothbrush_7b9cb39e",
+      "class": "Toothbrush",
+      "scale": 2.4125448714498083,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.6,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 0.005,
+      "mass_after": 0.035,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Toothbrush_c4d91f74",
+      "class": "Toothbrush",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.0,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 0.0156,
+      "mass_after": 0.0156,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Toothbrush_f3e2ea0d",
+      "class": "Toothbrush",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 0.0511,
+      "mass_after": 0.035,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Toothpaste_109c4312",
+      "class": "Toothpaste",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.4,
+      "max_dim_cm_after": 14.4,
+      "mass_before": 0.0264,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Toothpaste_16f957c7",
+      "class": "Toothpaste",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 21.6,
+      "max_dim_cm_after": 21.6,
+      "mass_before": 0.016,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Toothpaste_4fb86aec",
+      "class": "Toothpaste",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 12.9,
+      "max_dim_cm_after": 12.9,
+      "mass_before": 0.005,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Toothpaste_b9b93c83",
+      "class": "Toothpaste",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.6,
+      "max_dim_cm_after": 9.6,
+      "mass_before": 0.0114,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Toothpaste_fca3e384",
+      "class": "Toothpaste",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 12.6,
+      "max_dim_cm_after": 12.6,
+      "mass_before": 0.206,
+      "mass_after": 0.206,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Vial_29a88828",
+      "class": "Vial",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.4,
+      "max_dim_cm_after": 11.4,
+      "mass_before": 0.453,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Vial_3d8de612",
+      "class": "Vial",
+      "scale": 0.2348482540922837,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 42.6,
+      "max_dim_cm_after": 10.0,
+      "mass_before": 5.0,
+      "mass_after": 0.0648,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Vial_c3a7aa8d",
+      "class": "Vial",
+      "scale": 0.26305509557449264,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 38.0,
+      "max_dim_cm_after": 10.0,
+      "mass_before": 5.0,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Vial_e7a4a2bf",
+      "class": "Vial",
+      "scale": 0.5111839377827806,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 19.6,
+      "max_dim_cm_after": 10.0,
+      "mass_before": 0.9286,
+      "mass_after": 0.08,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Medicine_0dad0475",
+      "class": "Medicine",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 23.1,
+      "max_dim_cm_after": 23.1,
+      "mass_before": 0.4795,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Medicine_4bc52e02",
+      "class": "Medicine",
+      "scale": 0.5000277932115059,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 36.0,
+      "max_dim_cm_after": 18.0,
+      "mass_before": 2.103,
+      "mass_after": 0.2629,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Medicine_6dfc256e",
+      "class": "Medicine",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.0,
+      "max_dim_cm_after": 20.0,
+      "mass_before": 0.7367,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Medicine_c5c360e2",
+      "class": "Medicine",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.4,
+      "max_dim_cm_after": 15.4,
+      "mass_before": 1.038,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Medicine_e1ef0cd1",
+      "class": "Medicine",
+      "scale": 0.5294117647058822,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 34.0,
+      "max_dim_cm_after": 18.0,
+      "mass_before": 5.0,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pill_Bottle_3075564a",
+      "class": "Pill Bottle",
+      "scale": 0.5016777841679522,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 25.9,
+      "max_dim_cm_after": 13.0,
+      "mass_before": 2.9681,
+      "mass_after": 0.2,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pill_Bottle_a617998f",
+      "class": "Pill Bottle",
+      "scale": 0.2512883456833824,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 51.7,
+      "max_dim_cm_after": 13.0,
+      "mass_before": 5.0,
+      "mass_after": 0.0793,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pill_Bottle_b4ac7887",
+      "class": "Pill Bottle",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.7,
+      "max_dim_cm_after": 14.7,
+      "mass_before": 0.0421,
+      "mass_after": 0.0421,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pill_Bottle_c5bfdf00",
+      "class": "Pill Bottle",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 17.1,
+      "max_dim_cm_after": 17.1,
+      "mass_before": 0.6119,
+      "mass_after": 0.2,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Pill_Bottle_c9223261",
+      "class": "Pill Bottle",
+      "scale": 0.5445492380583284,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 23.9,
+      "max_dim_cm_after": 13.0,
+      "mass_before": 0.1534,
+      "mass_after": 0.03,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Controller_043dc9a9",
+      "class": "Controller",
+      "scale": 1.7598574012688575,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.0,
+      "max_dim_cm_after": 14.0,
+      "mass_before": 0.0481,
+      "mass_after": 0.2619,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Controller_0a7d9f70",
+      "class": "Controller",
+      "scale": 2.1011278854489093,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.7,
+      "max_dim_cm_after": 14.0,
+      "mass_before": 0.0185,
+      "mass_after": 0.18,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Controller_332c4b91",
+      "class": "Controller",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.7,
+      "max_dim_cm_after": 14.7,
+      "mass_before": 0.0942,
+      "mass_after": 0.18,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Controller_78f6b344",
+      "class": "Controller",
+      "scale": 0.49962772183304305,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 36.0,
+      "max_dim_cm_after": 18.0,
+      "mass_before": 2.2032,
+      "mass_after": 0.2748,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Controller_bd954304",
+      "class": "Controller",
+      "scale": 0.3292820904056418,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 54.7,
+      "max_dim_cm_after": 18.0,
+      "mass_before": 5.0,
+      "mass_after": 0.18,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Phone_15c2adf9",
+      "class": "Phone",
+      "scale": 0.33082554595945246,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 51.4,
+      "max_dim_cm_after": 17.0,
+      "mass_before": 2.0557,
+      "mass_after": 0.14,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Phone_2094c249",
+      "class": "Phone",
+      "scale": 0.5873423508349953,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 28.9,
+      "max_dim_cm_after": 17.0,
+      "mass_before": 0.6365,
+      "mass_after": 0.14,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Phone_5c416044",
+      "class": "Phone",
+      "scale": 0.5639552824596572,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.1,
+      "max_dim_cm_after": 17.0,
+      "mass_before": 4.3315,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Phone_e730b4ef",
+      "class": "Phone",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.7,
+      "max_dim_cm_after": 20.7,
+      "mass_before": 0.9838,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Phone_e8b5f720",
+      "class": "Phone",
+      "scale": 0.47012713980096094,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 36.2,
+      "max_dim_cm_after": 17.0,
+      "mass_before": 0.9865,
+      "mass_after": 0.14,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Headphones_334a59d1",
+      "class": "Headphones",
+      "scale": 0.5669107913033798,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 44.1,
+      "max_dim_cm_after": 25.0,
+      "mass_before": 1.6713,
+      "mass_after": 0.3045,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Headphones_4c737628",
+      "class": "Headphones",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 16.8,
+      "max_dim_cm_after": 16.8,
+      "mass_before": 0.389,
+      "mass_after": 0.389,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Headphones_55716497",
+      "class": "Headphones",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 20.5,
+      "max_dim_cm_after": 20.5,
+      "mass_before": 0.7175,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Headphones_7a093bca",
+      "class": "Headphones",
+      "scale": 0.5199263742450944,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 45.8,
+      "max_dim_cm_after": 23.8,
+      "mass_before": 3.047,
+      "mass_after": 0.4,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Headphones_bb0a6552",
+      "class": "Headphones",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 18.7,
+      "max_dim_cm_after": 18.7,
+      "mass_before": 0.1569,
+      "mass_after": 0.1569,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Wallet_25e82e5c",
+      "class": "Wallet",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 18.4,
+      "max_dim_cm_after": 18.4,
+      "mass_before": 0.2949,
+      "mass_after": 0.2,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Wallet_25ea4bd8",
+      "class": "Wallet",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 12.8,
+      "max_dim_cm_after": 12.8,
+      "mass_before": 0.027,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Wallet_53ab0dbb",
+      "class": "Wallet",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 26.3,
+      "max_dim_cm_after": 26.3,
+      "mass_before": 0.7715,
+      "mass_after": 0.2,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Wallet_ccfcc4ae",
+      "class": "Wallet",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.7,
+      "max_dim_cm_after": 8.7,
+      "mass_before": 0.0151,
+      "mass_after": 0.05,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Wallet_dbb07d13",
+      "class": "Wallet",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 28.8,
+      "max_dim_cm_after": 28.8,
+      "mass_before": 2.1387,
+      "mass_after": 0.2,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Sunglasses_00d1cb5a",
+      "class": "Sunglasses",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.4,
+      "max_dim_cm_after": 14.4,
+      "mass_before": 0.2546,
+      "mass_after": 0.06,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Sunglasses_1b895028",
+      "class": "Sunglasses",
+      "scale": 0.45525547201427957,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 35.1,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 3.6517,
+      "mass_after": 0.06,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Sunglasses_69d530f7",
+      "class": "Sunglasses",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 12.4,
+      "max_dim_cm_after": 12.4,
+      "mass_before": 0.1492,
+      "mass_after": 0.06,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Sunglasses_7d9529af",
+      "class": "Sunglasses",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 17.7,
+      "max_dim_cm_after": 17.7,
+      "mass_before": 0.3372,
+      "mass_after": 0.06,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Sunglasses_f8e2ff2b",
+      "class": "Sunglasses",
+      "scale": 0.3273866816478812,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 48.9,
+      "max_dim_cm_after": 16.0,
+      "mass_before": 5.0,
+      "mass_after": 0.06,
+      "label_corrected": false,
+      "tags": [
+        "fragile"
+      ]
+    },
+    {
+      "id": "Watch_000f88bb",
+      "class": "Watch",
+      "scale": 0.46634268803811574,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 51.5,
+      "max_dim_cm_after": 24.0,
+      "mass_before": 5.0,
+      "mass_after": 0.2,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Watch_0c8cd630",
+      "class": "Watch",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 15.6,
+      "max_dim_cm_after": 15.6,
+      "mass_before": 1.2622,
+      "mass_after": 0.2,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Watch_7b8302b8",
+      "class": "Watch",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 13.0,
+      "max_dim_cm_after": 13.0,
+      "mass_before": 0.1148,
+      "mass_after": 0.1148,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Watch_af31e837",
+      "class": "Watch",
+      "scale": 0.4933474663678351,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 48.6,
+      "max_dim_cm_after": 24.0,
+      "mass_before": 0.5842,
+      "mass_after": 0.0702,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Watch_b6838aaf",
+      "class": "Watch",
+      "scale": 0.5222199019701855,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 46.0,
+      "max_dim_cm_after": 24.0,
+      "mass_before": 0.4112,
+      "mass_after": 0.0586,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Umbrella_0f5bf2fa",
+      "class": "Umbrella",
+      "scale": 0.48228312345939023,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 45.9,
+      "max_dim_cm_after": 22.1,
+      "mass_before": 5.0,
+      "mass_after": 0.5609,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Umbrella_123096fa",
+      "class": "Umbrella",
+      "scale": 1.8822017864081197,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 11.0,
+      "max_dim_cm_after": 20.7,
+      "mass_before": 0.1488,
+      "mass_after": 0.6,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Umbrella_6c4cdf27",
+      "class": "Umbrella",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 0.6597,
+      "mass_after": 0.6,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Umbrella_bac84862",
+      "class": "Umbrella",
+      "scale": 2.5493113290375735,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.8,
+      "max_dim_cm_after": 25.0,
+      "mass_before": 0.005,
+      "mass_after": 0.25,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Umbrella_c3788fd6",
+      "class": "Umbrella",
+      "scale": 3.6413561342431087,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.9,
+      "max_dim_cm_after": 25.0,
+      "mass_before": 0.0144,
+      "mass_after": 0.6,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Lighter_2661cf97",
+      "class": "Lighter",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.4,
+      "max_dim_cm_after": 6.4,
+      "mass_before": 0.0061,
+      "mass_after": 0.015,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Lighter_a14fe35b",
+      "class": "Lighter",
+      "scale": 0.6054087622424583,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 14.9,
+      "max_dim_cm_after": 9.0,
+      "mass_before": 0.128,
+      "mass_after": 0.0284,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Lighter_b8ef7ff0",
+      "class": "Lighter",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.1,
+      "max_dim_cm_after": 11.1,
+      "mass_before": 0.005,
+      "mass_after": 0.015,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Lighter_e58ee4e0",
+      "class": "Lighter",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.3,
+      "max_dim_cm_after": 8.3,
+      "mass_before": 0.0062,
+      "mass_after": 0.015,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Lighter_faca79d0",
+      "class": "Lighter",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 10.7,
+      "max_dim_cm_after": 10.7,
+      "mass_before": 0.055,
+      "mass_after": 0.055,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Cigarettes_0b5d6a99",
+      "class": "Cigarettes",
+      "scale": 0.6486734098036725,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 17.0,
+      "max_dim_cm_after": 11.0,
+      "mass_before": 0.1929,
+      "mass_after": 0.04,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Cigarettes_73663d0f",
+      "class": "Cigarettes",
+      "scale": 0.4767551110965099,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 23.1,
+      "max_dim_cm_after": 11.0,
+      "mass_before": 0.456,
+      "mass_after": 0.04,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Cigarettes_7a890511",
+      "class": "Cigarettes",
+      "scale": 0.2011257189330244,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 54.7,
+      "max_dim_cm_after": 11.0,
+      "mass_before": 1.7614,
+      "mass_after": 0.02,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Cigarettes_9df990ed",
+      "class": "Cigarettes",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.2,
+      "max_dim_cm_after": 8.2,
+      "mass_before": 0.0099,
+      "mass_after": 0.02,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Cigarettes_a6a4885c",
+      "class": "Cigarettes",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 9.2,
+      "max_dim_cm_after": 9.2,
+      "mass_before": 0.0228,
+      "mass_after": 0.0228,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Spray_Bottle_1611833f",
+      "class": "Spray Bottle",
+      "scale": 0.747120430322596,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 42.6,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 1.6108,
+      "mass_after": 0.6717,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Spray_Bottle_821d73fb",
+      "class": "Spray Bottle",
+      "scale": 0.8658691696159655,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 36.8,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 1.1068,
+      "mass_after": 0.7185,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Spray_Bottle_889b89ea",
+      "class": "Spray Bottle",
+      "scale": 0.9657721141795003,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 33.0,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 0.5233,
+      "mass_after": 0.4714,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Spray_Bottle_ce1f5cfa",
+      "class": "Spray Bottle",
+      "scale": 0.6122408746620073,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 49.0,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 2.0316,
+      "mass_after": 0.4662,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Spray_Bottle_efbc8da1",
+      "class": "Spray Bottle",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 21.1,
+      "max_dim_cm_after": 21.1,
+      "mass_before": 0.3165,
+      "mass_after": 0.3165,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Bleach_0d37ff5b",
+      "class": "Bleach",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 31.8,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 4.0623,
+      "mass_after": 4.0,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Bleach_2e97657e",
+      "class": "Bleach",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.0,
+      "max_dim_cm_after": 30.0,
+      "mass_before": 1.6504,
+      "mass_after": 1.6504,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Bleach_522de1d9",
+      "class": "Bleach",
+      "scale": 0.8423279754766158,
+      "shrunk_to_fit": true,
+      "max_dim_cm_before": 37.8,
+      "max_dim_cm_after": 31.8,
+      "mass_before": 5.0,
+      "mass_after": 2.9882,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Bleach_5d01b889",
+      "class": "Bleach",
+      "scale": 0.5914217964806706,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 54.1,
+      "max_dim_cm_after": 32.0,
+      "mass_before": 5.0,
+      "mass_after": 1.0343,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Bleach_8cb58515",
+      "class": "Bleach",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 19.4,
+      "max_dim_cm_after": 19.4,
+      "mass_before": 0.005,
+      "mass_after": 1.0,
+      "label_corrected": false,
+      "tags": []
+    },
+    {
+      "id": "Perfume_17aad172",
+      "class": "Perfume",
+      "scale": 0.5930166360933645,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.4,
+      "max_dim_cm_after": 18.0,
+      "mass_before": 2.5312,
+      "mass_after": 0.5,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Perfume_7953e463",
+      "class": "Perfume",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 6.9,
+      "max_dim_cm_after": 6.9,
+      "mass_before": 0.0115,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Perfume_8a9782ad",
+      "class": "Perfume",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 11.5,
+      "max_dim_cm_after": 11.5,
+      "mass_before": 0.0832,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Perfume_c5d40270",
+      "class": "Perfume",
+      "scale": 0.5820327084921191,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 30.9,
+      "max_dim_cm_after": 18.0,
+      "mass_before": 1.3809,
+      "mass_after": 0.2723,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    },
+    {
+      "id": "Perfume_e3e705c0",
+      "class": "Perfume",
+      "scale": 1.0,
+      "shrunk_to_fit": false,
+      "max_dim_cm_before": 8.7,
+      "max_dim_cm_after": 8.7,
+      "mass_before": 0.1455,
+      "mass_after": 0.15,
+      "label_corrected": false,
+      "tags": [
+        "fragile",
+        "glass"
+      ]
+    }
+  ]
+}

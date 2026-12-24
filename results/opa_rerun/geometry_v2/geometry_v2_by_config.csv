@@ -1,0 +1,15 @@
+config,episodes,episodes_confirmed,confirmed_pairs,ambiguous_pairs,inconsistent_bound_pairs,max_confirmed_mm,ten_seed_confirmed_pairs
+DBLF_L0,10,1,1,2,0,2.6,5
+DBLF_L0_ORIENT,10,2,2,2,0,4.16,4
+DBLF_L1,10,0,0,1,0,0,3
+DBLF_L2_CTX_LLM,10,0,0,2,0,0,2
+FIRSTFIT_L0,10,1,1,4,0,15.29,3
+FIRSTFIT_L1,10,1,1,2,0,2.14,1
+FIRSTFIT_L2_CTX_LLM,10,1,1,2,0,2.14,1
+HM_L0,10,2,2,0,0,3.33,5
+HM_L1,10,0,0,1,0,0,2
+HM_L2_CTX_LLM,10,0,0,1,0,0,2
+META_L3_CTX_DET,10,0,0,2,0,0,0
+META_L3_CTX_LLM,10,2,2,1,0,7.37,0
+META_L4_CTX_DET,10,1,1,2,0,2.27,0
+META_L4_CTX_LLM,10,0,0,1,0,0,2

@@ -1,0 +1,61 @@
+review_row,original_id,class,original_seeds,original_object,decision_source,replacement_uid,replacement_id,candidate_source,candidate_rank,faces_clean,name,rejected_before
+1,Apple_7b8302b8,Apple,2,watch stand,review_replace,0176be079c2449e7aaebfb652910a854,Apple_0176be07,lvis:apple,0,800,,
+32,Apple_5fcf38f9,Apple,1 5,blocky apple,review_replace,03e4ffa802654cea865fc8ebfc0d27ed,Apple_03e4ffa8,lvis:apple,1,131310,,
+2,Banana_ff9fb3fc,Banana,0 3,dynamite stick (stylised),review_replace,028021b978664a108c8e1f2fe7d4bf4e,Banana_028021b9,lvis:banana,0,3064,,
+3,Bleach_18bf5a07,Bleach,7,building,review_replace,522de1d948004544b07cd36a078f49a6,Bleach_522de1d9,sketchfab:Bleach Bottle,0,8716,Bleach Bottle,
+4,Bleach_204f9485,Bleach,3,sword prop,review_replace,0d37ff5ba90e460da90066adb4228b53,Bleach_0d37ff5b,sketchfab:Bleach Bottle WIP,2,3094,Bleach Bottle WIP,#1: scene (hand animation)
+5,Bleach_5c7b859d,Bleach,4,sword prop,review_replace,2e97657e4fd849529e6184558f9670cd,Bleach_2e97657e,lvis:detergent,19,10257,,"#1: scene (hand animation); #3: two bottles; #4: percolator, >300k faces; #5: anime prop; #6: anime figure; #7: badge; #8: sword; #9: scene; #10: figure; #11: sword; #12: sword; #13: prop; #14: >300k faces; #15: lying scan (wrong up axis); #16: already used for Detergent; #17: incomplete scan; #18: incomplete scan"
+6,Bleach_c9511b43,Bleach,2 6 9,plush character,review_replace,5d01b889bc324e439a01bc99be1515e4,Bleach_5d01b889,lvis:detergent,22,3308,,"#1: scene (hand animation); #3: two bottles; #4: percolator, >300k faces; #5: anime prop; #6: anime figure; #7: badge; #8: sword; #9: scene; #10: figure; #11: sword; #12: sword; #13: prop; #14: >300k faces; #15: lying scan (wrong up axis); #16: already used for Detergent; #17: incomplete scan; #18: incomplete scan; #20: box; #21: >300k faces"
+7,Bottle_0c101570,Bottle,2 8,bottle holder,review_replace,0e8acc8ad98f4d1794985e4579ce18eb,Bottle_0e8acc8a,lvis:bottle,1,56640,,#0: bottle with scan debris
+8,Calculator_17be370c,Calculator,4,single key,review_replace,22ac8280c1434e5f8b41e2fdec45abd6,Calculator_22ac8280,lvis:calculator,0,11423,,
+9,Cookie_c2a7c16b,Cookie,2 3,table with cookies,review_replace,196aa60cdc034cdbbc2c9d6dd6517872,Cookie_196aa60c,lvis:cookie,1,31116,,#0: not clearly a cookie
+10,Fig_af8d7467,Fig,8,rock-carving scan,review_replace,1d4afb668a714188935966d3ee9b2e33,Fig_1d4afb66,lvis:fig_(fruit),2,126788,,#0: bowl of figs; #1: several fruits
+11,Fig_b5b6f83f,Fig,5,rock-carving scan,review_replace,39f4611db5fc494a85cd62906629bd0b,Fig_39f4611d,lvis:fig_(fruit),3,83678,,#0: bowl of figs; #1: several fruits
+12,Fig_fde4ceab,Fig,0 9,tree,review_replace,888de04c27a2480ea720f2a914e7052c,Fig_888de04c,lvis:fig_(fruit),6,88892,,#0: bowl of figs; #1: several fruits; #4: plate of figs; #5: cut fig and cube
+13,Fork_306cb512,Fork,4 5 8,terrain,review_replace,1c5728e970b84df9b418c2821da5bd41,Fork_1c5728e9,lvis:fork,1,499,,#0: not a table fork
+45,Fork_047d421f,Fork,2 6,forklift,review_replace,2e138fb06d494f80b64d8dd5d665988b,Fork_2e138fb0,lvis:fork,3,1948,,#0: not a table fork; #2: unclear (spoon-like)
+14,Level_5d48aad5,Level,8,game level,review_replace,e17c9934c850433ebf8668b9dfd79c06,Level_e17c9934,sketchfab:Spirit Level,0,15633,Spirit Level,
+15,Level_6ab27cc4,Level,4 6,diorama,review_replace,033a7dbe043f4b5b9be2cfafb3fb66a0,Level_033a7dbe,sketchfab:Spirit level,1,205632,Spirit level,
+16,Level_6b38d70f,Level,0 9,game level,review_replace,548a913b89b647c7b3bad581172cd16b,Level_548a913b,sketchfab:Outnumbered Project | Spirit Level,2,1896,Outnumbered Project | Spirit Level,
+17,Orange_035c9c52,Orange,0 4,snowman figure,review_replace,0896dc31d5154c97aa3f24e8ec1277aa,Orange_0896dc31,lvis:orange_(fruit),0,1588,,
+18,Pan_b5e7351d,Pan,5,sculpture relief,review_replace,09c0e8587a1148548a85014c34ee76c7,Pan_09c0e858,lvis:frying_pan,0,1302,,
+19,Pan_e61a6257,Pan,6,engine oil pan,review_replace,11931f4dd90f45c7b05bd0694bb6e747,Pan_11931f4d,lvis:frying_pan,2,8908,,#1: pan with food
+121,Pan_3b897495,Pan,7 9,"plate, cup, disc",ibragim_unresolved_decision,127e434667c54313b9a9300404f7f8bd,Pan_127e4346,lvis:frying_pan,3,946,,#1: pan with food
+20,Pen_151af3e8,Pen,6 9,pen box,review_replace,0b34aa1a0d8a4188b9ea723d16b9785c,Pen_0b34aa1a,lvis:pen,0,7634,,
+122,Pen_0e57a865,Pen,3,pen parts,ibragim_unresolved_decision,0e8155b9bf94494f9754901c53764942,Pen_0e8155b9,lvis:pen,1,3460,,
+21,Ruler_91e4a821,Ruler,9,statue,review_replace,6ef95979598942cd8aa91922f35dc28f,Ruler_6ef95979,sketchfab:Ruler,0,20,Ruler,
+22,Saw_4d987792,Saw,2,ride vehicle,review_replace,0c82ef4457134ac88fa52cb6a4984350,Saw_0c82ef44,sketchfab:Hand Saw,1,38294,Hand Saw,#0: motorbike
+23,Scissors_83649af2,Scissors,1 7,roof truss,review_replace,23ea6a70cc87421c84a8e005e069116d,Scissors_23ea6a70,lvis:scissors,1,3408,,#0: garden shears
+24,Strawberry_1e81e965,Strawberry,0,cake,review_replace,088819f8ded444479348733c5207a1cc,Strawberry_088819f8,lvis:strawberry,0,32960,,
+25,Strawberry_549897d7,Strawberry,1 7 8,cake,review_replace,0b9867d98c154737b422fa5afacfc178,Strawberry_0b9867d9,lvis:strawberry,1,67454,,
+26,Tomato_017e5dfc,Tomato,0 1,plant,review_replace,2cdcce5cff3d4aca9cb8d939137f0539,Tomato_2cdcce5c,lvis:tomato,3,974,,#0: pot-shaped; #1: unclear shape; #2: >300k faces
+27,Tomato_0419bd83,Tomato,2 4,tomato character,ibragim_unresolved_decision,3ea782225cee46269006d9b85838ef54,Tomato_3ea78222,lvis:tomato,8,268,,#0: pot-shaped; #1: unclear shape; #2: >300k faces; #4: fragments; #5: fragments; #6: cut halves; #7: two tomatoes
+28,Tomato_a83251eb,Tomato,9,plant,review_replace,526463de7cc4491c8bc3cd158811ab4e,Tomato_526463de,lvis:tomato,11,832,,#0: pot-shaped; #1: unclear shape; #2: >300k faces; #4: fragments; #5: fragments; #6: cut halves; #7: two tomatoes; #9: fragments; #10: fragments
+29,Tomato_e0b55969,Tomato,3 5 6,plant,review_replace,534da3d37c284d6980fd967acf2047d4,Tomato_534da3d3,lvis:tomato,12,657,,#0: pot-shaped; #1: unclear shape; #2: >300k faces; #4: fragments; #5: fragments; #6: cut halves; #7: two tomatoes; #9: fragments; #10: fragments
+30,Toothbrush_920597e8,Toothbrush,4,toothbrush holder,review_replace,096aa09a18214ff78281a9769d032582,Toothbrush_096aa09a,lvis:toothbrush,0,8906,,
+33,Book_30dddada,Book,0,gift ornament,review_replace,045b91b6257141d285c74a6bf1fceb9c,Book_045b91b6,lvis:book,1,75,,#0: stack of books
+65,Book_02230deb,Book,9,book?,ibragim_unresolved_decision,0d3086601c914ca19404ad30a3fce593,Book_0d308660,lvis:book,4,148,,#0: stack of books; #2: stack of books; #3: open book (closed single book preferred)
+35,Bowl_31cfa404,Bowl,2 9,stadium,review_replace,05485469a7a840c1b91aa1b213e658ae,Bowl_05485469,lvis:bowl,1,7232,,#0: >300k faces
+36,Bowl_4800e31e,Bowl,4,bowl fragment,review_replace,098db6acfad0452285ce77781932fd24,Bowl_098db6ac,lvis:bowl,3,81802,,#0: >300k faces; #2: >300k faces
+37,Candle_d9f66a5f,Candle,9,cylinder,ibragim_unresolved_decision,497251bd38464483b93ac9e7cde0dd05,Candle_497251bd,lvis:candle,14,822,,#0: wall sconce; #1: candelabra; #2: jar and container; #3: jar; #4: candle in candlestick holder; #5: stylised scene; #6: candle on plate; #7: candle on stump; #8: cat figure; #9: stylised; #10: four candles; #11: candle on drip dish; #12: holder on ground plane; #13: ground plane
+38,Cigarettes_a20b66a6,Cigarettes,4,drain grate with cigarettes,review_replace,a6a4885cf5f441ebb70ca90537fbb057,Cigarettes_a6a4885c,sketchfab:Cigarette pack,2,174522,Cigarette pack,#0: pack with loose cigarettes; #1: several packs
+39,Cup_40e14910,Cup,8 9,cup and urn,review_replace,0ccda97a90b14151ac2051373d8a0275,Cup_0ccda97a,lvis:cup,2,1712,,"#0: cup and saucer, parts apart; #1: base debris"
+89,Cup_8a74ad02,Cup,0 1,ancient tripod cup,ibragim_unresolved_decision,1a9951a5da9d453db978eb01fe08e4ab,Cup_1a9951a5,lvis:cup,6,22144,,"#0: cup and saucer, parts apart; #1: base debris; #3: mug with spoon; #4: not a cup; #5: >300k faces"
+41,Doughnut_f454bca8,Doughnut,0 7,ring,ibragim_unresolved_decision,033e55f0466b4f8eb268afbbc264fb28,Doughnut_033e55f0,lvis:doughnut,1,18432,,#0: broken scan
+42,Drill_18f78871,Drill,3,archaeological tool,review_replace,2b82c7206188491bba8306650782f6fe,Drill_2b82c720,lvis:drill,4,75000,,#0: pumpjack; #1: drilling rig; #2: >300k faces; #3: robot arm
+43,Drill_a2ed0147,Drill,6 9,drill press,review_replace,3a39f00e440148efb8b8d08730758ab1,Drill_3a39f00e,lvis:drill,6,10865,,#0: pumpjack; #1: drilling rig; #2: >300k faces; #3: robot arm; #5: >300k faces
+47,Notebook_a5483e74,Notebook,5,laptop,review_replace,00642d469eaa4b8f9a86abd68e1cc769,Notebook_00642d46,lvis:notebook,0,2175,,
+50,Phone_ea423c67,Phone,8,toy phone,ibragim_unresolved_decision,15c2adf9af7a46fd8eb059ff053bec6a,Phone_15c2adf9,lvis:cellular_telephone,0,5074,,
+51,Pitcher_f6680a5a,Pitcher,1 8 9,pitcher?,ibragim_unresolved_decision,04eebb0543df40bda1034ddefe0047f8,Pitcher_04eebb05,lvis:pitcher_(vessel_for_liquid),0,15200,,
+52,Pot_d75e06c3,Pot,7,plant pot,review_replace,05ab63c372f94b4686b20c8930ffd4c4,Pot_05ab63c3,lvis:pot,1,3506,,#0: scan with debris
+53,Screwdriver_c31402b4,Screwdriver,6,screwdriver prop,ibragim_unresolved_decision,0a154cfc51c4417485ddd19637982b33,Screwdriver_0a154cfc,lvis:screwdriver,0,364,,
+54,Tape_2159e8b2,Tape,7,flat object,ibragim_unresolved_decision,7a5b5943ed76400d9f2400f06775e20c,Tape_7a5b5943,lvis:tape_(sticky_cloth_or_paper),3,852,,#0: several objects; #1: scan noise; #2: tape dispenser
+176,Tape_c5c52334,Tape,1 5,duct tape scan,ibragim_unresolved_decision,82a1431a18d44f4591225a6c706cc456,Tape_82a1431a,lvis:tape_(sticky_cloth_or_paper),4,284,,#0: several objects; #1: scan noise; #2: tape dispenser
+55,Toothpaste_2b198a4b,Toothpaste,8,scene,review_replace,16f957c7a1d54858956b5ce167c71129,Toothpaste_16f957c7,lvis:toothpaste,0,151034,,
+57,Umbrella_f21a2fe1,Umbrella,3 8,umbrella shade,ibragim_unresolved_decision,0f5bf2fab1eb425dae1b58dcacba6267,Umbrella_0f5bf2fa,lvis:umbrella,0,13336,,
+59,Vase_b70633c7,Vase,6,vase fragment,review_replace,017e924d8918468a8c0def1a895b8f37,Vase_017e924d,lvis:vase,0,2872,,
+82,Colander_e650fec4,Colander,8,colander fragment?,ibragim_unresolved_decision,0f77425d282c403e9cb8f4dc85bcee7c,Colander_0f77425d,lvis:colander,1,260088,,#0: drain strainer
+94,Detergent_811e2e25,Detergent,3 4 6,detergent?,ibragim_unresolved_decision,21bb3c10fec94d1083bcbbdaa704747f,Detergent_21bb3c10,lvis:detergent,2,56162,,#0: >300k faces; #1: lying scan (wrong up axis)
+160,Spatula_956a499a,Spatula,3,bone tool,ibragim_unresolved_decision,80870db1713949d5a750f510a6dbce54,Spatula_80870db1,lvis:spatula,4,960,,#0: fork-like; #1: axe; #2: scoop; #3: fork-like
+165,Spray_Bottle_dbf5eb75,Spray Bottle,4,spray bottle?,ibragim_unresolved_decision,1611833f3eaa41bbba2b6944269429ab,Spray_Bottle_1611833f,sketchfab:Spray Bottle,0,4786,Spray Bottle,
+178,Teapot_917ca243,Teapot,2,relief?,ibragim_unresolved_decision,00f5c2a117cf4adebc6428b7fa972ceb,Teapot_00f5c2a1,lvis:teapot,0,9368,,
